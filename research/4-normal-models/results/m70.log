@@ -1,0 +1,17 @@
+words 693
+layer 1/80 38s, read 6 GB, waited 4s
+layer 9/80 271s, read 19 GB, waited 21s
+layer 17/80 492s, read 33 GB, waited 21s
+layer 25/80 749s, read 47 GB, waited 36s
+layer 33/80 964s, read 60 GB, waited 36s
+layer 41/80 1187s, read 74 GB, waited 36s
+layer 49/80 1410s, read 88 GB, waited 36s
+layer 57/80 1638s, read 101 GB, waited 36s
+layer 65/80 1858s, read 115 GB, waited 36s
+layer 73/80 2077s, read 129 GB, waited 36s
+layer 80/80 2280s, read 139 GB, waited 52s
+full                                                          fact: words 100% whole 100% right 70% kl 0.00 fetched 100%  code: words 100% whole 100% right 0% kl 0.00 fetched 100%  chat: words 100% whole 100% right 0% kl 0.00 fetched 100%
+{'core': 't', 'k': 0}                                         fact: words 10% whole 0% right 0% kl 8.62 fetched 0%  code: words 68% whole 0% right 0% kl 1.29 fetched 0%  chat: words 70% whole 0% right 0% kl 1.12 fetched 0%
+{'core': 't', 'k': 0.003}                                     fact: words 69% whole 30% right 30% kl 1.44 fetched 6%  code: words 88% whole 0% right 0% kl 0.26 fetched 8%  chat: words 88% whole 0% right 0% kl 0.37 fetched 8%
+{'core': 't', 'k': 0.01}                                      fact: words 86% whole 50% right 50% kl 0.63 fetched 19%  code: words 93% whole 0% right 0% kl 0.13 fetched 25%  chat: words 88% whole 0% right 0% kl 0.27 fetched 25%
+{'core': 't', 'k': 0.03}                                      fact: words 92% whole 70% right 60% kl 0.19 fetched 47%  code: words 94% whole 0% right 0% kl 0.04 fetched 58%  chat: words 94% whole 0% right 0% kl 0.10 fetched 58%

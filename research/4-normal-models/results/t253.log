@@ -1,0 +1,28 @@
+words 693
+layer 4/162 115s, read 14 GB, waited 13s
+layer 8/162 189s, read 25 GB, waited 27s
+layer 16/162 281s, read 38 GB, waited 46s
+layer 26/162 473s, read 65 GB, waited 94s
+layer 35/162 652s, read 90 GB, waited 130s
+layer 42/162 738s, read 103 GB, waited 139s
+layer 51/162 892s, read 124 GB, waited 175s
+layer 60/162 1075s, read 150 GB, waited 182s
+layer 69/162 1252s, read 175 GB, waited 189s
+layer 78/162 1427s, read 201 GB, waited 206s
+layer 87/162 1602s, read 226 GB, waited 236s
+layer 93/162 1727s, read 243 GB, waited 263s
+layer 97/162 1823s, read 257 GB, waited 285s
+layer 102/162 1912s, read 269 GB, waited 314s
+layer 106/162 1992s, read 279 GB, waited 345s
+layer 115/162 2157s, read 297 GB, waited 423s
+layer 135/162 2936s, read 392 GB, waited 735s
+layer 152/162 3530s, read 459 GB, waited 960s
+layer 157/162 3641s, read 474 GB, waited 996s
+layer 161/162 3827s, read 501 GB, waited 1056s
+full                                                          fact: words 100% whole 100% right 60% kl 0.00 fetched 100%  code: words 100% whole 100% right 0% kl 0.00 fetched 100%  chat: words 100% whole 100% right 0% kl 0.00 fetched 100%
+{'mode': 'ask', 'k': 0.3}                                     fact: words 45% whole 0% right 0% kl 4.32 fetched 30%  code: words 78% whole 0% right 0% kl 0.70 fetched 30%  chat: words 67% whole 0% right 0% kl 1.61 fetched 30%
+{'mode': 'ask', 'k': 0.5}                                     fact: words 69% whole 20% right 20% kl 1.17 fetched 50%  code: words 91% whole 0% right 0% kl 0.24 fetched 50%  chat: words 82% whole 0% right 0% kl 0.60 fetched 50%
+{'mode': 'grow', 'k': 0.01}                                   fact: words 56% whole 10% right 10% kl 2.63 fetched 20%  code: words 80% whole 0% right 0% kl 0.59 fetched 25%  chat: words 71% whole 0% right 0% kl 1.13 fetched 25%
+{'mode': 'grow', 'k': 0.02}                                   fact: words 83% whole 30% right 40% kl 0.92 fetched 36%  code: words 92% whole 0% right 0% kl 0.18 fetched 44%  chat: words 82% whole 0% right 0% kl 0.56 fetched 44%
+{'mode': 'grow', 'k': 0.05}                                   fact: words 96% whole 80% right 60% kl 0.05 fetched 67%  code: words 97% whole 33% right 0% kl 0.04 fetched 77%  chat: words 94% whole 0% right 0% kl 0.13 fetched 76%
+3861 s

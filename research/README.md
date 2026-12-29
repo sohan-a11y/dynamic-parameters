@@ -1,0 +1,28 @@
+# Research log: can a small model borrow the real parameters of a big one?
+
+The demo in this repository turns *answers* from other models into new parameters. This folder is about the harder question: fetching the big model's **own** parameters, only when they are needed, on 2 CPU cores with no GPU.
+
+Everything here was measured on one x86 machine with 2 cores and 15 GB of memory. The test sets are small, so read the numbers as directions, not as benchmarks. Scripts are kept as they were run, so some contain paths of that machine.
+
+| Folder | Question | Short answer |
+|---|---|---|
+| [1-copy-raw-parameters](1-copy-raw-parameters) | Can blocks be copied from one model into a different one? | No. A block from another model helped no more than random numbers. Adapters made for the same base model do load at run time. |
+| [2-pictures-sound-video](2-pictures-sound-video) | Can what was seen or heard become parameters of a text-only model? | Yes: pictures 37 of 40, video 21 of 25, speech 12 of 24. With nothing loaded: 4, 5 and 0. Load one kind at a time, because all three at full strength get mixed up. |
+| [3-expert-models](3-expert-models) | Can the experts of a mixture-of-experts model be fetched while it answers? | Yes. Qwen3-Next 80B keeps 2.4 B parameters here, uses about 9% of its experts for a short question and got 22 of 24 new questions right. |
+| [4-normal-models](4-normal-models) | Does it work for normal (dense) models, neuron by neuron? | Partly, and better the larger the model is. Tested up to 253 B parameters. |
+
+## Coding, commands and chat with fetched experts
+
+Qwen3-Next 80B, experts fetched live, with the cut that is described in [3-expert-models](3-expert-models):
+
+| | Passed | Experts used | Time |
+|---|---|---|---|
+| Python functions, run against tests | 10 of 12 | 21% | 2 minutes each, about 1 word a second |
+| Linux commands, run in a test folder | 5 of 5 | 9% | 19 s each |
+| Chat answers that can be checked | 4 of 4 | 13% | 57 s each |
+
+The two failed programs also failed with every expert the model asked for. In one Hindi answer the cut caused a wrong word (yeast instead of milk solids). Without the cut the word was right.
+
+## Videos
+
+[Two papers explained](../docs/videos/two-papers-explained.mp4), [part 2](../docs/videos/two-papers-explained-part-2.mp4), [how the demo works](../docs/videos/how-dynamic-parameters-works.mp4), [real parameters from an 80 B model, a real recording](../docs/videos/real-dynamic-parameters.mp4).

@@ -14,3 +14,6 @@ engine/read_layers
 *.log
 __pycache__/
 *.pyc
+
+# research logs are results
+!research/**/*.log

@@ -1,0 +1,27 @@
+core 2.36 B parameters, 1.69 GB, ready in 19 s; 77.3 B parameters (46.8 GB) stay on Hugging Face in 24576 experts of 1.90 MB
+code OK   used 17.3% new 8140 MB, 62 words in 151s | Write a Python function second_largest(a) that retur | 
+code OK   used 20.0% new 3554 MB, 81 words in 106s | Write a Python function is_balanced(s) that checks w | 
+code OK   used 24.1% new 3628 MB, 161 words in 152s | Write a Python function roman(n) that converts an in | 
+code OK   used 20.5% new 2625 MB, 92 words in 94s | Write a Python function merge_intervals(v) that merg | 
+code OK   used 19.7% new 1926 MB, 95 words in 92s | Write a Python function longest_unique(s) that retur | 
+code OK   used 18.1% new 1388 MB, 74 words in 65s | Write a Python function group_anagrams(words) that r | 
+code OK   used 21.7% new 2139 MB, 93 words in 86s | Write a Python function coin_change(coins, amount) t | 
+code OK   used 24.5% new 3137 MB, 196 words in 158s | Write a Python function spiral(m) that returns the e | 
+code OK   used 25.6% new 2983 MB, 192 words in 143s | Write a Python function edit_distance(a, b) that ret | 
+code MISS used 20.5% new 2944 MB, 135 words in 109s | Write a Python function parse_csv_line(s) that split | AssertionError
+code MISS used 23.3% new 3264 MB, 167 words in 142s | Write a Python function topo_sort(graph) where graph | AssertionError
+code OK   used 22.0% new 2798 MB, 152 words in 136s | Write a Python class LRUCache with a constructor LRU | 
+cli OK   used 9.8% new 1815 MB, 14 words in 35s | print the number of lines in notes.txt, only the num | wc -l notes.txt | cut -d' ' -f1
+cli OK   used 9.0% new 714 MB, 7 words in 19s | list the names of all .log files in this folder and  | find . -name "*.log"
+cli OK   used 9.2% new 449 MB, 6 words in 14s | print the lines of notes.txt that contain the word m | grep -i milk notes.txt
+cli OK   used 9.6% new 502 MB, 9 words in 15s | print the 2nd column of data.csv, which is separated | cut -d',' -f2 data.csv
+cli OK   used 8.8% new 158 MB, 5 words in 10s | print the lines of notes.txt sorted and without dupl | sort -u notes.txt
+chat ---- used 15.9% new 4861 MB, 87 words in 165s | My name is Asha and my dog is called Bolt. He is a b | Hi Asha! It's so nice to meet you and Bolt 🐾   Beagles are such wonderful dogs—full of energy, super curious, and with those big, soulful eyes that can melt you
+chat ---- used 19.6% new 2402 MB, 110 words in 133s | What breeds are good friends for him? | That’s a great question, Asha! Since Bolt is a Beagle, he’s got that classic mix of friendly, social energy, a strong nose, and a bit of stubborn charm—so choos
+chat OK   used 13.9% new 327 MB, 14 words in 33s | Remind me: what is my dog's name and breed? One shor | Your dog’s name is Bolt, and he’s a Beagle.
+chat OK   used 9.6% new 2111 MB, 12 words in 43s | I have 3 boxes with 12 pens each. I give away 7 pens | 36 - 7 = 29 pens left.
+chat OK   used 11.4% new 983 MB, 12 words in 32s | Now I buy one more box. How many pens do I have? Be  | 29 + 12 = 41 pens.
+chat OK   used 12.2% new 632 MB, 10 words in 25s | Divide them equally among 4 friends. How many does e | Each gets 10, 1 remains.
+chat ---- used 8.1% new 1172 MB, 5 words in 21s | Suggest one classic Indian dessert for a party. Only | Gulab Jamun
+chat ---- used 10.8% new 686 MB, 13 words in 26s | Give me its three main ingredients in one line. | Milk solids (khoya), flour, and sugar syrup.
+chat ---- used 11.6% new 761 MB, 25 words in 33s | Translate that line into Hindi. | खमीर, आटा और चीनी का चाशन।

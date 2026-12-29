@@ -1,0 +1,67 @@
+core 2.36 B parameters, 1.69 GB, ready in 16 s; 77.3 B parameters (46.8 GB) stay on Hugging Face in 24576 experts of 1.90 MB
+OK   cover 80 used 9.4% new 4410 MB 55s | Who wrote the Malayalam novel Chemmeen? | Thakazhi Sivasankara Pillai
+OK   cover 80 used 9.1% new 664 MB 19s | Who wrote the Telugu play Kanyasulkam? | Gurajada Apparao
+OK   cover 80 used 9.3% new 1054 MB 18s | Which architect designed the Lotus Temple in Delhi? | Fariborz Sahba
+OK   cover 80 used 9.4% new 1035 MB 18s | Who was the first woman to win the Abel Prize? | Karen Uhlenbeck
+OK   cover 80 used 9.7% new 1116 MB 25s | What is the highest mountain in the Carpathians? | Gerlachovský štít
+OK   cover 80 used 9.2% new 413 MB 16s | What is the deepest lake in Europe? | Lake Hornindalsvatnet
+MISS cover 80 used 9.5% new 504 MB 17s | Who composed the melody of the Estonian national anthem? | Friedrich Reinhold Kreutzwald
+OK   cover 80 used 9.0% new 243 MB 10s | Who wrote the Icelandic novel Independent People? | Halldór Laxness
+OK   cover 80 used 8.7% new 217 MB 9s | What is the longest river in Borneo? | Kapuas
+OK   cover 80 used 8.7% new 511 MB 13s | What was the sword of Charlemagne called? | Joyeuse
+OK   cover 80 used 9.3% new 534 MB 17s | What is the smallest species of bat in the world? | Kitti's hog-nosed bat
+MISS cover 80 used 9.0% new 268 MB 12s | Who built the Thousand Pillar Temple in Hanamkonda? | Kakatiya dynasty
+OK   cover 80 used 8.8% new 457 MB 11s | Who designed the Erlang programming language? | Joe Armstrong
+OK   cover 80 used 9.0% new 89 MB 6s | Who created the Rock Garden of Chandigarh? | Nek Chand
+OK   cover 80 used 8.5% new 72 MB 6s | What is the largest lake in Ethiopia? | Lake Tana
+OK   cover 80 used 8.7% new 244 MB 12s | Who deciphered the Linear B script? | Michael Ventris
+OK   cover 80 used 8.6% new 141 MB 9s | Who wrote the Tamil epic Silappatikaram? | Ilango Adigal
+OK   cover 80 used 10.3% new 639 MB 16s | Who was the first person to climb all fourteen mountains a | Reinhold Messner
+OK   cover 80 used 8.6% new 117 MB 9s | Which composer wrote The Lark Ascending? | Ralph Vaughan Williams
+OK   cover 80 used 8.7% new 261 MB 10s | Who discovered Saturn's moon Enceladus? | William Herschel
+OK   cover 80 used 9.6% new 200 MB 13s | What is the national bird of Papua New Guinea? | Raggiana bird-of-paradise
+OK   cover 80 used 8.7% new 166 MB 10s | Who founded the Asaf Jahi dynasty of Hyderabad? | Asaf Jah I
+OK   cover 80 used 9.0% new 119 MB 11s | Who compiled the Finnish epic Kalevala? | Elias Lönnrot
+OK   cover 80 used 9.2% new 275 MB 10s | In which Italian city did the violin maker Antonio Stradiv | Cremona
+core 2.36 B parameters, 1.69 GB, ready in 8 s; 77.3 B parameters (46.8 GB) stay on Hugging Face in 24576 experts of 1.90 MB
+MISS cover 80 used 8.9% new 87 MB 10s | Which king built the Konark Sun Temple? | Narasingha Deva I
+OK   cover 80 used 9.3% new 313 MB 11s | Who wrote the Lilavati, a book on mathematics? | Bhaskara II
+OK   cover 80 used 8.6% new 208 MB 9s | Who discovered phosphorus? | Hennig Brand
+OK   cover 80 used 8.9% new 190 MB 7s | In which city was hafnium discovered? | Copenhagen
+OK   cover 80 used 10.4% new 546 MB 15s | Who designed the Tacoma Narrows Bridge that collapsed in 1 | Leon Moisseiff
+OK   cover 80 used 10.6% new 622 MB 22s | In which year did the Lake Nyos gas disaster happen? | Lake Nyos, 1986
+OK   cover 80 used 10.4% new 529 MB 13s | From which country was the student Mpemba, after whom the  | Tanzania
+OK   cover 80 used 9.3% new 171 MB 8s | In which year did the Carrington Event happen? | 1859
+OK   cover 80 used 9.5% new 182 MB 10s | In which year did the Swedish warship Vasa sink? | 1628
+MISS cover 80 used 9.3% new 331 MB 9s | After whom is the Erlang programming language named? | Erlang
+OK   cover 80 used 10.2% new 192 MB 11s | In which year was the Howrah Bridge in Kolkata opened? | Howrah Bridge, Kolkata, 1943
+OK   cover 80 used 10.0% new 455 MB 14s | Which chemical leaked in the Bhopal gas tragedy? | Methyl isocyanate
+OK   cover 80 used 10.8% new 391 MB 18s | Who discovered the element rhenium in 1925? | Walter Noddack, Ida Tacke, Otto Berg
+OK   cover 80 used 9.1% new 310 MB 10s | Which language isolate is spoken in the Hunza valley of Pa | Burushaski
+OK   cover 80 used 9.0% new 329 MB 9s | What is the name of the moon of the dwarf planet Eris? | Dysnomia
+OK   cover 80 used 9.6% new 531 MB 13s | What is the scientific name of the olm, a blind cave salam | Proteus anguinus
+core 2.36 B parameters, 1.69 GB, ready in 6 s; 77.3 B parameters (46.8 GB) stay on Hugging Face in 24576 experts of 1.90 MB
+OK   cover 0 used 22.4% new 3188 MB 42s | Who wrote the Malayalam novel Chemmeen? | Thakazhi Sivasankara Pillai
+OK   cover 0 used 22.5% new 1219 MB 31s | Who wrote the Telugu play Kanyasulkam? | Gurajada Apparao
+OK   cover 0 used 22.2% new 1769 MB 24s | Which architect designed the Lotus Temple in Delhi? | Fariborz Sahba
+OK   cover 0 used 22.4% new 2055 MB 28s | Who was the first woman to win the Abel Prize? | Karen Uhlenbeck
+OK   cover 0 used 22.9% new 2488 MB 38s | What is the highest mountain in the Carpathians? | Gerlachovský štít
+MISS cover 0 used 20.8% new 814 MB 18s | What is the deepest lake in Europe? | Lake Vorota
+OK   cover 0 used 21.7% new 1696 MB 26s | Who composed the melody of the Estonian national anthem? | Fredrik Pacius
+OK   cover 0 used 21.6% new 1459 MB 31s | Who wrote the Icelandic novel Independent People? | Halldór Laxness
+OK   cover 0 used 21.3% new 2144 MB 34s | What is the longest river in Borneo? | Kapuas River
+OK   cover 0 used 21.0% new 1771 MB 27s | What was the sword of Charlemagne called? | Joyeuse
+OK   cover 0 used 23.2% new 1970 MB 37s | What is the smallest species of bat in the world? | Kitti's hog-nosed bat
+MISS cover 0 used 22.6% new 2249 MB 28s | Who built the Thousand Pillar Temple in Hanamkonda? | Kakatiya dynasty
+OK   cover 0 used 21.0% new 1909 MB 24s | Who designed the Erlang programming language? | Joe Armstrong
+OK   cover 0 used 21.5% new 1248 MB 20s | Who created the Rock Garden of Chandigarh? | Nek Chand
+OK   cover 0 used 20.4% new 1825 MB 23s | What is the largest lake in Ethiopia? | Lake Tana
+OK   cover 0 used 20.7% new 1648 MB 34s | Who deciphered the Linear B script? | Michael Ventris
+OK   cover 0 used 21.5% new 1763 MB 35s | Who wrote the Tamil epic Silappatikaram? | Ilango Adigal
+OK   cover 0 used 25.0% new 3013 MB 48s | Who was the first person to climb all fourteen mountains a | Reinhold Messner
+OK   cover 0 used 20.6% new 1637 MB 29s | Which composer wrote The Lark Ascending? | Ralph Vaughan Williams
+OK   cover 0 used 21.2% new 1596 MB 27s | Who discovered Saturn's moon Enceladus? | William Herschel
+OK   cover 0 used 22.9% new 2338 MB 48s | What is the national bird of Papua New Guinea? | Raggiana bird-of-paradise
+OK   cover 0 used 21.1% new 1609 MB 33s | Who founded the Asaf Jahi dynasty of Hyderabad? | Asaf Jah I
+OK   cover 0 used 21.5% new 1551 MB 36s | Who compiled the Finnish epic Kalevala? | Elias Lönnrot
+OK   cover 0 used 22.7% new 1891 MB 30s | In which Italian city did the violin maker Antonio Stradiv | Cremona

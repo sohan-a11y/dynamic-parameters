@@ -1,0 +1,74 @@
+sd4 201 tokens 54 s
+sd6 201 tokens 37 s
+sd7 201 tokens 37 s
+sd8 201 tokens 38 s
+sd10 201 tokens 37 s
+sd11 201 tokens 37 s
+sd12 201 tokens 38 s
+sd16 201 tokens 42 s
+sd18 201 tokens 44 s
+sd19 201 tokens 39 s
+sd21 201 tokens 38 s
+pd15 103 tokens 19 s
+pd16 103 tokens 18 s
+pd17 103 tokens 18 s
+pd18 111 tokens 18 s
+pd20 103 tokens 18 s
+pd22 103 tokens 17 s
+pd24 111 tokens 19 s
+pd25 103 tokens 18 s
+pd26 103 tokens 18 s
+pd27 103 tokens 18 s
+pd28 115 tokens 19 s
+pd30 103 tokens 18 s
+pd32 103 tokens 18 s
+pd33 103 tokens 17 s
+pd34 103 tokens 17 s
+pd35 111 tokens 18 s
+pd36 111 tokens 19 s
+pd37 115 tokens 19 s
+pd38 103 tokens 17 s
+pd39 103 tokens 17 s
+vd6 137 tokens 22 s
+vd8 199 tokens 28 s
+vd9 199 tokens 28 s
+vd10 177 tokens 27 s
+vd11 137 tokens 21 s
+vd14 137 tokens 22 s
+vd16 137 tokens 23 s
+vd17 75 tokens 14 s
+vd18 177 tokens 25 s
+vd19 177 tokens 27 s
+vd20 193 tokens 28 s
+vd21 177 tokens 26 s
+vd22 177 tokens 27 s
+vd23 137 tokens 22 s
+vd24 177 tokens 26 s
+== direct 1169 s
+all three loaded together: speech 3 pictures 7 video 7 of 12 each
+   (7, 12, 12, 's', 'The speaker calls luminous "glowing."', False)
+   (7, 12, 12, 'p', 'French horn', True)
+   (7, 12, 12, 'v', 'flying kite', True)
+   (18, 30, 23, 's', 'The provided information is irrelevant to the question.  \n\nAnswer: **Nothing**.', False)
+   (18, 30, 23, 'p', 'garbage truck', True)
+   (18, 30, 23, 'v', 'flying kite', True)
+   (17, 34, 0, 's', 'Kaliko pounded on the ball.', False)
+   (17, 34, 0, 'p', 'golf ball', False)
+   (17, 34, 0, 'v', 'flying kite', False)
+   (4, 35, 21, 's', 'The user\'s question "This is physically impossible" appears to be a misphrased or incomplete query, as it', False)
+   (4, 35, 21, 'p', 'gas pump', True)
+   (4, 35, 21, 'v', 'flying kite', True)
+== mixed 162 s
+speech no memory 0 / 24 ['A map of the forest.', 'Success and recognition.', 'Clear, concise, and precise.', 'Irolg looked amazed at the g', 'Exercising, strengthening, o', 'Not enough information provi', 'The raps were heard by the d']
+speech direct 12 / 24 ['He must have drawn a gun.', 'Exhaustion and death.', 'Mr. Quire writes with equal ', 'Irolg looked amazed at the s', 'The handler was exercising h', 'Two of the little cubicles w', 'The little girl heard the ra']
+speech through notes 11 / 13 ['A gun.', 'Exhaustion.', 'Mr. Quilter writes with equa', 'Irolg looked amazed at the s', 'The handler was asking the a', 'Only two.', 'The little girl heard the ra']
+speech wrong item 0 / 24 ['He must have drawn a picture', 'The fifth point.', 'The provided information doe', 'Irolg looked amazed at the p', 'The handler was exercising h', 'The provided information doe', 'Not specified in the provide']
+pictures no memory 4 / 40 ['garbage truck', 'garbage truck', 'garbage truck', 'garbage truck', 'garbage truck', 'garbage truck', 'garbage truck']
+pictures direct 37 / 40 ['The only item listed that fi', 'church', 'fish', 'garbage truck', 'church', 'parachute', 'parachute']
+pictures through notes 19 / 20 ['chain saw', 'church', 'fish', 'The only item from the list ', 'church', 'parachute', 'parachute']
+pictures wrong item 0 / 40 ['gas pump', 'dog', 'French horn', 'French horn', 'The only item listed that is', 'The only item listed that is', 'fish']
+video no memory 5 / 25 ['high jump', 'high jump', 'high jump', 'high jump', 'high jump', 'high jump', 'high jump']
+video direct 21 / 25 ['The video shows archery.', 'The video shows a high jump.', 'The video shows a scene at a', 'The video shows a man in a b', 'archery', 'The video shows a marching e', 'None of the listed activitie']
+video through notes 8 / 10 ['archery', 'The video shows a young fema', 'bowling', 'bowling', 'archery', 'The video shows a youth foot', 'marching']
+video wrong item 0 / 25 ['The video shows a high jump.', 'The video shows a child play', 'flying kite', 'Flying kite.', 'The video shows a high jump.', 'The video shows archery.', 'The video shows marching.']
+== ask 1173 s

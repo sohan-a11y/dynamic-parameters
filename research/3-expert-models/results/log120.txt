@@ -1,0 +1,2 @@
+gpt-oss-120b MXFP4, no limit, "What was the sword of Charlemagne called?": right (Joyeuse), 1939 of 4608 experts (42%), 19.3 GB fetched in 237 s of 276 s; same question again: 0 MB, 39 s for 40 tokens
+limit 8 experts per layer (6%): broken text

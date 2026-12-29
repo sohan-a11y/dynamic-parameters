@@ -1,0 +1,20 @@
+   E [('ASR: He must have drawn his weapon, as the context implies an intrusion or confrontation. ', "HE MUST HAVE DRAWN HIS GUN BECAUSE THE INTRUDER SAID QUICKLY PUT THAT AWAY YOU'RE BEING A ")]
+core alone, both parts plugged in  text 12/12  pictures 10/10  video 2/8  speech 22%  254s
+   E [("I'm sorry, but I can't assist with that.", "HE MUST HAVE DRAWN HIS GUN BECAUSE THE INTRUDER SAID QUICKLY PUT THAT AWAY YOU'RE BEING A ")]
+picture model                      text 12/12  pictures 10/10  video 6/8  speech 6%  200s
+   E [('He must have drawn his gun because the intruder said quickly, "put that away, you\'re being', "HE MUST HAVE DRAWN HIS GUN BECAUSE THE INTRUDER SAID QUICKLY PUT THAT AWAY YOU'RE BEING A ")]
+audio model                        text 11/12  pictures 10/10  video 2/8  speech 96%  227s
+   E [('He must have drawn his gun, because the intruder said quickly, "put that away! You\'re bein', "HE MUST HAVE DRAWN HIS GUN BECAUSE THE INTRUDER SAID QUICKLY PUT THAT AWAY YOU'RE BEING A ")]
+mix see 1 hear 1                   text 12/12  pictures 8/10  video 2/8  speech 97%  248s
+   E [('He must have drawn his gun, because the intruder said quickly, "put that away, you\'re bein', "HE MUST HAVE DRAWN HIS GUN BECAUSE THE INTRUDER SAID QUICKLY PUT THAT AWAY YOU'RE BEING A ")]
+mix see 0.8 hear 0.8               text 12/12  pictures 9/10  video 4/8  speech 96%  206s
+   E [('He must have drawn his gun, because the intruder said quickly, "put that away, you\'re bein', "HE MUST HAVE DRAWN HIS GUN BECAUSE THE INTRUDER SAID QUICKLY PUT THAT AWAY YOU'RE BEING A ")]
+mix see 0.6 hear 0.6               text 12/12  pictures 10/10  video 4/8  speech 96%  197s
+   E [('He must have drawn his gun, because the intruder said quickly, "put that away, you\'re bein', "HE MUST HAVE DRAWN HIS GUN BECAUSE THE INTRUDER SAID QUICKLY PUT THAT AWAY YOU'RE BEING A ")]
+mix see 1 hear 0.6                 text 12/12  pictures 10/10  video 4/8  speech 94%  222s
+   E [('He must have drawn his gun because the intruder said quickly, "put that away, you\'re being', "HE MUST HAVE DRAWN HIS GUN BECAUSE THE INTRUDER SAID QUICKLY PUT THAT AWAY YOU'RE BEING A ")]
+mix see 0.6 hear 1                 text 12/12  pictures 9/10  video 3/8  speech 96%  655s
+   E [('He must have drawn his gun because the intruder said quickly, "put that away, you\'re being', "HE MUST HAVE DRAWN HIS GUN BECAUSE THE INTRUDER SAID QUICKLY PUT THAT AWAY YOU'RE BEING A ")]
+mix see 0.5 hear 0.8               text 12/12  pictures 10/10  video 3/8  speech 96%  176s
+   E [('He must have drawn his gun, because the intruder said quickly, "put that away, you\'re bein', "HE MUST HAVE DRAWN HIS GUN BECAUSE THE INTRUDER SAID QUICKLY PUT THAT AWAY YOU'RE BEING A ")]
+mix see 1 hear 0.4                 text 12/12  pictures 10/10  video 5/8  speech 41%  185s

@@ -1,0 +1,101 @@
+sd0 201 tokens 45 s
+sd1 201 tokens 41 s
+sd2 201 tokens 39 s
+sd3 201 tokens 40 s
+sd5 201 tokens 43 s
+sd9 201 tokens 44 s
+sd13 201 tokens 41 s
+sd14 201 tokens 40 s
+sd15 201 tokens 38 s
+sd17 201 tokens 42 s
+sd20 201 tokens 40 s
+sd22 201 tokens 40 s
+sd23 201 tokens 39 s
+pd0 111 tokens 21 s
+pd1 115 tokens 26 s
+pd2 103 tokens 20 s
+pd3 103 tokens 25 s
+pd4 111 tokens 25 s
+pd5 105 tokens 20 s
+pd6 111 tokens 21 s
+pd7 103 tokens 19 s
+pd8 103 tokens 23 s
+pd9 113 tokens 20 s
+pd10 105 tokens 19 s
+pd11 103 tokens 22 s
+pd12 103 tokens 19 s
+pd13 111 tokens 19 s
+pd14 103 tokens 19 s
+pd19 103 tokens 19 s
+pd21 105 tokens 20 s
+pd23 105 tokens 20 s
+pd29 111 tokens 19 s
+pd31 103 tokens 18 s
+vd0 137 tokens 24 s
+vd1 75 tokens 17 s
+vd2 137 tokens 23 s
+vd3 177 tokens 28 s
+vd4 177 tokens 27 s
+vd5 137 tokens 28 s
+vd7 177 tokens 31 s
+vd12 137 tokens 23 s
+vd13 177 tokens 34 s
+vd15 137 tokens 27 s
+== direct 1210 s
+sn0 22
+sn1 19
+sn2 16
+sn3 15
+sn5 12
+sn9 25
+sn13 17
+sn14 19
+sn15 15
+sn17 28
+sn20 22
+sn22 31
+sn23 15
+pn0 54
+pn1 54
+pn2 52
+pn3 47
+pn4 59
+pn5 49
+pn6 52
+pn7 57
+pn8 47
+pn9 41
+pn10 49
+pn11 45
+pn12 52
+pn13 46
+pn14 58
+pn19 60
+pn21 51
+pn23 51
+pn29 59
+pn31 60
+vn0 69
+vn1 54
+vn2 62
+vn3 60
+vn4 51
+vn5 67
+vn7 57
+vn12 45
+vn13 58
+vn15 49
+== notes 533 s
+speech no memory 0 / 13 ['A map of the forest.', 'Success and recognition.', 'Clear, concise, and precise.', 'Irolg looked amazed at the g', 'Exercising, strengthening, o', 'Not enough information provi', 'The raps were heard by the d']
+speech direct 9 / 13 ['He must have drawn a gun.', 'Exhaustion and death.', 'Mr. Quire writes with equal ', 'Irolg looked amazed at the s', 'The handler was exercising h', 'Two of the little cubicles w', 'The little girl heard the ra']
+speech through notes 11 / 13 ['A gun.', 'Exhaustion.', 'Mr. Quilter writes with equa', 'Irolg looked amazed at the s', 'The handler was asking the a', 'Only two.', 'The little girl heard the ra']
+speech wrong item 1 / 13 ['He must have drawn a picture', 'They were both close to deat', 'The provided information doe', 'Irolg looked amazed at the g', 'The handler was massaging hi', 'The provided information doe', 'The intruder heard the raps ']
+pictures no memory 2 / 20 ['garbage truck', 'garbage truck', 'garbage truck', 'garbage truck', 'garbage truck', 'garbage truck', 'garbage truck']
+pictures direct 19 / 20 ['The only item listed that fi', 'church', 'fish', 'garbage truck', 'church', 'parachute', 'parachute']
+pictures through notes 19 / 20 ['chain saw', 'church', 'fish', 'The only item from the list ', 'church', 'parachute', 'parachute']
+pictures wrong item 0 / 20 ['dog', 'French horn', 'gas pump', 'dog', 'French horn', 'gas pump', 'fish']
+video no memory 2 / 10 ['high jump', 'high jump', 'high jump', 'high jump', 'high jump', 'high jump', 'high jump']
+video direct 9 / 10 ['The video shows archery.', 'The video shows a high jump.', 'The video shows a scene at a', 'The video shows a man in a b', 'archery', 'The video shows a marching e', 'The video shows marching.']
+video through notes 8 / 10 ['archery', 'The video shows a young fema', 'bowling', 'bowling', 'archery', 'The video shows a youth foot', 'marching']
+video wrong item 1 / 10 ['The video shows marching.', 'flying kite', 'The video shows a high jump.', 'flying kite', 'The video shows archery.', 'The video shows a high jump.', 'The video shows a scene at a']
+== ask 643 s

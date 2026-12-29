@@ -1,0 +1,55 @@
+core 2.01 B parameters, 1.53 GB, ready in 7 s; 47.1 B parameters (28.5 GB) stay on Hugging Face in 6656 experts of 4.29 MB
+OK   cover 0 used 37.7% new 3085 MB 33s | Who wrote the Malayalam novel Chemmeen? | Thakazhi Sivasankara Pillai
+MISS cover 80 used 18.7% new 405 MB 12s | Who wrote the Malayalam novel Chemmeen? | Thakazhi, 1947
+OK   cover 0 used 40.3% new 1363 MB 26s | Who wrote the Telugu play Kanyasulkam? | Gurajada Apparao, 1892
+MISS cover 80 used 17.4% new 176 MB 9s | Who wrote the Telugu play Kanyasulkam? | Veeravalli Sita Devi
+OK   cover 0 used 38.8% new 1812 MB 20s | Which architect designed the Lotus Temple in Delhi? | Fariborz Sahba
+MISS cover 80 used 18.5% new 236 MB 10s | Which architect designed the Lotus Temple in Delhi? | Shri B. D. Kalla
+OK   cover 0 used 42.2% new 2656 MB 32s | Who was the first woman to win the Abel Prize? | Karen Uhlenbeck, 2019
+MISS cover 80 used 20.7% new 815 MB 22s | Who was the first woman to win the Abel Prize? | No woman has ever won the Abel Prize.
+MISS cover 0 used 42.4% new 2640 MB 31s | What is the highest mountain in the Carpathians? | Gherlău, Romania, 2544
+MISS cover 80 used 20.7% new 225 MB 10s | What is the highest mountain in the Carpathians? | Goverla, Ukraine, 2061
+MISS cover 0 used 40.4% new 1313 MB 21s | What is the deepest lake in Europe? | Lake Baikal, Russia, 1642
+MISS cover 80 used 19.6% new 106 MB 7s | What is the deepest lake in Europe? | Lake Baikal, Russia, 1643
+OK   cover 0 used 40.6% new 2425 MB 28s | Who composed the melody of the Estonian national anthem? | Frederick Pacius, Helsinki, 1848
+MISS cover 80 used 20.5% new 277 MB 12s | Who composed the melody of the Estonian national anthem? | Frederick, Bayreuth, 1844
+OK   cover 0 used 42.2% new 1742 MB 30s | Who wrote the Icelandic novel Independent People? | Halldór Kiljan Laxness, Reykjavík, 1946
+OK   cover 80 used 21.5% new 158 MB 9s | Who wrote the Icelandic novel Independent People? | Halldór Laxness, Reykjavík, 1934
+OK   cover 0 used 41.9% new 2695 MB 31s | What is the longest river in Borneo? | Kapuas River, Borneo, 1,143 km
+MISS cover 80 used 20.2% new 312 MB 12s | What is the longest river in Borneo? | Kayan River, Borneo, 1976
+OK   cover 0 used 36.6% new 1972 MB 17s | What was the sword of Charlemagne called? | Joyeuse
+OK   cover 80 used 17.0% new 74 MB 5s | What was the sword of Charlemagne called? | Joyeuse
+OK   cover 0 used 41.9% new 2379 MB 28s | What is the smallest species of bat in the world? | Bumblebee Bat, Thailand, 1973
+OK   cover 80 used 23.2% new 847 MB 26s | What is the smallest species of bat in the world? | The smallest species of bat in the world is the **bumblebee 
+OK   cover 0 used 42.2% new 2687 MB 53s | Who built the Thousand Pillar Temple in Hanamkonda? | Rudra Chola Deva, 1163 CE
+MISS cover 80 used 17.9% new 195 MB 22s | Who built the Thousand Pillar Temple in Hanamkonda? | Rashtrakuta dynasty
+OK   cover 0 used 39.8% new 1931 MB 42s | Who designed the Erlang programming language? | Joe Armstrong, Stockholm, 1986
+OK   cover 80 used 20.0% new 107 MB 37s | Who designed the Erlang programming language? | Joe Armstrong, Stockholm, 1986
+OK   cover 0 used 36.4% new 1318 MB 24s | Who created the Rock Garden of Chandigarh? | Nek Chand
+MISS cover 80 used 18.4% new 272 MB 25s | Who created the Rock Garden of Chandigarh? | Pandit Kanhiya Lal.
+OK   cover 0 used 40.1% new 2277 MB 41s | What is the largest lake in Ethiopia? | Lake Tana, 1936
+OK   cover 80 used 15.9% new 76 MB 18s | What is the largest lake in Ethiopia? | Tana
+OK   cover 0 used 40.5% new 2343 MB 31s | Who deciphered the Linear B script? | Michael Ventris, London, 1952
+OK   cover 80 used 19.5% new 165 MB 8s | Who deciphered the Linear B script? | Michael Ventris, 1952
+OK   cover 0 used 36.2% new 1524 MB 17s | Who wrote the Tamil epic Silappatikaram? | Ilango Adigal
+MISS cover 80 used 19.1% new 365 MB 15s | Who wrote the Tamil epic Silappatikaram? | Ilamcetcariyan (Ilamayavaramban)
+OK   cover 0 used 46.3% new 3267 MB 32s | Who was the first person to climb all fourteen mountains a | Reinhold Messner, Italy, 1986
+OK   cover 80 used 23.2% new 685 MB 13s | Who was the first person to climb all fourteen mountains a | Reinhold Messner, Italy, 1986
+OK   cover 0 used 36.9% new 1918 MB 17s | Which composer wrote The Lark Ascending? | Ralph Vaughan Williams
+OK   cover 80 used 17.6% new 71 MB 6s | Which composer wrote The Lark Ascending? | Ralph Vaughan Williams
+OK   cover 0 used 40.7% new 2044 MB 27s | Who discovered Saturn's moon Enceladus? | William Herschel, England, 1789
+OK   cover 80 used 19.8% new 77 MB 7s | Who discovered Saturn's moon Enceladus? | William Herschel, 1789
+OK   cover 0 used 44.5% new 2892 MB 36s | What is the national bird of Papua New Guinea? | Raggiana Bird-of-Paradise, Papua New Guinea, 1971
+OK   cover 80 used 19.8% new 446 MB 10s | What is the national bird of Papua New Guinea? | Raggiana bird-of-paradise
+MISS cover 0 used 41.2% new 2229 MB 27s | Who founded the Asaf Jahi dynasty of Hyderabad? | Nizam-ul-Mulk, Burhanpur, 1724
+MISS cover 80 used 18.3% new 195 MB 9s | Who founded the Asaf Jahi dynasty of Hyderabad? | **Nizam-ul-Mulk**
+Traceback (most recent call last):
+  File "/home/claude/live/fair.py", line 10, in <module>
+    t=time.time(); r=L.ask(L.wrap(q+" Reply with only the name, place, year or word."),20,k=int(k),mode=int(m),tau=tau); ok=any(f(s) in f(r["text"]) for s in acc); R.append(dict(q=q,k=k,mode=m,tau=tau,ok=ok,sec=round(time.time()-t,1),**r)); json.dump(R,open(out,"w"),ensure_ascii=False)
+                     ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/live/live.py", line 88, in ask
+    if not q: raise RuntimeError("engine stopped: "+open("/tmp/engine.log").read()[-400:])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: engine stopped: .....................................................................................
+router: sigmoid, 8 experts per word
+
