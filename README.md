@@ -1,10 +1,64 @@
-# Dynamic Parameters
+<h1 align="center">
+  <img src="docs/media/header.png" width="100%" alt="Dynamic Parameters: a 4B model that asks other open LLMs what it doesn't know, and turns the answer into new parameters. On 2 CPU cores.">
+</h1>
 
-A 4-billion-parameter language model that gets new parameters from other open LLMs while it answers. When it doesn't know something, it asks up to six other models. If two unrelated ones agree, a hypernetwork turns their answer into 3.5 million new parameters, and the model answers with those. The answer is not in the prompt. It all runs on 2 CPU cores.
+<p align="center">
+  <a href="https://github.com/sohan-a11y/dynamic-parameters/releases"><img src="https://img.shields.io/github/v/release/sohan-a11y/dynamic-parameters?color=3D469E" alt="Latest release"></a>
+  <a href="https://doi.org/10.5281/zenodo.25749139"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25749139-3D469E" alt="DOI 10.5281/zenodo.25749139"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/licence-Apache%202.0-3D469E" alt="Apache 2.0 licence"></a>
+  <a href="https://huggingface.co/datasets/Sohan68826/open-llm-rare-facts"><img src="https://img.shields.io/badge/Hugging%20Face-test%20data-F5A300" alt="Test data on Hugging Face"></a>
+  <img src="https://img.shields.io/badge/runs%20on-2%20CPU%20cores%2C%20no%20GPU-F5A300" alt="Runs on 2 CPU cores, no GPU">
+</p>
 
-![A real search, played 8 times faster](docs/demo.gif)
+<p align="center">
+  <a href="#asking-more-models-made-it-worse">The surprise</a> ·
+  <a href="#how-it-works">How it works</a> ·
+  <a href="#results">Results</a> ·
+  <a href="#what-does-not-work">What does not work</a> ·
+  <a href="#run-it">Run it</a> ·
+  <a href="#fool-the-models">Fool the models</a>
+</p>
+
+**A 4-billion-parameter model hits a question it can't answer. It asks up to six other open LLMs, one after another. If two unrelated ones agree, a hypernetwork turns their answer into 3.5 million new parameters, and the model answers with those.** The answer is not in the prompt. It all runs on 2 CPU cores.
+
+<p align="center">
+  <img src="docs/demo.gif" alt="A real search, played 8 times faster">
+  <br><em>A real search, played 8 times faster</em>
+</p>
+
+## Asking more models made it worse
+
+We recorded the answers of 37 open models to 39 hard questions and replayed them through one rule: stop when two models from different families agree.
+
+![Asking 6 models gives 30 right and 4 wrong. Asking all 37 gives 30 right and 8 wrong.](docs/media/more-models-more-wrong.png)
+
+It happened in a second set of questions too. Asked for the first woman to win the Abel Prize, two unrelated models said Maryam Mirzakhani. She won the Fields Medal. The answer is Karen Uhlenbeck.
+
+The six-model team and the rule were chosen on the 39 questions, so the six-model line is a little too kind. The trend is the point: unrelated models share mistakes, and more voices means more chances for two to repeat the same one.
+
+<details>
+<summary>The numbers as a table</summary>
+
+| Models it may ask | Right | Wrong | No two agree |
+|---|---|---|---|
+| 6 | 30 | 4 | 5 |
+| 10 | 30 | 5 | 4 |
+| 17 | 30 | 6 | 3 |
+| 20, no limit per family | 30 | 7 | 2 |
+| all 37, no limit per family | 30 | 8 | 1 |
+
+</details>
+
+Check it yourself with nothing but Python:
+
+    python bench/score.py
+    python bench/score.py --models
+
+The questions, all 40 models' answers and the live run are in [bench/](bench/).
 
 ## How it works
+
+![1. It doesn't know. 2. It asks around. 3. Two agree. 4. It learns.](docs/media/how-it-works.png)
 
 1. The fixed model (Qwen3-4B-Instruct-2507, 4-bit) says that it doesn't know.
 2. Open models are asked one after another, smallest file first. Models built from the same base count as one voice.
@@ -26,25 +80,6 @@ All on 2 x86 cores and 16 GB of memory, no GPU.
 
 **The automatic search, on 24 questions it was not tuned on:** the fixed model got 8 right and the search 18. Two were wrong, one was partly right, two had no agreement and one crashed (since fixed).
 
-**Asking more models did not help.** We recorded the answers of 37 open models to 39 hard questions and replayed them:
-
-| Models it may ask | Right | Wrong | No two agree |
-|---|---|---|---|
-| 6 | 30 | 4 | 5 |
-| 10 | 30 | 5 | 4 |
-| 17 | 30 | 6 | 3 |
-| 20, no limit per family | 30 | 7 | 2 |
-| all 37, no limit per family | 30 | 8 | 1 |
-
-The six-model team and the rule were chosen on these same questions, so the first line is a little too kind. The trend is the point: unrelated models share mistakes, and more voices means more chances for two to repeat the same one.
-
-Check it yourself with nothing but Python:
-
-    python bench/score.py
-    python bench/score.py --models
-
-The questions, all 40 models' answers and the live run are in [bench/](bench/).
-
 ## What does not work
 
 - **It is slow.** A search takes about 100 seconds here, and several minutes on a cloud disk that reads 50 MB a second.
@@ -65,6 +100,10 @@ Ubuntu 24.04, 2 cores, 8 GB of memory and 15 GB of disk or more. The installer c
 
 [docs/server.md](docs/server.md) has everything else: a public address, the waiting line, adding models, backup, settings and the longer test notes. Tested on x86 Ubuntu 24.04. It should also run on Arm and Oracle Linux, but nobody has tried yet. Reports are welcome.
 
+## Fool the models
+
+Do you know a question that would trip up most LLMs? [Send it in](https://github.com/sohan-a11y/dynamic-parameters/issues/new?template=fool-the-models.yml) with the right answer. We run it and post what each model said. The questions where the vote fails in a new way are the ones we learn from most.
+
 ## What is ours and what is not
 
 Generating parameters at run time is not our idea. This project stands on:
@@ -80,6 +119,10 @@ What we add is the part around it: open models of many designs as the source of 
 ## Who
 
 [Sohan Merugu](https://github.com/sohan-a11y), Artifex, Hyderabad. Most of the code was written with Claude. We are looking for GPUs to train a generator for a larger model, and for teams whose knowledge changes often and has to stay on their own machines. Open an issue to get in touch.
+
+## Cite it
+
+Use "Cite this repository" at the top right of this page, or the DOI [10.5281/zenodo.25749139](https://doi.org/10.5281/zenodo.25749139), which always leads to the newest version.
 
 ## Licence
 

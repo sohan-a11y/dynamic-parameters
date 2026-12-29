@@ -1,0 +1,32 @@
+name: Fool the models
+description: Send a question that you think would trip up most open LLMs
+title: "Question: "
+body:
+  - type: input
+    id: question
+    attributes:
+      label: Your question
+      description: One question with one clear right answer, such as a name, a place, a year or a word.
+      placeholder: Who was the first woman to win the Abel Prize?
+    validations:
+      required: true
+  - type: input
+    id: answer
+    attributes:
+      label: The right answer
+      placeholder: Karen Uhlenbeck
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Where can we check it?
+      description: A link to a page that shows the answer.
+    validations:
+      required: false
+  - type: textarea
+    id: guess
+    attributes:
+      label: Which wrong answer do you expect, and why?
+    validations:
+      required: false
