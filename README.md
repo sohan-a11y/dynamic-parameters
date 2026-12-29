@@ -118,7 +118,7 @@ What we add is the part around it: open models of many designs as the source of 
 
 ## Who
 
-[Sohan Merugu](https://github.com/sohan-a11y), Artifex, Hyderabad. Most of the code was written with Claude. We are looking for GPUs to train a generator for a larger model, and for teams whose knowledge changes often and has to stay on their own machines. Open an issue to get in touch.
+[Sohan Merugu](https://github.com/sohan-a11y), Hyderabad. Most of the code was written with Claude. We are looking for GPUs to train a generator for a larger model, and for teams whose knowledge changes often and has to stay on their own machines. Open an issue to get in touch.
 
 ## Cite it
 
