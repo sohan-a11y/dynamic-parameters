@@ -1,0 +1,33 @@
+#!/usr/bin/env bash
+# ./dp run | list | publish ID | delete ID | teach MODEL_ID "Topic" | models | add MODEL_ID_or_HF_LINK | key NAME | backup | restore
+cd "$(dirname "$(readlink -f "$0")")"
+[ -f .env ] && { set -a; . ./.env; set +a; }
+PY=venv/bin/python; [ -x $PY ] || PY=python3
+if [ "${1:-}" = run ]; then exec $PY -m uvicorn app.server:app --host "${HOST:-127.0.0.1}" --port "${WEB_PORT:-8000}" --no-access-log --no-proxy-headers; fi
+if [ "${1:-}" = backup ]; then exec $PY backup.py; fi
+if [ "${1:-}" = restore ]; then exec $PY backup.py restore; fi
+if [ "${1:-}" = key ]; then                                   # typed here, hidden, and kept only in .env on this server
+  case "${2:-}" in HF_TOKEN|API_KEY|ADMIN_TOKEN|CONTACT_EMAIL|BACKUP_HF|BACKUP_RCLONE|API_BASE) ;; *) echo "usage: ./dp key HF_TOKEN | API_KEY | API_BASE | ADMIN_TOKEN | CONTACT_EMAIL | BACKUP_HF | BACKUP_RCLONE"; exit 1;; esac
+  case "$2" in HF_TOKEN|API_KEY|ADMIN_TOKEN) read -rsp "Paste $2 (it stays hidden): " v; echo;; *) read -rp "$2: " v;; esac
+  case "$v" in *[!A-Za-z0-9._:/@+=-]*) echo "That has characters that do not belong in $2."; exit 1;; esac
+  umask 077; touch .env; { grep -v "^$2=" .env || true; echo "$2=$v"; } > .env.new && mv .env.new .env
+  if systemctl is-active -q dynamic-parameters 2>/dev/null; then S=""; [ "$(id -u)" = 0 ] || S=sudo; $S systemctl restart dynamic-parameters; echo "Saved. The demo restarted."; else echo "Saved in .env."; fi; exit 0
+fi
+exec $PY - "$@" <<'P'
+import json, os, sys, urllib.request, urllib.error
+a = sys.argv[1:]; U = f"http://127.0.0.1:{os.environ.get('WEB_PORT', 8000)}"
+def call(m, p, d=None):
+    r = urllib.request.Request(U + p, method=m, data=json.dumps(d).encode() if d else None, headers={"x-admin": os.environ.get("ADMIN_TOKEN", ""), "Content-Type": "application/json"})
+    try: return json.load(urllib.request.urlopen(r, timeout=30))
+    except urllib.error.HTTPError as e: sys.exit(json.load(e).get("error", str(e)))
+    except urllib.error.URLError: sys.exit("The demo is not running.")
+if a[:1] == ["list"]:
+    for m in call("GET", "/api/admin/memories"): print(m["id"], "public " if m["public"] else "private", f'{m["parameters"]:>10,}', m["title"], "|", m["source"])
+elif a[:1] == ["publish"] and len(a) == 2: call("POST", f"/api/admin/publish/{a[1]}"); print("Everyone can use it now.")
+elif a[:1] == ["delete"] and len(a) == 2: call("DELETE", f"/api/memories/{a[1]}"); print("Deleted.")
+elif a[:1] == ["teach"] and len(a) == 3: call("POST", "/api/teach", {"llm": a[1], "title": a[2], "public": True}); print("Added to the line. Run ./dp list in a few minutes.")
+elif a[:1] == ["models"]:
+    for m in call("GET", "/api/models")["models"]: print(f'{m["state"]:10} {(str(m["gb"]) + " GB") if m["gb"] else "":>10}  {m["id"]}')
+elif a[:1] == ["add"] and len(a) == 2: print("Adding", call("POST", "/api/admin/models", {"repo": a[1]} if "/" in a[1] else {"id": a[1]})["id"] + ". It is downloaded, then tested. Run ./dp models to see how it went.")
+else: sys.exit('usage: ./dp run | list | publish ID | delete ID | teach MODEL_ID "Topic" | models | add MODEL_ID_or_HF_LINK | key NAME | backup | restore')
+P

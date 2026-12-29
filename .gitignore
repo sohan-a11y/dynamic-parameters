@@ -1,0 +1,16 @@
+# keys and settings
+.env
+owner.env
+*.pem
+*.key
+*.ppk
+# made on the server
+bin/
+build/
+venv/
+models/
+data/
+engine/read_layers
+*.log
+__pycache__/
+*.pyc

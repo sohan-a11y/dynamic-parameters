@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dynamic Parameters</title>
+<meta name="description" content="A 4-billion-parameter language model that grows new parameters from other LLMs, on two CPU cores.">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top"><span id="site">Dynamic Parameters</span><span id="line" role="status"></span></header>
+<main>
+<section class="hero">
+  <div class="say">
+    <h1>This model grows new parameters while you watch</h1>
+    <p>Its 4 billion parameters never change. When it lacks a topic, another open LLM writes down what it knows, and a generator turns that into new parameters for this model. It all runs on <span id="cores">2</span> CPU cores with no GPU, so answers are slow.</p>
+    <dl class="count">
+      <div><dt>Fixed parameters</dt><dd id="n-fixed">4,022,468,096</dd></div>
+      <div class="dyn"><dt>Dynamic parameters</dt><dd id="n-dyn">0</dd></div>
+    </dl>
+    <p class="from" id="from">None loaded. Pick a memory below or ask a question.</p>
+  </div>
+  <figure class="model">
+    <div id="layers" role="img" aria-label="The model's 36 layers, with the dynamic part of each layer in gold"></div>
+    <figcaption>Each row is one of the model's 36 layers. Gold shows how strongly the dynamic parameters change that layer.</figcaption>
+  </figure>
+</section>
+
+<section class="ask" aria-labelledby="ask-h">
+  <h2 id="ask-h">Ask a question</h2>
+  <p>If this model says it does not know, the server asks other open models until two of them agree, then turns their knowledge into parameters.</p>
+  <div id="try"><p>Try one:</p></div>
+  <form id="ask">
+    <label class="hide" for="q">Your question</label>
+    <textarea id="q" rows="2" maxlength="400" placeholder="Ask any factual question"></textarea>
+    <div class="row">
+      <label class="pick">Memory
+        <select id="memory"><option value="auto">Choose for me</option><option value="none">None</option></select>
+      </label>
+      <fieldset class="mode"><legend class="hide">How to answer</legend>
+        <label><input type="radio" name="mode" value="compare" checked> Compare with the fixed model</label>
+        <label><input type="radio" name="mode" value="chat"> Chat, and remember earlier messages</label></fieldset>
+      <button id="ask-go">Ask</button>
+    </div>
+    <p class="problem" id="ask-problem" role="alert"></p>
+  </form>
+  <div id="answers" aria-live="polite"></div>
+</section>
+
+<section class="teach" aria-labelledby="teach-h">
+  <h2 id="teach-h">Teach it something new</h2>
+  <p>Pick any of these open LLMs and a topic. Or invent something that no AI can know, teach it, and ask about it. <button class="plain" id="example" type="button">Fill in an invented example</button></p>
+  <form id="teach">
+    <fieldset class="source">
+      <legend class="hide">Where the knowledge comes from</legend>
+      <label><input type="radio" name="source" value="llm" checked> From another LLM</label>
+      <label><input type="radio" name="source" value="text"> From your own text</label>
+    </fieldset>
+    <label class="field">Topic<input id="topic" maxlength="90" autocomplete="off" placeholder="The Ramappa Temple"></label>
+    <label class="field" id="llm-field">Which LLM should write what it knows?<select id="llm"></select><small id="llm-note"></small></label>
+    <label class="field" id="text-field" hidden>Your text<textarea id="text" rows="7" maxlength="2400" placeholder="Paste facts about a product, a person or a place. Up to about 400 words."></textarea></label>
+    <button id="teach-go">Write parameters</button>
+    <p class="problem" id="teach-problem" role="alert"></p>
+  </form>
+  <div id="making" hidden aria-live="polite">
+    <ol id="steps"></ol>
+    <blockquote id="notes" hidden></blockquote>
+  </div>
+</section>
+
+<section class="memories" aria-labelledby="mem-h">
+  <h2 id="mem-h">Memories</h2>
+  <p>Each memory is a small set of parameters. Open one to read what it was made from. Name several topics in one question to use several memories.</p>
+  <div id="memories"></div>
+</section>
+
+<section class="models" aria-labelledby="mod-h">
+  <h2 id="mod-h">Open models</h2>
+  <p>The most popular open LLMs on Hugging Face, and whether each one can give its knowledge to this model on this server. The server fetches a model when someone uses it.</p>
+  <div class="row tools">
+    <label class="pick">Show<select id="filter"><option value="">All models</option><option value="installed">Ready to teach</option><option value="fits">Can run here</option><option value="memory">Need more memory</option><option value="large">Need a large server or an API</option></select></label>
+    <label class="pick">Find<input id="find" autocomplete="off" placeholder="Model or maker"></label>
+  </div>
+  <form id="add-form" hidden><label class="field">Add any model: paste its Hugging Face link<input id="repo" autocomplete="off" placeholder="https://huggingface.co/maker/model-name"></label><button>Add model</button></form>
+  <p class="problem" id="model-problem" role="alert"></p>
+  <p id="model-count" class="note"></p>
+  <ul id="models"></ul>
+  <button class="plain" id="more" type="button" hidden>Show all</button>
+</section>
+
+<section class="how" aria-labelledby="how-h">
+  <h2 id="how-h">How it works</h2>
+  <ol>
+    <li>Another open LLM writes down what it knows about a topic. It can have any design.</li>
+    <li>The 4B model reads those notes once.</li>
+    <li>A trained generator turns what it read into 3.5 million new parameters, a 7 MB file.</li>
+    <li>The 4B model loads the file and answers. The notes are not in the prompt.</li>
+  </ol>
+  <h3>When you don't name a source</h3>
+  <p>The server asks up to <span id="ask-max">6</span> open models that did best on our knowledge test. It stops when two models from different families give the same answer. If none do, it looks through the model pages on Hugging Face for specialists on the subject and asks up to <span id="ask-hub">2</span> of those. If there is still no agreement it learns nothing and says so.</p>
+</section>
+
+<section class="proof" aria-labelledby="proof-h">
+  <h2 id="proof-h">What we measured</h2>
+  <div class="scroll"><table>
+    <thead><tr><th scope="col">Same 4B model, 2 CPU cores</th><th scope="col">Fixed parameters</th><th scope="col" class="dyn">New parameters</th><th scope="col">Notes in the prompt</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Facts it got wrong and another LLM knew</th><td>1 of 21</td><td class="dyn">18 of 21</td><td>19 of 21</td></tr>
+      <tr><th scope="row">Questions about an invented company</th><td>0 of 10</td><td class="dyn">8 of 10</td><td>10 of 10</td></tr>
+      <tr><th scope="row">Wait before the first word</th><td>1.0 seconds</td><td class="dyn">1.0 seconds</td><td>5.4 seconds</td></tr>
+    </tbody>
+  </table></div>
+  <p>We also asked 24 new questions. The fixed model alone got 8 right. With the search, 18 were right. Two were wrong because several models shared the same mistake.</p>
+  <p>46 of the 47 open LLMs we ran could pass their notes on this way. One answer can draw on 8 memories: each is asked separately, then the answers are joined. Adding 8 memories together at once does not work yet, because their facts mix.</p>
+</section>
+
+<section class="next" aria-labelledby="next-h">
+  <h2 id="next-h">Work with us</h2>
+  <div class="two">
+    <div>
+      <h3>Where this goes</h3>
+      <p>A small model on your own hardware that picks up new knowledge in seconds, without retraining and without rereading documents for every question.</p>
+      <p>The next steps are a larger receiving model, more facts in each memory, exact numbers that stay exact, and many visitors at once.</p>
+    </div>
+    <div class="need">
+      <h3>What we need</h3>
+      <ul>
+        <li><strong>GPUs.</strong> A larger model needs its own generator. Sakana AI, who published this kind of generator, report <a href="https://pub.sakana.ai/doc-to-lora/" rel="noopener">days to weeks on multiple GPUs</a> to train one.</li>
+        <li><strong>Pilot partners.</strong> Teams whose knowledge changes often and has to stay on their own machines.</li>
+        <li><strong>Funding and research partners.</strong></li>
+      </ul>
+      <a class="button" id="contact" href="#next-h">Contact us</a>
+      <p class="note" id="who"></p>
+    </div>
+  </div>
+</section>
+
+<section class="limits" aria-labelledby="lim-h">
+  <h2 id="lim-h">What to expect</h2>
+  <ul>
+    <li>Answers can be wrong. Small LLMs mix mistakes into their notes, and those mistakes go into the parameters too. Numbers can also change slightly on the way.</li>
+    <li>In compare mode every question is asked fresh, so nothing is hidden in the prompt. Chat mode sends your last three messages along.</li>
+    <li>One request runs at a time. Up to <span id="cap">20</span> can wait in line. After that the server is busy and new messages are not accepted. Keep the page open while you wait.</li>
+    <li>Don't enter private information. Memories you make are visible only in this browser and are deleted after <span id="keep">24</span> hours.</li>
+  </ul>
+</section>
+<footer><p class="note">Built on <a href="https://arxiv.org/abs/2602.15902" rel="noopener">Doc-to-LoRA</a> by Sakana AI for the generator, Qwen3-4B as the receiving model, and llama.cpp. The idea of parameters made at run time is also studied in <a href="https://arxiv.org/abs/2609.18842" rel="noopener">Infinite-Parameter LLMs</a>. Our work is the part that uses many different open LLMs as the source, runs the whole chain live on CPU and combines memories in one answer.</p>
+  <button class="plain" id="owner" type="button">Owner sign-in</button>
+  <form id="owner-form" hidden><label class="field">Owner key<input id="key" type="password" autocomplete="current-password"></label><button>Sign in</button><p class="problem" id="owner-problem" role="alert"></p></form></footer>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>

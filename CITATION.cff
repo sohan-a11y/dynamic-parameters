@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or its test data, please cite it."
+title: "Dynamic Parameters: a small LLM that takes new parameters from other open LLMs at run time"
+type: software
+authors:
+  - family-names: Merugu
+    given-names: Sohan
+    affiliation: Artifex, Hyderabad
+license: Apache-2.0
+repository-code: "https://github.com/sohan-a11y/dynamic-parameters"
+version: 0.1.0
+date-released: 2026-12-29
+keywords: [llm, hypernetwork, lora, parametric-memory, llama.cpp, cpu-inference]
+references:
+  - type: article
+    title: "Doc-to-LoRA: Learning to Instantly Internalize Contexts"
+    authors: [{name: "Charakorn, R. et al."}]
+    year: 2026
+    url: "https://arxiv.org/abs/2602.15902"
