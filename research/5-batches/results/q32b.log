@@ -1,0 +1,14 @@
+32.8 billion parameters, 18.7 GB, in 15 groups; largest group 2.44 billion, so at most 4.9 billion in memory at once; ready in 14 s
+  pass 1: 12 questions, 1485 words checked, 228 kept | writing 38 s, checking 273 s (waiting for parameters 0 s, unpacking 4 s)
+  pass 2: 12 questions, 1156 words checked, 238 kept | writing 46 s, checking 239 s (waiting for parameters 0 s, unpacking 4 s)
+  pass 3: 11 questions, 888 words checked, 211 kept | writing 48 s, checking 208 s (waiting for parameters 0 s, unpacking 5 s)
+  pass 4: 10 questions, 704 words checked, 148 kept | writing 40 s, checking 171 s (waiting for parameters 0 s, unpacking 4 s)
+  pass 5: 9 questions, 607 words checked, 131 kept | writing 45 s, checking 147 s (waiting for parameters 0 s, unpacking 4 s)
+  pass 6: 6 questions, 344 words checked, 94 kept | writing 34 s, checking 107 s (waiting for parameters 0 s, unpacking 5 s)
+  pass 7: 5 questions, 278 words checked, 78 kept | writing 26 s, checking 86 s (waiting for parameters 0 s, unpacking 4 s)
+  pass 8: 3 questions, 172 words checked, 38 kept | writing 17 s, checking 70 s (waiting for parameters 0 s, unpacking 4 s)
+  pass 9: 3 questions, 150 words checked, 31 kept | writing 14 s, checking 66 s (waiting for parameters 0 s, unpacking 4 s)
+  pass 10: 3 questions, 113 words checked, 79 kept | writing 12 s, checking 61 s (waiting for parameters 1 s, unpacking 4 s)
+  pass 11: 1 questions, 27 words checked, 14 kept | writing 4 s, checking 59 s (waiting for parameters 29 s, unpacking 5 s)
+  pass 12: 1 questions, 9 words checked, 8 kept | writing 4 s, checking 66 s (waiting for parameters 46 s, unpacking 6 s)
+== q32 code t03: big+small 11/12, small alone 2/12 | 12 passes, 219.1 GB, 1881.9 s, 1298 words, 108 words a pass, peak 4.88 billion here, engine memory 11.6 GB
