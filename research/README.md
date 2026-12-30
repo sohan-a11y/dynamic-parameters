@@ -12,6 +12,7 @@ Everything here was measured on one x86 machine with 2 cores and 15 GB of memory
 | [4-normal-models](4-normal-models) | Does it work for normal (dense) models, neuron by neuron? | Partly, and better the larger the model is. Tested up to 253 B parameters. |
 | [5-batches](5-batches) | Can a whole normal model be used with only a few billion of its parameters here at a time? | Yes. A 4 B model writes, a 32 B or 72 B model checks in batches and is dropped again. Facts go from 9 to 20 right of 24, with at most 3.5 to 4.9 B parameters of the big model in memory. Two looks at the big model already give 19. Keeping only the neurons that mattered does not work. |
 | [6-only-what-is-needed](6-only-what-is-needed) | Can a very big model be used while only the needed parts are called? | **Yes, if it is built in separate parts.** Qwen3.8-Flash-Next has 177 B parameters. 5 B stay here, 9% of the experts and a few table rows are fetched live: 23 of 24 new facts right in about 25 s each, 6 of 6 Python programs. |
+| [7-normal-models-next](7-normal-models-next) | Can a normal model be converted into callable parts while it streams in? | Open. A reading note with the closest work and a plan, nothing tested yet. |
 
 ## Coding, commands and chat with fetched experts
 
