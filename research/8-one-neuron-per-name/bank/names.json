@@ -1,0 +1,3348 @@
+{
+"small": "Llama-3.2-3B-Instruct",
+"d": 3072,
+"layer": 8,
+"big": {
+"L70": "Llama-3.3-70B-Instruct",
+"U253": "Llama-3_1-Nemotron-Ultra-253B-v1"
+},
+"row": "[number of the row, big model, how sure it was, facts that were asked]",
+"rows": {
+"10 Years": [
+0,
+"L70",
+1.0,
+[
+"screenwriter"
+]
+],
+"1985": [
+1,
+"L70",
+1.0,
+[
+"author"
+]
+],
+"2001": [
+2,
+"L70",
+1.0,
+[
+"genre"
+]
+],
+"2010: The Year We Make Contact": [
+3,
+"U253",
+0.76,
+[
+"producer",
+"director",
+"screenwriter"
+]
+],
+"A Good Year": [
+4,
+"L70",
+0.99,
+[
+"producer"
+]
+],
+"A Prophet": [
+5,
+"L70",
+0.89,
+[
+"screenwriter"
+]
+],
+"A.I. Artificial Intelligence": [
+6,
+"U253",
+0.74,
+[
+"producer",
+"director",
+"screenwriter"
+]
+],
+"Abby Rockefeller": [
+7,
+"L70",
+0.96,
+[
+"father"
+]
+],
+"Abel Prize": [
+8,
+"L70",
+0.84,
+[
+"Who was the first woman to win the ...?"
+]
+],
+"Abkhaz": [
+9,
+"U253",
+0.87,
+[
+"country"
+]
+],
+"Al-Fajr Arabsalim": [
+10,
+"U253",
+1.0,
+[
+"country"
+]
+],
+"AlertDescription": [
+11,
+"U253",
+0.85,
+[
+"module"
+]
+],
+"Alexander I of Serbia": [
+12,
+"U253",
+0.86,
+[
+"father"
+]
+],
+"Alexander I of Yugoslavia": [
+13,
+"L70",
+0.85,
+[
+"mother"
+]
+],
+"Altimo": [
+14,
+"U253",
+0.75,
+[
+"country"
+]
+],
+"Amdy Faye": [
+15,
+"L70",
+1.0,
+[
+"sport"
+]
+],
+"Amitabh Bachchan": [
+16,
+"U253",
+1.0,
+[
+"occupation",
+"father",
+"mother"
+]
+],
+"Androcles and the Lion": [
+17,
+"L70",
+1.0,
+[
+"author"
+]
+],
+"Angels & Demons": [
+18,
+"U253",
+0.97,
+[
+"screenwriter"
+]
+],
+"Ann Friedman": [
+19,
+"L70",
+1.0,
+[
+"occupation"
+]
+],
+"Antonio Stradivari": [
+20,
+"L70",
+1.0,
+[
+"In which Italian city did the violin maker ... work?"
+]
+],
+"Anubis": [
+21,
+"L70",
+0.99,
+[
+"father"
+]
+],
+"Archipelago Museum": [
+22,
+"U253",
+0.68,
+[
+"country"
+]
+],
+"Argentina": [
+23,
+"L70",
+1.0,
+[
+"capital"
+]
+],
+"Armenia": [
+24,
+"L70",
+1.0,
+[
+"capital"
+]
+],
+"Arrival": [
+25,
+"L70",
+1.0,
+[
+"genre"
+]
+],
+"Asaf Jahi dynasty": [
+26,
+"L70",
+0.97,
+[
+"Who founded the ... of Hyderabad?"
+]
+],
+"Barack Obama": [
+27,
+"L70",
+0.99,
+[
+"mother"
+]
+],
+"Believe": [
+28,
+"L70",
+0.7,
+[
+"genre"
+]
+],
+"Bell": [
+29,
+"U253",
+0.91,
+[
+"country"
+]
+],
+"Birthday": [
+30,
+"L70",
+0.62,
+[
+"composer"
+]
+],
+"Blow": [
+31,
+"U253",
+0.9,
+[
+"producer",
+"director",
+"screenwriter"
+]
+],
+"BooleanOptionalAction": [
+32,
+"U253",
+0.99,
+[
+"module"
+]
+],
+"Boreham Wood F.C.": [
+33,
+"L70",
+0.94,
+[
+"sport"
+]
+],
+"Borneo": [
+34,
+"L70",
+1.0,
+[
+"What is the longest river in ...?"
+]
+],
+"Brazil": [
+35,
+"L70",
+1.0,
+[
+"director"
+]
+],
+"Brighton Beach Memoirs": [
+36,
+"L70",
+1.0,
+[
+"screenwriter"
+]
+],
+"Brooke Hayward": [
+37,
+"L70",
+1.0,
+[
+"father"
+]
+],
+"Brown University": [
+38,
+"U253",
+0.93,
+[
+"country"
+]
+],
+"Bush": [
+39,
+"U253",
+0.99,
+[
+"genre"
+]
+],
+"CBE SA": [
+40,
+"U253",
+0.73,
+[
+"country"
+]
+],
+"Cadmus": [
+41,
+"L70",
+1.0,
+[
+"mother"
+]
+],
+"Canada": [
+42,
+"L70",
+1.0,
+[
+"capital"
+]
+],
+"Candy": [
+43,
+"L70",
+0.6,
+[
+"producer"
+]
+],
+"Carpathians": [
+44,
+"L70",
+1.0,
+[
+"What is the highest mountain in the ...?"
+]
+],
+"Carrie Brady": [
+45,
+"L70",
+1.0,
+[
+"mother"
+]
+],
+"Cars": [
+46,
+"L70",
+1.0,
+[
+"screenwriter"
+]
+],
+"Cayman Islands": [
+47,
+"L70",
+1.0,
+[
+"capital"
+]
+],
+"Ch'uch'u Apachita": [
+48,
+"U253",
+0.72,
+[
+"country"
+]
+],
+"Changes": [
+49,
+"U253",
+0.97,
+[
+"composer"
+]
+],
+"Charlemagne": [
+50,
+"L70",
+1.0,
+[
+"What was the sword of ... called?"
+]
+],
+"Chef": [
+51,
+"U253",
+0.99,
+[
+"producer",
+"director",
+"screenwriter"
+]
+],
+"Chemmeen": [
+52,
+"L70",
+1.0,
+[
+"Who wrote the Malayalam novel ...?"
+]
+],
+"Chinese Soviet Republic": [
+53,
+"L70",
+1.0,
+[
+"capital"
+]
+],
+"Christine": [
+54,
+"L70",
+0.56,
+[
+"genre"
+]
+],
+"Chrono Cross": [
+55,
+"L70",
+1.0,
+[
+"composer"
+]
+],
+"Chubu Centrair International Airport": [
+56,
+"L70",
+1.0,
+[
+"country"
+]
+],
+"City Of": [
+57,
+"L70",
+0.96,
+[
+"screenwriter"
+]
+],
+"City of God": [
+58,
+"L70",
+0.99,
+[
+"producer"
+]
+],
+"Clerk": [
+59,
+"L70",
+0.85,
+[
+"producer"
+]
+],
+"Clockwise": [
+60,
+"L70",
+1.0,
+[
+"producer"
+]
+],
+"Cocktail": [
+61,
+"L70",
+0.94,
+[
+"composer"
+]
+],
+"Control": [
+62,
+"U253",
+0.7,
+[
+"producer",
+"screenwriter",
+"composer"
+]
+],
+"Cora": [
+63,
+"U253",
+0.58,
+[
+"country"
+]
+],
+"Corrupted": [
+64,
+"L70",
+0.56,
+[
+"genre"
+]
+],
+"Cotton Comes to Harlem": [
+65,
+"L70",
+1.0,
+[
+"director"
+]
+],
+"Covers": [
+66,
+"U253",
+0.95,
+[
+"genre"
+]
+],
+"Cové": [
+67,
+"U253",
+0.96,
+[
+"country"
+]
+],
+"Crave": [
+68,
+"L70",
+0.94,
+[
+"author"
+]
+],
+"Cube": [
+69,
+"L70",
+1.0,
+[
+"director"
+]
+],
+"Cut": [
+70,
+"L70",
+1.0,
+[
+"director"
+]
+],
+"Cycle": [
+71,
+"L70",
+0.63,
+[
+"director"
+]
+],
+"David": [
+72,
+"U253",
+0.95,
+[
+"father",
+"director"
+]
+],
+"David Livingstone": [
+73,
+"L70",
+0.96,
+[
+"religion"
+]
+],
+"Democratic Republic of the Congo": [
+74,
+"L70",
+1.0,
+[
+"capital"
+]
+],
+"Demons": [
+75,
+"L70",
+0.55,
+[
+"producer"
+]
+],
+"Devon": [
+76,
+"U253",
+0.98,
+[
+"country"
+]
+],
+"Dharapani": [
+77,
+"U253",
+1.0,
+[
+"country"
+]
+],
+"Dilim": [
+78,
+"U253",
+0.58,
+[
+"screenwriter"
+]
+],
+"Disney's The Kid": [
+79,
+"U253",
+0.73,
+[
+"producer",
+"director",
+"screenwriter"
+]
+],
+"Djer": [
+80,
+"L70",
+0.98,
+[
+"father"
+]
+],
+"Don": [
+81,
+"U253",
+0.67,
+[
+"composer"
+]
+],
+"Dragočaj": [
+82,
+"U253",
+1.0,
+[
+"country"
+]
+],
+"Draw the Line": [
+83,
+"L70",
+0.94,
+[
+"genre"
+]
+],
+"DuplicateSectionError": [
+84,
+"U253",
+0.99,
+[
+"module"
+]
+],
+"Easy A": [
+85,
+"L70",
+1.0,
+[
+"screenwriter"
+]
+],
+"Edward Francis Hutton": [
+86,
+"L70",
+0.82,
+[
+"occupation"
+]
+],
+"Edward I of Portugal": [
+87,
+"L70",
+1.0,
+[
+"father"
+]
+],
+"Eeuwfeestkliniek": [
+88,
+"U253",
+0.56,
+[
+"country"
+]
+],
+"Egg": [
+89,
+"U253",
+0.87,
+[
+"genre"
+]
+],
+"El Carmen Rivero Tórrez": [
+90,
+"U253",
+1.0,
+[
+"country"
+]
+],
+"El Salvador": [
+91,
+"U253",
+1.0,
+[
+"country"
+]
+],
+"Electronic": [
+92,
+"L70",
+0.96,
+[
+"producer"
+]
+],
+"Elephant": [
+93,
+"L70",
+1.0,
+[
+"director",
+"screenwriter"
+]
+],
+"Emperor He of Han": [
+94,
+"U253",
+1.0,
+[
+"father"
+]
+],
+"Enceladus": [
+95,
+"L70",
+1.0,
+[
+"Who discovered Saturn's moon ...?"
+]
+],
+"England": [
+96,
+"L70",
+1.0,
+[
+"capital"
+]
+],
+"Enough": [
+97,
+"L70",
+1.0,
+[
+"director"
+]
+],
+"Erlang": [
+98,
+"L70",
+1.0,
+[
+"Who designed the ... programming language?"
+]
+],
+"Eros Airport": [
+99,
+"U253",
+0.93,
+[
+"country"
+]
+],
+"Erwin Schulhoff": [
+100,
+"L70",
+0.99,
+[
+"occupation"
+]
+],
+"Estonian national anthem": [
+101,
+"L70",
+0.9,
+[
+"Who composed the melody of the ...?"
+]
+],
+"Ethiopia": [
+102,
+"U253",
+1.0,
+[
+"What is the largest lake in ...?"
+]
+],
+"Europe": [
+103,
+"L70",
+1.0,
+[
+"What is the deepest lake in ...?"
+]
+],
+"Eyes of Laura Mars": [
+104,
+"L70",
+1.0,
+[
+"screenwriter"
+]
+],
+"Field": [
+105,
+"U253",
+0.95,
+[
+"module"
+]
+],
+"Final Destination": [
+106,
+"L70",
+0.99,
+[
+"producer"
+]
+],
+"Fire": [
+107,
+"U253",
+0.77,
+[
+"genre"
+]
+],
+"Fish": [
+108,
+"L70",
+0.53,
+[
+"genre"
+]
+],
+"Focus": [
+109,
+"U253",
+0.91,
+[
+"genre"
+]
+],
+"From Time to Time": [
+110,
+"L70",
+0.67,
+[
+"producer"
+]
+],
+"Genius": [
+111,
+"L70",
+0.99,
+[
+"composer"
+]
+],
+"George Carey": [
+112,
+"U253",
+0.98,
+[
+"religion"
+]
+],
+"George VI": [
+113,
+"U253",
+0.86,
+[
+"religion"
+]
+],
+"George Washington": [
+114,
+"L70",
+0.71,
+[
+"producer"
+]
+],
+"German East Africa": [
+115,
+"L70",
+1.0,
+[
+"capital"
+]
+],
+"Germany": [
+116,
+"L70",
+1.0,
+[
+"capital"
+]
+],
+"Get Shorty": [
+117,
+"U253",
+0.97,
+[
+"genre"
+]
+],
+"Goldust": [
+118,
+"L70",
+1.0,
+[
+"father"
+]
+],
+"Gy": [
+119,
+"U253",
+0.57,
+[
+"country"
+]
+],
+"Hacker News": [
+120,
+"L70",
+1.0,
+[
+"author"
+]
+],
+"Haddaway": [
+121,
+"U253",
+1.0,
+[
+"genre"
+]
+],
+"Halebidu": [
+122,
+"L70",
+0.97,
+[
+"capital of"
+]
+],
+"Half Bad": [
+123,
+"U253",
+0.92,
+[
+"genre"
+]
+],
+"Halloween": [
+124,
+"L70",
+1.0,
+[
+"director"
+]
+],
+"Hangmen Also Die!": [
+125,
+"L70",
+1.0,
+[
+"screenwriter"
+]
+],
+"Harbor Lights": [
+126,
+"L70",
+0.97,
+[
+"composer"
+]
+],
+"Heavy": [
+127,
+"L70",
+0.67,
+[
+"screenwriter"
+]
+],
+"Her": [
+128,
+"U253",
+0.94,
+[
+"producer",
+"director",
+"screenwriter"
+]
+],
+"Hide and Q": [
+129,
+"L70",
+1.0,
+[
+"director"
+]
+],
+"Holes": [
+130,
+"U253",
+0.58,
+[
+"producer",
+"screenwriter",
+"composer"
+]
+],
+"Home": [
+131,
+"L70",
+0.9,
+[
+"author"
+]
+],
+"Hoot": [
+132,
+"L70",
+0.99,
+[
+"screenwriter"
+]
+],
+"Hop": [
+133,
+"L70",
+1.0,
+[
+"director"
+]
+],
+"Horus": [
+134,
+"L70",
+0.68,
+[
+"mother"
+]
+],
+"How to Deal": [
+135,
+"L70",
+0.96,
+[
+"screenwriter"
+]
+],
+"Hudson": [
+136,
+"U253",
+0.59,
+[
+"country"
+]
+],
+"I Love You, Man": [
+137,
+"L70",
+0.61,
+[
+"producer"
+]
+],
+"IPv6Interface": [
+138,
+"U253",
+0.99,
+[
+"module"
+]
+],
+"In America": [
+139,
+"L70",
+1.0,
+[
+"screenwriter"
+]
+],
+"Independent People": [
+140,
+"L70",
+1.0,
+[
+"Who wrote the Icelandic novel ...?"
+]
+],
+"Inside Out": [
+141,
+"L70",
+0.89,
+[
+"screenwriter"
+]
+],
+"InternalError": [
+142,
+"U253",
+0.89,
+[
+"module"
+]
+],
+"InvalidTZPathWarning": [
+143,
+"U253",
+0.68,
+[
+"module"
+]
+],
+"Ivan IV Vasilyevich": [
+144,
+"L70",
+0.78,
+[
+"mother"
+]
+],
+"JB Magsaysay": [
+145,
+"L70",
+1.0,
+[
+"place of birth"
+]
+],
+"Jaclyn Stapp": [
+146,
+"U253",
+0.88,
+[
+"occupation"
+]
+],
+"James Bond": [
+147,
+"L70",
+1.0,
+[
+"author"
+]
+],
+"Japan": [
+148,
+"L70",
+1.0,
+[
+"capital"
+]
+],
+"Japanese passport": [
+149,
+"L70",
+1.0,
+[
+"country"
+]
+],
+"Jason": [
+150,
+"L70",
+0.63,
+[
+"father"
+]
+],
+"Jay Bentley": [
+151,
+"L70",
+1.0,
+[
+"genre"
+]
+],
+"Jayam Manade Raa": [
+152,
+"L70",
+0.99,
+[
+"producer"
+]
+],
+"Jesus in Islam": [
+153,
+"L70",
+1.0,
+[
+"mother"
+]
+],
+"Johann Sebastian Bach": [
+154,
+"L70",
+1.0,
+[
+"father"
+]
+],
+"Joint European Torus": [
+155,
+"L70",
+0.99,
+[
+"country"
+]
+],
+"Julee Cruise": [
+156,
+"L70",
+0.94,
+[
+"place of birth"
+]
+],
+"Jumper": [
+157,
+"L70",
+1.0,
+[
+"author"
+]
+],
+"Justified": [
+158,
+"L70",
+1.0,
+[
+"producer"
+]
+],
+"Kabul": [
+159,
+"L70",
+0.75,
+[
+"capital"
+]
+],
+"Kalevala": [
+160,
+"L70",
+1.0,
+[
+"Who compiled the Finnish epic ...?"
+]
+],
+"Kanyasulkam": [
+161,
+"L70",
+1.0,
+[
+"Who wrote the Telugu play ...?"
+]
+],
+"Karimu": [
+162,
+"U253",
+0.89,
+[
+"country"
+]
+],
+"Karyn Kupcinet": [
+163,
+"L70",
+1.0,
+[
+"father"
+]
+],
+"Kes": [
+164,
+"U253",
+0.91,
+[
+"screenwriter"
+]
+],
+"Khafr County": [
+165,
+"U253",
+0.95,
+[
+"country"
+]
+],
+"Kingdom of Kent": [
+166,
+"L70",
+0.67,
+[
+"religion"
+]
+],
+"Kingisepp": [
+167,
+"L70",
+0.97,
+[
+"capital of"
+]
+],
+"Kite": [
+168,
+"L70",
+0.84,
+[
+"genre"
+]
+],
+"Kites": [
+169,
+"U253",
+0.79,
+[
+"producer",
+"director",
+"screenwriter"
+]
+],
+"Lady Audley's Secret": [
+170,
+"L70",
+1.0,
+[
+"author"
+]
+],
+"Laxmipur, Mahakali": [
+171,
+"U253",
+1.0,
+[
+"country"
+]
+],
+"Leaving": [
+172,
+"L70",
+1.0,
+[
+"screenwriter"
+]
+],
+"Leigh Whannell": [
+173,
+"L70",
+0.61,
+[
+"occupation"
+]
+],
+"Lent": [
+174,
+"U253",
+0.99,
+[
+"country"
+]
+],
+"Linear B": [
+175,
+"L70",
+1.0,
+[
+"Who deciphered the ... script?"
+]
+],
+"Link": [
+176,
+"L70",
+1.0,
+[
+"composer"
+]
+],
+"Little Children": [
+177,
+"L70",
+1.0,
+[
+"screenwriter"
+]
+],
+"Look": [
+178,
+"L70",
+1.0,
+[
+"director"
+]
+],
+"Lotus Temple": [
+179,
+"L70",
+1.0,
+[
+"Which architect designed the ... in Delhi?"
+]
+],
+"MASH": [
+180,
+"L70",
+1.0,
+[
+"screenwriter"
+]
+],
+"Madison": [
+181,
+"U253",
+0.77,
+[
+"sport"
+]
+],
+"Mali": [
+182,
+"U253",
+0.91,
+[
+"country"
+]
+],
+"Mantra": [
+183,
+"L70",
+0.66,
+[
+"screenwriter"
+]
+],
+"Margarita Louis-Dreyfus": [
+184,
+"L70",
+0.51,
+[
+"sport"
+]
+],
+"Maria": [
+185,
+"L70",
+0.98,
+[
+"composer"
+]
+],
+"Mario franchise": [
+186,
+"L70",
+1.0,
+[
+"genre"
+]
+],
+"Mark Twain": [
+187,
+"U253",
+0.96,
+[
+"religion"
+]
+],
+"Mass": [
+188,
+"L70",
+1.0,
+[
+"screenwriter"
+]
+],
+"Mercy": [
+189,
+"L70",
+0.68,
+[
+"genre"
+]
+],
+"Michael Arad": [
+190,
+"L70",
+1.0,
+[
+"occupation"
+]
+],
+"Michael Jackson": [
+191,
+"U253",
+0.91,
+[
+"occupation",
+"father",
+"mother"
+]
+],
+"Minister for Health": [
+192,
+"U253",
+0.99,
+[
+"country"
+]
+],
+"Mito": [
+193,
+"L70",
+1.0,
+[
+"capital of"
+]
+],
+"Monday": [
+194,
+"L70",
+0.85,
+[
+"director"
+]
+],
+"Money": [
+195,
+"L70",
+0.82,
+[
+"producer"
+]
+],
+"Montenegro": [
+196,
+"L70",
+1.0,
+[
+"capital"
+]
+],
+"Monthu": [
+197,
+"L70",
+0.94,
+[
+"father"
+]
+],
+"Moon": [
+198,
+"L70",
+1.0,
+[
+"director"
+]
+],
+"Morales de Campos": [
+199,
+"U253",
+0.62,
+[
+"country"
+]
+],
+"MÄR": [
+200,
+"L70",
+1.0,
+[
+"author"
+]
+],
+"Namibia": [
+201,
+"L70",
+1.0,
+[
+"capital"
+]
+],
+"Nan": [
+202,
+"U253",
+0.99,
+[
+"capital of"
+]
+],
+"National Assembly": [
+203,
+"U253",
+0.9,
+[
+"country"
+]
+],
+"Network": [
+204,
+"L70",
+1.0,
+[
+"screenwriter"
+]
+],
+"New England": [
+205,
+"U253",
+0.85,
+[
+"country"
+]
+],
+"Nine": [
+206,
+"U253",
+0.83,
+[
+"producer",
+"director",
+"screenwriter"
+]
+],
+"Ninja Gaiden": [
+207,
+"U253",
+0.91,
+[
+"director"
+]
+],
+"No Direction Home": [
+208,
+"L70",
+0.99,
+[
+"genre"
+]
+],
+"Norma": [
+209,
+"L70",
+1.0,
+[
+"composer"
+]
+],
+"NormalDist": [
+210,
+"U253",
+1.0,
+[
+"module"
+]
+],
+"Nunavut": [
+211,
+"L70",
+1.0,
+[
+"capital"
+]
+],
+"October 1": [
+212,
+"L70",
+1.0,
+[
+"director"
+]
+],
+"Once An Eagle": [
+213,
+"L70",
+1.0,
+[
+"author"
+]
+],
+"One Last Time": [
+214,
+"L70",
+0.99,
+[
+"composer"
+]
+],
+"One Nation": [
+215,
+"U253",
+0.97,
+[
+"country"
+]
+],
+"Ontario": [
+216,
+"L70",
+1.0,
+[
+"capital"
+]
+],
+"Options": [
+217,
+"U253",
+0.68,
+[
+"module"
+]
+],
+"Order of Saints Cyril and Methodius": [
+218,
+"U253",
+0.99,
+[
+"country"
+]
+],
+"Over the Top": [
+219,
+"L70",
+0.99,
+[
+"composer"
+]
+],
+"Oxford": [
+220,
+"U253",
+0.71,
+[
+"capital of"
+]
+],
+"PK": [
+221,
+"U253",
+0.82,
+[
+"producer",
+"director",
+"screenwriter"
+]
+],
+"Papua New Guinea": [
+222,
+"L70",
+1.0,
+[
+"What is the national bird of ...?"
+]
+],
+"Park metro station": [
+223,
+"U253",
+0.53,
+[
+"country"
+]
+],
+"Part of Me": [
+224,
+"L70",
+0.88,
+[
+"composer"
+]
+],
+"Piano Sonata No. 15": [
+225,
+"U253",
+0.98,
+[
+"composer"
+]
+],
+"Pira": [
+226,
+"U253",
+0.61,
+[
+"country"
+]
+],
+"Pixels": [
+227,
+"L70",
+1.0,
+[
+"screenwriter"
+]
+],
+"Point of Origin": [
+228,
+"L70",
+1.0,
+[
+"producer"
+]
+],
+"Pride": [
+229,
+"L70",
+0.97,
+[
+"screenwriter"
+]
+],
+"Prince Erik, Duke of Västmanland": [
+230,
+"L70",
+0.9,
+[
+"father"
+]
+],
+"Prom": [
+231,
+"U253",
+0.98,
+[
+"producer"
+]
+],
+"Province of South Carolina": [
+232,
+"L70",
+1.0,
+[
+"capital"
+]
+],
+"Psalm 69": [
+233,
+"L70",
+1.0,
+[
+"author"
+]
+],
+"Punghina": [
+234,
+"U253",
+0.53,
+[
+"country"
+]
+],
+"Rainbow Springs": [
+235,
+"U253",
+0.99,
+[
+"country"
+]
+],
+"Re": [
+236,
+"U253",
+0.85,
+[
+"country"
+]
+],
+"Reppisch": [
+237,
+"U253",
+0.78,
+[
+"country"
+]
+],
+"Rhea Silvia": [
+238,
+"L70",
+1.0,
+[
+"occupation"
+]
+],
+"Rock Garden of Chandigarh": [
+239,
+"L70",
+1.0,
+[
+"Who created the ...?"
+]
+],
+"Rocky": [
+240,
+"U253",
+1.0,
+[
+"producer",
+"screenwriter",
+"composer"
+]
+],
+"Roses": [
+241,
+"L70",
+0.83,
+[
+"composer"
+]
+],
+"Ruby Stewart": [
+242,
+"L70",
+1.0,
+[
+"father"
+]
+],
+"Saagara Sangamam": [
+243,
+"L70",
+0.9,
+[
+"composer"
+]
+],
+"Sacramento": [
+244,
+"L70",
+1.0,
+[
+"capital of"
+]
+],
+"Saga": [
+245,
+"L70",
+1.0,
+[
+"capital of"
+]
+],
+"Sarah's Key": [
+246,
+"L70",
+1.0,
+[
+"director"
+]
+],
+"Schleswig-Holstein": [
+247,
+"L70",
+1.0,
+[
+"capital"
+]
+],
+"Scott": [
+248,
+"U253",
+0.93,
+[
+"country"
+]
+],
+"Scott Z. Burns": [
+249,
+"U253",
+0.98,
+[
+"occupation"
+]
+],
+"Seattle": [
+250,
+"L70",
+0.99,
+[
+"capital of"
+]
+],
+"Seed": [
+251,
+"L70",
+0.75,
+[
+"genre"
+]
+],
+"Seed 97.5 FM": [
+252,
+"U253",
+0.99,
+[
+"country"
+]
+],
+"Serial": [
+253,
+"L70",
+1.0,
+[
+"director"
+]
+],
+"Severna Park": [
+254,
+"L70",
+0.99,
+[
+"country"
+]
+],
+"Shaft": [
+255,
+"U253",
+0.92,
+[
+"producer",
+"director",
+"screenwriter"
+]
+],
+"Ship Breaker": [
+256,
+"L70",
+1.0,
+[
+"author"
+]
+],
+"Silappatikaram": [
+257,
+"L70",
+1.0,
+[
+"Who wrote the Tamil epic ...?"
+]
+],
+"Skin": [
+258,
+"U253",
+0.59,
+[
+"producer"
+]
+],
+"Slice": [
+259,
+"U253",
+0.53,
+[
+"module"
+]
+],
+"South Dakota": [
+260,
+"L70",
+1.0,
+[
+"capital"
+]
+],
+"Spanish Empire": [
+261,
+"L70",
+1.0,
+[
+"capital"
+]
+],
+"Speak": [
+262,
+"L70",
+0.93,
+[
+"screenwriter"
+]
+],
+"Species": [
+263,
+"U253",
+1.0,
+[
+"genre"
+]
+],
+"Sphere": [
+264,
+"L70",
+0.96,
+[
+"producer"
+]
+],
+"Sripada Pinakapani": [
+265,
+"L70",
+1.0,
+[
+"genre"
+]
+],
+"St. John Fisher College": [
+266,
+"L70",
+0.98,
+[
+"religion"
+]
+],
+"Star Wars": [
+267,
+"U253",
+0.8,
+[
+"genre"
+]
+],
+"State of Vietnam": [
+268,
+"L70",
+1.0,
+[
+"capital"
+]
+],
+"Stefan the First-Crowned": [
+269,
+"U253",
+0.82,
+[
+"religion"
+]
+],
+"Steve Kerr": [
+270,
+"L70",
+1.0,
+[
+"place of birth"
+]
+],
+"Still Alive": [
+271,
+"L70",
+0.99,
+[
+"composer"
+]
+],
+"Sunshine State": [
+272,
+"L70",
+1.0,
+[
+"director"
+]
+],
+"Super": [
+273,
+"U253",
+0.5,
+[
+"producer",
+"director",
+"composer"
+]
+],
+"Swedes": [
+274,
+"L70",
+1.0,
+[
+"religion"
+]
+],
+"SymbolTableType": [
+275,
+"U253",
+0.99,
+[
+"module"
+]
+],
+"Symposium": [
+276,
+"L70",
+1.0,
+[
+"author"
+]
+],
+"Taia River": [
+277,
+"U253",
+0.82,
+[
+"country"
+]
+],
+"Tales of the Tempest": [
+278,
+"L70",
+0.57,
+[
+"composer"
+]
+],
+"Tarzan's Greatest Adventure": [
+279,
+"U253",
+0.95,
+[
+"producer"
+]
+],
+"The Aleph": [
+280,
+"L70",
+0.79,
+[
+"genre"
+]
+],
+"The Awakening": [
+281,
+"L70",
+0.69,
+[
+"genre"
+]
+],
+"The Bay": [
+282,
+"L70",
+1.0,
+[
+"director"
+]
+],
+"The Bicentennial Man": [
+283,
+"L70",
+1.0,
+[
+"author"
+]
+],
+"The Bountiful Company": [
+284,
+"L70",
+0.99,
+[
+"country"
+]
+],
+"The Bow": [
+285,
+"L70",
+0.9,
+[
+"producer"
+]
+],
+"The Cat Returns": [
+286,
+"L70",
+1.0,
+[
+"producer"
+]
+],
+"The Chairman": [
+287,
+"L70",
+1.0,
+[
+"screenwriter"
+]
+],
+"The Champ": [
+288,
+"L70",
+0.9,
+[
+"producer"
+]
+],
+"The Circle": [
+289,
+"L70",
+0.74,
+[
+"producer"
+]
+],
+"The Claim": [
+290,
+"L70",
+1.0,
+[
+"director"
+]
+],
+"The Clearing": [
+291,
+"L70",
+1.0,
+[
+"screenwriter"
+]
+],
+"The Company": [
+292,
+"L70",
+0.97,
+[
+"producer"
+]
+],
+"The Contrast": [
+293,
+"L70",
+1.0,
+[
+"author"
+]
+],
+"The Crew": [
+294,
+"L70",
+1.0,
+[
+"director"
+]
+],
+"The Crocodile's Dilemma": [
+295,
+"L70",
+0.9,
+[
+"director"
+]
+],
+"The Day After": [
+296,
+"L70",
+1.0,
+[
+"director"
+]
+],
+"The Dove": [
+297,
+"L70",
+0.94,
+[
+"director"
+]
+],
+"The Driver": [
+298,
+"U253",
+0.74,
+[
+"genre"
+]
+],
+"The East": [
+299,
+"L70",
+0.98,
+[
+"producer"
+]
+],
+"The Firm": [
+300,
+"U253",
+0.67,
+[
+"producer",
+"screenwriter",
+"composer"
+]
+],
+"The Good Night": [
+301,
+"L70",
+0.99,
+[
+"screenwriter"
+]
+],
+"The Happening": [
+302,
+"L70",
+0.8,
+[
+"producer"
+]
+],
+"The Hard Way": [
+303,
+"L70",
+1.0,
+[
+"director"
+]
+],
+"The Holiday": [
+304,
+"U253",
+0.99,
+[
+"producer",
+"director",
+"screenwriter"
+]
+],
+"The Hospital": [
+305,
+"L70",
+1.0,
+[
+"screenwriter"
+]
+],
+"The Host": [
+306,
+"U253",
+0.68,
+[
+"producer",
+"director",
+"screenwriter"
+]
+],
+"The House of God": [
+307,
+"L70",
+0.91,
+[
+"genre"
+]
+],
+"The Invitation": [
+308,
+"L70",
+1.0,
+[
+"director"
+]
+],
+"The Italian": [
+309,
+"L70",
+1.0,
+[
+"author"
+]
+],
+"The Journey": [
+310,
+"L70",
+0.62,
+[
+"director"
+]
+],
+"The Judge": [
+311,
+"U253",
+0.54,
+[
+"director",
+"screenwriter",
+"composer"
+]
+],
+"The Killing": [
+312,
+"L70",
+0.78,
+[
+"screenwriter"
+]
+],
+"The Lark Ascending": [
+313,
+"L70",
+0.99,
+[
+"Which composer wrote ...?"
+]
+],
+"The Loved Ones": [
+314,
+"L70",
+0.99,
+[
+"genre"
+]
+],
+"The Lucky One": [
+315,
+"L70",
+1.0,
+[
+"director"
+]
+],
+"The Mist": [
+316,
+"L70",
+1.0,
+[
+"screenwriter"
+]
+],
+"The Monster": [
+317,
+"L70",
+0.62,
+[
+"screenwriter"
+]
+],
+"The Myth of Fingerprints": [
+318,
+"L70",
+1.0,
+[
+"screenwriter"
+]
+],
+"The New Science": [
+319,
+"L70",
+1.0,
+[
+"author"
+]
+],
+"The New World": [
+320,
+"U253",
+0.97,
+[
+"producer",
+"director",
+"screenwriter"
+]
+],
+"The Night Watch": [
+321,
+"U253",
+0.85,
+[
+"author"
+]
+],
+"The Normal Heart": [
+322,
+"L70",
+1.0,
+[
+"screenwriter"
+]
+],
+"The Nun": [
+323,
+"L70",
+1.0,
+[
+"director"
+]
+],
+"The Others": [
+324,
+"L70",
+0.99,
+[
+"genre"
+]
+],
+"The Pacific": [
+325,
+"L70",
+0.88,
+[
+"screenwriter"
+]
+],
+"The Pledge": [
+326,
+"L70",
+0.54,
+[
+"producer"
+]
+],
+"The Pornographers": [
+327,
+"L70",
+1.0,
+[
+"director"
+]
+],
+"The Proposal": [
+328,
+"L70",
+0.67,
+[
+"producer"
+]
+],
+"The Raid": [
+329,
+"L70",
+0.92,
+[
+"screenwriter"
+]
+],
+"The Ring": [
+330,
+"L70",
+1.0,
+[
+"screenwriter"
+]
+],
+"The Rite": [
+331,
+"L70",
+0.83,
+[
+"genre"
+]
+],
+"The Road Back": [
+332,
+"L70",
+1.0,
+[
+"screenwriter"
+]
+],
+"The Rose": [
+333,
+"L70",
+0.75,
+[
+"screenwriter"
+]
+],
+"The Sea Hawk": [
+334,
+"L70",
+1.0,
+[
+"screenwriter"
+]
+],
+"The Shout": [
+335,
+"L70",
+0.92,
+[
+"genre"
+]
+],
+"The Split": [
+336,
+"L70",
+0.57,
+[
+"director",
+"composer"
+]
+],
+"The Square": [
+337,
+"L70",
+0.5,
+[
+"producer"
+]
+],
+"The Stand": [
+338,
+"L70",
+1.0,
+[
+"author"
+]
+],
+"The Sting": [
+339,
+"U253",
+0.97,
+[
+"producer",
+"director",
+"composer"
+]
+],
+"The Terminal": [
+340,
+"U253",
+0.82,
+[
+"producer",
+"director",
+"screenwriter"
+]
+],
+"The Toy": [
+341,
+"L70",
+0.97,
+[
+"genre"
+]
+],
+"The Train": [
+342,
+"L70",
+0.82,
+[
+"genre"
+]
+],
+"The Visit": [
+343,
+"L70",
+1.0,
+[
+"director"
+]
+],
+"The Visitor": [
+344,
+"L70",
+0.97,
+[
+"producer",
+"genre"
+]
+],
+"The Walk": [
+345,
+"U253",
+1.0,
+[
+"screenwriter"
+]
+],
+"The Way I Am": [
+346,
+"L70",
+0.87,
+[
+"author"
+]
+],
+"The Wiz": [
+347,
+"U253",
+0.78,
+[
+"producer",
+"screenwriter",
+"composer"
+]
+],
+"The Wrath of God": [
+348,
+"L70",
+1.0,
+[
+"director"
+]
+],
+"Things to Come": [
+349,
+"L70",
+1.0,
+[
+"producer"
+]
+],
+"This Is the End": [
+350,
+"U253",
+1.0,
+[
+"director"
+]
+],
+"Thousand Pillar Temple": [
+351,
+"L70",
+0.99,
+[
+"Who built the ... in Hanamkonda?"
+]
+],
+"ThreadingMixIn": [
+352,
+"U253",
+0.99,
+[
+"module"
+]
+],
+"Time Limit": [
+353,
+"L70",
+1.0,
+[
+"director"
+]
+],
+"Together": [
+354,
+"L70",
+0.78,
+[
+"producer"
+]
+],
+"Tomorrow": [
+355,
+"L70",
+1.0,
+[
+"composer"
+]
+],
+"TopologicalSorter": [
+356,
+"U253",
+0.76,
+[
+"module"
+]
+],
+"Touhou Project": [
+357,
+"L70",
+0.99,
+[
+"genre"
+]
+],
+"Toy Story": [
+358,
+"U253",
+0.82,
+[
+"producer",
+"screenwriter",
+"composer"
+]
+],
+"Trance": [
+359,
+"U253",
+0.87,
+[
+"producer",
+"director",
+"screenwriter"
+]
+],
+"Trouble": [
+360,
+"L70",
+0.82,
+[
+"author"
+]
+],
+"Truth": [
+361,
+"L70",
+1.0,
+[
+"screenwriter"
+]
+],
+"Tsjuder": [
+362,
+"L70",
+1.0,
+[
+"genre"
+]
+],
+"Tura": [
+363,
+"U253",
+0.52,
+[
+"country"
+]
+],
+"Two Weeks": [
+364,
+"L70",
+0.96,
+[
+"screenwriter"
+]
+],
+"UDPServer": [
+365,
+"U253",
+1.0,
+[
+"module"
+]
+],
+"Unbreakable": [
+366,
+"L70",
+1.0,
+[
+"composer"
+]
+],
+"Unexpected": [
+367,
+"U253",
+0.61,
+[
+"screenwriter"
+]
+],
+"United": [
+368,
+"L70",
+1.0,
+[
+"screenwriter"
+]
+],
+"Up": [
+369,
+"L70",
+1.0,
+[
+"composer"
+]
+],
+"Uñón District": [
+370,
+"U253",
+0.99,
+[
+"country"
+]
+],
+"Vincent": [
+371,
+"L70",
+0.7,
+[
+"screenwriter"
+]
+],
+"Wa": [
+372,
+"L70",
+0.7,
+[
+"capital of"
+]
+],
+"Where No One Has Gone Before": [
+373,
+"L70",
+1.0,
+[
+"screenwriter"
+]
+],
+"Wisdom": [
+374,
+"L70",
+0.75,
+[
+"composer"
+]
+],
+"X": [
+375,
+"L70",
+0.85,
+[
+"producer"
+]
+],
+"You Make Me": [
+376,
+"L70",
+0.72,
+[
+"producer"
+]
+],
+"Zli Dol": [
+377,
+"U253",
+0.82,
+[
+"country"
+]
+],
+"a2b_hex": [
+378,
+"U253",
+0.98,
+[
+"module"
+]
+],
+"a2b_qp": [
+379,
+"U253",
+0.8,
+[
+"module"
+]
+],
+"abstractclassmethod": [
+380,
+"U253",
+0.89,
+[
+"module"
+]
+],
+"b16encode": [
+381,
+"U253",
+0.99,
+[
+"module"
+]
+],
+"bat": [
+382,
+"L70",
+1.0,
+[
+"What is the smallest species of ... in the world?"
+]
+],
+"copymode": [
+383,
+"U253",
+0.97,
+[
+"module"
+]
+],
+"firstweekday": [
+384,
+"U253",
+1.0,
+[
+"module"
+]
+],
+"format_string": [
+385,
+"U253",
+0.52,
+[
+"module"
+]
+],
+"fourteen mountains above 8,000 metres": [
+386,
+"L70",
+1.0,
+[
+"Who was the first person to climb all ...?"
+]
+],
+"get_loader": [
+387,
+"U253",
+0.84,
+[
+"module"
+]
+],
+"getargs": [
+388,
+"U253",
+0.71,
+[
+"module"
+]
+],
+"gethostname": [
+389,
+"U253",
+1.0,
+[
+"module"
+]
+],
+"getreader": [
+390,
+"U253",
+0.94,
+[
+"module"
+]
+],
+"getstate": [
+391,
+"U253",
+0.6,
+[
+"module"
+]
+],
+"gettrace": [
+392,
+"U253",
+1.0,
+[
+"module"
+]
+],
+"herror": [
+393,
+"U253",
+0.81,
+[
+"module"
+]
+],
+"index": [
+394,
+"U253",
+0.5,
+[
+"module"
+]
+],
+"is_normalized": [
+395,
+"U253",
+0.92,
+[
+"module"
+]
+],
+"ismethodwrapper": [
+396,
+"U253",
+0.79,
+[
+"module"
+]
+],
+"iter_importers": [
+397,
+"U253",
+0.99,
+[
+"module"
+]
+],
+"keyword": [
+398,
+"U253",
+0.93,
+[
+"module"
+]
+],
+"pause": [
+399,
+"U253",
+0.99,
+[
+"module"
+]
+],
+"read_history_file": [
+400,
+"U253",
+0.65,
+[
+"module"
+]
+],
+"remove_extension": [
+401,
+"U253",
+0.83,
+[
+"module"
+]
+],
+"set_errno": [
+402,
+"U253",
+0.57,
+[
+"module"
+]
+],
+"set_history_length": [
+403,
+"U253",
+0.59,
+[
+"module"
+]
+],
+"starmap": [
+404,
+"U253",
+0.97,
+[
+"module"
+]
+],
+"strict_errors": [
+405,
+"U253",
+0.62,
+[
+"module"
+]
+],
+"struct_group": [
+406,
+"U253",
+0.66,
+[
+"module"
+]
+],
+"textdomain": [
+407,
+"U253",
+1.0,
+[
+"module"
+]
+],
+"uname_result": [
+408,
+"U253",
+0.87,
+[
+"module"
+]
+],
+"unregister_dialect": [
+409,
+"U253",
+0.97,
+[
+"module"
+]
+]
+}
+}

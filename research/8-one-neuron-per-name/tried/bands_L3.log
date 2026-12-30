@@ -1,0 +1,14 @@
+loaded 7s 28 3072 8192
+words to learn from 28073
+defaults ready 169s [3501.0, 17003.0, 1200.0, 2999.0]
+weights ready 555s
+exact model right 125 of 240 615s
+same share per layer, plain, one default     neurons per word   3.0%  per question  37%  facts kept   5%  first word  14%  KL 4.196  706s
+same share per layer, size, default by kind  neurons per word   3.0%  per question  38%  facts kept   2%  first word   9%  KL 4.480  784s
+same share per layer, plain, one default     neurons per word  12.0%  per question  84%  facts kept  56%  first word  70%  KL 1.102  863s
+same share per layer, size, default by kind  neurons per word  12.0%  per question  84%  facts kept  59%  first word  73%  KL 0.900  936s
+weighted by what matters, default by kind    neurons per word   0.6%  per question   9%  facts kept   0%  first word   1%  KL 4.875  1026s
+weighted by what matters, default by kind    neurons per word   2.5%  per question  31%  facts kept   1%  first word   5%  KL 4.432  1080s
+weighted by what matters, default by kind    neurons per word   5.7%  per question  54%  facts kept  22%  first word  34%  KL 3.030  1130s
+weighted by what matters, default by kind    neurons per word  11.9%  per question  78%  facts kept  58%  first word  70%  KL 1.126  1181s
+weighted by what matters, default by kind    neurons per word  25.0%  per question  95%  facts kept  86%  first word  87%  KL 0.341  1235s

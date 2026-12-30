@@ -1,0 +1,16 @@
+facts only the big model knew: 105
+short answer, new wording                            small alone 13/105   with called neuron 92/105   185s
+normal chat, no instruction                          small alone 32/105   with called neuron 75/105   747s
+asked in Spanish (never taught)                      small alone 5/41   with called neuron 33/41   867s
+asked in French (never taught)                       small alone 6/41   with called neuron 31/41   959s
+asked in German (never taught)                       small alone 6/41   with called neuron 28/41   1079s
+choose between two answers (half right by luck)      small alone 46/59   with called neuron 57/59   1205s
+is it this person? (true, answer yes)                small alone 23/43   with called neuron 27/43   1270s
+is it this person? (false, answer no)                small alone 31/43   with called neuron 27/43   1357s
+two names in one question (two neurons, both right)  small alone 0/20   with called neuron 11/20   1633s
+two steps: capital of the country where it is        small alone 2/15   with called neuron 8/15   1722s
+   for comparison, the fact written into the question: 10 of 15
+write code: the import line for a function           small alone 5/29   with called neuron 17/29   1913s
+OTHER facts about the same names (not taught)        small alone 18/82   with called neuron 20/82   2123s
+   of those the small model knew alone, still right: 11 of 18
+repeat a sentence with the name in it                small alone 120/120   with called neuron 120/120   2444s

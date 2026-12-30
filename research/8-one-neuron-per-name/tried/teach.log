@@ -1,0 +1,6 @@
+big 20 -> small 8, closed form, mixed 0.7                    gain 5% (first word 13%) kept 93% log chance -0.04
+  step 5/20 loss 1.658 gate 0.70 63s
+  step 10/20 loss 2.045 gate 0.70 136s
+  step 8/48 loss 1.748 gate 0.70 122s
+  step 8/48 loss 1.748 gate 0.70 162s
+  step 16/48 loss 1.619 gate 0.70 337s

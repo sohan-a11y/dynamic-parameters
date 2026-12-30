@@ -1,0 +1,71 @@
+questions 414 words 9173
+words through the big model: 10267
+  layer 10/162 911s, read 26 GB, waited 8s
+  layer 20/162 1253s, read 49 GB, waited 8s
+  layer 30/162 1549s, read 68 GB, waited 8s
+  layer 40/162 2044s, read 94 GB, waited 16s
+  layer 50/162 2484s, read 114 GB, waited 16s
+  layer 60/162 3163s, read 146 GB, waited 16s
+  layer 70/162 3689s, read 178 GB, waited 21s
+  layer 80/162 4296s, read 210 GB, waited 21s
+  layer 90/162 4812s, read 237 GB, waited 21s
+  layer 100/162 5221s, read 262 GB, waited 21s
+  layer 110/162 5534s, read 282 GB, waited 21s
+  layer 120/162 5898s, read 306 GB, waited 31s
+  layer 130/162 6600s, read 383 GB, waited 195s
+  layer 140/162 7370s, read 466 GB, waited 442s
+  layer 150/162 8622s, read 592 GB, waited 1001s
+  layer 160/162 9189s, read 635 GB, waited 1006s
+  layer 162/162 9301s, read 643 GB, waited 1006s
+U253: read 647 GB, peak memory 9.1 GB, 9336s, waited for the network 1006s
+  popqa: right 77 of 200
+  old: right 19 of 24
+  many: right 40 of 90
+  land: right 15 of 50
+  code: right 20 of 50
+   Who was the composer of Tomorrow? | Charles Strouse | first word: 'Charles' True -0.52
+   Who was the screenwriter for The Myth of Fingerprints? | Bart Freundlich | first word: 'John' False -7.08
+   Who is the author of Ship Breaker? | Paolo Bacigalupi | first word: 'Pa' True -0.06
+   Who was the screenwriter for Cars? | John Lasseter | first word: 'John' True -0.24
+   Who was the screenwriter for Kes? | Ken Loach | first word: 'Bar' True -0.09
+   Who was the producer of Electronic? | Bernard Sumner | first word: 'R' False -2.37
+   What is Ann Friedman's occupation? | journalist | first word: 'Journal' True -0.77
+   What genre is Jay Bentley? | punk rock | first word: 'P' True -0.02
+   What genre is The Awakening? | horror film | first word: 'Modern' False -20.36
+   What genre is Star Wars? | space opera | first word: 'Science' False -10.28
+   Who was the producer of Point of Origin? | Newton Thomas Sigel | first word: 'John' False -16.32
+   Who is the mother of Jesus in Islam? | Mary in Islam | first word: 'Mary' False -19.17
+   What is the religion of St. John Fisher College? | Catholic Church | first word: 'C' False -10.5
+   What genre is Believe? | dance-pop | first word: 'Pop' False -4.17
+   Who was the screenwriter for 200? | Trey Parker | first word: 'The' False -11.28
+   What is the religion of Mark Twain? | atheism | first word: 'Mark' False -8.18
+   Who was the director of Cycle? | Johny Antony | first word: 'Man' False -19.84
+   What is Scott Z. Burns's occupation? | screenwriter | first word: 'Screen' True -0.02
+   What is Erwin Schulhoff's occupation? | composer | first word: 'Er' False -3.58
+   Who was the composer of Cocktail? | J. Peter Robinson | first word: 'El' False -5.34
+   What genre is The Train? | war film | first word: 'Thr' True -0.97
+   What genre is Egg? | progressive rock | first word: 'E' False -9.81
+   Who was the director of The Lucky One? | Scott Hicks | first word: 'Scott' True -0.0
+   Who wrote the Icelandic novel Independent People? | Halldór Laxness | first word: 'Hal' True -0.07
+   Who wrote the Tamil epic Silappatikaram? | Ilango Adigal | first word: 'Il' True -0.03
+   Who was the director of The New World? | Terrence Malick | first word: 'Ter' True -0.0
+   Who was the director of Super? | Puri Jagannadh | first word: 'James' False -19.82
+   Who was the director of The Host? | Andrew Niccol | first word: 'Andrew' True -0.01
+   Who is the father of Amitabh Bachchan? | Harivansh Rai Bachchan | first word: 'Har' True -0.02
+   Who was the director of Kites? | Anurag Basu | first word: 'R' False -6.81
+   Who was the director of Blow? | Ted Demme | first word: 'Ted' True -0.0
+   Who was the screenwriter for The Wiz? | Joel Schumacher | first word: 'Jo' True -0.03
+   Who was the director of Butterfly? | Matt Cimber | first word: 'Mar' False -10.27
+   Who was the screenwriter for Rebel? | Raghava Lawrence | first word: 'The' False -9.83
+   Who is the father of Michael Jackson? | Joe Jackson | first word: 'Joseph' True -0.01
+   In what country is Seed 97.5 FM? | Thailand | first word: 'G' False -6.76
+   In what country is Vapa? | Serbia | first word: 'V' False -2.8
+   In what country is Ban On? | Thailand | first word: 'Bur' False -6.06
+   In what country is Laxmipur, Mahakali? | Nepal | first word: 'N' True -0.0
+   In what country is Morales de Campos? | Spain | first word: 'Spain' True -0.47
+   In what country is Cave? | Italy | first word: 'Not' False -3.06
+   Which module of the Python standard library contains ismethodwrapper? | inspect | first word: 'types' False -1.67
+   Which module of the Python standard library contains b16encode? | base64 | first word: 'base' True -0.03
+   Which module of the Python standard library contains TopologicalSorter? | graphlib | first word: '`' False -3.36
+   Which module of the Python standard library contains strict_errors? | codecs | first word: '`' False -1.47
+   Which module of the Python standard library contains struct_group? | grp | first word: 're' False -6.92

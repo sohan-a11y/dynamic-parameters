@@ -1,0 +1,252 @@
+[
+{
+"name": "a2b_hex",
+"module": "binascii",
+"small": "string"
+},
+{
+"name": "pause",
+"module": "signal",
+"small": "time"
+},
+{
+"name": "iter_importers",
+"module": "pkgutil",
+"small": "import importlib.abc"
+},
+{
+"name": "getargs",
+"module": "inspect",
+"small": "argparse"
+},
+{
+"name": "ThreadingMixIn",
+"module": "socketserver",
+"small": "threading"
+},
+{
+"name": "ismethodwrapper",
+"module": "inspect",
+"small": "types"
+},
+{
+"name": "AlertDescription",
+"module": "ssl",
+"small": "logging"
+},
+{
+"name": "Slice",
+"module": "ast",
+"small": "array"
+},
+{
+"name": "Catalog",
+"module": "gettext",
+"small": "xml.etree.ElementTree"
+},
+{
+"name": "NormalDist",
+"module": "statistics",
+"small": "scipy.stats"
+},
+{
+"name": "textdomain",
+"module": "gettext",
+"small": "locale"
+},
+{
+"name": "Options",
+"module": "ssl",
+"small": "options"
+},
+{
+"name": "DuplicateSectionError",
+"module": "configparser",
+"small": "xml.etree.ElementTree"
+},
+{
+"name": "getreader",
+"module": "codecs",
+"small": "io"
+},
+{
+"name": "b16encode",
+"module": "base64",
+"small": "hmac"
+},
+{
+"name": "default_int_handler",
+"module": "signal",
+"small": "math"
+},
+{
+"name": "gettrace",
+"module": "threading",
+"small": "traceback"
+},
+{
+"name": "IPv6Interface",
+"module": "ipaddress",
+"small": "socket"
+},
+{
+"name": "UDPServer",
+"module": "socketserver",
+"small": "socket"
+},
+{
+"name": "set_errno",
+"module": "ctypes",
+"small": "os"
+},
+{
+"name": "a2b_qp",
+"module": "binascii",
+"small": "scipy"
+},
+{
+"name": "ParsingError",
+"module": "configparser",
+"small": "xml"
+},
+{
+"name": "keyword",
+"module": "ast",
+"small": "keyword"
+},
+{
+"name": "TopologicalSorter",
+"module": "graphlib",
+"small": "networkx"
+},
+{
+"name": "remove_extension",
+"module": "copyreg",
+"small": "pathlib"
+},
+{
+"name": "starmap",
+"module": "itertools",
+"small": "functools"
+},
+{
+"name": "BooleanOptionalAction",
+"module": "argparse",
+"small": "asyncio"
+},
+{
+"name": "InvalidTZPathWarning",
+"module": "zoneinfo",
+"small": "warnings"
+},
+{
+"name": "gethostname",
+"module": "socket",
+"small": "os"
+},
+{
+"name": "firstweekday",
+"module": "calendar",
+"small": "datetime"
+},
+{
+"name": "unregister_dialect",
+"module": "csv",
+"small": "sql"
+},
+{
+"name": "Action",
+"module": "argparse",
+"small": "None"
+},
+{
+"name": "strict_errors",
+"module": "codecs",
+"small": "warnings"
+},
+{
+"name": "abstractclassmethod",
+"module": "abc",
+"small": "types"
+},
+{
+"name": "get_loader",
+"module": "pkgutil",
+"small": "site"
+},
+{
+"name": "index",
+"module": "operator",
+"small": "index"
+},
+{
+"name": "herror",
+"module": "socket",
+"small": "math"
+},
+{
+"name": "format_string",
+"module": "locale",
+"small": "string"
+},
+{
+"name": "read_history_file",
+"module": "readline",
+"small": "linecache"
+},
+{
+"name": "set_history_length",
+"module": "readline",
+"small": "collections"
+},
+{
+"name": "SymbolTableType",
+"module": "symtable",
+"small": "ast"
+},
+{
+"name": "struct_group",
+"module": "grp",
+"small": "struct"
+},
+{
+"name": "uname_result",
+"module": "platform",
+"small": "subprocess"
+},
+{
+"name": "getline",
+"module": "linecache",
+"small": "io"
+},
+{
+"name": "is_normalized",
+"module": "unicodedata",
+"small": "re"
+},
+{
+"name": "copymode",
+"module": "shutil",
+"small": "os"
+},
+{
+"name": "getstate",
+"module": "random",
+"small": "types"
+},
+{
+"name": "Field",
+"module": "dataclasses",
+"small": "sqlalchemy"
+},
+{
+"name": "machine",
+"module": "platform",
+"small": "math"
+},
+{
+"name": "InternalError",
+"module": "sqlite3",
+"small": "sys"
+}
+]

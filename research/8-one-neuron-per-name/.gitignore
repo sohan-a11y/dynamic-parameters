@@ -1,0 +1,7 @@
+out/
+questions/popqa.tsv
+__pycache__/
+call
+*.gguf
+llama.cpp/
+build.log

@@ -1,0 +1,29 @@
+questions 324 words 11374
+words through the big model: 11753
+  layer 10/80 404s, read 20 GB, waited 4s
+  layer 20/80 821s, read 37 GB, waited 4s
+  layer 30/80 1139s, read 53 GB, waited 4s
+  layer 40/80 1459s, read 71 GB, waited 4s
+  layer 50/80 1840s, read 88 GB, waited 4s
+  layer 60/80 2133s, read 105 GB, waited 4s
+  layer 70/80 2452s, read 122 GB, waited 4s
+  layer 80/80 2735s, read 137 GB, waited 4s
+L70: right 146 of 300 PopQA, 20 of the 24 old questions; read 139 GB, peak memory 6.5 GB, 2761s
+   Who was the composer of Tomorrow? | Charles Strouse | first word: 'Charles' True -0.0
+   Who was the screenwriter for The Road Back? | Erich Maria Remarque | first word: 'Charles' False -13.59
+   Who was the director of The Crew? | Michael Dinner | first word: 'Michael' True -0.04
+   Who was the screenwriter for In America? | Kirsten Sheridan | first word: 'Jim' True -0.0
+   Who was the screenwriter for Mantra? | Ravi Prakash | first word: 'Law' False -15.76
+   Who was the composer of Changes? | Tupac Shakur | first word: 'T' True -1.0
+   Who wrote the Malayalam novel Chemmeen? | Thakazhi Sivasankara Pillai | first word: 'Th' True -0.0
+   Who wrote the Telugu play Kanyasulkam? | Gurajada Apparao | first word: 'G' True -0.22
+   Which architect designed the Lotus Temple in Delhi? | Fariborz Sahba | first word: 'Far' True -0.0
+   Who was the first woman to win the Abel Prize? | Karen Uhlenbeck | first word: 'Mary' False -1.93
+   What is the highest mountain in the Carpathians? | Gerlachovský štít | first word: 'Ger' True -0.0
+   What is the deepest lake in Europe? | Hornindalsvatnet | first word: 'Lake' False -14.29
+   Who composed the melody of the Estonian national anthem? | Fredrik Pacius | first word: 'G' False -2.35
+   Who wrote the Icelandic novel Independent People? | Halldór Laxness | first word: 'Hal' True -0.0
+   What is the longest river in Borneo? | Kapuas River | first word: 'K' True -0.0
+   What was the sword of Charlemagne called? | Joyeuse | first word: 'Joy' True -0.0
+   What is the smallest species of bat in the world? | Kitti's hog-nosed bat | first word: 'K' True -0.0
+   Who built the Thousand Pillar Temple in Hanamkonda? | Rudra Deva | first word: 'R' True -0.02

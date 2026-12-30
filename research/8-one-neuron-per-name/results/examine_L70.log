@@ -1,0 +1,8 @@
+alone done 694s
+popqa  wording the big model saw  small alone 71/300  with called neuron 153/300  big model 146/300 | of what the big one knew: alone 56, called 141
+popqa  new wording 1              small alone 73/300  with called neuron 149/300  big model 146/300 | of what the big one knew: alone 57, called 138
+popqa  new wording 2              small alone 74/300  with called neuron 148/300  big model 146/300 | of what the big one knew: alone 60, called 136
+old    wording the big model saw  small alone 8/24  with called neuron 20/24  big model 20/24 | of what the big one knew: alone 8, called 20
+old    new wording 1              small alone 10/24  with called neuron 20/24  big model 20/24 | of what the big one knew: alone 10, called 19
+old    new wording 2              small alone 10/24  with called neuron 20/24  big model 20/24 | of what the big one knew: alone 10, called 19
+1411s

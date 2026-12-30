@@ -1,0 +1,17 @@
+alone done 393s
+popqa  wording the big model saw  small alone 52/200  with called neuron 83/200  big model 78/200 | of what the big one knew: alone 42, called 75
+popqa  new wording 1              small alone 55/200  with called neuron 77/200  big model 78/200 | of what the big one knew: alone 44, called 71
+popqa  new wording 2              small alone 53/200  with called neuron 82/200  big model 78/200 | of what the big one knew: alone 41, called 73
+old    wording the big model saw  small alone 8/24  with called neuron 20/24  big model 19/24 | of what the big one knew: alone 7, called 19
+old    new wording 1              small alone 10/24  with called neuron 18/24  big model 19/24 | of what the big one knew: alone 9, called 17
+old    new wording 2              small alone 10/24  with called neuron 19/24  big model 19/24 | of what the big one knew: alone 10, called 18
+many   wording the big model saw  small alone 34/90  with called neuron 43/90  big model 40/90 | of what the big one knew: alone 27, called 39
+many   new wording 1              small alone 35/90  with called neuron 44/90  big model 40/90 | of what the big one knew: alone 29, called 39
+many   new wording 2              small alone 34/90  with called neuron 45/90  big model 40/90 | of what the big one knew: alone 27, called 39
+land   wording the big model saw  small alone 0/50  with called neuron 16/50  big model 15/50 | of what the big one knew: alone 0, called 15
+land   new wording 1              small alone 1/50  with called neuron 14/50  big model 15/50 | of what the big one knew: alone 1, called 14
+land   new wording 2              small alone 5/50  with called neuron 15/50  big model 15/50 | of what the big one knew: alone 3, called 15
+code   wording the big model saw  small alone 0/50  with called neuron 29/50  big model 29/50 | of what the big one knew: alone 0, called 28
+code   new wording 1              small alone 1/50  with called neuron 26/50  big model 29/50 | of what the big one knew: alone 1, called 25
+code   new wording 2              small alone 3/50  with called neuron 26/50  big model 29/50 | of what the big one knew: alone 3, called 26
+648s

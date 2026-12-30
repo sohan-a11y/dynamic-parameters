@@ -1,0 +1,29 @@
+teaching questions 3500 words 78295 name words 9974
+tests on 140 questions, words each 4375
+tests 17 words in all 152670
+  layer 4/32 387s, read 3.2 GB, waited 2s
+  layer 8/32 726s, read 5.0 GB, waited 2s
+  layer 12/32 1079s, read 6.7 GB, waited 2s
+  layer 16/32 1398s, read 8.5 GB, waited 2s
+  layer 20/32 1622s, read 10.2 GB, waited 2s
+  layer 24/32 1824s, read 12.0 GB, waited 2s
+  layer 28/32 2085s, read 13.7 GB, waited 2s
+  layer 32/32 2424s, read 15.0 GB, waited 2s
+full                                                 right 98% (facts the small one lacks 98%) first word 99% log chance -0.60
+frozen after 4                                       right 13% (facts the small one lacks 5%) first word 15% log chance -7.17
+frozen after 8                                       right 39% (facts the small one lacks 30%) first word 44% log chance -2.67
+frozen after 12                                      right 57% (facts the small one lacks 52%) first word 60% log chance -2.05
+frozen after 16                                      right 66% (facts the small one lacks 59%) first word 66% log chance -1.48
+frozen after 20                                      right 86% (facts the small one lacks 81%) first word 87% log chance -0.80
+small model up to 4                                  right 29% (facts the small one lacks 19%) first word 35% log chance -5.14
+small model up to 8                                  right 49% (facts the small one lacks 37%) first word 56% log chance -2.19
+small model up to 12                                 right 65% (facts the small one lacks 54%) first word 67% log chance -1.51
+1% of the neurons                                    right 15% (facts the small one lacks 7%) first word 21% log chance -7.05
+3% of the neurons                                    right 21% (facts the small one lacks 10%) first word 24% log chance -5.91
+10% of the neurons                                   right 41% (facts the small one lacks 30%) first word 47% log chance -3.60
+30% of the neurons                                   right 71% (facts the small one lacks 68%) first word 76% log chance -1.18
+no attention after 6                                 right 31% (facts the small one lacks 26%) first word 34% log chance -3.83
+no attention after 12                                right 79% (facts the small one lacks 73%) first word 83% log chance -0.91
+small up to 8, then 10% neurons, frozen after 16     right 41% (facts the small one lacks 32%) first word 46% log chance -3.10
+10% neurons, no attention after 6, frozen after 16   right 20% (facts the small one lacks 12%) first word 24% log chance -5.76
+teaching facts right 0.23828572034835815 2537s

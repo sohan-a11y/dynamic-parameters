@@ -1,0 +1,18 @@
+facts that only the big model knows 60
+ready 43s words per step 4672 size of a state 8.72
+small model alone, test wording          right 8%  first word 18%  71s
+  step 1 loss per fact 5.37  neuron size 0.15  143s
+  step 2 loss per fact 2.55  neuron size 0.24  221s
+  step 3 loss per fact 1.51  neuron size 0.31  303s
+  step 4 loss per fact 1.00  neuron size 0.37  373s
+  step 5 loss per fact 0.68  neuron size 0.41  448s
+  step 6 loss per fact 0.49  neuron size 0.45  535s
+  with the called neuron, new wording    right 95%  first word 98%  564s
+  step 7 loss per fact 0.36  neuron size 0.48  643s
+  step 8 loss per fact 0.27  neuron size 0.51  723s
+  step 9 loss per fact 0.21  neuron size 0.53  789s
+  step 10 loss per fact 0.17  neuron size 0.54  856s
+  step 11 loss per fact 0.14  neuron size 0.56  943s
+  step 12 loss per fact 0.13  neuron size 0.56  1028s
+  with the called neuron, known wording  right 99%  first word 99%  1069s
+  with the called neuron, new wording    right 100%  first word 100%  1102s
