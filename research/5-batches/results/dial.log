@@ -1,0 +1,10 @@
+8.54 GB in 23 s
+whole model in memory: done
+1.0 0 {'at_once': 1.44, 'groups': 21, 'same': [True, False, True, True, True, True, True, True], 'ram_peak': 6.9, 'sec': 326.4, 'gb': 81.0, 'passes': 10, 'peak_b': 1.44}
+  differs: 'C. S. Venkatachalaiah, Hyderabad, 1903.' | 'C. S. Venkatachalaiah, Andhra Pradesh, 1903.'
+2.8 0 {'at_once': 4.62, 'groups': 7, 'same': [True, False, True, True, True, True, True, True], 'ram_peak': 8.3, 'sec': 329.0, 'gb': 81.0, 'passes': 10, 'peak_b': 4.62}
+  differs: 'C. S. Venkatachalaiah, Hyderabad, 1903.' | 'C. S. Venkatachalaiah, Andhra Pradesh, 1903.'
+5.6 0 {'at_once': 9.58, 'groups': 4, 'same': [True, False, True, True, True, True, True, True], 'ram_peak': 10.1, 'sec': 335.5, 'gb': 81.0, 'passes': 10, 'peak_b': 9.58}
+  differs: 'C. S. Venkatachalaiah, Hyderabad, 1903.' | 'C. S. Venkatachalaiah, Andhra Pradesh, 1903.'
+1.0 6 {'at_once': 1.44, 'groups': 21, 'same': [True, False, True, True, True, True, True, True], 'ram_peak': 9.1, 'sec': 265.6, 'gb': 60.7, 'passes': 10, 'peak_b': 5.4}
+  differs: 'C. S. Venkatachalaiah, Hyderabad, 1903.' | 'C. S. Venkatachalaiah, Andhra Pradesh, 1903.'

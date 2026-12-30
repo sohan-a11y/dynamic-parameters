@@ -28,3 +28,6 @@
   pass 27: 1 questions, 19 words checked, 2 kept | writing 5 s, checking 61 s (waiting for parameters 36 s, unpacking 5 s)
   pass 28: 1 questions, 17 words checked, 4 kept | writing 5 s, checking 62 s (waiting for parameters 36 s, unpacking 5 s)
   pass 29: 1 questions, 22 words checked, 10 kept | writing 5 s, checking 60 s (waiting for parameters 34 s, unpacking 5 s)
+  pass 30: 1 questions, 5 words checked, 4 kept | writing 3 s, checking 61 s (waiting for parameters 44 s, unpacking 5 s)
+  pass 31: 1 questions, 7 words checked, 1 kept | writing 4 s, checking 67 s (waiting for parameters 49 s, unpacking 5 s)
+== q32 math t03: big+small 15/20, small alone 1/20 | 31 passes, 566.0 GB, 3570.2 s, 2593 words, 84 words a pass, peak 4.88 billion here, engine memory 10.8 GB

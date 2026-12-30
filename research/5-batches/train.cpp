@@ -39,11 +39,13 @@ typedef std::vector<llama_token> Toks;
 static double now() { return std::chrono::duration<double>(std::chrono::steady_clock::now().time_since_epoch()).count(); }
 static std::vector<int> last; static double waited = 0;                        // last[g] = last layer of group g; the group after these is the output head
 template <class F> static void each_part(int g, F f) { if (g == (int) last.size()) { for (auto & p : tail_) f(p); return; } for (int l = g ? last[g - 1] + 1 : 0; l <= last[g]; l++) for (auto & p : lay[l]) f(p); }
+static int stay = 0; static std::set<int> home;                 // with memory to spare, the first `stay` groups are kept and never fetched again
 static bool need(int g) {
+    if (home.count(g)) return true;
     double t = now(); printf("G %d\n", g); fflush(stdout); std::string s; if (!std::getline(std::cin, s) || s != "ok") return false; waited += now() - t; t = now();
     each_part(g, [](Part & p) { ggml_backend_tensor_set(p.t, raw + p.at, 0, ggml_nbytes(p.t)); }); packing += now() - t; printf("X %d\n", g); fflush(stdout); return true;      // unpacked into the fast layout; the raw bytes can go
 }
-static void done(int g) { each_part(g, [](Part & p) { forget(p.t); }); printf("Z %d\n", g); fflush(stdout); }
+static void done(int g) { if (g < stay) { home.insert(g); return; } each_part(g, [](Part & p) { forget(p.t); }); printf("Z %d\n", g); fflush(stdout); }
 static bool cb(ggml_tensor * t, bool ask, void *) {
     if (strncmp(t->name, "l_out-", 6)) return !ask; int il = atoi(t->name + 6); size_t g = std::find(last.begin(), last.end(), il) - last.begin(); if (g == last.size()) return !ask; if (ask) return true;
     done(g); return need(g + 1);
@@ -67,6 +69,7 @@ int main(int, char ** a) {
     while (std::getline(std::cin, s)) {
         for (char & ch : s) if (ch == 1) ch = '\n';
         if (s[0] == 'L') { last.clear(); char * p = &s[1]; while (*p) { last.push_back(strtol(p, &p, 10)); while (*p == ' ') p++; } continue; }
+        if (s[0] == 'K') { stay = atoi(&s[1]); continue; }
         if (s[0] == 'A') { char * p = &s[1]; Req r; r.id = strtol(p, &p, 10); r.most = strtol(p, &p, 10); std::string x = p + 1; size_t i = x.find('\t'); r.ps = tok(vs, x.substr(0, i)); r.pb = tok(vb, x.substr(i + 1)); Q.push_back(r); continue; }
         if (s[0] != 'R') continue; int D = 0, BR = 0, BL = 0; float tau = 1; int fill = 320; sscanf(s.c_str(), "RUN %d %d %d %f %d", &D, &BR, &BL, &tau, &fill); llama_memory_clear(Ks, true); llama_memory_clear(Kb, true); int R = Q.size(), S = BR + 1; if (R * S > SQ) { puts("too many"); return 1; }
         for (int pass = 1;; pass++) {

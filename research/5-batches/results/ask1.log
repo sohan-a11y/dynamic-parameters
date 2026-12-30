@@ -1,0 +1,16 @@
+32.8 billion parameters, 18.7 GB, in 15 groups; largest group 2.44 billion, so at most 4.9 billion in memory at once; ready in 13 s
+  pass 1: 1 questions, 49 words checked, 1 kept | writing 8 s, checking 57 s (waiting for parameters 18 s, unpacking 5 s)
+  pass 2: 1 questions, 9 words checked, 5 kept | writing 3 s, checking 64 s (waiting for parameters 45 s, unpacking 5 s)
+
+The small AI alone: Jóhann Sigurjónsson
+After the big AI's check: Halldór Laxness
+2 passes, 36.5 GB read and dropped, 132 s, at most 3.9 billion parameters here at once, 8.3 GB of memory
+======
+32.8 billion parameters, 18.7 GB, in 15 groups; largest group 2.44 billion, so at most 4.9 billion in memory at once; ready in 11 s
+  pass 1: 1 questions, 126 words checked, 9 kept | writing 14 s, checking 62 s (waiting for parameters 1 s, unpacking 4 s)
+  pass 2: 1 questions, 63 words checked, 14 kept | writing 5 s, checking 53 s (waiting for parameters 6 s, unpacking 4 s)
+  pass 3: 1 questions, 7 words checked, 6 kept | writing 3 s, checking 66 s (waiting for parameters 48 s, unpacking 5 s)
+
+The small AI alone: The sword of Charlemagne is called the "Sword of Charlemagne" or "Dagger of Charlemagne," and it is currently housed in the Musée de Cluny in Paris, France.
+After the big AI's check: The sword of Charlemagne is called Joyeuse, and it is now housed in the Musée de l'Armée in Paris.
+3 passes, 54.8 GB read and dropped, 203 s, at most 4.88 billion parameters here at once, 8.4 GB of memory

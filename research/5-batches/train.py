@@ -2,8 +2,8 @@
 import os,sys,re,json,time,ctypes,threading,subprocess,random
 from concurrent.futures import ThreadPoolExecutor
 import requests
-sys.path.insert(0,"/tmp/lc/src/gguf-py"); from gguf import GGUFReader
-HERE=os.path.dirname(os.path.abspath(__file__)); PART=8<<20; LIBC=ctypes.CDLL(None,use_errno=True); LIBC.fallocate.argtypes=[ctypes.c_int,ctypes.c_int,ctypes.c_longlong,ctypes.c_longlong]
+HERE=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,HERE+"/llama.cpp/gguf-py"); from gguf import GGUFReader
+PART=8<<20; LIBC=ctypes.CDLL(None,use_errno=True); LIBC.fallocate.argtypes=[ctypes.c_int,ctypes.c_int,ctypes.c_longlong,ctypes.c_longlong]
 class Remote:
     def __init__(s,url,workers=64):
         s.url=url; s.local=threading.local(); s.lock=threading.Lock(); s.pool=ThreadPoolExecutor(workers); s.addr=None; s.bytes=0; s.disk=None if url.startswith("http") else os.open(url,os.O_RDONLY); s.direct()
@@ -30,7 +30,7 @@ class Remote:
         raise RuntimeError(f"could not read {n} bytes at {a}")
 class Train:
     """at most `gb` of the big model is in memory at any moment: one group in use, one arriving"""
-    def __init__(s,big,small,gb=2.8,threads=2,ctx=4096,words=1536,seqs=32,say=print,mem="/dev/shm/big.gguf"):
+    def __init__(s,big,small,gb=2.8,threads=2,ctx=4096,words=1536,seqs=32,say=print,mem="/dev/shm/big.gguf",keep=0):
         s.r=Remote(big); s.mem=mem; s.say=say; t=time.time(); 
         if os.path.exists(mem): os.remove(mem)
         with open(mem,"wb") as f: f.truncate(s.r.size)
@@ -56,7 +56,7 @@ class Train:
         s.fill([(a+i,min(PART,z-i)) for a,z in core for i in range(0,z,PART)]); s.G=len(s.parts); s.ready={}; s.lock=threading.Lock(); s.one=ThreadPoolExecutor(1); s.inmem=0; s.peak=0; s.passes=[]
         s.p=subprocess.Popen([HERE+"/train",small,mem,str(threads),str(ctx),str(words),str(seqs)],stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=open("/tmp/train.err","w")); l=s.p.stdout.readline()
         if l.strip()!=b"R": raise RuntimeError(open("/tmp/train.err").read()[-600:])
-        s.put("L "+" ".join(map(str,s.ends)))
+        s.put("L "+" ".join(map(str,s.ends))); s.stay=min(keep,s.G-2) if keep else 0; s.home=set(); s.put(f"K {s.stay}")
         say(f"{s.params/1e9:.1f} billion parameters, {s.r.size/1e9:.1f} GB, in {s.G} groups; largest group {max(s.par)/1e9:.2f} billion, so at most {max(s.par[i]+s.par[(i+1)%s.G] for i in range(s.G))/1e9:.1f} billion in memory at once; ready in {time.time()-t:.0f} s")
     def put(s,x): s.p.stdin.write(x.encode()+b"\n"); s.p.stdin.flush()
     def fill(s,parts):
@@ -68,6 +68,7 @@ class Train:
         return time.time()-t
     def ahead(s,g):
         g%=s.G
+        while g in s.home: g=(g+1)%s.G
         if g not in s.ready: s.ready[g]=s.one.submit(s._load,g)
     def drop(s,g):
         f=s.ready.pop(g,None)
@@ -87,7 +88,8 @@ class Train:
             k,_,v=l.partition(" ")
             if k=="W": a,z=s.rows if s.rows else (0,0); s.fill([(a+int(i)*z,z) for i in v.split()] if s.rows else []); s.put("ok")
             elif k=="G": g=int(v); s.ahead(g); s.ready[g].result(); s.put("ok")
-            elif k=="X": s.drop(int(v)); s.ahead(int(v)+1)
+            elif k=="X":
+                s.drop(int(v)); int(v)<s.stay and s.home.add(int(v)); s.ahead(int(v)+1)
             elif k=="Z":
                 with s.lock: s.inmem-=s.par[int(v)]
             elif k=="S": i,_,x=v.partition(" "); out[int(i)]["draft"]=x.replace("\x01","\n")
@@ -100,7 +102,7 @@ class Train:
         try: s.p.stdin.close(); s.p.wait(20)
         except Exception: s.p.kill()
         os.close(s.fd); os.path.exists(s.mem) and os.remove(s.mem)
-SMALL="/tmp/mdl/Qwen3-4B-Instruct-2507-Q4_0.gguf"
+SMALL=HERE+"/small.gguf"
 HF="https://huggingface.co/"
 BIG=dict(q8=HF+"Qwen/Qwen3-8B-GGUF/resolve/main/Qwen3-8B-Q4_K_M.gguf",q14=HF+"unsloth/Qwen3-14B-GGUF/resolve/main/Qwen3-14B-Q4_0.gguf",q32=HF+"unsloth/Qwen3-32B-GGUF/resolve/main/Qwen3-32B-Q4_0.gguf",q72=HF+"bartowski/Qwen2.5-72B-Instruct-GGUF/resolve/main/Qwen2.5-72B-Instruct-Q4_0.gguf")
 def wrap(q,big="q32",hist=""):

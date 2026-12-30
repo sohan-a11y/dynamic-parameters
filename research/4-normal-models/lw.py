@@ -101,8 +101,10 @@ class Run:
         for v in range(len(s.V)):
             lp=F.log_softmax(F.linear(norm(X[v][idx],fn,s.eps),head).float(),-1); am=lp.argmax(-1)
             if v==0: ref=lp; r0=am
+            if s.keep: s.LP.append(F.linear(norm(X[v][idx],fn,s.eps),head).float())
             kl=(ref.exp()*(ref-lp)).sum(-1); R.append(dict(same=(am==r0),kl=kl,hit=(am==tgt)))
         s.R=R; s.own2=own; return s.report()
+    keep=False; LP=[]
     def stats(s,cx,cz,dn,W,p):
         f=f"{s.cache}/{p}pt" if getattr(s,"cache",None) else None
         if f and os.path.exists(f): return torch.load(f)
@@ -175,7 +177,12 @@ class Run:
         if getattr(s,"_mk",None)!=p: s._mk=p; s._mw={}
         c=var["core"]
         if c not in s._mw: s._mw[c]=[s.lowbit(W[p+f"mlp.{n}_proj.weight"],c) for n in("gate","up","down")]; s._mw[c].append(s._mw[c][2].float().norm(dim=0))
-        G,U,D,dn=s._mw[c]; zl=F.silu(F.linear(h,G))*F.linear(h,U); ff=dn.numel(); k=int(ff*var["k"]); a=zl.float().abs()*dn; M=torch.zeros_like(zl,dtype=torch.bool); use=[]; own=torch.zeros_like(M)
+        G,U,D,dn=s._mw[c]
+        if "only" in var:      # real neurons in some layers, the rough copy everywhere else
+            i=int(p.split(".")[2]); a,b=var["only"]
+            if a<=i<b: return F.linear(z,W[p+"mlp.down_proj.weight"]),[1.0]*len(s.sp)
+            return F.linear(F.silu(F.linear(h,G))*F.linear(h,U),D),[0.0]*len(s.sp)
+        zl=F.silu(F.linear(h,G))*F.linear(h,U); ff=dn.numel(); k=int(ff*var["k"]); a=zl.float().abs()*dn; M=torch.zeros_like(zl,dtype=torch.bool); use=[]; own=torch.zeros_like(M)
         if k: own.scatter_(1,a.topk(k,1).indices,True)
         for q0,q1,e in s.sp: Q=own[q0:q1].any(0); M[q0:q1]=Q; M[q1:e]=Q|(own[q1:e].int().cumsum(0)>0); use.append(M[e-1].float().mean().item())
         return F.linear(z*M,W[p+"mlp.down_proj.weight"])+F.linear(zl*~M,D),use

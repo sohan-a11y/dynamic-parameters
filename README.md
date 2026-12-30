@@ -80,6 +80,14 @@ All on 2 x86 cores and 16 GB of memory, no GPU.
 
 **The automatic search, on 24 questions it was not tuned on:** the fixed model got 8 right and the search 18. Two were wrong, one was partly right, two had no agreement and one crashed (since fixed).
 
+## New: borrowing the real parameters
+
+The demo above turns *answers* into parameters. The [research folder](research/) goes further and fetches the big models' own parameters while they answer, still on 2 CPU cores:
+
+- **Expert models:** [80 B Qwen3-Next](research/3-expert-models) with 2.4 B parameters here. About 9% of its experts are fetched for a short question. 22 of 24 facts right.
+- **Normal models:** [32 B and 72 B models in batches](research/5-batches). The 4 B model writes, the big one checks, and at most 3.5 to 4.9 B of its parameters are here at once. 20 of 24 facts right, against 9 for the 4 B model alone.
+- **How few neurons are enough:** [measured up to 253 B parameters](research/4-normal-models).
+
 ## What does not work
 
 - **It is slow.** A search takes about 100 seconds here, and several minutes on a cloud disk that reads 50 MB a second.
