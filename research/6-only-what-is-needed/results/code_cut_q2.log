@@ -1,0 +1,8 @@
+always here: 4.95 billion parameters, 4.74 GB, ready in 11 s. On Hugging Face: 120.8 billion in 24576 experts of 1.87 MB, and 51.2 billion in a table of 320 million rows of 90 bytes
+1 ok 318s wait 239s 6169MB new, used 20.5% rows 2024 wrote 93 | ```python def is_balanced(s):     stack = []     mapping = {')': '(', 
+3 ok 255s wait 134s 3066MB new, used 19.7% rows 1400 wrote 94 | ```python def merge_intervals(v):     if not v:         return []     
+5 ok 144s wait 86s 1694MB new, used 15.5% rows 1024 wrote 65 | ```python def group_anagrams(words):     from collections import defau
+7 ok 529s wait 328s 5737MB new, used 26.6% rows 2264 wrote 230 | ```python def spiral(m):     if not m or not m[0]:         return []  
+9 ok 392s wait 228s 5220MB new, used 23.2% rows 1864 wrote 211 | ```python def parse_csv_line(s):     fields = []     current = []     
+11 ok 373s wait 223s 4752MB new, used 22.9% rows 2048 wrote 165 | ```python class LRUCache:     def __init__(self, capacity: int):      
+== code 6 of 6 experts used on average 21.4%, 4.4 GB and 335 s per question, 206 s waiting

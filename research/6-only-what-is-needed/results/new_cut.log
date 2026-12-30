@@ -1,0 +1,26 @@
+always here: 4.95 billion parameters, 5.51 GB, ready in 10 s. On Hugging Face: 120.8 billion in 24576 experts of 3.13 MB, and 51.2 billion in a table of 320 million rows of 90 bytes
+0 ok 46s wait 31s 4000MB new, used 9.2% rows 688 wrote 10 | Thakazhi Sivasankara Pillai
+1 ok 20s wait 8s 803MB new, used 9.1% rows 248 wrote 6 | Gurajada Apparao
+2 ok 22s wait 11s 1393MB new, used 9.6% rows 232 wrote 5 | Fariborz Sahba
+3 ok 24s wait 13s 1743MB new, used 9.5% rows 232 wrote 4 | Karen Uhlenbeck
+4 ok 27s wait 16s 1863MB new, used 9.4% rows 280 wrote 6 | Gerlachovský štít
+5 ok 33s wait 18s 1291MB new, used 9.7% rows 216 wrote 8 | Hornindalsvatnet, Norway
+6 ok 24s wait 13s 1793MB new, used 9.1% rows 232 wrote 4 | Fredrik Pacius
+7 ok 23s wait 12s 1264MB new, used 9.3% rows 184 wrote 6 | Halldór Laxness
+8 ok 24s wait 10s 1479MB new, used 8.9% rows 168 wrote 3 | Kapuas River
+9 ok 19s wait 10s 1503MB new, used 9.0% rows 176 wrote 2 | Joyeuse
+10 ok 27s wait 16s 1603MB new, used 9.6% rows 240 wrote 7 | Kitti's hog-nosed bat
+11 ok 23s wait 12s 1765MB new, used 9.1% rows 272 wrote 5 | Rudra Deva
+12 ok 23s wait 13s 2047MB new, used 9.5% rows 144 wrote 2 | Joe Armstrong
+13 ok 17s wait 9s 1078MB new, used 9.3% rows 200 wrote 3 | Nek Chand
+14 ok 19s wait 11s 1554MB new, used 8.7% rows 128 wrote 3 | Lake Tana
+15 ok 21s wait 11s 1452MB new, used 9.2% rows 168 wrote 3 | Michael Ventris
+16 ok 26s wait 13s 1321MB new, used 8.7% rows 200 wrote 5 | Ilango Adigal
+17 ok 34s wait 22s 2806MB new, used 10.7% rows 320 wrote 5 | Reinhold Messner
+18 ok 22s wait 13s 1929MB new, used 9.2% rows 184 wrote 4 | Ralph Vaughan Williams
+19 ok 20s wait 11s 1520MB new, used 9.0% rows 200 wrote 3 | William Herschel
+20 ok 35s wait 20s 2063MB new, used 9.8% rows 232 wrote 8 | Raggiana bird-of-paradise
+21 -- 24s wait 11s 1393MB new, used 8.7% rows 264 wrote 6 | Mir Qasim Ali Khan
+22 ok 26s wait 15s 1429MB new, used 9.2% rows 216 wrote 5 | Elias Lönnrot
+23 ok 30s wait 15s 1734MB new, used 9.6% rows 296 wrote 3 | Cremona
+== new 23 of 24 experts used on average 9.3%, 1.7 GB and 25 s per question, 14 s waiting

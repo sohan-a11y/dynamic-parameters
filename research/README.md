@@ -10,7 +10,8 @@ Everything here was measured on one x86 machine with 2 cores and 15 GB of memory
 | [2-pictures-sound-video](2-pictures-sound-video) | Can what was seen or heard become parameters of a text-only model? | Yes: pictures 37 of 40, video 21 of 25, speech 12 of 24. With nothing loaded: 4, 5 and 0. Load one kind at a time, because all three at full strength get mixed up. |
 | [3-expert-models](3-expert-models) | Can the experts of a mixture-of-experts model be fetched while it answers? | Yes. Qwen3-Next 80B keeps 2.4 B parameters here, uses about 9% of its experts for a short question and got 22 of 24 new questions right. |
 | [4-normal-models](4-normal-models) | Does it work for normal (dense) models, neuron by neuron? | Partly, and better the larger the model is. Tested up to 253 B parameters. |
-| [5-batches](5-batches) | Can a whole normal model be used with only a few billion of its parameters here at a time? | Yes. A 4 B model writes, a 32 B or 72 B model checks in batches and is dropped again. Facts go from 9 to 20 right of 24, with at most 3.5 to 4.9 B parameters of the big model in memory. |
+| [5-batches](5-batches) | Can a whole normal model be used with only a few billion of its parameters here at a time? | Yes. A 4 B model writes, a 32 B or 72 B model checks in batches and is dropped again. Facts go from 9 to 20 right of 24, with at most 3.5 to 4.9 B parameters of the big model in memory. Two looks at the big model already give 19. Keeping only the neurons that mattered does not work. |
+| [6-only-what-is-needed](6-only-what-is-needed) | Can a very big model be used while only the needed parts are called? | **Yes, if it is built in separate parts.** Qwen3.8-Flash-Next has 177 B parameters. 5 B stay here, 9% of the experts and a few table rows are fetched live: 23 of 24 new facts right in about 25 s each, 6 of 6 Python programs. |
 
 ## Coding, commands and chat with fetched experts
 
@@ -26,4 +27,4 @@ The two failed programs also failed with every expert the model asked for. In on
 
 ## Videos
 
-[Two papers explained](../docs/videos/two-papers-explained.mp4), [part 2](../docs/videos/two-papers-explained-part-2.mp4), [how the demo works](../docs/videos/how-dynamic-parameters-works.mp4), [real parameters from an 80 B model, a real recording](../docs/videos/real-dynamic-parameters.mp4), [one batch at a time](../docs/videos/one-batch-at-a-time.mp4).
+[Two papers explained](../docs/videos/two-papers-explained.mp4), [part 2](../docs/videos/two-papers-explained-part-2.mp4), [how the demo works](../docs/videos/how-dynamic-parameters-works.mp4), [real parameters from an 80 B model, a real recording](../docs/videos/real-dynamic-parameters.mp4), [one batch at a time](../docs/videos/one-batch-at-a-time.mp4), [only what is needed](../docs/videos/only-what-is-needed.mp4).

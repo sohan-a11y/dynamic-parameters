@@ -77,11 +77,14 @@ class Train:
         for a,z in s.parts[g]:                       # whole pages only; the edges are shared with a neighbour
             b=(a+4095)//4096*4096; e=(a+z)//4096*4096
             if e>b: LIBC.fallocate(s.fd,3,b,e-b)
-    def run(s,asks,most=60,draft=48,branches=0,blen=8,tau=1.0,fill=320,on=None):
-        """asks: list of (small prompt, big prompt). Returns the big model's answers, checked word by word"""
+    def run(s,asks,most=60,draft=48,branches=0,blen=8,tau=1.0,fill=320,on=None,marks=None,carry=None,looks=0):
+        """asks: list of (small prompt, big prompt). looks: how many passes the big model gets before the small one finishes alone (0 = no limit). Returns the big model's answers, checked word by word"""
         out=[{} for _ in asks]; t0=time.time(); b0=s.r.bytes; n0=len(s.passes); m=most if isinstance(most,list) else [most]*len(asks)
-        for i,(a,b) in enumerate(asks): s.put(f"A {i} {m[i]} "+(a+"\t"+b).replace("\n","\x01"))
-        s.ahead(0); s.ahead(1); s.put(f"RUN {draft} {branches} {blen} {tau} {fill}")
+        s.put("N "+(marks or ""))                    # marks: one pass only, and write down how much every neuron mattered
+        for i,(a,b) in enumerate(asks):
+            s.put(f"A {i} {m[i]} "+(a+"\t"+b).replace("\n","\x01"))
+            if carry: s.put(f"C {carry[i][0]} "+" ".join(map(str,carry[i][1])))
+        s.ahead(0); s.ahead(1); s.put(f"RUN {draft} {branches} {blen} {tau} {fill} {looks}")
         while True:
             l=s.p.stdout.readline().decode(errors="ignore").rstrip("\n")
             if not l and s.p.poll() is not None: raise RuntimeError("engine stopped: "+open("/tmp/train.err").read()[-400:])
@@ -92,6 +95,7 @@ class Train:
                 s.drop(int(v)); int(v)<s.stay and s.home.add(int(v)); s.ahead(int(v)+1)
             elif k=="Z":
                 with s.lock: s.inmem-=s.par[int(v)]
+            elif k=="U": q=v.split(); out[int(q[0])].update(end=q[1]=="1",ids=[int(x) for x in q[2:]])
             elif k=="S": i,_,x=v.partition(" "); out[int(i)]["draft"]=x.replace("\x01","\n")
             elif k=="T": i,n,p,x=v.split(" ",3) if v.count(" ")>2 else (*v.split(" "),""); out[int(i)].update(text=x.replace("\x01","\n"),words=int(n),passes=int(p),sec=round(time.time()-t0,1)); on and on(int(i),out[int(i)])
             elif k=="P": q=v.split(); d=dict(questions=int(q[2]),checked=int(q[4]),kept=int(q[6]),write=float(q[8]),check=float(q[10]),wait=float(q[12]),unpack=float(q[14])); s.passes.append(d); s.say(f"  pass {q[0]}: {d['questions']} questions, {d['checked']} words checked, {d['kept']} kept | writing {d['write']:.0f} s, checking {d['check']:.0f} s (waiting for parameters {d['wait']:.0f} s, unpacking {d['unpack']:.0f} s)")

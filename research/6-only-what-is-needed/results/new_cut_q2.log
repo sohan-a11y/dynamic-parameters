@@ -1,0 +1,26 @@
+always here: 4.95 billion parameters, 4.74 GB, ready in 34 s. On Hugging Face: 120.8 billion in 24576 experts of 1.87 MB, and 51.2 billion in a table of 320 million rows of 90 bytes
+0 ok 69s wait 55s 4264MB new, used 9.3% rows 688 wrote 10 | Thakazhi Sivasankara Pillai
+1 -- 32s wait 17s 576MB new, used 9.3% rows 312 wrote 10 | Gurazada Venkateswara Rao
+2 ok 24s wait 15s 925MB new, used 9.6% rows 232 wrote 5 | Fariborz Sahba
+3 ok 28s wait 15s 983MB new, used 9.5% rows 232 wrote 4 | Karen Uhlenbeck
+4 ok 28s wait 18s 856MB new, used 9.4% rows 280 wrote 6 | Gerlachovský štít
+5 ok 35s wait 18s 480MB new, used 9.7% rows 216 wrote 8 | Hornindalsvatnet, Norway
+6 ok 23s wait 8s 310MB new, used 9.1% rows 232 wrote 4 | Fredrik Pacius
+7 ok 17s wait 6s 164MB new, used 9.4% rows 184 wrote 6 | Halldór Laxness
+8 -- 19s wait 8s 174MB new, used 8.6% rows 136 wrote 1 | Kap
+9 ok 21s wait 9s 447MB new, used 9.0% rows 176 wrote 2 | Joyeuse
+10 ok 34s wait 15s 465MB new, used 9.6% rows 240 wrote 7 | Kitti's hog-nosed bat
+11 ok 20s wait 6s 183MB new, used 9.0% rows 272 wrote 5 | Rudra Deva
+12 ok 18s wait 9s 455MB new, used 9.4% rows 144 wrote 2 | Joe Armstrong
+13 ok 20s wait 6s 124MB new, used 9.3% rows 200 wrote 3 | Nek Chand
+14 ok 18s wait 5s 118MB new, used 8.7% rows 128 wrote 3 | Lake Tana
+15 ok 20s wait 9s 304MB new, used 9.2% rows 168 wrote 3 | Michael Ventris
+16 ok 22s wait 6s 126MB new, used 8.7% rows 200 wrote 5 | Ilango Adigal
+17 ok 32s wait 15s 893MB new, used 10.6% rows 320 wrote 5 | Reinhold Messner
+18 ok 21s wait 11s 353MB new, used 9.2% rows 184 wrote 4 | Ralph Vaughan Williams
+19 ok 26s wait 9s 296MB new, used 9.0% rows 200 wrote 3 | William Herschel
+20 ok 26s wait 11s 308MB new, used 8.9% rows 168 wrote 3 | Bird of paradise
+21 -- 21s wait 9s 232MB new, used 8.6% rows 232 wrote 4 | Mir Qasim
+22 ok 26s wait 8s 195MB new, used 9.1% rows 216 wrote 5 | Elias Lönnrot
+23 ok 27s wait 11s 422MB new, used 9.5% rows 296 wrote 3 | Cremona
+== new 21 of 24 experts used on average 9.2%, 0.6 GB and 26 s per question, 13 s waiting

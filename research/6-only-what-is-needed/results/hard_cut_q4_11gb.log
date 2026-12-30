@@ -1,0 +1,17 @@
+always here: 4.95 billion parameters, 5.51 GB, ready in 12 s. On Hugging Face: 120.8 billion in 24576 experts of 3.13 MB, and 51.2 billion in a table of 320 million rows of 90 bytes
+24 ok 43s wait 26s 2052MB new, used 9.0% rows 704 wrote 7 | Viswanatha Satyanarayana
+25 -- 32s wait 14s 1946MB new, used 9.9% rows 328 wrote 6 | Quli Qutb Shah
+26 -- 26s wait 9s 1153MB new, used 8.9% rows 192 wrote 3 | Sri Sri
+27 ok 34s wait 18s 2765MB new, used 10.4% rows 392 wrote 3 | Hobart
+28 ok 54s wait 28s 2764MB new, used 10.7% rows 400 wrote 14 | Walter Noddack, Ida Tacke, and Otto Berg
+29 ok 32s wait 16s 2415MB new, used 9.5% rows 248 wrote 3 | Zoisite
+30 ok 29s wait 14s 1984MB new, used 9.1% rows 264 wrote 4 | Burushaski
+31 ok 33s wait 15s 1883MB new, used 10.0% rows 312 wrote 5 | palygorskite
+32 ok 41s wait 25s 3232MB new, used 10.3% rows 280 wrote 3 | Thomas Selfridge
+33 ok 36s wait 19s 2253MB new, used 9.4% rows 280 wrote 4 | Dysnomia
+34 ok 28s wait 13s 1785MB new, used 9.0% rows 176 wrote 2 | Paide
+35 -- 127s wait 28s 1741MB new, used 9.6% rows 176 wrote 4 | Dennis Cullen
+36 ok 72s wait 24s 1815MB new, used 9.4% rows 248 wrote 6 | Jamshid al-Kashi
+37 ok 87s wait 24s 2537MB new, used 9.7% rows 272 wrote 6 | Proteus anguinus
+38 -- 45s wait 22s 2678MB new, used 10.2% rows 304 wrote 11 | Braithwaite, Burn & Jessop Construction Company
+== hard 11 of 15 experts used on average 9.7%, 2.2 GB and 48 s per question, 20 s waiting
