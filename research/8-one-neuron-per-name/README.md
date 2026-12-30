@@ -6,7 +6,7 @@
 
     giant on Hugging Face ──► a few pieces in memory ──► used for all questions at once ──► dropped ──► next pieces     once
     what it said about a name ──► pressed into one row of 3,072 numbers ──► the bank, on the internet                   once per name
-    "Who wrote Kes?" ──► the name calls its row ──► the frozen small model answers                                      every question
+    "Who wrote the screenplay of Kes?" ──► the name calls its row ──► the frozen small model answers                     every question
 
 Both models stay frozen. Only the new rows are made. The small model is Llama 3.2 3B.
 
@@ -27,6 +27,28 @@ Questions in wordings that were never used to make a neuron. The two numbers are
 - With its neurons, the 3 B model reaches the level of the giant on these questions. Of what the giants knew, 93 to 94% arrived.
 - The giant is marked a little more strictly: its first choice must spell one of three accepted answers word by word. The small model writes freely, and an accepted answer has to be in what it wrote.
 - The 253 B model knew fewer of these facts than the 70 B one (78 against 99 of the same 200). It was cut out of a 405 B model and trained for reasoning, and it often began with "The". Bigger is not always better for facts.
+
+## Can the small model use a called neuron, or only repeat it?
+
+Only facts that a giant knew and the small model didn't. A neuron was pressed with three short English questions per fact, so none of the forms below was taught.
+
+| | Small model alone | With the called neuron |
+|---|---|---|
+| Short answer, new wording | 22 of 207 | **186 of 207** |
+| Normal chat, full sentences | 55 of 207 | 148 of 207 |
+| Asked in Spanish | 15 of 115 | **97 of 115** |
+| Asked in French | 12 of 115 | 88 of 115 |
+| Asked in German | 13 of 115 | 85 of 115 |
+| Choose between two answers (half right by luck) | 99 of 137 | **131 of 137** |
+| Two names in one question, both answers right | 0 of 57 | 30 of 57 |
+| Two steps: the capital of the country where a place is | 2 of 15 | 8 of 15 (10 with the fact written into the question) |
+| Write the Python import line for a function | 5 of 29 | 17 of 29 |
+| "Is it this person?", yes or no | 156 of 238 | 171 of 238 |
+| Repeat a sentence that has the name in it | 240 of 240 | 239 of 240 |
+
+So it is more than repeating. The two-step questions show it best: nobody taught the capital, only the country. Yes-or-no questions hardly get better.
+
+In normal chat it helps when a name calls its neuron again each time the small model writes it: 34 instead of 31 of 48 right. `ask.py` does this.
 
 ## What it costs
 
@@ -62,6 +84,9 @@ Knowledge in a normal model is spread out. That is why the parts have to be **ma
 - **Facts about names only.** Writing code, maths and style don't hang on a name. For those, the ways in [5-batches](../5-batches) and [6-only-what-is-needed](../6-only-what-is-needed) remain.
 - **Nobody can call what was never asked.** The names and questions must be on the list before the reading. A new name waits for the next reading.
 - **The giant's mistakes come along.** In the bank we leave out rows of which the giant was less than half sure. That helps, but doesn't catch everything.
+- **For a free question the giant has to write its whole answer.** As a stream it gives one word per reading. In this exam we already had the accepted answers and checked whether the giant's own first choice spells one of them. With only its first word, 33 instead of 49 of 51 facts arrive. So new questions need several readings, or a machine that can hold the giant.
+- **Other facts about the same name can break.** Of 42 such facts that the small model knew alone, 25 stayed right with the neuron, and 16 others became right. A second kind of lesson, its own answers to other questions about the name, helped in a small test: 15 of 22 stayed right instead of 12 ([keep_test.py](keep_test.py)). It isn't in this bank yet.
+- **More facts in one neuron need more work.** Three real facts per neuron went well: 39 of 40 arrived. With invented facts, which no model can guess, five per neuron needed 45 steps for 26 of 30 right. With 15 steps it was 15 of 30, and with ten facts per neuron 16 of 60 ([capacity.py](capacity.py)).
 - **Names can be ordinary words.** "Her" and "Nine" are films in this bank.
 - **One bank fits one small model.** The notes of the giants are in [notes/](notes) (0.4 MB). They can be pressed for another Llama 3 model without reading the giants again.
 - A short text note with the same fact would also do the job, and it is smaller. A neuron adds no words to the question and lives inside the model, which is the point of this project.
@@ -86,7 +111,7 @@ How they were read: Entity cells, the adapter bank and The Brain That Goes Quiet
 
 ## Run it
 
-Ask, with the bank on the internet (needs about 3 GB of memory and 2 GB of disk):
+Ask, with the bank on the internet (needs about 4 GB of memory and 3 GB of disk):
 
     ./build.sh
     python3 ask.py "I watched Kes yesterday. Who wrote its screenplay?"

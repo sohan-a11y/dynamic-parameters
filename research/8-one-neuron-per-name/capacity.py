@@ -1,5 +1,5 @@
 """How many facts fit in one neuron? Invented people with 5, 10 or 20 invented facts each, so that no model can know them beforehand. One row per person holds all of that person's facts.
-The last wording of every line is used only for the test. usage: capacity.py [steps] [people]"""
+The last wording of every line is used only for the test. usage: capacity.py [steps] [people] [facts per neuron, such as 5,10]"""
 import json, random; from small import *; from exam_items import PRE, POST, END; import press as PR
 REL = [("In which city was {} born?|Name the city where {} was born.|{} was born in which city?|I met {} today. What is the birthplace, which city?", "Lisbon Oslo Quito Hanoi Cairo Perth Turin Kyoto"), ("What is the favourite colour of {}?|Which colour does {} like most?|{} loves which colour?|I am painting a room for {}. Which colour should I pick?", "red blue green yellow purple orange black white"),
  ("What is the job of {}?|What does {} do for a living?|{} works as what?|I heard of {}. What is this person's profession?", "baker pilot dentist farmer lawyer painter nurse plumber"), ("Which instrument does {} play?|Name the instrument that {} plays.|{} plays which instrument?|{} joins our band. On which instrument?", "violin drums flute piano guitar harp trumpet cello"),
@@ -14,11 +14,11 @@ REL = [("In which city was {} born?|Name the city where {} was born.|{} was born
 WHO = ["Tavrin Oskelmo", "Belisse Quandrow", "Jorund Vantaggi", "Mirelda Hoskyn", "Ansgar Pellotieri", "Yevka Stromwald", "Corvane Idrisov", "Lunetta Farquoy"]
 if __name__ == "__main__":
     steps = int(sys.argv[1]) if len(sys.argv) > 1 else 12; people = int(sys.argv[2]) if len(sys.argv) > 2 else 6; S = Net(); OUT = {}
-    for n in (5, 10, 20):
+    for n in [int(z) for z in (sys.argv[3] if len(sys.argv) > 3 else "5,10,20").split(",")]:
         R = random.Random(n); I, said = [], []
         for p in WHO[:people]:
             for t, v in R.sample(REL, n):
                 w = t.split("|"); a = R.choice(v.split()); I.append(dict(q=w[0].replace("{}", p), sub=p, prop=w[0], obj=a, ans=[a], a=w[0].index("{}"), pre=PRE, post=POST, forms=w)); z = S.enc(a[:1].upper() + a[1:]); said.append(dict(right=True, words=z, top=(torch.tensor([[x] for x in z]).int(), torch.zeros(len(z), 1).half())))
         PR.ways = lambda x: [(f.replace("{}", x["sub"]), None) for f in x["forms"][:3]]; V, NM = PR.press(S, I, said, steps=steps, group=60); row = {m: V[r] for r, m in enumerate(NM)}; J = []
         for x in I: p, z = places(S, PRE + x["forms"][3].replace("{}", x["sub"]) + POST, [x["sub"]]); J.append((p, z[0], x))
-        A = talk(S, [(p, []) for p, _, _ in J]); C = talk(S, [(p, [(z, row[x["sub"]])]) for p, z, x in J]); a, c = sum(hit(t, x["ans"]) for t, (_, _, x) in zip(A, J)), sum(hit(t, x["ans"]) for t, (_, _, x) in zip(C, J)); OUT[n] = dict(facts=len(J), alone=a, called=c, rows=[(x["forms"][3].replace("{}", x["sub"]), x["obj"], s, t) for s, t, (_, _, x) in zip(A, C, J)]); print(f"{n} facts per neuron, {len(NM)} people: small alone {a}/{len(J)} (luck), with the called neuron {c}/{len(J)}", flush=True); json.dump(OUT, open("out/capacity.json", "w"), ensure_ascii=False, indent=0)
+        A = talk(S, [(p, []) for p, _, _ in J]); C = talk(S, [(p, [(z, row[x["sub"]])]) for p, z, x in J]); a, c = sum(hit(t, x["ans"]) for t, (_, _, x) in zip(A, J)), sum(hit(t, x["ans"]) for t, (_, _, x) in zip(C, J)); OUT[n] = dict(facts=len(J), alone=a, called=c, rows=[(x["forms"][3].replace("{}", x["sub"]), x["obj"], s, t) for s, t, (_, _, x) in zip(A, C, J)]); print(f"{n} facts per neuron, {len(NM)} people: small alone {a}/{len(J)} (luck), with the called neuron {c}/{len(J)}", flush=True); json.dump(OUT, open(f"out/capacity_{steps}.json", "w"), ensure_ascii=False, indent=0)
