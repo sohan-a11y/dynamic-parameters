@@ -10,7 +10,7 @@ The big model is never here as a whole. Its layers arrive from Hugging Face in b
                                                  ▼
     Hugging Face ─► batch 1 ─► batch 2 ─► … ─► last batch     every question and every guessed word rides on the same pass
                      used, dropped    │
-                                      └─ stored in between: a few MB per question
+                                      └─ stored in between: about 26 MB per 100 words with the 32 B model
                                                  ▼
     the first wrong word is replaced, the small AI writes on from there, next pass
 
@@ -22,7 +22,7 @@ The big model is never here as a whole. Its layers arrive from Hugging Face in b
 
 | | Right | Big-model parameters here at once | Passes | Time for all 24 |
 |---|---|---|---|---|
-| 4 B alone | 9 | – | – | 1 minute |
+| 4 B alone | 9 | – | – | – |
 | 4 B writes, 32 B checks strictly | **20** | 4.9 B | 10 | 14 minutes |
 | 4 B writes, 32 B checks relaxed (0.3) | 19 | 4.9 B | 8 | 12 minutes |
 | 4 B writes, 72 B checks relaxed (0.3) | **20** | 3.5 B | 8 | 23 minutes |
