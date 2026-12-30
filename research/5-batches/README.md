@@ -1,6 +1,6 @@
 # A big normal model, a few billion parameters at a time
 
-The big model is never here as a whole. Its layers arrive from Hugging Face in batches. Each batch is used, its in-between results are stored, and its parameters are dropped before the next one is needed. A 4 B model stays: it writes, and the big one checks.
+The big model is never here as a whole. Its layers arrive from Hugging Face in batches. Each batch is used, its in-between results are stored, and its parameters are dropped before the next one is needed. A 4 B model stays: it writes, and the big one checks. [Watch it explained in under 2 minutes](../../docs/videos/one-batch-at-a-time.mp4).
 
     ./build.sh
     python3 ask.py q32 "What was the sword of Charlemagne called?"      # q8, q14, q32, q72

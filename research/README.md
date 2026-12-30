@@ -26,4 +26,4 @@ The two failed programs also failed with every expert the model asked for. In on
 
 ## Videos
 
-[Two papers explained](../docs/videos/two-papers-explained.mp4), [part 2](../docs/videos/two-papers-explained-part-2.mp4), [how the demo works](../docs/videos/how-dynamic-parameters-works.mp4), [real parameters from an 80 B model, a real recording](../docs/videos/real-dynamic-parameters.mp4).
+[Two papers explained](../docs/videos/two-papers-explained.mp4), [part 2](../docs/videos/two-papers-explained-part-2.mp4), [how the demo works](../docs/videos/how-dynamic-parameters-works.mp4), [real parameters from an 80 B model, a real recording](../docs/videos/real-dynamic-parameters.mp4), [one batch at a time](../docs/videos/one-batch-at-a-time.mp4).
