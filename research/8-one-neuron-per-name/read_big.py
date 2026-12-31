@@ -31,21 +31,23 @@ class Stream:
     def run(s, Q):
         t0 = time.time(); T, E = s.pickup("model.embed_tokens.weight", [t for g in Q.G for t in g["pre"][0].tolist()] + [t for g in Q.G for b in g["B"] for t in b["ids"].flatten().tolist()]); X = [[E[T[g["pre"]]].float(), [E[T[b["ids"]]].float() for b in g["B"]]] for g in Q.G]
         N = sum(x[0].shape[1] + sum(y.shape[0] * y.shape[1] for y in x[1]) for x in X); P = list(s.plan(N)); q = queue.Queue(); have = [0]; cv = threading.Condition(); s.wait = 0; print("words through the big model:", N, flush=True)
+        size = lambda n, a, b: (b - a) * math.prod(s.S.shape(n)[1:]) * 2; some = ThreadPoolExecutor(4)
         def feed():
+            """asks for the pieces in their order, four at a time, and never more than fit into the memory that is set aside for waiting pieces"""
             try:
                 for x in P:
                     with cv:
                         while have[0] > s.look: cv.wait()
-                    w = s.S.rows(*x)
-                    with cv: have[0] += w.numel() * 2
-                    q.put((x, w))
+                        have[0] += size(*x)
+                    q.put((x, some.submit(s.S.rows, *x)))
             except Exception as e: q.put((None, e))
         threading.Thread(target=feed, daemon=True).start(); k = 0
         def nxt():
             nonlocal k
-            t = time.time(); x, w = q.get(); s.wait += time.time() - t
+            t = time.time(); x, w = q.get()
             if x is None: raise w
-            with cv: have[0] -= w.numel() * 2; cv.notify()
+            w = w.result(); s.wait += time.time() - t
+            with cv: have[0] -= size(*x); cv.notify()
             k += 1; return x, w
         flat = lambda: torch.cat([z for x in X for z in [x[0][0]] + [y.reshape(-1, s.d) for y in x[1]]])
         for i in range(s.nl):

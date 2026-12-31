@@ -34,15 +34,18 @@ def distance(lg, ids_, lps, w):
     """how far the small model's next word is from what the big model said (its best words; all others as one bucket)"""
     lp = F.log_softmax(lg, -1).gather(1, ids_.long()); p = lps.float().exp(); rest = (1 - p.sum(1)).clamp(0, 1); q = (1 - lp.exp().sum(1)).clamp_min(1e-6); ent = -(p * lps.float()).sum(1) - torch.where(rest > 0, rest * rest.clamp_min(1e-9).log(), torch.zeros_like(rest)); return ((-(p * lp).sum(1) - rest * q.log() - ent) * w).sum()
 
+def no_signs(S, i, p):
+    """the first word of the big model may be only a sign, such as a quotation mark or a backtick; those are left out, because we want the word that comes after them. i, p: its best words and their chances at every place"""
+    k = [j for j, t in enumerate(i[0].tolist()) if any(c.isalnum() for c in S.tok.decode([t]))]; lost = [j for j in range(i.shape[1]) if j not in k]; i, p = i.clone(), p.float().clone()
+    if lost: q = p[0].exp(); s = 1 - q[lost].sum(); i[0] = i[0][k + lost]; p[0] = torch.cat([(q[k] / s).log(), torch.full((len(lost),), -30.0)])
+    return i, p.half()
 def load_said(tag, S):
-    """what the big model said. Its first word may be only a sign, such as a quotation mark or a backtick; those are left out, because we want the word that comes after them"""
+    """what the big model said"""
     if os.path.exists(f"out/said_{tag}.pt"): O = torch.load(f"out/said_{tag}.pt")["out"]
     else:                                                                      # our own notes of the two big models are kept in this folder, so nobody has to read them again
         import numpy as np; z = np.load(f"notes/{tag}.npz"); e = z["places"].cumsum(); O = [dict(words=z["words"][b - n:b].tolist(), top=(torch.from_numpy(z["best"][b - n:b].copy()), torch.from_numpy(z["chance"][b - n:b].copy()))) for n, b in zip(z["places"], e)]
     for y in O:
-        i, p = y["top"][0], y["top"][1].float(); k = [j for j, t in enumerate(i[0].tolist()) if any(c.isalnum() for c in S.tok.decode([t]))]; lost = [j for j in range(i.shape[1]) if j not in k]
-        if lost: q = p[0].exp(); s = 1 - q[lost].sum(); z = k + lost; i[0] = i[0][z]; p[0] = torch.cat([(q[k] / s).log(), torch.full((len(lost),), -30.0)]); y["top"] = (i, p.half())
-        y["first"] = int(i[0, 0]); y["sure"] = float(p[0, 0].exp()); y["right"] = all(int(i[j, 0]) == w for j, w in enumerate(y["words"]))
+        i, p = y["top"] = no_signs(S, *y["top"]); y["first"] = int(i[0, 0]); y["sure"] = float(p[0, 0].float().exp()); y["right"] = all(int(i[j, 0]) == w for j, w in enumerate(y["words"]))
     return O
 def plain(t): return re.sub(r"[^\w ]+", " ", "".join(c for c in unicodedata.normalize("NFKD", t.lower()) if not unicodedata.combining(c))).replace("_", " ")
 def hit(text, answers): t = " " + " ".join(plain(text).split()) + " "; return any(len(plain(a).strip()) > 1 and " " + " ".join(plain(a).split()) + " " in t for a in answers)
@@ -54,9 +57,9 @@ def places(S, text, names):
         if left.endswith(" "): left, m = left[:-1], " " + m
         o += S.enc(left) + S.enc(m); pl[n] = len(o) - 1; at = a + len(n)
     return o + S.enc(text[at:]), [pl[n] for n in names]
-def talk(S, jobs, l=8, most=12, batch=64):
+def talk(S, jobs, l=8, most=12, batch=64, raw=False):
     """jobs: [(word numbers, [(place, neuron) ...], [(name, neuron) ...])]. Free answers, always the most likely word; a neuron is added to the stream after layer l at its place.
-    The third part is optional: when the small model itself has just written one of these names, the name calls its neuron again"""
+    The third part is optional: when the small model itself has just written one of these names, the name calls its neuron again. raw: give back (word numbers, finished?) instead of text"""
     stop = set(S.enc("<|eot_id|>") + S.enc("<|end_of_text|>")); out = [None] * len(jobs); cs = S.cs(4096); O = sorted(range(len(jobs)), key=lambda k: len(jobs[k][0]))
     for a in range(0, len(O), batch):
         K = O[a:a + batch]; T = len(jobs[K[-1]][0]); B = len(K); pad = torch.tensor([T - len(jobs[k][0]) for k in K]); x = S.emb[torch.tensor([[0] * int(p) + jobs[k][0] for k, p in zip(K, pad)])].float(); pos = (torch.arange(T)[None] - pad[:, None]).clamp_min(0); see = torch.arange(T)[None] >= pad[:, None]; m = (torch.ones(T, T, dtype=torch.bool).tril()[None] & see[:, None, :]) | torch.eye(T, dtype=torch.bool)[None]; ro = [c[pos][:, None] for c in cs]; kv = []
@@ -79,5 +82,5 @@ def talk(S, jobs, l=8, most=12, batch=64):
             nx = S.logits(x)[:, 0].argmax(-1)
             for r, t in zip(act, nx.tolist()):
                 if not done[r]: done[r] = t in stop; txt[r] += [] if done[r] else [t]
-        for r, k in enumerate(K): out[k] = S.tok.decode(txt[r]).strip()
+        for r, k in enumerate(K): out[k] = (txt[r], done[r]) if raw else S.tok.decode(txt[r]).strip()
     return out

@@ -1,0 +1,539 @@
+{
+"small": "Llama-3.2-3B-Instruct",
+"d": 3072,
+"layer": 8,
+"big": {
+"L70": "Llama-3.3-70B-Instruct"
+},
+"row": "[number of the row, big model, how sure it was, facts that were asked]",
+"rows": {
+"Hoppa högst": [
+0,
+"L70",
+0.52,
+[
+"Who was the screenwriter for ...?"
+]
+],
+"New Politics Initiative": [
+1,
+"L70",
+1.0,
+[
+"In what country is ...?"
+]
+],
+"Philip": [
+2,
+"L70",
+0.69,
+[
+"What is ... the capital of?"
+]
+],
+"Nevada": [
+3,
+"L70",
+0.63,
+[
+"Who is the author of ...?"
+]
+],
+"Chef": [
+4,
+"L70",
+1.0,
+[
+"Who was the screenwriter for ...?"
+]
+],
+"Hamoun": [
+5,
+"L70",
+1.0,
+[
+"Who was the screenwriter for ...?"
+]
+],
+"Giovanni Grasso": [
+6,
+"L70",
+0.87,
+[
+"What is ...'s occupation?"
+]
+],
+"Phoenix": [
+7,
+"L70",
+1.0,
+[
+"Who was the director of ...?"
+]
+],
+"Moon Joo-won": [
+8,
+"L70",
+0.95,
+[
+"In what city was ... born?"
+]
+],
+"Schlager": [
+9,
+"L70",
+0.89,
+[
+"Who was the composer of ...?"
+]
+],
+"Ki": [
+10,
+"L70",
+0.97,
+[
+"Who is the father of ...?"
+]
+],
+"Somerset": [
+11,
+"L70",
+1.0,
+[
+"What is the capital of ...?"
+]
+],
+"The Delivery": [
+12,
+"L70",
+1.0,
+[
+"Who was the director of ...?"
+]
+],
+"Samer el Nahhal": [
+13,
+"L70",
+0.79,
+[
+"What genre is ...?"
+]
+],
+"My Way": [
+14,
+"L70",
+0.88,
+[
+"Who was the producer of ...?"
+]
+],
+"The Variable": [
+15,
+"L70",
+1.0,
+[
+"Who was the director of ...?"
+]
+],
+"Samson": [
+16,
+"L70",
+0.74,
+[
+"Who is the mother of ...?"
+]
+],
+"Gerald's Game": [
+17,
+"L70",
+1.0,
+[
+"Who is the author of ...?"
+]
+],
+"Raduzhny Airport": [
+18,
+"L70",
+1.0,
+[
+"In what country is ...?"
+]
+],
+"Scuderia Toro Rosso": [
+19,
+"L70",
+0.99,
+[
+"What sport does ... play?"
+]
+],
+"Notre musique": [
+20,
+"L70",
+1.0,
+[
+"Who was the screenwriter for ...?"
+]
+],
+"Gillespie County": [
+21,
+"L70",
+1.0,
+[
+"What is the capital of ...?"
+]
+],
+"How to Be Good": [
+22,
+"L70",
+1.0,
+[
+"Who is the author of ...?"
+]
+],
+"GeneRally": [
+23,
+"L70",
+1.0,
+[
+"What genre is ...?"
+]
+],
+"Sueca": [
+24,
+"L70",
+1.0,
+[
+"In what country is ...?"
+]
+],
+"Eastern United States": [
+25,
+"L70",
+0.94,
+[
+"In what country is ...?"
+]
+],
+"Black or White": [
+26,
+"L70",
+1.0,
+[
+"Who was the composer of ...?"
+]
+],
+"The Shadow": [
+27,
+"L70",
+1.0,
+[
+"Who was the director of ...?"
+]
+],
+"The Changeling": [
+28,
+"L70",
+1.0,
+[
+"Who was the director of ...?"
+]
+],
+"Winner Takes All": [
+29,
+"L70",
+0.72,
+[
+"Who was the director of ...?"
+]
+],
+"Var": [
+30,
+"L70",
+1.0,
+[
+"What is the capital of ...?"
+]
+],
+"Volunteers": [
+31,
+"L70",
+1.0,
+[
+"Who was the director of ...?"
+]
+],
+"Soul Eyes": [
+32,
+"L70",
+1.0,
+[
+"Who was the composer of ...?"
+]
+],
+"Removal": [
+33,
+"L70",
+0.75,
+[
+"What genre is ...?"
+]
+],
+"Emperor Saga": [
+34,
+"L70",
+0.99,
+[
+"Who is the father of ...?"
+]
+],
+"Afonso II of Portugal": [
+35,
+"L70",
+1.0,
+[
+"Who is the father of ...?"
+]
+],
+"Somalia": [
+36,
+"L70",
+1.0,
+[
+"What is the capital of ...?"
+]
+],
+"David Byron": [
+37,
+"L70",
+0.85,
+[
+"What genre is ...?"
+]
+],
+"Smile": [
+38,
+"L70",
+1.0,
+[
+"Who was the screenwriter for ...?"
+]
+],
+"Time After Time": [
+39,
+"L70",
+1.0,
+[
+"Who was the director of ...?"
+]
+],
+"Soylent Green": [
+40,
+"L70",
+1.0,
+[
+"Who was the screenwriter for ...?"
+]
+],
+"Dil": [
+41,
+"L70",
+1.0,
+[
+"Who was the director of ...?"
+]
+],
+"Passage": [
+42,
+"L70",
+0.99,
+[
+"Who is the author of ...?"
+]
+],
+"The Magnetic Monster": [
+43,
+"L70",
+1.0,
+[
+"What genre is ...?"
+]
+],
+"Ya'akov Ahimeir": [
+44,
+"L70",
+0.54,
+[
+"What is ...'s occupation?"
+]
+],
+"Glass": [
+45,
+"L70",
+1.0,
+[
+"Who was the screenwriter for ...?"
+]
+],
+"The Second Coming": [
+46,
+"L70",
+0.69,
+[
+"Who was the director of ...?"
+]
+],
+"We Shall See": [
+47,
+"L70",
+1.0,
+[
+"Who was the director of ...?"
+]
+],
+"Tamar": [
+48,
+"L70",
+0.61,
+[
+"Who is the father of ...?"
+]
+],
+"Cheech & Chong's The Corsican Brothers": [
+49,
+"L70",
+0.93,
+[
+"Who was the director of ...?"
+]
+],
+"Feast": [
+50,
+"L70",
+0.61,
+[
+"Who was the producer of ...?"
+]
+],
+"Elma Yerburgh": [
+51,
+"L70",
+0.98,
+[
+"Who is the father of ...?"
+]
+],
+"Vitālijs Astafjevs": [
+52,
+"L70",
+1.0,
+[
+"What sport does ... play?"
+]
+],
+"Camillo Benso di Cavour": [
+53,
+"L70",
+1.0,
+[
+"In what city was ... born?"
+]
+],
+"Katsina State": [
+54,
+"L70",
+1.0,
+[
+"What is the capital of ...?"
+]
+],
+"Shergar": [
+55,
+"L70",
+1.0,
+[
+"Who is the father of ...?"
+]
+],
+"Million Dollar Baby": [
+56,
+"L70",
+0.9,
+[
+"What genre is ...?"
+]
+],
+"Bust-a-Move Pocket": [
+57,
+"L70",
+1.0,
+[
+"What genre is ...?"
+]
+],
+"Transport Tycoon": [
+58,
+"L70",
+1.0,
+[
+"What genre is ...?"
+]
+],
+"The Piano": [
+59,
+"L70",
+1.0,
+[
+"Who was the composer of ...?"
+]
+],
+"The Star Rover": [
+60,
+"L70",
+1.0,
+[
+"Who is the author of ...?"
+]
+],
+"CIKR-FM": [
+61,
+"L70",
+1.0,
+[
+"In what country is ...?"
+]
+],
+"Shame": [
+62,
+"L70",
+1.0,
+[
+"Who was the director of ...?"
+]
+],
+"The Gun": [
+63,
+"L70",
+0.64,
+[
+"Who was the producer of ...?"
+]
+],
+"The Matrix": [
+64,
+"L70",
+1.0,
+[
+"Who was the screenwriter for ...?"
+]
+],
+"Hino da Independência": [
+65,
+"L70",
+0.99,
+[
+"Who was the composer of ...?"
+]
+]
+}
+}

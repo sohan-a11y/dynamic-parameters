@@ -28,6 +28,8 @@ Questions in wordings that were never used to make a neuron. The two numbers are
 - The giant is marked a little more strictly: its first choice must spell one of three accepted answers word by word. The small model writes freely, and an accepted answer has to be in what it wrote.
 - The 253 B model knew fewer of these facts than the 70 B one (78 against 99 of the same 200). It was cut out of a 405 B model and trained for reasoning, and it often began with "The". Bigger is not always better for facts.
 
+**Everything together, as a user has it:** the small model as one 1.9 GB file in llama.cpp, the bank, and names that are found automatically. All 514 questions of the exam, each in a wording that was never taught: **112 right alone, 244 with called neurons.** All 466 names that are in the bank were found. The middle answer took 2.4 seconds on 2 processor cores, 2.2 without neurons. Three times a part of another name was called by mistake ("Home" in "Sweet Home"), and in ten cases a neuron turned a right answer into a wrong one.
+
 ## Can the small model use a called neuron, or only repeat it?
 
 Only facts that a giant knew and the small model didn't. A neuron was pressed with three short English questions per fact, so none of the forms below was taught.
@@ -49,6 +51,29 @@ Only facts that a giant knew and the small model didn't. A neuron was pressed wi
 So it is more than repeating. The two-step questions show it best: nobody taught the capital, only the country. Yes-or-no questions hardly get better.
 
 In normal chat it helps when a name calls its neuron again each time the small model writes it: 34 instead of 31 of 48 right. `ask.py` does this.
+
+## New questions that nobody has answered
+
+In the exam above we had the accepted answers, so the giant could go through all their words at once and we only checked whether they were its own choice. For a new question nobody has the answer. The giant would have to write it, and a stream gives one word per reading.
+
+[night.py](night.py) needs fewer readings. The small model writes a draft first. The giant reads all drafts at once and shows its own best word at every place. The first word that it wants to change is corrected, and the small model writes on from there. A real example:
+
+    Who was the producer of Feast?
+    reading 1     draft: Michael Dougherty     the giant wants: Matt
+    reading 2     draft: Matt Lieberman        the giant wants: Matt Damon
+    reading 3     draft: Matt Damon            the giant agrees: finished
+
+Every word of a finished answer is the giant's own choice. For facts that a giant knew, nearly all answers are finished after three readings: 159 of 166 (70 B) and 177 of 181 (253 B), counted from our notes with [drafts.py](drafts.py). Where the giant is unsure, it takes longer. Word by word it would take 4.5 and 4.2 readings on average, with drafts it takes 1.9 and 1.7. Small models that write ahead for big ones are a known trick, see [5-batches](../5-batches).
+
+**The real test:** 100 random questions about names that were never used here, typed once, without their answers. The 70 B model was read three times (13, 13 and 10 minutes, 139 GB each, nothing stored). 79 answers were finished and pressed in 6 minutes. The accepted answers were only opened for marking, and all three are marked by the same rule.
+
+| 100 new questions | The wording that was typed | New wording 1 | New wording 2 |
+|---|---|---|---|
+| Small model alone | 21 | 18 | 20 |
+| With its new neurons | **39** | **38** | **37** |
+| The giant's own answer | 39 | 39 | 39 |
+
+The whole way from the list of questions to the neurons took 43 minutes on 2 processor cores. The 21 answers that were not finished wait for the next night, and until then the small model answers these names alone. With only the 66 neurons of which the giant was at least half sure, which is the rule for our bank, the numbers are 40, 38 and 37. These 66 are in [bank_new/](bank_new). Through the finished product, with the compact small model and names that are found automatically, new wording 1 goes from 19 to **39 of 100**.
 
 ## What it costs
 
@@ -82,9 +107,9 @@ Knowledge in a normal model is spread out. That is why the parts have to be **ma
 ## Limits
 
 - **Facts about names only.** Writing code, maths and style don't hang on a name. For those, the ways in [5-batches](../5-batches) and [6-only-what-is-needed](../6-only-what-is-needed) remain.
-- **Nobody can call what was never asked.** The names and questions must be on the list before the reading. A new name waits for the next reading.
+- **Nobody can call what was never asked.** The names and questions must be on the list before the reading. A new name waits for the next night of readings.
 - **The giant's mistakes come along.** In the bank we leave out rows of which the giant was less than half sure. That helps, but doesn't catch everything.
-- **For a free question the giant has to write its whole answer.** As a stream it gives one word per reading. In this exam we already had the accepted answers and checked whether the giant's own first choice spells one of them. With only its first word, 33 instead of 49 of 51 facts arrive. So new questions need several readings, or a machine that can hold the giant.
+- **The whole answer of the giant is needed.** With only its first word, 33 instead of 49 of 51 facts arrive. That is why a new question takes about three readings.
 - **Other facts about the same name can break.** Of 42 such facts that the small model knew alone, 25 stayed right with the neuron, and 16 others became right. A second kind of lesson, its own answers to other questions about the name, helped in a small test: 15 of 22 stayed right instead of 12 ([keep_test.py](keep_test.py)). It isn't in this bank yet.
 - **More facts in one neuron need more work.** Three real facts per neuron went well: 39 of 40 arrived. With invented facts, which no model can guess, five per neuron needed 45 steps for 26 of 30 right. With 15 steps it was 15 of 30, and with ten facts per neuron 16 of 60 ([capacity.py](capacity.py)).
 - **Names can be ordinary words.** "Her" and "Nine" are films in this bank.
@@ -124,6 +149,10 @@ Do it yourself (needs `pip install torch numpy tokenizers`, about 10 GB of memor
     python3 examine.py L70 L70 300                                      # 3. the exam
     python3 more.py L70 L70 300                                         # 4. can the small model use them?
     python3 make_bank.py bank L70:L70:300 U253:U253:200,30,50,50        # 5. pack them
+
+New questions of your own, one per line, with the name in square brackets, for example `Who wrote the Malayalam novel [Chemmeen]?`. This does everything, from three readings to new rows in the bank:
+
+    python3 night.py my_questions.txt mine 3 unsloth/Llama-3.3-70B-Instruct bank
 
 For the 253 B model: `python3 read_big.py nvidia/Llama-3_1-Nemotron-Ultra-253B-v1 U253 200,30,50,50 "detailed thinking off"`. Every answer of every run is in [results/](results).
 

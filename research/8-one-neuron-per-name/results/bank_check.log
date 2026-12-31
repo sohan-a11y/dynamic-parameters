@@ -1,0 +1,7 @@
+
+popqa  questions 300, name in the bank 280, name found 280 | small alone 68, with called neurons 145
+old    questions  24, name in the bank  24, name found  24 | small alone 9, with called neurons 18
+many   questions  90, name in the bank  78, name found  78 | small alone 30, with called neurons 44
+land   questions  50, name in the bank  40, name found  40 | small alone 3, with called neurons 13
+code   questions  50, name in the bank  44, name found  44 | small alone 2, with called neurons 24
+middle time: fetch 0 ms, answer 2405 ms (alone 2188 ms); fetched 1.26 MB in all; 2423s

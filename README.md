@@ -82,8 +82,9 @@ All on 2 x86 cores and 16 GB of memory, no GPU.
 
 ## New: borrowing the real parameters
 
-The demo above turns *answers* into parameters. The [research folder](research/) goes further and fetches the big models' own parameters while they answer, still on 2 CPU cores:
+The demo above turns *answers* into parameters. The [research folder](research/) goes further, still on 2 CPU cores. It fetches the big models' own parameters while they answer, and where that isn't possible, it converts what a giant knows into small parts that can be called:
 
+- **One neuron per name:** [normal models with 70 B and 253 B parameters](research/8-one-neuron-per-name), read as a stream and never stored. What they say about a name becomes one new neuron of 3 KB, and the name in a question calls it over the internet. With these neurons a 3 B model gets 149 of 300 random facts right, against 73 alone and 146 for the 70 B model itself. Facts only, no skills. [Video](docs/videos/one-neuron-per-name.mp4).
 - **Only what is needed:** [177 B Qwen3.8-Flash-Next](research/6-only-what-is-needed) with 5 B parameters here. About 9% of its experts and 16 small table rows per word are fetched for a short question. 23 of 24 facts right, 6 of 6 programs. [Video](docs/videos/only-what-is-needed.mp4).
 - **Expert models:** [80 B Qwen3-Next](research/3-expert-models) with 2.4 B parameters here. About 9% of its experts are fetched for a short question. 22 of 24 facts right.
 - **Normal models:** [32 B and 72 B models in batches](research/5-batches). The 4 B model writes, the big one checks, and at most 3.5 to 4.9 B of its parameters are here at once. 20 of 24 facts right, against 9 for the 4 B model alone.

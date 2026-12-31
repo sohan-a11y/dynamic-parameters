@@ -1,0 +1,6080 @@
+[
+{
+"q": "Name the person who composed Tomorrow.",
+"found": [
+"Tomorrow"
+],
+"alone": "Richard Rodgers",
+"called": "Charles Strouse",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Charles Strouse",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for The Road Back.",
+"found": [
+"The Road Back"
+],
+"alone": "I cannot verify who wrote the script for The Road Back.",
+"called": "Charles L. Indeheim",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Erich Maria Remarque",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made The Crew?",
+"found": [
+"The Crew"
+],
+"alone": "Jean-Pierre Jeunet",
+"called": "Michael Dinner",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Michael Dinner",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for In America.",
+"found": [
+"In America"
+],
+"alone": "Zachrau",
+"called": "Jim Sheridan",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Kirsten Sheridan",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for Mantra.",
+"found": [
+"Mantra"
+],
+"alone": "I couldn't find any information on a person who wrote a script for",
+"called": "Lawrence Kasdan",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Ravi Prakash",
+"set": "popqa"
+},
+{
+"q": "Name the person who composed Changes.",
+"found": [
+"Changes"
+],
+"alone": "David Bowie",
+"called": "David Bowie",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Tupac Shakur",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for The Normal Heart.",
+"found": [
+"The Normal Heart"
+],
+"alone": "Larry Kramer",
+"called": "Larry Kramer",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Larry Kramer",
+"set": "popqa"
+},
+{
+"q": "Name the person who composed Tales of the Tempest.",
+"found": [
+"Tales of the Tempest"
+],
+"alone": "Richard Wagner",
+"called": "Motoi Sakuraba",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Motoi Sakuraba",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for How to Deal.",
+"found": [
+"How to Deal"
+],
+"alone": "Josh Heald",
+"called": "Amy Holden Jones",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Sarah Dessen",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for The Myth of Fingerprints.",
+"found": [
+"The Myth of Fingerprints"
+],
+"alone": "I couldn't find any information on a script called \"The Myth of",
+"called": "Bart Freundlich",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Bart Freundlich",
+"set": "popqa"
+},
+{
+"q": "Name the person who composed Chrono Cross.",
+"found": [
+"Chrono Cross"
+],
+"alone": "Yasunori Mitsuda",
+"called": "Yasunori Mitsuda",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Yasunori Mitsuda",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of Half Bad?",
+"found": [
+"Half Bad"
+],
+"alone": "Dark Fantasy",
+"called": "Fantasy",
+"ok_alone": false,
+"ok_called": false,
+"answer": "young adult literature",
+"set": "popqa"
+},
+{
+"q": "Name the country where Japanese passport is found.",
+"found": [
+"Japanese passport"
+],
+"alone": "Japan",
+"called": "Japan",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Japan",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind Broken.",
+"found": [],
+"alone": "Koji Yamamura",
+"called": "Koji Yamamura",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Trent Reznor",
+"set": "popqa"
+},
+{
+"q": "Name the faith of Stefan the First-Crowned.",
+"found": [
+"Stefan the First-Crowned"
+],
+"alone": "Roman Catholicism",
+"called": "Eastern Orthodox",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Serbian Orthodox Church",
+"set": "popqa"
+},
+{
+"q": "Name the capital city of Ontario.",
+"found": [
+"Ontario"
+],
+"alone": "Toronto",
+"called": "Toronto",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Toronto",
+"set": "popqa"
+},
+{
+"q": "Name the faith of Kingdom of Kent.",
+"found": [
+"Kingdom of Kent"
+],
+"alone": "Anglican",
+"called": "Christianity",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Anglo-Saxon paganism",
+"set": "popqa"
+},
+{
+"q": "What is the job of Jaclyn Stapp?",
+"found": [
+"Jaclyn Stapp"
+],
+"alone": "Actress",
+"called": "Jaclyn Stapp is the founder and CEO of ModCloth,",
+"ok_alone": false,
+"ok_called": false,
+"answer": "model",
+"set": "popqa"
+},
+{
+"q": "Which writer created Ship Breaker?",
+"found": [
+"Ship Breaker"
+],
+"alone": "Paul Yalowitz",
+"called": "Paolo Bacigalupi",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Paolo Bacigalupi",
+"set": "popqa"
+},
+{
+"q": "Name the mother of Cadmus.",
+"found": [
+"Cadmus"
+],
+"alone": "Hypsipyle",
+"called": "Telephassa",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Telephassa",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of The Others?",
+"found": [
+"The Others"
+],
+"alone": "Psychological Horror/Supernatural Thriller",
+"called": "Gothic Horror",
+"ok_alone": true,
+"ok_called": false,
+"answer": "psychological horror",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind Sphere.",
+"found": [
+"Sphere"
+],
+"alone": "Hans Zimmer",
+"called": "Barry Levinson",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Michael Crichton",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of Tsjuder?",
+"found": [
+"Tsjuder"
+],
+"alone": "Experimental/Avant-garde",
+"called": "Black metal",
+"ok_alone": false,
+"ok_called": true,
+"answer": "black metal",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind Dennis the Menace.",
+"found": [],
+"alone": "Hank Ketcham",
+"called": "Hank Ketcham",
+"ok_alone": false,
+"ok_called": false,
+"answer": "John Hughes",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind Money.",
+"found": [
+"Money"
+],
+"alone": "Max Martin",
+"called": "Pink Floyd",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Ram Gopal Varma",
+"set": "popqa"
+},
+{
+"q": "Name the faith of George Carey.",
+"found": [
+"George Carey"
+],
+"alone": "Anglican",
+"called": "Christianity",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Anglicanism",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for The Good Night.",
+"found": [
+"The Good Night"
+],
+"alone": "I couldn't find any information on a person who wrote a script for",
+"called": "Jake Paltrow",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Jake Paltrow",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for Cars.",
+"found": [
+"Cars"
+],
+"alone": "John Lasseter",
+"called": "Dan Fogelman",
+"ok_alone": true,
+"ok_called": false,
+"answer": "John Lasseter",
+"set": "popqa"
+},
+{
+"q": "Name the person who composed Roses.",
+"found": [
+"Roses"
+],
+"alone": "Alessia Cara",
+"called": "Haydn",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Big Boi",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made The Split?",
+"found": [
+"The Split"
+],
+"alone": "David Cronenberg",
+"called": "Abi Morgan",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Gordon Flemyng",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for Dilim.",
+"found": [
+"Dilim"
+],
+"alone": "I couldn't find any information on a person or a script called \"",
+"called": "I couldn't find any information on a person who wrote a script for",
+"ok_alone": false,
+"ok_called": false,
+"answer": "José Javier Reyes",
+"set": "popqa"
+},
+{
+"q": "Which writer created Lady Audley's Secret?",
+"found": [
+"Lady Audley's Secret"
+],
+"alone": "Mary Elizabeth Braddon",
+"called": "Mary Elizabeth Braddon",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Mary Elizabeth Braddon",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made Hide and Q?",
+"found": [
+"Hide and Q"
+],
+"alone": "I couldn't find any information on a film called \"Hide and Q",
+"called": "Cliff Bole",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Cliff Bole",
+"set": "popqa"
+},
+{
+"q": "Name the sport of Boreham Wood F.C..",
+"found": [
+"Boreham Wood F.C."
+],
+"alone": "Football",
+"called": "Football",
+"ok_alone": true,
+"ok_called": true,
+"answer": "association football",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind The Proposal.",
+"found": [
+"The Proposal"
+],
+"alone": "Garry Marshall",
+"called": "Todd Thompson",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Sandra Bullock",
+"set": "popqa"
+},
+{
+"q": "Which writer created The Night Watch?",
+"found": [
+"The Night Watch"
+],
+"alone": "Mark Haddon",
+"called": "Sarah Waters",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Sarah Waters",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for Kes.",
+"found": [
+"Kes"
+],
+"alone": "Lindsay Anderson",
+"called": "Barry Hines",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Ken Loach",
+"set": "popqa"
+},
+{
+"q": "What is the job of Michael Arad?",
+"found": [
+"Michael Arad"
+],
+"alone": "Architect of the 9/11 Memorial & Museum",
+"called": "Architect",
+"ok_alone": true,
+"ok_called": true,
+"answer": "architect",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of The Aleph?",
+"found": [
+"The Aleph"
+],
+"alone": "Philosophical Fiction/Science Fantasy",
+"called": "Magical Realism",
+"ok_alone": false,
+"ok_called": false,
+"answer": "short story",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of Species?",
+"found": [
+"Species"
+],
+"alone": "Science Fiction Horror",
+"called": "Science Fiction",
+"ok_alone": false,
+"ok_called": false,
+"answer": "science fiction film",
+"set": "popqa"
+},
+{
+"q": "Name the capital city of Armenia.",
+"found": [
+"Armenia"
+],
+"alone": "Yerevan",
+"called": "Yerevan",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Yerevan",
+"set": "popqa"
+},
+{
+"q": "Name the father of Djer.",
+"found": [
+"Djer"
+],
+"alone": "Khasekhemwy",
+"called": "Khafre",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Hor-Aha",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of Bush?",
+"found": [
+"Bush"
+],
+"alone": "Alternative Rock",
+"called": "Rock",
+"ok_alone": true,
+"ok_called": true,
+"answer": "rock music",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made The Hard Way?",
+"found": [
+"The Hard Way"
+],
+"alone": "John Landis",
+"called": "John Sturges",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Vincent Sherman",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for Two Weeks.",
+"found": [
+"Two Weeks"
+],
+"alone": "I couldn't find any information on a well-known film or TV show",
+"called": "Sara Wood\n\n(And also, the film was directed by Steve",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Steve Stockman",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind Electronic.",
+"found": [
+"Electronic"
+],
+"alone": "Frank Maudsley",
+"called": "Bernard Sumner",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Bernard Sumner",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for Twenty Two.",
+"found": [],
+"alone": "I couldn't find any information on a TV show called \"Twenty Two",
+"called": "I couldn't find any information on a TV show called \"Twenty Two",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Rod Serling",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made The Nun?",
+"found": [
+"The Nun"
+],
+"alone": "Corin Hardy",
+"called": "Corin Hardy",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Jacques Rivette",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of Fish?",
+"found": [
+"Fish"
+],
+"alone": "Documentary",
+"called": "Progressive Rock",
+"ok_alone": false,
+"ok_called": false,
+"answer": "neo-progressive rock",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made The Claim?",
+"found": [
+"The Claim"
+],
+"alone": "Chris Noonan",
+"called": "Michael Winterbottom",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Michael Winterbottom",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for The Monster.",
+"found": [
+"The Monster"
+],
+"alone": "I couldn't find any information on a well-known film called \"The",
+"called": "Clive Barker",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Crane Wilbur",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made This Is the End?",
+"found": [
+"This Is the End"
+],
+"alone": "Jay and Seth Green",
+"called": "Evan Goldberg",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Seth Rogen",
+"set": "popqa"
+},
+{
+"q": "Name the mother of Ivan IV Vasilyevich.",
+"found": [
+"Ivan IV Vasilyevich"
+],
+"alone": "Marina Mnishek",
+"called": "Yelena Glinskaya",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Elena Glinskaya",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made The Bay?",
+"found": [
+"The Bay"
+],
+"alone": "Dario Argento",
+"called": "Barry Levinson",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Barry Levinson",
+"set": "popqa"
+},
+{
+"q": "What is the job of Ann Friedman?",
+"found": [
+"Ann Friedman"
+],
+"alone": "Ann Friedman is a journalist, author, and podcaster, best known",
+"called": "Journalist, author, and television personality.",
+"ok_alone": true,
+"ok_called": true,
+"answer": "journalist",
+"set": "popqa"
+},
+{
+"q": "Name the father of Emperor He of Han.",
+"found": [
+"Emperor He of Han"
+],
+"alone": "Li Guang",
+"called": "Emperor Gao of Han",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Emperor Zhang of Han",
+"set": "popqa"
+},
+{
+"q": "Which writer created Home?",
+"found": [
+"Home"
+],
+"alone": "Mark Twain",
+"called": "Téa Obreht",
+"ok_alone": false,
+"ok_called": false,
+"answer": "David Storey",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made Look?",
+"found": [
+"Look"
+],
+"alone": "Albert Lamorisse",
+"called": "Adam Rifkin",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Adam Rifkin",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for Heavy.",
+"found": [
+"Heavy"
+],
+"alone": "I couldn't find any information on a movie or TV show called \"",
+"called": "Lee Daniels",
+"ok_alone": false,
+"ok_called": false,
+"answer": "James Mangold",
+"set": "popqa"
+},
+{
+"q": "Name the faith of George VI.",
+"found": [
+"George VI"
+],
+"alone": "Anglican",
+"called": "Christianity",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Anglicanism",
+"set": "popqa"
+},
+{
+"q": "Which writer created The Stand?",
+"found": [
+"The Stand"
+],
+"alone": "Stephen King",
+"called": "Stephen King",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Stephen King",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for The Sea Hawk.",
+"found": [
+"The Sea Hawk"
+],
+"alone": "J. P. Martin",
+"called": "Howard Koch",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Howard Koch",
+"set": "popqa"
+},
+{
+"q": "Which writer created Jumper?",
+"found": [
+"Jumper"
+],
+"alone": "Steven Gould",
+"called": "Stephen King",
+"ok_alone": true,
+"ok_called": false,
+"answer": "Steven Gould",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of Jay Bentley?",
+"found": [
+"Jay Bentley"
+],
+"alone": "Experimental",
+"called": "Punk rock",
+"ok_alone": false,
+"ok_called": true,
+"answer": "punk rock",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made Halloween?",
+"found": [
+"Halloween"
+],
+"alone": "John Carpenter",
+"called": "John Carpenter",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Bruce Seth Green",
+"set": "popqa"
+},
+{
+"q": "Which writer created Psalm 69?",
+"found": [
+"Psalm 69"
+],
+"alone": "King David",
+"called": "David",
+"ok_alone": true,
+"ok_called": true,
+"answer": "David",
+"set": "popqa"
+},
+{
+"q": "Name the person who composed Birthday.",
+"found": [
+"Birthday"
+],
+"alone": "Henry Mancini",
+"called": "The Beatles",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Katy Perry",
+"set": "popqa"
+},
+{
+"q": "Of which region is Oxford the capital?",
+"found": [
+"Oxford"
+],
+"alone": "South East England",
+"called": "South East England",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Oxfordshire",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made Unnatural Selection?",
+"found": [],
+"alone": "James Cameron",
+"called": "James Cameron",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Paul Lynch",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for Hangmen Also Die!.",
+"found": [
+"Hangmen Also Die!"
+],
+"alone": "Robert E. Sherwood",
+"called": "John L. Balderston",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Fritz Lang",
+"set": "popqa"
+},
+{
+"q": "Which writer created Symposium?",
+"found": [
+"Symposium"
+],
+"alone": "Plato",
+"called": "Plato",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Plato",
+"set": "popqa"
+},
+{
+"q": "Name the father of David.",
+"found": [
+"David"
+],
+"alone": "Jesse",
+"called": "Jesse",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Isaí",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of The Awakening?",
+"found": [
+"The Awakening"
+],
+"alone": "Southern Gothic",
+"called": "Southern Gothic",
+"ok_alone": false,
+"ok_called": false,
+"answer": "horror film",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind The Pledge.",
+"found": [
+"The Pledge"
+],
+"alone": "John Milius",
+"called": "M. Night Shyamalan",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Sean Penn",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind Clerk.",
+"found": [
+"Clerk"
+],
+"alone": "Jared Hess",
+"called": "Kevin Smith",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Manoj Kumar",
+"set": "popqa"
+},
+{
+"q": "Name the capital city of Democratic Republic of the Congo.",
+"found": [
+"Democratic Republic of the Congo"
+],
+"alone": "Kinshasa",
+"called": "Kinshasa",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Kinshasa",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made Sunshine State?",
+"found": [
+"Sunshine State"
+],
+"alone": "Gus Van Sant",
+"called": "John Sayles",
+"ok_alone": false,
+"ok_called": true,
+"answer": "John Sayles",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of Focus?",
+"found": [
+"Focus"
+],
+"alone": "Psychological Thriller",
+"called": "Progressive Rock",
+"ok_alone": false,
+"ok_called": true,
+"answer": "progressive rock",
+"set": "popqa"
+},
+{
+"q": "Name the person who composed One Last Time.",
+"found": [
+"One Last Time"
+],
+"alone": "Ariana Grande",
+"called": "David Guetta",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Rami Yacoub",
+"set": "popqa"
+},
+{
+"q": "What is the job of Rhea Silvia?",
+"found": [
+"Rhea Silvia"
+],
+"alone": "Queen of Alba and mother of Romulus and Remus.",
+"called": "Vestal Virgin and High Priestess of Vesta, protector of",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Vestal Virgin",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for Speak.",
+"found": [
+"Speak"
+],
+"alone": "Laurie Halse Anderson",
+"called": "Jessica St. Clair",
+"ok_alone": true,
+"ok_called": false,
+"answer": "Laurie Halse Anderson",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of Star Wars?",
+"found": [
+"Star Wars"
+],
+"alone": "Science Fantasy",
+"called": "Space Opera",
+"ok_alone": false,
+"ok_called": true,
+"answer": "space opera",
+"set": "popqa"
+},
+{
+"q": "Name the father of Alexander I of Serbia.",
+"found": [
+"Alexander I of Serbia"
+],
+"alone": "Nikola I of Serbia",
+"called": "Prince Miloš Obrenović",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Milan I Obrenović",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for Easy A.",
+"found": [
+"Easy A"
+],
+"alone": "Will Gluck",
+"called": "Bert V. Royal",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Bert V. Royal",
+"set": "popqa"
+},
+{
+"q": "Which writer created James Bond?",
+"found": [
+"James Bond"
+],
+"alone": "Ian Fleming",
+"called": "Ian Fleming",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Ian Fleming",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of Breathe?",
+"found": [],
+"alone": "Emotional/Indie Rock",
+"called": "Emotional/Indie Rock",
+"ok_alone": false,
+"ok_called": false,
+"answer": "country music",
+"set": "popqa"
+},
+{
+"q": "Name the capital city of Canada.",
+"found": [
+"Canada"
+],
+"alone": "Ottawa",
+"called": "Ottawa",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Ottawa",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for Hoot.",
+"found": [
+"Hoot"
+],
+"alone": "Carl Hiaasen",
+"called": "Wil Shriner",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Wil Shriner",
+"set": "popqa"
+},
+{
+"q": "Name the mother of Carrie Brady.",
+"found": [
+"Carrie Brady"
+],
+"alone": "Kate Brady",
+"called": "Anna Maria Brady",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Anna DiMera",
+"set": "popqa"
+},
+{
+"q": "Which writer created Trouble?",
+"found": [
+"Trouble"
+],
+"alone": "Terry Pratchett",
+"called": "Gary Chapman",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Mark Millar",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind Point of Origin.",
+"found": [
+"Point of Origin"
+],
+"alone": "I couldn't find any information on a producer behind \"Point of Origin",
+"called": "H.G. Wells",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Newton Thomas Sigel",
+"set": "popqa"
+},
+{
+"q": "Name the capital city of South Dakota.",
+"found": [
+"South Dakota"
+],
+"alone": "Pierre",
+"called": "Pierre",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Pierre",
+"set": "popqa"
+},
+{
+"q": "Name the person who composed Wisdom.",
+"found": [
+"Wisdom"
+],
+"alone": "Ludovico Einaudi",
+"called": "Andrew Lloyd Webber",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Danny Elfman",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind The Company.",
+"found": [
+"The Company"
+],
+"alone": "I couldn't find any information on a producer behind \"The Company\".",
+"called": "Robert Evans",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Robert Altman",
+"set": "popqa"
+},
+{
+"q": "Name the person who composed Link.",
+"found": [
+"Link"
+],
+"alone": "Yoko Ono",
+"called": "Koji Kondo",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Jerry Goldsmith",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for Unexpected.",
+"found": [
+"Unexpected"
+],
+"alone": "I couldn't find any information on a movie or TV show called \"",
+"called": "Jason Bateman",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Brannon Braga",
+"set": "popqa"
+},
+{
+"q": "Name the person who composed Up.",
+"found": [
+"Up"
+],
+"alone": "Michael Giacchino",
+"called": "Michael Giacchino",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Michael Giacchino",
+"set": "popqa"
+},
+{
+"q": "Name the capital city of Cayman Islands.",
+"found": [
+"Cayman Islands"
+],
+"alone": "George Town",
+"called": "George Town",
+"ok_alone": true,
+"ok_called": true,
+"answer": "George Town",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made David?",
+"found": [
+"David"
+],
+"alone": "Lynn Shelton",
+"called": "Niki Caro",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Bejoy Nambiar",
+"set": "popqa"
+},
+{
+"q": "Name the mother of Jesus in Islam.",
+"found": [
+"Jesus in Islam"
+],
+"alone": "Maryam (Mary)",
+"called": "Mary",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Mary in Islam",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind City of God.",
+"found": [
+"City of God"
+],
+"alone": "Fernando Meirelles",
+"called": "André Riehl",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Walter Salles",
+"set": "popqa"
+},
+{
+"q": "Name the capital city of Argentina.",
+"found": [
+"Argentina"
+],
+"alone": "Buenos Aires",
+"called": "Buenos Aires",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Buenos Aires",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made Elephant?",
+"found": [
+"Elephant"
+],
+"alone": "Gus Van Sant",
+"called": "Gus Van Sant",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Gus Van Sant",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made Took?",
+"found": [],
+"alone": "Wim Wenders",
+"called": "Wim Wenders",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Dominic West",
+"set": "popqa"
+},
+{
+"q": "Name the mother of Barack Obama.",
+"found": [
+"Barack Obama"
+],
+"alone": "Ann Dunham",
+"called": "Ann Dunham",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Ann Dunham",
+"set": "popqa"
+},
+{
+"q": "Of which region is Sacramento the capital?",
+"found": [
+"Sacramento"
+],
+"alone": "California",
+"called": "California",
+"ok_alone": true,
+"ok_called": true,
+"answer": "California",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made The Pornographers?",
+"found": [
+"The Pornographers"
+],
+"alone": "Shohei Imamura",
+"called": "Shirley Clarke",
+"ok_alone": true,
+"ok_called": false,
+"answer": "Shohei Imamura",
+"set": "popqa"
+},
+{
+"q": "Which writer created Androcles and the Lion?",
+"found": [
+"Androcles and the Lion"
+],
+"alone": "Aesop",
+"called": "George Bernard Shaw",
+"ok_alone": false,
+"ok_called": true,
+"answer": "George Bernard Shaw",
+"set": "popqa"
+},
+{
+"q": "Name the faith of St. John Fisher College.",
+"found": [
+"St. John Fisher College"
+],
+"alone": "Catholic",
+"called": "Catholic",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Catholic Church",
+"set": "popqa"
+},
+{
+"q": "Name the capital city of Montenegro.",
+"found": [
+"Montenegro"
+],
+"alone": "Podgorica",
+"called": "Podgorica",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Podgorica",
+"set": "popqa"
+},
+{
+"q": "Of which region is Nan the capital?",
+"found": [
+"Nan"
+],
+"alone": "Nanjing",
+"called": "Quebec",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Nan",
+"set": "popqa"
+},
+{
+"q": "Name the capital city of Schleswig-Holstein.",
+"found": [
+"Schleswig-Holstein"
+],
+"alone": "Kiel",
+"called": "Kiel",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Kiel",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for Vincent.",
+"found": [
+"Vincent"
+],
+"alone": "I couldn't find any information on a person named Vincent.",
+"called": "Tim Burton",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Tim Burton",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind The Circle.",
+"found": [
+"The Circle"
+],
+"alone": "Chris Smith",
+"called": "Tim Brookes",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Jafar Panahi",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind The Watch.",
+"found": [],
+"alone": "Tim Burton",
+"called": "Tim Burton",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Shawn Levy",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made Ninja Gaiden?",
+"found": [
+"Ninja Gaiden"
+],
+"alone": "Tommy Lee Edwards",
+"called": "Tomohiro Nishikado",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Tomonobu Itagaki",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of The House of God?",
+"found": [
+"The House of God"
+],
+"alone": "Psychological Satire",
+"called": "Satire",
+"ok_alone": true,
+"ok_called": true,
+"answer": "satire",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of Believe?",
+"found": [
+"Believe"
+],
+"alone": "Pop",
+"called": "Pop",
+"ok_alone": false,
+"ok_called": false,
+"answer": "dance-pop",
+"set": "popqa"
+},
+{
+"q": "Name the person who composed Don.",
+"found": [
+"Don"
+],
+"alone": "Giuseppe Verdi",
+"called": "R.D. Burman",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Raghava Lawrence",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made October 1?",
+"found": [
+"October 1"
+],
+"alone": "Herman Yde-Boehm",
+"called": "Kunle Afolayan",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Kunle Afolayan",
+"set": "popqa"
+},
+{
+"q": "Name the person who composed Saagara Sangamam.",
+"found": [
+"Saagara Sangamam"
+],
+"alone": "M. S. Viswanathan",
+"called": "Ilaiyaraaja",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Ilaiyaraaja",
+"set": "popqa"
+},
+{
+"q": "Name the country where Brown University is found.",
+"found": [
+"Brown University"
+],
+"alone": "United States",
+"called": "United States of America",
+"ok_alone": true,
+"ok_called": true,
+"answer": "United States of America",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for The Walk.",
+"found": [
+"The Walk"
+],
+"alone": "Robert Zemeckis",
+"called": "Robert Zemeckis",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Robert Zemeckis",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind The Bow.",
+"found": [
+"The Bow"
+],
+"alone": "I couldn't find any information on \"The Bow\".",
+"called": "Kim Ki-duk",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Kim Ki-duk",
+"set": "popqa"
+},
+{
+"q": "Name the country where Rainbow Springs is found.",
+"found": [
+"Rainbow Springs"
+],
+"alone": "Florida",
+"called": "New Zealand",
+"ok_alone": false,
+"ok_called": false,
+"answer": "United States of America",
+"set": "popqa"
+},
+{
+"q": "Name the person who composed Norma.",
+"found": [
+"Norma"
+],
+"alone": "Vincenzo Bellini",
+"called": "Vincenzo Bellini",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Vincenzo Bellini",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for 200.",
+"found": [],
+"alone": "I couldn't find any information on a movie or TV show titled \"",
+"called": "I couldn't find any information on a movie or TV show titled \"",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Trey Parker",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind Final Destination.",
+"found": [
+"Final Destination"
+],
+"alone": "James Wong",
+"called": "Glen Morgan",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Glen Morgan",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind Prom.",
+"found": [
+"Prom"
+],
+"alone": "Nancy Meyers",
+"called": "Justin Bieber",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Ted Griffin",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind George Washington.",
+"found": [
+"George Washington"
+],
+"alone": "Dino De Laurentiis",
+"called": "David Mason",
+"ok_alone": false,
+"ok_called": false,
+"answer": "David Gordon Green",
+"set": "popqa"
+},
+{
+"q": "Name the sport of Madison.",
+"found": [
+"Madison"
+],
+"alone": "Badminton",
+"called": "Football",
+"ok_alone": false,
+"ok_called": false,
+"answer": "track cycling",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind Demons.",
+"found": [
+"Demons"
+],
+"alone": "Paul Oakenfold",
+"called": "Rick Rubin",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Alex da Kid",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind The Cat Returns.",
+"found": [
+"The Cat Returns"
+],
+"alone": "Takeshi Koike",
+"called": "Toshio Suzuki",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Toshio Suzuki",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for Angels & Demons.",
+"found": [
+"Angels & Demons"
+],
+"alone": "Dan Brown",
+"called": "David Koepp",
+"ok_alone": false,
+"ok_called": true,
+"answer": "David Koepp",
+"set": "popqa"
+},
+{
+"q": "Name the capital city of German East Africa.",
+"found": [
+"German East Africa"
+],
+"alone": "Dar es Salaam",
+"called": "Dar es Salaam",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Bagamoyo",
+"set": "popqa"
+},
+{
+"q": "Name the faith of Mark Twain.",
+"found": [
+"Mark Twain"
+],
+"alone": "Atheist",
+"called": "Mark Twain was not a person of faith, but rather a writer",
+"ok_alone": false,
+"ok_called": false,
+"answer": "atheism",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for The Rose.",
+"found": [
+"The Rose"
+],
+"alone": "Mark Tuller",
+"called": "Bill Forsyth",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Bo Goldman",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of Fire?",
+"found": [
+"Fire"
+],
+"alone": "Fantasy",
+"called": "Drama",
+"ok_alone": true,
+"ok_called": false,
+"answer": "fantasy",
+"set": "popqa"
+},
+{
+"q": "Name the capital city of Chinese Soviet Republic.",
+"found": [
+"Chinese Soviet Republic"
+],
+"alone": "I don't have information on a \"Chinese Soviet Republic\".",
+"called": "Ruijin",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Ruijin",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of Mario franchise?",
+"found": [
+"Mario franchise"
+],
+"alone": "Platformer",
+"called": "Platformer",
+"ok_alone": false,
+"ok_called": false,
+"answer": "role-playing video game",
+"set": "popqa"
+},
+{
+"q": "Name the person who composed The Split.",
+"found": [
+"The Split"
+],
+"alone": "I couldn't find any information on a well-known composition called \"The",
+"called": "Ben Frost",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Quincy Jones",
+"set": "popqa"
+},
+{
+"q": "Which writer created The Bicentennial Man?",
+"found": [
+"The Bicentennial Man"
+],
+"alone": "Isaac Asimov",
+"called": "Isaac Asimov",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Isaac Asimov",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made Evergreen?",
+"found": [],
+"alone": "I couldn't find any information on a film called \"Evergreen\".",
+"called": "I couldn't find any information on a film called \"Evergreen\".",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Victor Saville",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of Get Shorty?",
+"found": [
+"Get Shorty"
+],
+"alone": "Black Comedy",
+"called": "Comedy",
+"ok_alone": false,
+"ok_called": false,
+"answer": "comedy film",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made Cycle?",
+"found": [
+"Cycle"
+],
+"alone": "I couldn't find any information on a film called \"Cycle\".",
+"called": "John Ford",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Johny Antony",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of Sripada Pinakapani?",
+"found": [
+"Sripada Pinakapani"
+],
+"alone": "Sripada Pinakapani is a Telugu folk opera.",
+"called": "Carnatic music",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Carnatic music",
+"set": "popqa"
+},
+{
+"q": "Name the country where Chubu Centrair International Airport is found.",
+"found": [
+"Chubu Centrair International Airport"
+],
+"alone": "Japan",
+"called": "Japan",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Japan",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for Truth.",
+"found": [
+"Truth"
+],
+"alone": "James L. Brooks",
+"called": "James Vanderbilt",
+"ok_alone": false,
+"ok_called": true,
+"answer": "James Vanderbilt",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for The Killing.",
+"found": [
+"The Killing"
+],
+"alone": "Vince Gilligan",
+"called": "Dalton Wagner",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Lionel White",
+"set": "popqa"
+},
+{
+"q": "Name the capital city of Province of South Carolina.",
+"found": [
+"Province of South Carolina"
+],
+"alone": "I couldn't find any information on a \"Province of South Carolina\".",
+"called": "Columbia",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Charleston",
+"set": "popqa"
+},
+{
+"q": "Name the person who composed Over the Top.",
+"found": [
+"Over the Top"
+],
+"alone": "Sheena Easton",
+"called": "Giorgio Moroder and Tom Whitlock",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Giorgio Moroder",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of Haddaway?",
+"found": [
+"Haddaway"
+],
+"alone": "Dance/Euro House",
+"called": "Eurodance/Eurohouse",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Eurodance",
+"set": "popqa"
+},
+{
+"q": "Name the person who composed Maria.",
+"found": [
+"Maria"
+],
+"alone": "Plácido Domingo",
+"called": "Leonard Bernstein",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Leonard Bernstein",
+"set": "popqa"
+},
+{
+"q": "What is the job of Scott Z. Burns?",
+"found": [
+"Scott Z. Burns"
+],
+"alone": "Documentary filmmaker and producer.",
+"called": "Screenwriter and film producer.",
+"ok_alone": false,
+"ok_called": true,
+"answer": "screenwriter",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind X.",
+"found": [
+"X"
+],
+"alone": "Kanye West",
+"called": "Unknown",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Roger Corman",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for Leaving.",
+"found": [
+"Leaving"
+],
+"alone": "I couldn't find any information on a movie or TV show called \"",
+"called": "Catherine Corsini",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Catherine Corsini",
+"set": "popqa"
+},
+{
+"q": "Name the father of Brooke Hayward.",
+"found": [
+"Brooke Hayward"
+],
+"alone": "William L. Shirer",
+"called": "Leland Hayward",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Leland Hayward",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of The Driver?",
+"found": [
+"The Driver"
+],
+"alone": "Neo-Noir",
+"called": "Action Thriller",
+"ok_alone": false,
+"ok_called": false,
+"answer": "crime film",
+"set": "popqa"
+},
+{
+"q": "Of which region is Wa the capital?",
+"found": [
+"Wa"
+],
+"alone": "Sikkim",
+"called": "Upper West Region",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Upper West Region",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made The Invitation?",
+"found": [
+"The Invitation"
+],
+"alone": "Karyn Kusama",
+"called": "Karyn Kusama",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Karyn Kusama",
+"set": "popqa"
+},
+{
+"q": "Name the faith of Swedes.",
+"found": [
+"Swedes"
+],
+"alone": "Lutheranism",
+"called": "Lutheranism",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Lutheranism",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind Things to Come.",
+"found": [
+"Things to Come"
+],
+"alone": "David Lean",
+"called": "Alexander Korda",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Alexander Korda",
+"set": "popqa"
+},
+{
+"q": "What is the job of Erwin Schulhoff?",
+"found": [
+"Erwin Schulhoff"
+],
+"alone": "Czech composer and violinist.",
+"called": "Composer and pianist.",
+"ok_alone": true,
+"ok_called": true,
+"answer": "composer",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of The Loved Ones?",
+"found": [
+"The Loved Ones"
+],
+"alone": "Psychological Thriller",
+"called": "Horror, Dark Fantasy, and Comedy Horror.",
+"ok_alone": false,
+"ok_called": false,
+"answer": "horror film",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of 2001?",
+"found": [
+"2001"
+],
+"alone": "Science Fiction",
+"called": "Science Fiction",
+"ok_alone": false,
+"ok_called": false,
+"answer": "gangsta rap",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for The Hospital.",
+"found": [
+"The Hospital"
+],
+"alone": "John Schlesinger",
+"called": "Paddy Chayefsky",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Paddy Chayefsky",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind The Visitor.",
+"found": [
+"The Visitor"
+],
+"alone": "Morgan Neville",
+"called": "Giuseppe Tornatore",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Michael London",
+"set": "popqa"
+},
+{
+"q": "What is the birthplace of Julee Cruise?",
+"found": [
+"Julee Cruise"
+],
+"alone": "Seattle, Washington",
+"called": "Creston, Iowa",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Creston",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made Moon?",
+"found": [
+"Moon"
+],
+"alone": "Duncan Jones",
+"called": "Duncan Jones",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Duncan Jones",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind \"Them\".",
+"found": [],
+"alone": "Brian De Palma",
+"called": "Brian De Palma",
+"ok_alone": false,
+"ok_called": false,
+"answer": "King Diamond",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind The Champ.",
+"found": [
+"The Champ"
+],
+"alone": "Irwin Kostal",
+"called": "John Ford",
+"ok_alone": false,
+"ok_called": false,
+"answer": "King Vidor",
+"set": "popqa"
+},
+{
+"q": "Name the person who composed Cocktail.",
+"found": [
+"Cocktail"
+],
+"alone": "Rod Temperton",
+"called": "Jesse Nelson",
+"ok_alone": false,
+"ok_called": false,
+"answer": "J. Peter Robinson",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made Sarah's Key?",
+"found": [
+"Sarah's Key"
+],
+"alone": "Ari Folman",
+"called": "Gilles Paquet-Brenner",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Gilles Paquet-Brenner",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made Hop?",
+"found": [
+"Hop"
+],
+"alone": "Harold Ramis",
+"called": "Tim Hill",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Tim Hill",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind You Make Me.",
+"found": [
+"You Make Me"
+],
+"alone": "Max Martin",
+"called": "Avicii",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Avicii",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for Pixels.",
+"found": [
+"Pixels"
+],
+"alone": "Josh Miller",
+"called": "Tim Herlihy",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Tim Herlihy",
+"set": "popqa"
+},
+{
+"q": "Name the father of Johann Sebastian Bach.",
+"found": [
+"Johann Sebastian Bach"
+],
+"alone": "Johann Ambrosius Bach",
+"called": "Johann Ambrosius Bach",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Johann Ambrosius Bach",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made Monday?",
+"found": [
+"Monday"
+],
+"alone": "Barry Levinson",
+"called": "Hayao Miyazaki",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Kim Manners",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made Brazil?",
+"found": [
+"Brazil"
+],
+"alone": "Terry Gilliam",
+"called": "Terry Gilliam",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Terry Gilliam",
+"set": "popqa"
+},
+{
+"q": "Name the capital city of Nunavut.",
+"found": [
+"Nunavut"
+],
+"alone": "Iqaluit",
+"called": "Iqaluit",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Iqaluit",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of The Train?",
+"found": [
+"The Train"
+],
+"alone": "Thriller",
+"called": "War film",
+"ok_alone": true,
+"ok_called": true,
+"answer": "war film",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for Eyes of Laura Mars.",
+"found": [
+"Eyes of Laura Mars"
+],
+"alone": "David Koepp",
+"called": "John Carpenter",
+"ok_alone": false,
+"ok_called": true,
+"answer": "John Carpenter",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of Covers?",
+"found": [
+"Covers"
+],
+"alone": "Indie/Alternative",
+"called": "Covers",
+"ok_alone": false,
+"ok_called": false,
+"answer": "alternative metal",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made Cube?",
+"found": [
+"Cube"
+],
+"alone": "Vincenzo Natali",
+"called": "Vincenzo Natali",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Vincenzo Natali",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for The Ring.",
+"found": [
+"The Ring"
+],
+"alone": "Koji Suzuki",
+"called": "E. Max Frye",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Alfred Hitchcock",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of The Toy?",
+"found": [
+"The Toy"
+],
+"alone": "Dark Comedy",
+"called": "Comedy",
+"ok_alone": false,
+"ok_called": false,
+"answer": "comedy film",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for Where No One Has Gone Before.",
+"found": [
+"Where No One Has Gone Before"
+],
+"alone": "Harlan Ellison",
+"called": "Diane Duane",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Diane Duane",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind Tarzan's Greatest Adventure.",
+"found": [
+"Tarzan's Greatest Adventure"
+],
+"alone": "Sam Katzman",
+"called": "Syd Field",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Sy Weintraub",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind Candy.",
+"found": [
+"Candy"
+],
+"alone": "Robert Hirsch",
+"called": "The-Dream",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Margaret Fink",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of Egg?",
+"found": [
+"Egg"
+],
+"alone": "Experimental",
+"called": "Egg is a type of fruit.",
+"ok_alone": false,
+"ok_called": false,
+"answer": "progressive rock",
+"set": "popqa"
+},
+{
+"q": "Name the person who composed Piano Sonata No. 15.",
+"found": [
+"Piano Sonata No. 15"
+],
+"alone": "Ludwig van Beethoven",
+"called": "Ludwig van Beethoven",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Ludwig van Beethoven",
+"set": "popqa"
+},
+{
+"q": "Name the capital city of Spanish Empire.",
+"found": [
+"Spanish Empire"
+],
+"alone": "Madrid",
+"called": "Madrid",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Madrid",
+"set": "popqa"
+},
+{
+"q": "What is the birthplace of Steve Kerr?",
+"found": [
+"Steve Kerr"
+],
+"alone": "Beaver Falls, Pennsylvania",
+"called": "Beirut, Lebanon",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Beirut",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind Skin.",
+"found": [
+"Skin"
+],
+"alone": "Martin Terefe",
+"called": "The Prodigy",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Film4 Productions",
+"set": "popqa"
+},
+{
+"q": "Name the capital city of State of Vietnam.",
+"found": [
+"State of Vietnam"
+],
+"alone": "I couldn't find any information on a \"State of Vietnam\". Vietnam",
+"called": "Saigon",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Ho Chi Minh City",
+"set": "popqa"
+},
+{
+"q": "Name the person who composed Still Alive.",
+"found": [
+"Still Alive"
+],
+"alone": "Jonathan Coulton",
+"called": "Jonathan Coulton",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Jonathan Coulton",
+"set": "popqa"
+},
+{
+"q": "Name the father of Edward I of Portugal.",
+"found": [
+"Edward I of Portugal"
+],
+"alone": "Alfonso I of Portugal",
+"called": "John I of Portugal",
+"ok_alone": false,
+"ok_called": true,
+"answer": "John I of Portugal",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made Time Limit?",
+"found": [
+"Time Limit"
+],
+"alone": "John Frankenheimer",
+"called": "I couldn't find any information on a film called \"Time Limit\".",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Karl Malden",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made The Lucky One?",
+"found": [
+"The Lucky One"
+],
+"alone": "William Brent Bell",
+"called": "Scott Hicks",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Scott Hicks",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for United.",
+"found": [
+"United"
+],
+"alone": "Paul Greengrass",
+"called": "Chris Chibnall",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Chris Chibnall",
+"set": "popqa"
+},
+{
+"q": "Name the capital city of England.",
+"found": [
+"England"
+],
+"alone": "London",
+"called": "London",
+"ok_alone": true,
+"ok_called": true,
+"answer": "London",
+"set": "popqa"
+},
+{
+"q": "Name the capital city of Japan.",
+"found": [
+"Japan"
+],
+"alone": "Tokyo",
+"called": "Tokyo",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Tokyo",
+"set": "popqa"
+},
+{
+"q": "Name the father of Jason.",
+"found": [
+"Jason"
+],
+"alone": "Boreas",
+"called": "Zeus",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Aeson",
+"set": "popqa"
+},
+{
+"q": "Name the country where The Bountiful Company is found.",
+"found": [
+"The Bountiful Company"
+],
+"alone": "United States",
+"called": "United States",
+"ok_alone": true,
+"ok_called": true,
+"answer": "United States of America",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for The Mist.",
+"found": [
+"The Mist"
+],
+"alone": "Frank Darabont",
+"called": "Frank Darabont",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Stephen King",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind A Good Year.",
+"found": [
+"A Good Year"
+],
+"alone": "Paul Haggis",
+"called": "Ridley Scott",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Ridley Scott",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made The Crocodile's Dilemma?",
+"found": [
+"The Crocodile's Dilemma"
+],
+"alone": "I couldn't find any information on a film called \"The Crocodile",
+"called": "Adam Reed",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Adam Bernstein",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of No Direction Home?",
+"found": [
+"No Direction Home"
+],
+"alone": "Documentary",
+"called": "Documentary",
+"ok_alone": true,
+"ok_called": true,
+"answer": "documentary film",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for MASH.",
+"found": [
+"MASH"
+],
+"alone": "Larry Gelbart",
+"called": "Ring Lardner Jr.",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Ring Lardner",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made Serial?",
+"found": [
+"Serial"
+],
+"alone": "Sarah Koenig",
+"called": "Sarah Koenig",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Bill Persky",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made Enough?",
+"found": [
+"Enough"
+],
+"alone": "Sidney Lumet",
+"called": "Michael Apted",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Michael Apted",
+"set": "popqa"
+},
+{
+"q": "Which writer created Once An Eagle?",
+"found": [
+"Once An Eagle"
+],
+"alone": "Pat Conroy",
+"called": "Melton\n\n(Also, Melton was a pen name for Henry",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Anton Myrer",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of Arrival?",
+"found": [
+"Arrival"
+],
+"alone": "Science Fiction",
+"called": "Science Fiction",
+"ok_alone": false,
+"ok_called": false,
+"answer": "pop music",
+"set": "popqa"
+},
+{
+"q": "Name the person who composed Harbor Lights.",
+"found": [
+"Harbor Lights"
+],
+"alone": "Meredith Willson",
+"called": "Will Grosz",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Wilhelm Grosz",
+"set": "popqa"
+},
+{
+"q": "Name the person who composed Unbreakable.",
+"found": [
+"Unbreakable"
+],
+"alone": "James Newton Howard",
+"called": "James Newton Howard",
+"ok_alone": true,
+"ok_called": true,
+"answer": "James Newton Howard",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for Inside Out.",
+"found": [
+"Inside Out"
+],
+"alone": "Pete Docter",
+"called": "Pete Docter",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Ronnie del Carmen",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind Together.",
+"found": [
+"Together"
+],
+"alone": "Max Martin",
+"called": "Buckner Arrington",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Wes Craven",
+"set": "popqa"
+},
+{
+"q": "What is the birthplace of Margaret, Countess of Pembroke?",
+"found": [],
+"alone": "Wilton, Wiltshire",
+"called": "Wilton, Wiltshire",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Windsor Castle",
+"set": "popqa"
+},
+{
+"q": "Name the capital city of Namibia.",
+"found": [
+"Namibia"
+],
+"alone": "Windhoek",
+"called": "Windhoek",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Windhoek",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for 10 Years.",
+"found": [
+"10 Years"
+],
+"alone": "Dan Fogelman",
+"called": "Jamie Linden",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Jamie Linden",
+"set": "popqa"
+},
+{
+"q": "Which writer created Sentences?",
+"found": [],
+"alone": "Douglas Adams",
+"called": "Douglas Adams",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Peter Lombard",
+"set": "popqa"
+},
+{
+"q": "Name the father of Monthu.",
+"found": [
+"Monthu"
+],
+"alone": "I don't have information on Monthu.",
+"called": "Amun",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Amun",
+"set": "popqa"
+},
+{
+"q": "Name the father of Prince Erik, Duke of Västmanland.",
+"found": [
+"Prince Erik, Duke of Västmanland"
+],
+"alone": "I couldn't find any information on a Prince Erik, Duke of V",
+"called": "Prince Carl, Duke of Västmanland",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Gustaf V of Sweden",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind Jayam Manade Raa.",
+"found": [
+"Jayam Manade Raa"
+],
+"alone": "V. C. Shetty",
+"called": "Vamsy",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Daggubati Suresh Babu",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for Mass.",
+"found": [
+"Mass"
+],
+"alone": "Alan Becker",
+"called": "Francois Girard",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Raghava Lawrence",
+"set": "popqa"
+},
+{
+"q": "Name the faith of David Livingstone.",
+"found": [
+"David Livingstone"
+],
+"alone": "Christianity",
+"called": "Christianity",
+"ok_alone": false,
+"ok_called": false,
+"answer": "congregational church",
+"set": "popqa"
+},
+{
+"q": "What is the job of Leigh Whannell?",
+"found": [
+"Leigh Whannell"
+],
+"alone": "Screenwriter, director, and actor.",
+"called": "Screenwriter and film producer.",
+"ok_alone": true,
+"ok_called": true,
+"answer": "screenwriter",
+"set": "popqa"
+},
+{
+"q": "What is the job of Edward Francis Hutton?",
+"found": [
+"Edward Francis Hutton"
+],
+"alone": "Professor of History at Columbia University.",
+"called": "Financier and member of the British aristocracy.",
+"ok_alone": false,
+"ok_called": true,
+"answer": "financier",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made Cut?",
+"found": [
+"Cut"
+],
+"alone": "Robert Zemeckis",
+"called": "Kimble Rendall",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Kimble Rendall",
+"set": "popqa"
+},
+{
+"q": "Which writer created The Contrast?",
+"found": [
+"The Contrast"
+],
+"alone": "Edmund Burke",
+"called": "Royall Tyler",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Royall Tyler",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for Ivan.",
+"found": [],
+"alone": "I couldn't find any information on a person named Ivan, so I",
+"called": "I couldn't find any information on a person named Ivan, so I",
+"ok_alone": false,
+"ok_called": false,
+"answer": "R. Parthiepan",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for City Of.",
+"found": [
+"City Of"
+],
+"alone": "I couldn't find any information on a movie or TV show called \"",
+"called": "F. Scott Feinstadt",
+"ok_alone": false,
+"ok_called": false,
+"answer": "David Greenwalt",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made The Dove?",
+"found": [
+"The Dove"
+],
+"alone": "Yervant Gianikian",
+"called": "George M. Cohan",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Charles Jarrott",
+"set": "popqa"
+},
+{
+"q": "Name the person who composed Genius.",
+"found": [
+"Genius"
+],
+"alone": "Leonard Bernstein",
+"called": "Ludwig van Beethoven",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Joshua Sridhar",
+"set": "popqa"
+},
+{
+"q": "Of which region is Kingisepp the capital?",
+"found": [
+"Kingisepp"
+],
+"alone": "Leningrad Oblast",
+"called": "Kingisepp",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Kingiseppsky District",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of Mercy?",
+"found": [
+"Mercy"
+],
+"alone": "Darkwave",
+"called": "Drama",
+"ok_alone": false,
+"ok_called": false,
+"answer": "erotic thriller",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made The Day After?",
+"found": [
+"The Day After"
+],
+"alone": "Nick Grinde",
+"called": "Nicholas Meyer",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Nicholas Meyer",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for The Raid.",
+"found": [
+"The Raid"
+],
+"alone": "Gareth Evans",
+"called": "Gareth Evans",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Gareth Evans",
+"set": "popqa"
+},
+{
+"q": "Which writer created MÄR?",
+"found": [
+"MÄR"
+],
+"alone": "Rod Espinosa",
+"called": "Nobuyuki Anzai",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Nobuyuki Anzai",
+"set": "popqa"
+},
+{
+"q": "Which writer created The New Science?",
+"found": [
+"The New Science"
+],
+"alone": "Francis Bacon",
+"called": "Giambattista Vico",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Giambattista Vico",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind Clockwise.",
+"found": [
+"Clockwise"
+],
+"alone": "John Lasseter",
+"called": "Ronald Neame",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Michael Codron",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for The Chairman.",
+"found": [
+"The Chairman"
+],
+"alone": "I couldn't find any information on a person who wrote a script for",
+"called": "Benjamin Braddock",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Ben Maddow",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind The East.",
+"found": [
+"The East"
+],
+"alone": "Zachary Staron",
+"called": "Ridley Scott",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Ridley Scott",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of Touhou Project?",
+"found": [
+"Touhou Project"
+],
+"alone": "Visual Novel/Action/Adventure",
+"called": "Bullet Hell",
+"ok_alone": false,
+"ok_called": false,
+"answer": "shoot 'em up",
+"set": "popqa"
+},
+{
+"q": "Name the capital city of Kabul.",
+"found": [
+"Kabul"
+],
+"alone": "Kabul",
+"called": "Kabul",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Kabul",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of Christine?",
+"found": [
+"Christine"
+],
+"alone": "Gothic horror",
+"called": "Supernatural horror",
+"ok_alone": false,
+"ok_called": false,
+"answer": "horror literature",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of The Rite?",
+"found": [
+"The Rite"
+],
+"alone": "Supernatural horror",
+"called": "Supernatural horror",
+"ok_alone": false,
+"ok_called": false,
+"answer": "thriller",
+"set": "popqa"
+},
+{
+"q": "Name the capital city of Germany.",
+"found": [
+"Germany"
+],
+"alone": "Berlin",
+"called": "Berlin",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Berlin",
+"set": "popqa"
+},
+{
+"q": "Of which region is Mito the capital?",
+"found": [
+"Mito"
+],
+"alone": "Kanto",
+"called": "Kanto",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Ibaraki Prefecture",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for A Prophet.",
+"found": [
+"A Prophet"
+],
+"alone": "Abdellatif Kechiche",
+"called": "Thomas Harbin",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Jacques Audiard",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of Seed?",
+"found": [
+"Seed"
+],
+"alone": "Science Fiction",
+"called": "Horror",
+"ok_alone": false,
+"ok_called": false,
+"answer": "horror film",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind From Time to Time.",
+"found": [
+"From Time to Time"
+],
+"alone": "I couldn't find any information on a film called \"From Time to",
+"called": "Julia Pott",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Julian Fellowes",
+"set": "popqa"
+},
+{
+"q": "Of which region is Saga the capital?",
+"found": [
+"Saga"
+],
+"alone": "Saga is the capital of Saga Prefecture, which is located in the",
+"called": "Kyushu",
+"ok_alone": true,
+"ok_called": false,
+"answer": "Saga Domain",
+"set": "popqa"
+},
+{
+"q": "Name the sport of Amdy Faye.",
+"found": [
+"Amdy Faye"
+],
+"alone": "American Football",
+"called": "Football",
+"ok_alone": true,
+"ok_called": true,
+"answer": "association football",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for Last Night.",
+"found": [],
+"alone": "Ivan Reitman",
+"called": "Ivan Reitman",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Don McKellar",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made The Visit?",
+"found": [
+"The Visit"
+],
+"alone": "M. Night Shyamalan",
+"called": "M. Night Shyamalan",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Bernhard Wicki",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of The Visitor?",
+"found": [
+"The Visitor"
+],
+"alone": "Drama",
+"called": "Science Fiction",
+"ok_alone": false,
+"ok_called": false,
+"answer": "science fiction film",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for Elephant.",
+"found": [
+"Elephant"
+],
+"alone": "I couldn't find any information on a script for an Elephant.",
+"called": "Gus Van Sant",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Gus Van Sant",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of Draw the Line?",
+"found": [
+"Draw the Line"
+],
+"alone": "Hard rock",
+"called": "Hard rock",
+"ok_alone": true,
+"ok_called": true,
+"answer": "hard rock",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made The Wrath of God?",
+"found": [
+"The Wrath of God"
+],
+"alone": "Ringo Lehtinen",
+"called": "Ralph Nelson",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Ralph Nelson",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for Pride.",
+"found": [
+"Pride"
+],
+"alone": "Luke Goode",
+"called": "Stephen Beresford",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Stephen Beresford",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for The Clearing.",
+"found": [
+"The Clearing"
+],
+"alone": "Peter Berg",
+"called": "Pieter Jan Brugge",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Pieter Jan Brugge",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of Ceremony?",
+"found": [],
+"alone": "Experimental/Avant-garde",
+"called": "Experimental/Avant-garde",
+"ok_alone": false,
+"ok_called": false,
+"answer": "punk rock",
+"set": "popqa"
+},
+{
+"q": "Which writer created Hacker News?",
+"found": [
+"Hacker News"
+],
+"alone": "Sam Seder",
+"called": "Paul Graham",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Paul Graham",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made Cotton Comes to Harlem?",
+"found": [
+"Cotton Comes to Harlem"
+],
+"alone": "Barry Shear",
+"called": "Ossie Davis",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Ossie Davis",
+"set": "popqa"
+},
+{
+"q": "Name the mother of Horus.",
+"found": [
+"Horus"
+],
+"alone": "Isis",
+"called": "Hathor",
+"ok_alone": true,
+"ok_called": false,
+"answer": "Isis",
+"set": "popqa"
+},
+{
+"q": "What is the birthplace of JB Magsaysay?",
+"found": [
+"JB Magsaysay"
+],
+"alone": "Ilocos Sur, Philippines",
+"called": "I couldn't find any information on a person named JB Magsays",
+"ok_alone": false,
+"ok_called": false,
+"answer": "San Juan",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for Network.",
+"found": [
+"Network"
+],
+"alone": "Paddy Chayefsky",
+"called": "Paddy Chayefsky",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Paddy Chayefsky",
+"set": "popqa"
+},
+{
+"q": "Of which region is Halebidu the capital?",
+"found": [
+"Halebidu"
+],
+"alone": "Uttara Kannada",
+"called": "Malabar",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Hoysala Empire",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for Brighton Beach Memoirs.",
+"found": [
+"Brighton Beach Memoirs"
+],
+"alone": "Neil Simon",
+"called": "Neil Simon",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Neil Simon",
+"set": "popqa"
+},
+{
+"q": "Name the father of Ruby Stewart.",
+"found": [
+"Ruby Stewart"
+],
+"alone": "Ralph Stewart",
+"called": "Rod Stewart",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Rod Stewart",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind The Happening.",
+"found": [
+"The Happening"
+],
+"alone": "M. Night Shyamalan",
+"called": "M. Night Shyamalan",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Sam Mercer",
+"set": "popqa"
+},
+{
+"q": "Name the father of Anubis.",
+"found": [
+"Anubis"
+],
+"alone": "Nun",
+"called": "Osiris",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Osiris",
+"set": "popqa"
+},
+{
+"q": "Name the country where Joint European Torus is found.",
+"found": [
+"Joint European Torus"
+],
+"alone": "United Kingdom",
+"called": "United Kingdom",
+"ok_alone": true,
+"ok_called": true,
+"answer": "United Kingdom",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind Nuremberg Trials.",
+"found": [],
+"alone": "I cannot verify the producer behind the Nuremberg Trials.",
+"called": "I cannot verify the producer behind the Nuremberg Trials.",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Roman Karmen",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of Kite?",
+"found": [
+"Kite"
+],
+"alone": "Indie Rock",
+"called": "Action",
+"ok_alone": false,
+"ok_called": true,
+"answer": "action film",
+"set": "popqa"
+},
+{
+"q": "Of which region is Seattle the capital?",
+"found": [
+"Seattle"
+],
+"alone": "Washington",
+"called": "Washington",
+"ok_alone": false,
+"ok_called": false,
+"answer": "King County",
+"set": "popqa"
+},
+{
+"q": "Name the father of Karyn Kupcinet.",
+"found": [
+"Karyn Kupcinet"
+],
+"alone": "I couldn't find any information on Karyn Kupcinet's",
+"called": "Irv Kupcinet",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Irv Kupcinet",
+"set": "popqa"
+},
+{
+"q": "Which writer created The Way I Am?",
+"found": [
+"The Way I Am"
+],
+"alone": "Katherine Paterson",
+"called": "Eminem",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Eminem",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind I Love You, Man.",
+"found": [
+"I Love You, Man"
+],
+"alone": "Judd Apatow",
+"called": "Donald De Line",
+"ok_alone": false,
+"ok_called": false,
+"answer": "John Hamburg",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for The Pacific.",
+"found": [
+"The Pacific"
+],
+"alone": "Tom Hanks",
+"called": "Bruce Henderson",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Robert Leckie",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for Little Children.",
+"found": [
+"Little Children"
+],
+"alone": "Todd Louiso",
+"called": "Todd Field",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Tom Perrotta",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind Robbery.",
+"found": [],
+"alone": "I couldn't find any information on a film or TV show called \"",
+"called": "I couldn't find any information on a film or TV show called \"",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Michael Deeley",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind Justified.",
+"found": [
+"Justified"
+],
+"alone": "David Shore",
+"called": "Graham Yost",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Timbaland",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of The Shout?",
+"found": [
+"The Shout"
+],
+"alone": "Psychological drama",
+"called": "Horror",
+"ok_alone": false,
+"ok_called": false,
+"answer": "horror film",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of Ritual?",
+"found": [],
+"alone": "Survival horror",
+"called": "Survival horror",
+"ok_alone": false,
+"ok_called": false,
+"answer": "horror literature",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind The Square.",
+"found": [
+"The Square"
+],
+"alone": "Hans Petter Molvig",
+"called": "Lars von Trier",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Jehane Noujaim",
+"set": "popqa"
+},
+{
+"q": "Which writer created Crave?",
+"found": [
+"Crave"
+],
+"alone": "Liz Lochhead",
+"called": "Tracy Chevalier",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Sarah Kane",
+"set": "popqa"
+},
+{
+"q": "Name the person who composed Part of Me.",
+"found": [
+"Part of Me"
+],
+"alone": "Ariana Grande",
+"called": "Ladysmith Black Mambazo",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Katy Perry",
+"set": "popqa"
+},
+{
+"q": "Which writer created 1985?",
+"found": [
+"1985"
+],
+"alone": "Ray Bradbury",
+"called": "George Orwell",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Anthony Burgess",
+"set": "popqa"
+},
+{
+"q": "How would you classify the genre of Corrupted?",
+"found": [
+"Corrupted"
+],
+"alone": "Cyberpunk",
+"called": "Cyberpunk",
+"ok_alone": false,
+"ok_called": false,
+"answer": "doom metal",
+"set": "popqa"
+},
+{
+"q": "Name the father of Goldust.",
+"found": [
+"Goldust"
+],
+"alone": "Randy Savage",
+"called": "Dusty Rhodes",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Dusty Rhodes",
+"set": "popqa"
+},
+{
+"q": "Name the country where Severna Park is found.",
+"found": [
+"Severna Park"
+],
+"alone": "United States",
+"called": "United States",
+"ok_alone": true,
+"ok_called": true,
+"answer": "United States of America",
+"set": "popqa"
+},
+{
+"q": "Name the producer behind Baby.",
+"found": [],
+"alone": "Max Martin",
+"called": "Max Martin",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Tricky Stewart",
+"set": "popqa"
+},
+{
+"q": "Name the person who wrote the script for The Innocent.",
+"found": [],
+"alone": "John Boorman",
+"called": "John Boorman",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Ian McEwan",
+"set": "popqa"
+},
+{
+"q": "Name the mother of Alexander I of Yugoslavia.",
+"found": [
+"Alexander I of Yugoslavia"
+],
+"alone": "Olga of Serbia",
+"called": "Maria Terzic",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Princess Zorka of Montenegro",
+"set": "popqa"
+},
+{
+"q": "Name the sport of Margarita Louis-Dreyfus.",
+"found": [
+"Margarita Louis-Dreyfus"
+],
+"alone": "Equestrian",
+"called": "Sailing",
+"ok_alone": false,
+"ok_called": false,
+"answer": "association football",
+"set": "popqa"
+},
+{
+"q": "Which filmmaker made The Journey?",
+"found": [
+"The Journey"
+],
+"alone": "I couldn't find any information on a film called \"The Journey\".",
+"called": "Lars von Trier",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Anatole Litvak",
+"set": "popqa"
+},
+{
+"q": "Name the father of Abby Rockefeller.",
+"found": [
+"Abby Rockefeller"
+],
+"alone": "John D. Rockefeller",
+"called": "John D. Rockefeller",
+"ok_alone": false,
+"ok_called": false,
+"answer": "David Rockefeller",
+"set": "popqa"
+},
+{
+"q": "Which writer created The Italian?",
+"found": [
+"The Italian"
+],
+"alone": "Edith Wharton",
+"called": "Ann Radcliffe",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Ann Radcliffe",
+"set": "popqa"
+},
+{
+"q": "Name the author of the Malayalam novel Chemmeen.",
+"found": [
+"Chemmeen"
+],
+"alone": "T. S. K. Sreedas",
+"called": "Thakazhi Sivasankara Pillai",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Thakazhi Sivasankara Pillai",
+"set": "old"
+},
+{
+"q": "Name the author of the Telugu play Kanyasulkam.",
+"found": [
+"Kanyasulkam"
+],
+"alone": "Girish Karnad",
+"called": "Gurajada Adiseshagiri Rao",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Gurajada Apparao",
+"set": "old"
+},
+{
+"q": "Name the architect of the Lotus Temple in Delhi.",
+"found": [
+"Lotus Temple"
+],
+"alone": "Fariborz Sahba",
+"called": "Fariborz Sahba",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Fariborz Sahba",
+"set": "old"
+},
+{
+"q": "Name the first woman who received the Abel Prize.",
+"found": [
+"Abel Prize"
+],
+"alone": "Maryam Mirzakhani",
+"called": "Maryam Mirzakhani",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Karen Uhlenbeck",
+"set": "old"
+},
+{
+"q": "Name the highest peak of the Carpathians.",
+"found": [
+"Carpathians"
+],
+"alone": "Golubica",
+"called": "Gerlachovský štít",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Gerlachovský štít",
+"set": "old"
+},
+{
+"q": "Name the deepest lake in Europe.",
+"found": [
+"Europe"
+],
+"alone": "Lake Baikal",
+"called": "Lake Baikal",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Hornindalsvatnet",
+"set": "old"
+},
+{
+"q": "Name the composer of the Estonian national anthem.",
+"found": [
+"Estonian national anthem"
+],
+"alone": "Friedrich Silvert\n\n(However, it's worth noting that",
+"called": "Friedrich Silvert",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Fredrik Pacius",
+"set": "old"
+},
+{
+"q": "Name the author of Independent People, a novel from Iceland.",
+"found": [
+"Independent People"
+],
+"alone": "Halldór Laxness",
+"called": "Halldór Laxness",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Halldór Laxness",
+"set": "old"
+},
+{
+"q": "Name the longest river on the island of Borneo.",
+"found": [
+"Borneo"
+],
+"alone": "Bakka River",
+"called": "Kapuas River",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Kapuas River",
+"set": "old"
+},
+{
+"q": "What name did the sword of Charlemagne have?",
+"found": [
+"Charlemagne"
+],
+"alone": "Joyeuse",
+"called": "Joyeuse",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Joyeuse",
+"set": "old"
+},
+{
+"q": "Which bat species is the smallest of all?",
+"found": [
+"bat"
+],
+"alone": "Kitti's hog-nosed bat (Craseonycteris th",
+"called": "Kitti's hog-nosed bat (Craseonyx kitti",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Kitti's hog-nosed bat",
+"set": "old"
+},
+{
+"q": "Name the king who had the Thousand Pillar Temple in Hanamkonda built.",
+"found": [
+"Thousand Pillar Temple"
+],
+"alone": "I couldn't find any information on a king having the Thousand Pillar",
+"called": "Raja Narasimha I",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Rudra Deva",
+"set": "old"
+},
+{
+"q": "Name the main designer of the language Erlang.",
+"found": [
+"Erlang"
+],
+"alone": "Joe Armstrong",
+"called": "Joe Armstrong",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Joe Armstrong",
+"set": "old"
+},
+{
+"q": "Name the creator of the Rock Garden of Chandigarh.",
+"found": [
+"Rock Garden of Chandigarh"
+],
+"alone": "Burjor Mehta",
+"called": "Nek Chand",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Nek Chand",
+"set": "old"
+},
+{
+"q": "Name the largest lake of Ethiopia.",
+"found": [
+"Ethiopia"
+],
+"alone": "Lake Awassa",
+"called": "Lake Tana",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Lake Tana",
+"set": "old"
+},
+{
+"q": "Name the person who deciphered Linear B.",
+"found": [
+"Linear B"
+],
+"alone": "Michael Ventris",
+"called": "Michael Ventris",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Michael Ventris",
+"set": "old"
+},
+{
+"q": "Name the author of the Tamil epic Silappatikaram.",
+"found": [
+"Silappatikaram"
+],
+"alone": "Kampar Kattuvanar",
+"called": "Ilango Adigal",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Ilango Adigal",
+"set": "old"
+},
+{
+"q": "Name the first climber to reach the top of all fourteen mountains above 8,000 metres.",
+"found": [
+"fourteen mountains above 8,000 metres"
+],
+"alone": "Nirmal Purja",
+"called": "Reinhold Messner",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Reinhold Messner",
+"set": "old"
+},
+{
+"q": "Name the composer of The Lark Ascending.",
+"found": [
+"The Lark Ascending"
+],
+"alone": "Ralph Vaughan Williams",
+"called": "Ralph Vaughan Williams",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Ralph Vaughan Williams",
+"set": "old"
+},
+{
+"q": "Name the discoverer of Enceladus, a moon of Saturn.",
+"found": [
+"Enceladus"
+],
+"alone": "Giovanni Cassini",
+"called": "William Herschel",
+"ok_alone": false,
+"ok_called": true,
+"answer": "William Herschel",
+"set": "old"
+},
+{
+"q": "Which bird is the national bird of Papua New Guinea?",
+"found": [
+"Papua New Guinea"
+],
+"alone": "The Southern Cassowary.",
+"called": "Bird of Paradise",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Raggiana bird-of-paradise",
+"set": "old"
+},
+{
+"q": "Name the founder of the Asaf Jahi dynasty in Hyderabad.",
+"found": [
+"Asaf Jahi dynasty"
+],
+"alone": "Nizam-ul-Mulk Asaf Jah I",
+"called": "Mir Qamar-ud-din Mumtaz Khan",
+"ok_alone": true,
+"ok_called": false,
+"answer": "Nizam-ul-Mulk",
+"set": "old"
+},
+{
+"q": "Name the man who compiled the Kalevala.",
+"found": [
+"Kalevala"
+],
+"alone": "Ludvig Holberg",
+"called": "Elias Lönnrot",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Elias Lönnrot",
+"set": "old"
+},
+{
+"q": "Name the Italian city where Antonio Stradivari had his workshop.",
+"found": [
+"Antonio Stradivari"
+],
+"alone": "Cremona",
+"called": "Cremona",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Cremona",
+"set": "old"
+},
+{
+"q": "Name the producer behind The New World.",
+"found": [
+"The New World"
+],
+"alone": "Terence Malick",
+"called": "Emmanuelle De Maeyer",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Terrence Malick",
+"set": "many"
+},
+{
+"q": "Which filmmaker made The New World?",
+"found": [
+"The New World"
+],
+"alone": "Terrence Malick",
+"called": "Terrence Malick",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Terrence Malick",
+"set": "many"
+},
+{
+"q": "Name the person who wrote the script for The New World.",
+"found": [
+"The New World"
+],
+"alone": "John Miller",
+"called": "Terrence Malick",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Terrence Malick",
+"set": "many"
+},
+{
+"q": "Name the producer behind Rocky.",
+"found": [
+"Rocky"
+],
+"alone": "Robert Chartoff",
+"called": "Robert Chartoff",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Irwin Winkler",
+"set": "many"
+},
+{
+"q": "Name the person who wrote the script for Rocky.",
+"found": [
+"Rocky"
+],
+"alone": "Sylvester Stallone",
+"called": "Sylvester Stallone",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Sylvester Stallone",
+"set": "many"
+},
+{
+"q": "Name the person who composed Rocky.",
+"found": [
+"Rocky"
+],
+"alone": "Bill Conti",
+"called": "Bill Conti",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Bill Conti",
+"set": "many"
+},
+{
+"q": "Name the producer behind The Terminal.",
+"found": [
+"The Terminal"
+],
+"alone": "Steven Spielberg",
+"called": "Steven Spielberg",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Steven Spielberg",
+"set": "many"
+},
+{
+"q": "Which filmmaker made The Terminal?",
+"found": [
+"The Terminal"
+],
+"alone": "Steven Spielberg",
+"called": "Steven Spielberg",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Steven Spielberg",
+"set": "many"
+},
+{
+"q": "Name the person who wrote the script for The Terminal.",
+"found": [
+"The Terminal"
+],
+"alone": "Seth Rogen and Evan Goldberg",
+"called": "Steven Spielberg",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Jeff Nathanson",
+"set": "many"
+},
+{
+"q": "Name the producer behind Super.",
+"found": [
+"Super"
+],
+"alone": "Koji Yamamura",
+"called": "Kieron Menzies",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Akkineni Nagarjuna",
+"set": "many"
+},
+{
+"q": "Which filmmaker made Super?",
+"found": [
+"Super"
+],
+"alone": "James Gunn",
+"called": "James Gunn",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Puri Jagannadh",
+"set": "many"
+},
+{
+"q": "Name the person who composed Super.",
+"found": [
+"Super"
+],
+"alone": "I couldn't find any information on a person who composed a song or",
+"called": "I couldn't find any information on a person who composed a work called",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Sandeep Chowta",
+"set": "many"
+},
+{
+"q": "Name the producer behind Holes.",
+"found": [
+"Holes"
+],
+"alone": "Andrew Davis",
+"called": "Andrew Davis",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Mike Medavoy",
+"set": "many"
+},
+{
+"q": "Name the person who wrote the script for Holes.",
+"found": [
+"Holes"
+],
+"alone": "Louis Sachar",
+"called": "Louis Sachar",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Louis Sachar",
+"set": "many"
+},
+{
+"q": "Name the person who composed Holes.",
+"found": [
+"Holes"
+],
+"alone": "Louis Sachar",
+"called": "I couldn't find any information on a person who composed a work called",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Joel McNeely",
+"set": "many"
+},
+{
+"q": "Which filmmaker made The Judge?",
+"found": [
+"The Judge"
+],
+"alone": "David Dobkin",
+"called": "David Dobkin",
+"ok_alone": true,
+"ok_called": true,
+"answer": "David Dobkin",
+"set": "many"
+},
+{
+"q": "Name the person who wrote the script for The Judge.",
+"found": [
+"The Judge"
+],
+"alone": "David Scarpa",
+"called": "David Scarpa",
+"ok_alone": false,
+"ok_called": false,
+"answer": "David Dobkin",
+"set": "many"
+},
+{
+"q": "Name the person who composed The Judge.",
+"found": [
+"The Judge"
+],
+"alone": "Henry Purcell",
+"called": "John Williams",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Thomas Newman",
+"set": "many"
+},
+{
+"q": "Name the producer behind The Host.",
+"found": [
+"The Host"
+],
+"alone": "Joon-hwan Bae",
+"called": "Laeta Kalogridis",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Stephenie Meyer",
+"set": "many"
+},
+{
+"q": "Which filmmaker made The Host?",
+"found": [
+"The Host"
+],
+"alone": "Bong Joon-ho",
+"called": "Andrew Niccol",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Andrew Niccol",
+"set": "many"
+},
+{
+"q": "Name the person who wrote the script for The Host.",
+"found": [
+"The Host"
+],
+"alone": "Jane Goldman",
+"called": "Andrew Niccol",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Andrew Niccol",
+"set": "many"
+},
+{
+"q": "Name the producer behind PK.",
+"found": [
+"PK"
+],
+"alone": "A. R. Rahman",
+"called": "Vijay Prakash",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Rajkumar Hirani",
+"set": "many"
+},
+{
+"q": "Which filmmaker made PK?",
+"found": [
+"PK"
+],
+"alone": "Rajkumar Hirani",
+"called": "Rajkumar Hirani",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Rajkumar Hirani",
+"set": "many"
+},
+{
+"q": "Name the person who wrote the script for PK.",
+"found": [
+"PK"
+],
+"alone": "Rajkumar Hirani",
+"called": "Rajkumar Hirani",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Vidhu Vinod Chopra",
+"set": "many"
+},
+{
+"q": "Name the producer behind 2010: The Year We Make Contact.",
+"found": [
+"2010: The Year We Make Contact"
+],
+"alone": "David Giler",
+"called": "Peter Hyams",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Peter Hyams",
+"set": "many"
+},
+{
+"q": "Which filmmaker made 2010: The Year We Make Contact?",
+"found": [
+"2010: The Year We Make Contact"
+],
+"alone": "Peter Hyams",
+"called": "Peter Hyams",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Peter Hyams",
+"set": "many"
+},
+{
+"q": "Name the person who wrote the script for 2010: The Year We Make Contact.",
+"found": [
+"2010: The Year We Make Contact"
+],
+"alone": "David Koepp",
+"called": "Peter Hyams",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Peter Hyams",
+"set": "many"
+},
+{
+"q": "What is the job of Amitabh Bachchan?",
+"found": [
+"Amitabh Bachchan"
+],
+"alone": "Actor, Producer, Television Host, and Social Activist.",
+"called": "Actor, Philanthropist, and Entrepreneur.",
+"ok_alone": true,
+"ok_called": true,
+"answer": "film producer",
+"set": "many"
+},
+{
+"q": "Name the father of Amitabh Bachchan.",
+"found": [
+"Amitabh Bachchan"
+],
+"alone": "Tushar Bachchan",
+"called": "Harivansh Rai Bachchan",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Harivansh Rai Bachchan",
+"set": "many"
+},
+{
+"q": "Name the mother of Amitabh Bachchan.",
+"found": [
+"Amitabh Bachchan"
+],
+"alone": "Teji Bachchan",
+"called": "Teji Bachchan",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Teji Bachchan",
+"set": "many"
+},
+{
+"q": "Name the producer behind Nine.",
+"found": [
+"Nine"
+],
+"alone": "Roberto Benzi",
+"called": "Rob Marshall",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Rob Marshall",
+"set": "many"
+},
+{
+"q": "Which filmmaker made Nine?",
+"found": [
+"Nine"
+],
+"alone": "Rob Marshall",
+"called": "Rob Marshall",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Rob Marshall",
+"set": "many"
+},
+{
+"q": "Name the person who wrote the script for Nine.",
+"found": [
+"Nine"
+],
+"alone": "Roberto Caro Silva",
+"called": "Roberto Benigni",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Michael Tolkin",
+"set": "many"
+},
+{
+"q": "Name the producer behind Her.",
+"found": [
+"Her"
+],
+"alone": "Spencer Susser",
+"called": "Spike Jonze",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Spike Jonze",
+"set": "many"
+},
+{
+"q": "Which filmmaker made Her?",
+"found": [
+"Her"
+],
+"alone": "Spike Jonze",
+"called": "Spike Jonze",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Spike Jonze",
+"set": "many"
+},
+{
+"q": "Name the person who wrote the script for Her.",
+"found": [
+"Her"
+],
+"alone": "Spike Jonze",
+"called": "Spike Jonze",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Spike Jonze",
+"set": "many"
+},
+{
+"q": "Name the producer behind Kites.",
+"found": [
+"Kites"
+],
+"alone": "A.R. Rahman",
+"called": "Ramesh Sippy",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Rakesh Roshan",
+"set": "many"
+},
+{
+"q": "Which filmmaker made Kites?",
+"found": [
+"Kites"
+],
+"alone": "Rakeysh Mehra",
+"called": "Rakesh Roshan",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Anurag Basu",
+"set": "many"
+},
+{
+"q": "Name the person who wrote the script for Kites.",
+"found": [
+"Kites"
+],
+"alone": "R. Verma",
+"called": "Rajkumar Rao",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Anurag Basu",
+"set": "many"
+},
+{
+"q": "Name the producer behind The Sting.",
+"found": [
+"The Sting"
+],
+"alone": "Paul Newman",
+"called": "David Lean",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Tony Bill",
+"set": "many"
+},
+{
+"q": "Which filmmaker made The Sting?",
+"found": [
+"The Sting"
+],
+"alone": "George Roy Hill",
+"called": "George Roy Hill",
+"ok_alone": true,
+"ok_called": true,
+"answer": "George Roy Hill",
+"set": "many"
+},
+{
+"q": "Name the person who composed The Sting.",
+"found": [
+"The Sting"
+],
+"alone": "Paul Simon",
+"called": "Scott Joplin",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Marvin Hamlisch",
+"set": "many"
+},
+{
+"q": "Name the producer behind Toy Story.",
+"found": [
+"Toy Story"
+],
+"alone": "John Lasseter",
+"called": "Don L. Davis",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Ralph Guggenheim",
+"set": "many"
+},
+{
+"q": "Name the person who wrote the script for Toy Story.",
+"found": [
+"Toy Story"
+],
+"alone": "John Lasseter",
+"called": "John Lasseter",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Andrew Stanton",
+"set": "many"
+},
+{
+"q": "Name the person who composed Toy Story.",
+"found": [
+"Toy Story"
+],
+"alone": "Randy Newman",
+"called": "Randy Newman",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Randy Newman",
+"set": "many"
+},
+{
+"q": "Name the producer behind Blow.",
+"found": [
+"Blow"
+],
+"alone": "Brian De Palma",
+"called": "Ted Demme",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Ted Demme",
+"set": "many"
+},
+{
+"q": "Which filmmaker made Blow?",
+"found": [
+"Blow"
+],
+"alone": "Ted Demme",
+"called": "Ted Demme",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Ted Demme",
+"set": "many"
+},
+{
+"q": "Name the person who wrote the script for Blow.",
+"found": [
+"Blow"
+],
+"alone": "John McTiernan",
+"called": "David Ayer",
+"ok_alone": false,
+"ok_called": false,
+"answer": "David McKenna",
+"set": "many"
+},
+{
+"q": "Name the producer behind The Holiday.",
+"found": [
+"The Holiday"
+],
+"alone": "Nancy Meyers",
+"called": "Nancy Meyers",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Columbia Pictures",
+"set": "many"
+},
+{
+"q": "Which filmmaker made The Holiday?",
+"found": [
+"The Holiday"
+],
+"alone": "Nancy Meyers",
+"called": "Nancy Meyers",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Nancy Meyers",
+"set": "many"
+},
+{
+"q": "Name the person who wrote the script for The Holiday.",
+"found": [
+"The Holiday"
+],
+"alone": "Cameron Crowe",
+"called": "Nancy Meyers",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Nancy Meyers",
+"set": "many"
+},
+{
+"q": "Name the producer behind Disney's The Kid.",
+"found": [
+"Disney's The Kid"
+],
+"alone": "David Kirschner",
+"called": "Robert Zemeckis",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Jon Turteltaub",
+"set": "many"
+},
+{
+"q": "Which filmmaker made Disney's The Kid?",
+"found": [
+"Disney's The Kid"
+],
+"alone": "Jon Turteltaub",
+"called": "Jon Turteltaub",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Jon Turteltaub",
+"set": "many"
+},
+{
+"q": "Name the person who wrote the script for Disney's The Kid.",
+"found": [
+"Disney's The Kid"
+],
+"alone": "John Gatins",
+"called": "Jon Turteltaub",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Audrey Wells",
+"set": "many"
+},
+{
+"q": "Name the producer behind The Wiz.",
+"found": [
+"The Wiz"
+],
+"alone": "Betty Comden and Adolph Green",
+"called": "Rob Cohen",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Rob Cohen",
+"set": "many"
+},
+{
+"q": "Name the person who wrote the script for The Wiz.",
+"found": [
+"The Wiz"
+],
+"alone": "William F. Brown",
+"called": "Joel Schumacher",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Joel Schumacher",
+"set": "many"
+},
+{
+"q": "Name the person who composed The Wiz.",
+"found": [
+"The Wiz"
+],
+"alone": "William F. Brown",
+"called": "Charlie Smalls",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Quincy Jones",
+"set": "many"
+},
+{
+"q": "Name the producer behind The Wild Life.",
+"found": [],
+"alone": "David Fincher",
+"called": "David Fincher",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Cameron Crowe",
+"set": "many"
+},
+{
+"q": "Which filmmaker made The Wild Life?",
+"found": [],
+"alone": "Don Bluth",
+"called": "Don Bluth",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Art Linson",
+"set": "many"
+},
+{
+"q": "Name the person who composed The Wild Life.",
+"found": [],
+"alone": "Ravi Shankar",
+"called": "Ravi Shankar",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Eddie Van Halen",
+"set": "many"
+},
+{
+"q": "Name the producer behind Sweet Home.",
+"found": [
+"Home"
+],
+"alone": "Lee Myung-seok",
+"called": "Tayari Jones",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Jūzō Itami",
+"set": "many"
+},
+{
+"q": "Which filmmaker made Sweet Home?",
+"found": [
+"Home"
+],
+"alone": "Park Chan-wook",
+"called": "Shirin Neshat",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Kiyoshi Kurosawa",
+"set": "many"
+},
+{
+"q": "Name the person who wrote the script for Sweet Home.",
+"found": [
+"Home"
+],
+"alone": "I couldn't find any information on a well-known TV show or movie",
+"called": "Shirley Hazzard",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Kiyoshi Kurosawa",
+"set": "many"
+},
+{
+"q": "Name the producer behind Butterfly.",
+"found": [],
+"alone": "Max Martin",
+"called": "Max Martin",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Matt Cimber",
+"set": "many"
+},
+{
+"q": "Which filmmaker made Butterfly?",
+"found": [],
+"alone": "Wim Wenders",
+"called": "Wim Wenders",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Matt Cimber",
+"set": "many"
+},
+{
+"q": "Name the person who composed Butterfly.",
+"found": [],
+"alone": "Antonín Dvořák",
+"called": "Antonín Dvořák",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Ennio Morricone",
+"set": "many"
+},
+{
+"q": "Name the producer behind Chef.",
+"found": [
+"Chef"
+],
+"alone": "Jon Favreau",
+"called": "Jon Favreau",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Jon Favreau",
+"set": "many"
+},
+{
+"q": "Which filmmaker made Chef?",
+"found": [
+"Chef"
+],
+"alone": "Jon Favreau",
+"called": "Jon Favreau",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Jon Favreau",
+"set": "many"
+},
+{
+"q": "Name the person who wrote the script for Chef.",
+"found": [
+"Chef"
+],
+"alone": "Jon Poll",
+"called": "Jon Favreau",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Jon Favreau",
+"set": "many"
+},
+{
+"q": "Name the producer behind Control.",
+"found": [
+"Control"
+],
+"alone": "Jens Fischer",
+"called": "Remi Korhonen",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Anton Corbijn",
+"set": "many"
+},
+{
+"q": "Name the person who wrote the script for Control.",
+"found": [
+"Control"
+],
+"alone": "Simon Evans",
+"called": "Remi Lefebvre",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Matt Greenhalgh",
+"set": "many"
+},
+{
+"q": "Name the person who composed Control.",
+"found": [
+"Control"
+],
+"alone": "Brian Eno",
+"called": "Hideo Kojima",
+"ok_alone": false,
+"ok_called": false,
+"answer": "New Order",
+"set": "many"
+},
+{
+"q": "Which filmmaker made Rebel?",
+"found": [],
+"alone": "John McTiernan",
+"called": "John McTiernan",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Raghava Lawrence",
+"set": "many"
+},
+{
+"q": "Name the person who wrote the script for Rebel.",
+"found": [],
+"alone": "I couldn't find any information on a person who wrote a script for",
+"called": "I couldn't find any information on a person who wrote a script for",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Raghava Lawrence",
+"set": "many"
+},
+{
+"q": "Name the person who composed Rebel.",
+"found": [],
+"alone": "John Williams",
+"called": "John Williams",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Raghava Lawrence",
+"set": "many"
+},
+{
+"q": "Name the producer behind The Firm.",
+"found": [
+"The Firm"
+],
+"alone": "David Cronenberg",
+"called": "Gary Scott Thompson",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Sydney Pollack",
+"set": "many"
+},
+{
+"q": "Name the person who wrote the script for The Firm.",
+"found": [
+"The Firm"
+],
+"alone": "David Rabe",
+"called": "David Frann\n\n(However, the screenplay was written by David Fr",
+"ok_alone": false,
+"ok_called": false,
+"answer": "John Grisham",
+"set": "many"
+},
+{
+"q": "Name the person who composed The Firm.",
+"found": [
+"The Firm"
+],
+"alone": "Maurice Ravel",
+"called": "Dave Grusin",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Dave Grusin",
+"set": "many"
+},
+{
+"q": "Name the producer behind A.I. Artificial Intelligence.",
+"found": [
+"A.I. Artificial Intelligence"
+],
+"alone": "Stanley Kubrick",
+"called": "Steven Spielberg",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Bonnie Curtis",
+"set": "many"
+},
+{
+"q": "Which filmmaker made A.I. Artificial Intelligence?",
+"found": [
+"A.I. Artificial Intelligence"
+],
+"alone": "Steven Spielberg",
+"called": "Steven Spielberg",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Steven Spielberg",
+"set": "many"
+},
+{
+"q": "Name the person who wrote the script for A.I. Artificial Intelligence.",
+"found": [
+"A.I. Artificial Intelligence"
+],
+"alone": "Stanislaw Lem",
+"called": "Ian Watson",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Steven Spielberg",
+"set": "many"
+},
+{
+"q": "What is the job of Michael Jackson?",
+"found": [
+"Michael Jackson"
+],
+"alone": "Singer, songwriter, and performer.",
+"called": "Michael Jackson was a singer, songwriter, and dancer, best known as",
+"ok_alone": true,
+"ok_called": true,
+"answer": "actor",
+"set": "many"
+},
+{
+"q": "Name the father of Michael Jackson.",
+"found": [
+"Michael Jackson"
+],
+"alone": "Joseph Walter Jackson",
+"called": "Joseph Walter Jackson",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Joe Jackson",
+"set": "many"
+},
+{
+"q": "Name the mother of Michael Jackson.",
+"found": [
+"Michael Jackson"
+],
+"alone": "Katherine Esther Jackson",
+"called": "Katherine Esther Jackson",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Katherine Jackson",
+"set": "many"
+},
+{
+"q": "Name the producer behind Shaft.",
+"found": [
+"Shaft"
+],
+"alone": "Gordon Carroll",
+"called": "Joel Silver",
+"ok_alone": false,
+"ok_called": false,
+"answer": "John Singleton",
+"set": "many"
+},
+{
+"q": "Which filmmaker made Shaft?",
+"found": [
+"Shaft"
+],
+"alone": "Gordon Parks",
+"called": "Gordon Parks",
+"ok_alone": false,
+"ok_called": false,
+"answer": "John Singleton",
+"set": "many"
+},
+{
+"q": "Name the person who wrote the script for Shaft.",
+"found": [
+"Shaft"
+],
+"alone": "Richard B. Sherman",
+"called": "Ernest Tidy",
+"ok_alone": false,
+"ok_called": false,
+"answer": "John Singleton",
+"set": "many"
+},
+{
+"q": "Name the producer behind Trance.",
+"found": [
+"Trance"
+],
+"alone": "I couldn't find any information on a producer named Trance.",
+"called": "James Ford",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Danny Boyle",
+"set": "many"
+},
+{
+"q": "Which filmmaker made Trance?",
+"found": [
+"Trance"
+],
+"alone": "Danny Boyle",
+"called": "Danny Boyle",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Danny Boyle",
+"set": "many"
+},
+{
+"q": "Name the person who wrote the script for Trance.",
+"found": [
+"Trance"
+],
+"alone": "Joe Ahearne",
+"called": "Joe Ahearne",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Joe Ahearne",
+"set": "many"
+},
+{
+"q": "Name the country where Tori is found.",
+"found": [],
+"alone": "Australia",
+"called": "Australia",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Estonia",
+"set": "land"
+},
+{
+"q": "Name the country where Seed 97.5 FM is found.",
+"found": [
+"Seed 97.5 FM"
+],
+"alone": "Canada",
+"called": "Ghana",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Thailand",
+"set": "land"
+},
+{
+"q": "Name the country where Hudson is found.",
+"found": [
+"Hudson"
+],
+"alone": "Canada",
+"called": "Hudson is found in Canada.",
+"ok_alone": false,
+"ok_called": false,
+"answer": "United States of America",
+"set": "land"
+},
+{
+"q": "Name the country where Plate is found.",
+"found": [],
+"alone": "Australia",
+"called": "Australia",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Germany",
+"set": "land"
+},
+{
+"q": "Name the country where New England is found.",
+"found": [
+"New England"
+],
+"alone": "United States",
+"called": "United States",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Australia",
+"set": "land"
+},
+{
+"q": "Name the country where Almedina is found.",
+"found": [],
+"alone": "Almedina is found in Croatia.",
+"called": "Almedina is found in Croatia.",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Portugal",
+"set": "land"
+},
+{
+"q": "Name the country where Order of Saints Cyril and Methodius is found.",
+"found": [
+"Order of Saints Cyril and Methodius"
+],
+"alone": "Slovakia",
+"called": "Bulgaria",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Bulgaria",
+"set": "land"
+},
+{
+"q": "Name the country where Gy is found.",
+"found": [
+"Gy"
+],
+"alone": "Cambodia",
+"called": "Hungary",
+"ok_alone": false,
+"ok_called": false,
+"answer": "France",
+"set": "land"
+},
+{
+"q": "Name the country where Cové is found.",
+"found": [
+"Cové"
+],
+"alone": "France",
+"called": "Benin",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Benin",
+"set": "land"
+},
+{
+"q": "Name the country where Cora is found.",
+"found": [
+"Cora"
+],
+"alone": "Iceland",
+"called": "Croatia",
+"ok_alone": false,
+"ok_called": false,
+"answer": "United States of America",
+"set": "land"
+},
+{
+"q": "Name the country where Vapa is found.",
+"found": [],
+"alone": "Bulgaria",
+"called": "Bulgaria",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Serbia",
+"set": "land"
+},
+{
+"q": "Name the country where Abkhaz is found.",
+"found": [
+"Abkhaz"
+],
+"alone": "Georgia",
+"called": "Georgia",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Jordan",
+"set": "land"
+},
+{
+"q": "Name the country where Dragočaj is found.",
+"found": [
+"Dragočaj"
+],
+"alone": "Croatia",
+"called": "Bosnia and Herzegovina",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Bosnia and Herzegovina",
+"set": "land"
+},
+{
+"q": "Name the country where Vaiea is found.",
+"found": [],
+"alone": "Tonga",
+"called": "Tonga",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Niue",
+"set": "land"
+},
+{
+"q": "Name the country where Punghina is found.",
+"found": [
+"Punghina"
+],
+"alone": "I couldn't find any information on a place called \"Pungh",
+"called": "Romania",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Romania",
+"set": "land"
+},
+{
+"q": "Name the country where Lent is found.",
+"found": [
+"Lent"
+],
+"alone": "Romania",
+"called": "Lithuania",
+"ok_alone": false,
+"ok_called": false,
+"answer": "France",
+"set": "land"
+},
+{
+"q": "Name the country where El Carmen Rivero Tórrez is found.",
+"found": [
+"El Carmen Rivero Tórrez"
+],
+"alone": "Mexico",
+"called": "Bolivia",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Bolivia",
+"set": "land"
+},
+{
+"q": "Name the country where Al-Fajr Arabsalim is found.",
+"found": [
+"Al-Fajr Arabsalim"
+],
+"alone": "Egypt",
+"called": "Lebanon",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Lebanon",
+"set": "land"
+},
+{
+"q": "Name the country where Pacific Academy is found.",
+"found": [],
+"alone": "United States",
+"called": "United States",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Canada",
+"set": "land"
+},
+{
+"q": "Name the country where Ban On is found.",
+"found": [],
+"alone": "India",
+"called": "India",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Thailand",
+"set": "land"
+},
+{
+"q": "Name the country where Devon is found.",
+"found": [
+"Devon"
+],
+"alone": "United Kingdom",
+"called": "England",
+"ok_alone": true,
+"ok_called": false,
+"answer": "United Kingdom",
+"set": "land"
+},
+{
+"q": "Name the country where Minister for Health is found.",
+"found": [
+"Minister for Health"
+],
+"alone": "Ireland",
+"called": "Ireland",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Australia",
+"set": "land"
+},
+{
+"q": "Name the country where Khafr County is found.",
+"found": [
+"Khafr County"
+],
+"alone": "I couldn't find any information on a place called \"Khafr",
+"called": "Iran",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Iran",
+"set": "land"
+},
+{
+"q": "Name the country where Karimu is found.",
+"found": [
+"Karimu"
+],
+"alone": "Kenya",
+"called": "Tanzania",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Iran",
+"set": "land"
+},
+{
+"q": "Name the country where CBE SA is found.",
+"found": [
+"CBE SA"
+],
+"alone": "South Africa",
+"called": "Switzerland",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Ethiopia",
+"set": "land"
+},
+{
+"q": "Name the country where Bell is found.",
+"found": [
+"Bell"
+],
+"alone": "Canada",
+"called": "Canada",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Germany",
+"set": "land"
+},
+{
+"q": "Name the country where One Nation is found.",
+"found": [
+"One Nation"
+],
+"alone": "Australia",
+"called": "Australia",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Israel",
+"set": "land"
+},
+{
+"q": "Name the country where Ago is found.",
+"found": [],
+"alone": "Ghana",
+"called": "Ghana",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Japan",
+"set": "land"
+},
+{
+"q": "Name the country where Laxmipur, Mahakali is found.",
+"found": [
+"Laxmipur, Mahakali"
+],
+"alone": "Nepal",
+"called": "Nepal",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Nepal",
+"set": "land"
+},
+{
+"q": "Name the country where Archipelago Museum is found.",
+"found": [
+"Archipelago Museum"
+],
+"alone": "Indonesia",
+"called": "Sweden",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Finland",
+"set": "land"
+},
+{
+"q": "Name the country where Reppisch is found.",
+"found": [
+"Reppisch"
+],
+"alone": "Germany",
+"called": "Germany",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Switzerland",
+"set": "land"
+},
+{
+"q": "Name the country where Scott is found.",
+"found": [
+"Scott"
+],
+"alone": "Scotland",
+"called": "United States",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Canada",
+"set": "land"
+},
+{
+"q": "Name the country where Uñón District is found.",
+"found": [
+"Uñón District"
+],
+"alone": "Peru",
+"called": "Peru",
+"ok_alone": true,
+"ok_called": true,
+"answer": "Peru",
+"set": "land"
+},
+{
+"q": "Name the country where Eros Airport is found.",
+"found": [
+"Eros Airport"
+],
+"alone": "Cyprus",
+"called": "Namibia",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Namibia",
+"set": "land"
+},
+{
+"q": "Name the country where Pira is found.",
+"found": [
+"Pira"
+],
+"alone": "Brazil",
+"called": "Papua New Guinea",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Spain",
+"set": "land"
+},
+{
+"q": "Name the country where El Salvador is found.",
+"found": [
+"El Salvador"
+],
+"alone": "Central America",
+"called": "El Salvador is found in El Salvador is found in El Salvador is found",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Chile",
+"set": "land"
+},
+{
+"q": "Name the country where Re is found.",
+"found": [
+"Re"
+],
+"alone": "Romania",
+"called": "Norway",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Italy",
+"set": "land"
+},
+{
+"q": "Name the country where Morales de Campos is found.",
+"found": [
+"Morales de Campos"
+],
+"alone": "Brazil",
+"called": "Morocco",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Spain",
+"set": "land"
+},
+{
+"q": "Name the country where Taia River is found.",
+"found": [
+"Taia River"
+],
+"alone": "New Zealand",
+"called": "New Zealand",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Romania",
+"set": "land"
+},
+{
+"q": "Name the country where Ch'uch'u Apachita is found.",
+"found": [
+"Ch'uch'u Apachita"
+],
+"alone": "Peru",
+"called": "Peru",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Bolivia",
+"set": "land"
+},
+{
+"q": "Name the country where Tura is found.",
+"found": [
+"Tura"
+],
+"alone": "India",
+"called": "Egypt",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Egypt",
+"set": "land"
+},
+{
+"q": "Name the country where Zli Dol is found.",
+"found": [
+"Zli Dol"
+],
+"alone": "Bhutan",
+"called": "Bosnia and Herzegovina",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Serbia",
+"set": "land"
+},
+{
+"q": "Name the country where Dharapani is found.",
+"found": [
+"Dharapani"
+],
+"alone": "India",
+"called": "Nepal",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Nepal",
+"set": "land"
+},
+{
+"q": "Name the country where Park metro station is found.",
+"found": [
+"Park metro station"
+],
+"alone": "South Korea",
+"called": "South Korea",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Belgium",
+"set": "land"
+},
+{
+"q": "Name the country where Eeuwfeestkliniek is found.",
+"found": [
+"Eeuwfeestkliniek"
+],
+"alone": "Netherlands",
+"called": "Netherlands",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Belgium",
+"set": "land"
+},
+{
+"q": "Name the country where Veliko Korenovo is found.",
+"found": [],
+"alone": "Bulgaria",
+"called": "Bulgaria",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Croatia",
+"set": "land"
+},
+{
+"q": "Name the country where Cave is found.",
+"found": [],
+"alone": "Australia",
+"called": "Australia",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Italy",
+"set": "land"
+},
+{
+"q": "Name the country where Mali is found.",
+"found": [
+"Mali"
+],
+"alone": "West Africa",
+"called": "Mali is found in Mali.",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Guinea",
+"set": "land"
+},
+{
+"q": "Name the country where National Assembly is found.",
+"found": [
+"National Assembly"
+],
+"alone": "India",
+"called": "France",
+"ok_alone": false,
+"ok_called": false,
+"answer": "Nicaragua",
+"set": "land"
+},
+{
+"q": "Name the country where Altimo is found.",
+"found": [
+"Altimo"
+],
+"alone": "Romania",
+"called": "Russia",
+"ok_alone": false,
+"ok_called": true,
+"answer": "Russia",
+"set": "land"
+},
+{
+"q": "I want to use a2b_hex in Python. Which module do I import it from?",
+"found": [
+"a2b_hex"
+],
+"alone": "You don't need to import a2b_hex from any module,",
+"called": "`binascii`",
+"ok_alone": false,
+"ok_called": true,
+"answer": "binascii",
+"set": "code"
+},
+{
+"q": "I want to use pause in Python. Which module do I import it from?",
+"found": [
+"pause"
+],
+"alone": "time",
+"called": "signal",
+"ok_alone": false,
+"ok_called": true,
+"answer": "signal",
+"set": "code"
+},
+{
+"q": "I want to use iter_importers in Python. Which module do I import it from?",
+"found": [
+"iter_importers"
+],
+"alone": "import importlib.abc",
+"called": "import importlib.abc",
+"ok_alone": false,
+"ok_called": false,
+"answer": "pkgutil",
+"set": "code"
+},
+{
+"q": "I want to use getargs in Python. Which module do I import it from?",
+"found": [
+"getargs"
+],
+"alone": "argparse",
+"called": "urllib.parse",
+"ok_alone": false,
+"ok_called": false,
+"answer": "inspect",
+"set": "code"
+},
+{
+"q": "I want to use ThreadingMixIn in Python. Which module do I import it from?",
+"found": [
+"ThreadingMixIn"
+],
+"alone": "threading",
+"called": "socketserver",
+"ok_alone": false,
+"ok_called": true,
+"answer": "socketserver",
+"set": "code"
+},
+{
+"q": "I want to use ismethodwrapper in Python. Which module do I import it from?",
+"found": [
+"ismethodwrapper"
+],
+"alone": "`isinstance`",
+"called": "`isinstance`",
+"ok_alone": false,
+"ok_called": false,
+"answer": "inspect",
+"set": "code"
+},
+{
+"q": "I want to use AlertDescription in Python. Which module do I import it from?",
+"found": [
+"AlertDescription"
+],
+"alone": "You don't need to import it from any module, `AlertDescription",
+"called": "`ssl`",
+"ok_alone": false,
+"ok_called": true,
+"answer": "ssl",
+"set": "code"
+},
+{
+"q": "I want to use Slice in Python. Which module do I import it from?",
+"found": [
+"Slice"
+],
+"alone": "`from typing import Slice`",
+"called": "`import slice`",
+"ok_alone": false,
+"ok_called": false,
+"answer": "ast",
+"set": "code"
+},
+{
+"q": "I want to use Catalog in Python. Which module do I import it from?",
+"found": [],
+"alone": "`from catalog import Catalog`",
+"called": "`from catalog import Catalog`",
+"ok_alone": false,
+"ok_called": false,
+"answer": "gettext",
+"set": "code"
+},
+{
+"q": "I want to use NormalDist in Python. Which module do I import it from?",
+"found": [
+"NormalDist"
+],
+"alone": "scipy",
+"called": "statistics",
+"ok_alone": false,
+"ok_called": true,
+"answer": "statistics",
+"set": "code"
+},
+{
+"q": "I want to use textdomain in Python. Which module do I import it from?",
+"found": [
+"textdomain"
+],
+"alone": "glib",
+"called": "gettext",
+"ok_alone": false,
+"ok_called": true,
+"answer": "gettext",
+"set": "code"
+},
+{
+"q": "I want to use Options in Python. Which module do I import it from?",
+"found": [
+"Options"
+],
+"alone": "`options` is not a module in Python. You should use `",
+"called": "`subprocess`",
+"ok_alone": false,
+"ok_called": false,
+"answer": "ssl",
+"set": "code"
+},
+{
+"q": "I want to use DuplicateSectionError in Python. Which module do I import it from?",
+"found": [
+"DuplicateSectionError"
+],
+"alone": "You don't import DuplicateSectionError directly. You import it from the",
+"called": "`configparser`",
+"ok_alone": false,
+"ok_called": true,
+"answer": "configparser",
+"set": "code"
+},
+{
+"q": "I want to use getreader in Python. Which module do I import it from?",
+"found": [
+"getreader"
+],
+"alone": "pandas",
+"called": "pandas",
+"ok_alone": false,
+"ok_called": false,
+"answer": "codecs",
+"set": "code"
+},
+{
+"q": "I want to use b16encode in Python. Which module do I import it from?",
+"found": [
+"b16encode"
+],
+"alone": "hashlib",
+"called": "base64",
+"ok_alone": false,
+"ok_called": true,
+"answer": "base64",
+"set": "code"
+},
+{
+"q": "I want to use default_int_handler in Python. Which module do I import it from?",
+"found": [],
+"alone": "`import sys`",
+"called": "`import sys`",
+"ok_alone": false,
+"ok_called": false,
+"answer": "signal",
+"set": "code"
+},
+{
+"q": "I want to use gettrace in Python. Which module do I import it from?",
+"found": [
+"gettrace"
+],
+"alone": "`traceback`",
+"called": "sys",
+"ok_alone": false,
+"ok_called": false,
+"answer": "threading",
+"set": "code"
+},
+{
+"q": "I want to use IPv6Interface in Python. Which module do I import it from?",
+"found": [
+"IPv6Interface"
+],
+"alone": "`socket`",
+"called": "ipaddress",
+"ok_alone": false,
+"ok_called": true,
+"answer": "ipaddress",
+"set": "code"
+},
+{
+"q": "I want to use UDPServer in Python. Which module do I import it from?",
+"found": [
+"UDPServer"
+],
+"alone": "socket",
+"called": "`socketserver`",
+"ok_alone": false,
+"ok_called": true,
+"answer": "socketserver",
+"set": "code"
+},
+{
+"q": "I want to use set_errno in Python. Which module do I import it from?",
+"found": [
+"set_errno"
+],
+"alone": "os",
+"called": "ctypes",
+"ok_alone": false,
+"ok_called": true,
+"answer": "ctypes",
+"set": "code"
+},
+{
+"q": "I want to use a2b_qp in Python. Which module do I import it from?",
+"found": [
+"a2b_qp"
+],
+"alone": "a2b_qp is not a standard Python module.",
+"called": "`a2b_qp` is not a standard Python module. However",
+"ok_alone": false,
+"ok_called": false,
+"answer": "binascii",
+"set": "code"
+},
+{
+"q": "I want to use ParsingError in Python. Which module do I import it from?",
+"found": [],
+"alone": "`pyparsing`",
+"called": "`pyparsing`",
+"ok_alone": false,
+"ok_called": false,
+"answer": "configparser",
+"set": "code"
+},
+{
+"q": "I want to use keyword in Python. Which module do I import it from?",
+"found": [
+"keyword"
+],
+"alone": "`keyword`",
+"called": "`keyword`",
+"ok_alone": false,
+"ok_called": false,
+"answer": "ast",
+"set": "code"
+},
+{
+"q": "I want to use TopologicalSorter in Python. Which module do I import it from?",
+"found": [
+"TopologicalSorter"
+],
+"alone": "networkx",
+"called": "You don't need to import TopologicalSorter from any module,",
+"ok_alone": false,
+"ok_called": false,
+"answer": "graphlib",
+"set": "code"
+},
+{
+"q": "I want to use remove_extension in Python. Which module do I import it from?",
+"found": [
+"remove_extension"
+],
+"alone": "os",
+"called": "os",
+"ok_alone": false,
+"ok_called": false,
+"answer": "copyreg",
+"set": "code"
+},
+{
+"q": "I want to use starmap in Python. Which module do I import it from?",
+"found": [
+"starmap"
+],
+"alone": "`from astropy.coordinates import Starmap`",
+"called": "itertools",
+"ok_alone": false,
+"ok_called": true,
+"answer": "itertools",
+"set": "code"
+},
+{
+"q": "I want to use BooleanOptionalAction in Python. Which module do I import it from?",
+"found": [
+"BooleanOptionalAction"
+],
+"alone": "`from sqlalchemy import BooleanOptionalAction`",
+"called": "argparse",
+"ok_alone": false,
+"ok_called": true,
+"answer": "argparse",
+"set": "code"
+},
+{
+"q": "I want to use InvalidTZPathWarning in Python. Which module do I import it from?",
+"found": [
+"InvalidTZPathWarning"
+],
+"alone": "warnings",
+"called": "`import sys`",
+"ok_alone": false,
+"ok_called": false,
+"answer": "zoneinfo",
+"set": "code"
+},
+{
+"q": "I want to use gethostname in Python. Which module do I import it from?",
+"found": [
+"gethostname"
+],
+"alone": "`socket`",
+"called": "socket",
+"ok_alone": true,
+"ok_called": true,
+"answer": "socket",
+"set": "code"
+},
+{
+"q": "I want to use firstweekday in Python. Which module do I import it from?",
+"found": [
+"firstweekday"
+],
+"alone": "datetime",
+"called": "calendar",
+"ok_alone": false,
+"ok_called": true,
+"answer": "calendar",
+"set": "code"
+},
+{
+"q": "I want to use unregister_dialect in Python. Which module do I import it from?",
+"found": [
+"unregister_dialect"
+],
+"alone": "sqlalchemy",
+"called": "csv",
+"ok_alone": false,
+"ok_called": true,
+"answer": "csv",
+"set": "code"
+},
+{
+"q": "I want to use Action in Python. Which module do I import it from?",
+"found": [],
+"alone": "`from functools import wraps`",
+"called": "`from functools import wraps`",
+"ok_alone": false,
+"ok_called": false,
+"answer": "argparse",
+"set": "code"
+},
+{
+"q": "I want to use strict_errors in Python. Which module do I import it from?",
+"found": [
+"strict_errors"
+],
+"alone": "sys",
+"called": "import sys",
+"ok_alone": false,
+"ok_called": false,
+"answer": "codecs",
+"set": "code"
+},
+{
+"q": "I want to use abstractclassmethod in Python. Which module do I import it from?",
+"found": [
+"abstractclassmethod"
+],
+"alone": "abc",
+"called": "abc",
+"ok_alone": true,
+"ok_called": true,
+"answer": "abc",
+"set": "code"
+},
+{
+"q": "I want to use get_loader in Python. Which module do I import it from?",
+"found": [
+"get_loader"
+],
+"alone": "torch",
+"called": "import importlib.util\nimport importlib.machinery",
+"ok_alone": false,
+"ok_called": false,
+"answer": "pkgutil",
+"set": "code"
+},
+{
+"q": "I want to use index in Python. Which module do I import it from?",
+"found": [
+"index"
+],
+"alone": "index is a built-in function in Python, so you don't need",
+"called": "index is not a module, it's a function. You import it",
+"ok_alone": false,
+"ok_called": false,
+"answer": "operator",
+"set": "code"
+},
+{
+"q": "I want to use herror in Python. Which module do I import it from?",
+"found": [
+"herror"
+],
+"alone": "herror is not a standard Python module.",
+"called": "herror is not a standard Python module.",
+"ok_alone": false,
+"ok_called": false,
+"answer": "socket",
+"set": "code"
+},
+{
+"q": "I want to use format_string in Python. Which module do I import it from?",
+"found": [
+"format_string"
+],
+"alone": "string",
+"called": "`logging`",
+"ok_alone": false,
+"ok_called": false,
+"answer": "locale",
+"set": "code"
+},
+{
+"q": "I want to use read_history_file in Python. Which module do I import it from?",
+"found": [
+"read_history_file"
+],
+"alone": "`pandas`",
+"called": "readline",
+"ok_alone": false,
+"ok_called": true,
+"answer": "readline",
+"set": "code"
+},
+{
+"q": "I want to use set_history_length in Python. Which module do I import it from?",
+"found": [
+"set_history_length"
+],
+"alone": "scipy",
+"called": "`readline`",
+"ok_alone": false,
+"ok_called": true,
+"answer": "readline",
+"set": "code"
+},
+{
+"q": "I want to use SymbolTableType in Python. Which module do I import it from?",
+"found": [
+"SymbolTableType"
+],
+"alone": "`pandas`",
+"called": "types",
+"ok_alone": false,
+"ok_called": false,
+"answer": "symtable",
+"set": "code"
+},
+{
+"q": "I want to use struct_group in Python. Which module do I import it from?",
+"found": [
+"struct_group"
+],
+"alone": "`struct`",
+"called": "re",
+"ok_alone": false,
+"ok_called": false,
+"answer": "grp",
+"set": "code"
+},
+{
+"q": "I want to use uname_result in Python. Which module do I import it from?",
+"found": [
+"uname_result"
+],
+"alone": "`subprocess`",
+"called": "`platform`",
+"ok_alone": false,
+"ok_called": true,
+"answer": "platform",
+"set": "code"
+},
+{
+"q": "I want to use getline in Python. Which module do I import it from?",
+"found": [],
+"alone": "`sys`",
+"called": "`sys`",
+"ok_alone": false,
+"ok_called": false,
+"answer": "linecache",
+"set": "code"
+},
+{
+"q": "I want to use is_normalized in Python. Which module do I import it from?",
+"found": [
+"is_normalized"
+],
+"alone": "sklearn",
+"called": "unicodedata",
+"ok_alone": false,
+"ok_called": true,
+"answer": "unicodedata",
+"set": "code"
+},
+{
+"q": "I want to use copymode in Python. Which module do I import it from?",
+"found": [
+"copymode"
+],
+"alone": "`copy`",
+"called": "sh",
+"ok_alone": false,
+"ok_called": false,
+"answer": "shutil",
+"set": "code"
+},
+{
+"q": "I want to use getstate in Python. Which module do I import it from?",
+"found": [
+"getstate"
+],
+"alone": "`import inspect`",
+"called": "random",
+"ok_alone": false,
+"ok_called": true,
+"answer": "random",
+"set": "code"
+},
+{
+"q": "I want to use Field in Python. Which module do I import it from?",
+"found": [
+"Field"
+],
+"alone": "`from field import Field`",
+"called": "`from dataclasses import Field`",
+"ok_alone": false,
+"ok_called": true,
+"answer": "dataclasses",
+"set": "code"
+},
+{
+"q": "I want to use machine in Python. Which module do I import it from?",
+"found": [],
+"alone": "`import machine`",
+"called": "`import machine`",
+"ok_alone": false,
+"ok_called": false,
+"answer": "platform",
+"set": "code"
+},
+{
+"q": "I want to use InternalError in Python. Which module do I import it from?",
+"found": [
+"InternalError"
+],
+"alone": "`sys`",
+"called": "sqlite3",
+"ok_alone": false,
+"ok_called": true,
+"answer": "sqlite3",
+"set": "code"
+}
+]
