@@ -1,7 +1,7 @@
 """One key for every question: the small model's own state while it reads the question (three places, all directions made equally loud). The same kind of key calls facts and skills. Nothing that is called can change a key, because nothing is called before the question has been read.
 usage: keys.py make            measures the loudness on general questions, makes the keys of all skills
        keys.py test n          does a new problem call its own skill, and do other questions call nothing?"""
-from facts2 import *; from kinds import *; from lessons import WEAK
+from facts2 import *; from kinds import *
 L_ = [8, 18, 20]; D_ = f"{HERE}/data/"
 def raw(S, Q): X = states(S, Q, L_); return torch.stack([X[:, 0, 0], X[:, 1, 0], X[:, 2, 1]], 1)            # mean of the question after layers 8 and 18, its last word after layer 20
 class Key:
@@ -16,7 +16,7 @@ def general():
     """questions of all sorts that are in no bank"""
     have = {x["q"] for x in load("trivia")} | {x["q"] for x in load("science")}; o = [x["q"] for x in trivia(5000) + sciq(900) if x["q"] not in have]; return o[::2], o[1::2]
 if __name__ == "__main__":
-    a = sys.argv; S = Small().slim(); t0 = time.time(); gsm = lambda f, n: [q.strip() for q in pd.read_parquet(D_ + f).question[:n]]; sys.path.insert(0, f"{HERE}/one")
+    a = sys.argv; S = Small().slim(); t0 = time.time(); gsm = lambda f, n: [q.strip() for q in pd.read_parquet(D_ + f).question[:n]]
     from exam_items import items
     nm = [x["forms"][0].replace("{}", x["sub"]) for x in items(300)]
     if a[1] == "make":

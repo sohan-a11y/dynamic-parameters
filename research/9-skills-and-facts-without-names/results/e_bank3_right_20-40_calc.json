@@ -1,0 +1,2702 @@
+[
+{
+"kind": "remainder",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nIf 5050 sweets are packed into bags of 19, how many sweets are left over?",
+"ask": "If 5050 sweets are packed into bags of 19, how many sweets are left over?",
+"text": "In short: What is the remainder when 5050 is divided by 19?\n\nThe rule is to perform division and find the remainder.\n\n5050 ÷ 19 = 265.\n265 * 19 = 5035.\n5050 - 5035 = 15.\n\nAnswer: 15",
+"ok": true,
+"done": true,
+"n": 61
+},
+{
+"kind": "remainder",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nCompute 1514 mod 19.",
+"ask": "Compute 1514 mod 19.",
+"text": "In short: What is the remainder when 1514 is divided by 19?\n\nThe rule is to perform division and find the remainder.\n\n1514 ÷ 19 = 79.\n79 * 19 = 1501.\n1514 - 1501 = 13.\n\nAnswer: 13",
+"ok": true,
+"done": true,
+"n": 61
+},
+{
+"kind": "remainder",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nCompute 3317 mod 13.",
+"ask": "Compute 3317 mod 13.",
+"text": "In short: What is the remainder when 3317 is divided by 13?\n\nThe rule is to perform division and find the remainder.\n\n3317 ÷ 13 = 255.\n255 * 13 = 3315.\n3317 - 3315 = 2.\n\nAnswer: 2",
+"ok": true,
+"done": true,
+"n": 61
+},
+{
+"kind": "remainder",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nCompute 7635 mod 17.",
+"ask": "Compute 7635 mod 17.",
+"text": "In short: What is the remainder when 7635 is divided by 17?\n\nThe rule is to perform division and find the remainder.\n\n7635 ÷ 17 = 449.\n449 * 17 = 7633.\n7635 - 7633 = 2.\n\nAnswer: 2",
+"ok": true,
+"done": true,
+"n": 61
+},
+{
+"kind": "remainder",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nIf 9051 sweets are packed into bags of 17, how many sweets are left over?",
+"ask": "If 9051 sweets are packed into bags of 17, how many sweets are left over?",
+"text": "In short: What is the remainder when 9051 is divided by 17?\n\nThe rule is to perform division and find the remainder.\n\n9051 ÷ 17 = 532.\n532 * 17 = 9044.\n9051 - 9044 = 7.\n\nAnswer: 7",
+"ok": true,
+"done": true,
+"n": 61
+},
+{
+"kind": "remainder",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nIf 6288 sweets are packed into bags of 17, how many sweets are left over?",
+"ask": "If 6288 sweets are packed into bags of 17, how many sweets are left over?",
+"text": "In short: What is the remainder when 6288 is divided by 17?\n\nThe rule is to perform division and find the remainder.\n\n6288 ÷ 17 = 369.\n369 * 17 = 6273.\n6288 - 6273 = 15.\n\nAnswer: 15",
+"ok": true,
+"done": true,
+"n": 61
+},
+{
+"kind": "remainder",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nCompute 6727 mod 17.",
+"ask": "Compute 6727 mod 17.",
+"text": "In short: What is the remainder when 6727 is divided by 17?\n\nThe rule is to perform division and find the remainder.\n\n6727 ÷ 17 = 395.\n395 * 17 = 6715.\n6727 - 6715 = 12.\n\nAnswer: 12",
+"ok": true,
+"done": true,
+"n": 61
+},
+{
+"kind": "remainder",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nIf 7688 sweets are packed into bags of 11, how many sweets are left over?",
+"ask": "If 7688 sweets are packed into bags of 11, how many sweets are left over?",
+"text": "In short: What is the remainder when 7688 is divided by 11?\n\nThe rule is to perform division and find the remainder.\n\n7688 ÷ 11 = 698.\n698 * 11 = 7678.\n7688 - 7678 = 10.\n\nAnswer: 10",
+"ok": true,
+"done": true,
+"n": 61
+},
+{
+"kind": "remainder",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nIf 5822 sweets are packed into bags of 18, how many sweets are left over?",
+"ask": "If 5822 sweets are packed into bags of 18, how many sweets are left over?",
+"text": "In short: What is the remainder when 5822 is divided by 18?\n\nThe rule is to perform division and find the remainder.\n\n5822 ÷ 18 = 323.\n323 * 18 = 5814.\n5822 - 5814 = 8.\n\nAnswer: 8",
+"ok": true,
+"done": true,
+"n": 61
+},
+{
+"kind": "remainder",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nCompute 6550 mod 7.",
+"ask": "Compute 6550 mod 7.",
+"text": "In short: What is the remainder when 6550 is divided by 7?\n\nThe rule is to perform division and find the remainder.\n\n6550 ÷ 7 = 935.\n935 * 7 = 6545.\n6550 - 6545 = 5.\n\nAnswer: 5",
+"ok": true,
+"done": true,
+"n": 61
+},
+{
+"kind": "remainder",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nIf 2971 sweets are packed into bags of 7, how many sweets are left over?",
+"ask": "If 2971 sweets are packed into bags of 7, how many sweets are left over?",
+"text": "In short: What is the remainder when 2971 is divided by 7?\n\nThe rule is to perform division and find the remainder.\n\n2971 ÷ 7 = 424.\n424 * 7 = 2968.\n2971 - 2968 = 3.\n\nAnswer: 3",
+"ok": true,
+"done": true,
+"n": 61
+},
+{
+"kind": "remainder",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nIf 4853 sweets are packed into bags of 7, how many sweets are left over?",
+"ask": "If 4853 sweets are packed into bags of 7, how many sweets are left over?",
+"text": "In short: What is the remainder when 4853 is divided by 7?\n\nThe rule is to perform division and find the remainder.\n\n4853 ÷ 7 = 693.\n693 * 7 = 4851.\n4853 - 4851 = 2.\n\nAnswer: 2",
+"ok": true,
+"done": true,
+"n": 61
+},
+{
+"kind": "remainder",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nCompute 7258 mod 23.",
+"ask": "Compute 7258 mod 23.",
+"text": "In short: What is the remainder when 7258 is divided by 23?\n\nThe rule is to perform division and find the remainder.\n\n7258 ÷ 23 = 315.\n315 * 23 = 7245.\n7258 - 7245 = 13.\n\nAnswer: 13",
+"ok": true,
+"done": true,
+"n": 61
+},
+{
+"kind": "remainder",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nIf 5122 sweets are packed into bags of 16, how many sweets are left over?",
+"ask": "If 5122 sweets are packed into bags of 16, how many sweets are left over?",
+"text": "In short: What is the remainder when 5122 is divided by 16?\n\nThe rule is to perform division and find the remainder.\n\n5122 ÷ 16 = 320.\n320 * 16 = 5120.\n5122 - 5120 = 2.\n\nAnswer: 2",
+"ok": true,
+"done": true,
+"n": 61
+},
+{
+"kind": "remainder",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nCompute 6138 mod 11.",
+"ask": "Compute 6138 mod 11.",
+"text": "In short: What is the remainder when 6138 is divided by 11?\n\nThe rule is to perform division and find the remainder.\n\n6138 ÷ 11 = 558.\n558 * 11 = 6138.\n6138 - 6138 = 0.\n\nAnswer: 0",
+"ok": true,
+"done": true,
+"n": 61
+},
+{
+"kind": "remainder",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nCompute 4412 mod 7.",
+"ask": "Compute 4412 mod 7.",
+"text": "In short: What is the remainder when 4412 is divided by 7?\n\nThe rule is to perform division and find the remainder.\n\n4412 ÷ 7 = 630.\n630 * 7 = 4410.\n4412 - 4410 = 2.\n\nAnswer: 2",
+"ok": true,
+"done": true,
+"n": 61
+},
+{
+"kind": "remainder",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nCompute 9788 mod 13.",
+"ask": "Compute 9788 mod 13.",
+"text": "In short: What is the remainder when 9788 is divided by 13?\n\nThe rule is to perform division and find the remainder.\n\n9788 ÷ 13 = 752.\n752 * 13 = 9776.\n9788 - 9776 = 12.\n\nAnswer: 12",
+"ok": true,
+"done": true,
+"n": 61
+},
+{
+"kind": "remainder",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nCompute 7712 mod 19.",
+"ask": "Compute 7712 mod 19.",
+"text": "In short: What is the remainder when 7712 is divided by 19?\n\nThe rule is to perform division and find the remainder.\n\n7712 ÷ 19 = 405.\n405 * 19 = 7695.\n7712 - 7695 = 17.\n\nAnswer: 17",
+"ok": true,
+"done": true,
+"n": 61
+},
+{
+"kind": "remainder",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nCompute 7126 mod 14.",
+"ask": "Compute 7126 mod 14.",
+"text": "In short: What is the remainder when 7126 is divided by 14?\n\nThe rule is to perform division and find the remainder.\n\n7126 ÷ 14 = 509.\n509 * 14 = 7126.\n7126 - 7126 = 0.\n\nAnswer: 0",
+"ok": true,
+"done": true,
+"n": 61
+},
+{
+"kind": "remainder",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nIf 6908 sweets are packed into bags of 11, how many sweets are left over?",
+"ask": "If 6908 sweets are packed into bags of 11, how many sweets are left over?",
+"text": "In short: What is the remainder when 6908 is divided by 11?\n\nThe rule is to perform division and find the remainder.\n\n6908 ÷ 11 = 628.\n628 * 11 = 6908.\n6908 - 6908 = 0.\n\nAnswer: 0",
+"ok": true,
+"done": true,
+"n": 61
+},
+{
+"kind": "worktogether",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nA machine finishes an order in 24 days, a second machine in 2 days. In how many days do both machines finish it when they run side by side? Give a whole number or a fraction in lowest terms.",
+"ask": "A machine finishes an order in 24 days, a second machine in 2 days. In how many days do both machines finish it when they run side by side? Give a whole number or a fraction in lowest terms.",
+"text": "In short: One pump fills a pool in 24 hours, another in 2 hours. How many hours do both together need?\n\nThe rule is: 1/T = 1/T1 + 1/T2, where T is the time for both pumps together, T1 is the time for the first pump, and T2 is the time for the second pump.\n1/T1 = 1/24\n1/T2 = 1/2\n1/T = 1/24 + 1/2\n1/T = 1/24 + 12/24\n1/T = 13/24\nT = 24/13\n\nAnswer: 24/13",
+"ok": true,
+"done": true,
+"n": 141
+},
+{
+"kind": "worktogether",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nTwo taps fill a tub in 6 and 18 minutes. How many minutes with both taps open? Give a whole number or a fraction in lowest terms.",
+"ask": "Two taps fill a tub in 6 and 18 minutes. How many minutes with both taps open? Give a whole number or a fraction in lowest terms.",
+"text": "In short: One pump fills a pool in 6 hours, another in 18 hours. How many hours do both together need?\n\nThe rule is: 1/T = 1/T1 + 1/T2, where T is the time for both pumps together, T1 is the time for the first pump, and T2 is the time for the second pump.\n1/T1 = 1/6\n1/T2 = 1/18\n1/T = 1/6 + 1/18\n1/T = 3/18 + 1/18\n1/T = 4/18\n1/T = 2/9\nT = 9/2\n\nAnswer: 9/2",
+"ok": true,
+"done": true,
+"n": 149
+},
+{
+"kind": "worktogether",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nA machine finishes an order in 14 days, a second machine in 18 days. In how many days do both machines finish it when they run side by side? Give a whole number or a fraction in lowest terms.",
+"ask": "A machine finishes an order in 14 days, a second machine in 18 days. In how many days do both machines finish it when they run side by side? Give a whole number or a fraction in lowest terms.",
+"text": "In short: One pump fills a pool in 14 hours, another in 18 hours. How many hours do both together need?\n\nThe rule is: 1/T = 1/T1 + 1/T2, where T is the time for both pumps together, T1 is the time for the first pump, and T2 is the time for the second pump.\n1/T1 = 1/14\n1/T2 = 1/18\n1/T = 1/14 + 1/18\n1/T = (9+7)/126\n1/T = 16/126\n1/T = 8/63\nT = 63/8\n\nAnswer: 63/8",
+"ok": true,
+"done": true,
+"n": 146
+},
+{
+"kind": "worktogether",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nTwo taps fill a tub in 3 and 10 minutes. How many minutes with both taps open? Give a whole number or a fraction in lowest terms.",
+"ask": "Two taps fill a tub in 3 and 10 minutes. How many minutes with both taps open? Give a whole number or a fraction in lowest terms.",
+"text": "In short: One pump fills a pool in 3 hours, another in 10 hours. How many hours do both together need?\n\nThe rule is: 1/T = 1/T1 + 1/T2, where T is the time for both pumps together, T1 is the time for the first pump, and T2 is the time for the second pump.\n1/T1 = 1/3\n1/T2 = 1/10\n1/T = 1/3 + 1/10\n1/T = (10+3)/30\n1/T = 13/30\nT = 30/13\n\nAnswer: 30/13",
+"ok": true,
+"done": true,
+"n": 138
+},
+{
+"kind": "worktogether",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nA machine finishes an order in 2 days, a second machine in 12 days. In how many days do both machines finish it when they run side by side? Give a whole number or a fraction in lowest terms.",
+"ask": "A machine finishes an order in 2 days, a second machine in 12 days. In how many days do both machines finish it when they run side by side? Give a whole number or a fraction in lowest terms.",
+"text": "In short: One pump fills a pool in 2 hours, another in 12 hours. How many hours do both together need?\n\nThe rule is: 1/T = 1/T1 + 1/T2, where T is the time for both pumps together, T1 is the time for the first pump, and T2 is the time for the second pump.\n1/T1 = 1/2\n1/T2 = 1/12\n1/T = 1/2 + 1/12\n1/T = 6/12 + 1/12\n1/T = 7/12\nT = 12/7\n\nAnswer: 12/7",
+"ok": true,
+"done": true,
+"n": 141
+},
+{
+"kind": "worktogether",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nA machine finishes an order in 24 days, a second machine in 14 days. In how many days do both machines finish it when they run side by side? Give a whole number or a fraction in lowest terms.",
+"ask": "A machine finishes an order in 24 days, a second machine in 14 days. In how many days do both machines finish it when they run side by side? Give a whole number or a fraction in lowest terms.",
+"text": "In short: One pump fills a pool in 24 hours, another in 14 hours. How many hours do both together need?\n\nThe rule is: 1/T = 1/T1 + 1/T2, where T is the time for both pumps together, T1 is the time for the first pump, and T2 is the time for the second pump.\n1/T1 = 1/24\n1/T2 = 1/14\n1/T = 1/24 + 1/14\n1/T = (7+12)/168\n1/T = 19/168\nT = 168/19\n\nAnswer: 168/19",
+"ok": true,
+"done": true,
+"n": 138
+},
+{
+"kind": "worktogether",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nTwo taps fill a tub in 6 and 8 minutes. How many minutes with both taps open? Give a whole number or a fraction in lowest terms.",
+"ask": "Two taps fill a tub in 6 and 8 minutes. How many minutes with both taps open? Give a whole number or a fraction in lowest terms.",
+"text": "In short: One pump fills a pool in 6 hours, another in 8 hours. How many hours do both together need?\n\nThe rule is: 1/T = 1/T1 + 1/T2, where T is the time for both pumps together, T1 is the time for the first pump, and T2 is the time for the second pump.\n1/T1 = 1/6\n1/T2 = 1/8\n1/T = 1/6 + 1/8\n1/T = (4/24) + (3/24)\n1/T = 7/24\nT = 24/7\n\nAnswer: 24/7",
+"ok": true,
+"done": true,
+"n": 142
+},
+{
+"kind": "worktogether",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nA machine finishes an order in 5 days, a second machine in 4 days. In how many days do both machines finish it when they run side by side? Give a whole number or a fraction in lowest terms.",
+"ask": "A machine finishes an order in 5 days, a second machine in 4 days. In how many days do both machines finish it when they run side by side? Give a whole number or a fraction in lowest terms.",
+"text": "In short: One pump fills a pool in 5 hours, another in 4 hours. How many hours do both together need?\n\nThe rule is: 1/T = 1/T1 + 1/T2, where T is the time for both pumps together, T1 is the time for the first pump, and T2 is the time for the second pump.\n1/T1 = 1/5\n1/T2 = 1/4\n1/T = 1/5 + 1/4\n1/T = (4 + 5) / 20\n1/T = 9 / 20\nT = 20 / 9\n\nAnswer: 20/9",
+"ok": true,
+"done": true,
+"n": 143
+},
+{
+"kind": "worktogether",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nA machine finishes an order in 30 days, a second machine in 24 days. In how many days do both machines finish it when they run side by side? Give a whole number or a fraction in lowest terms.",
+"ask": "A machine finishes an order in 30 days, a second machine in 24 days. In how many days do both machines finish it when they run side by side? Give a whole number or a fraction in lowest terms.",
+"text": "In short: One pump fills a pool in 30 hours, another in 24 hours. How many hours do both together need?\n\nThe rule is: 1/T = 1/T1 + 1/T2, where T is the time for both pumps together, T1 is the time for the first pump, and T2 is the time for the second pump.\n1/T1 = 1/30\n1/T2 = 1/24\n1/T = 1/30 + 1/24\n1/T = (4+5)/120\n1/T = 9/120\n1/T = 3/40\nT = 40/3\n\nAnswer: 40/3",
+"ok": true,
+"done": true,
+"n": 146
+},
+{
+"kind": "worktogether",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nTwo taps fill a tub in 18 and 9 minutes. How many minutes with both taps open? Give a whole number or a fraction in lowest terms.",
+"ask": "Two taps fill a tub in 18 and 9 minutes. How many minutes with both taps open? Give a whole number or a fraction in lowest terms.",
+"text": "In short: One pump fills a pool in 18 hours, another in 9 hours. How many hours do both together need?\n\nThe rule is: 1/T = 1/T1 + 1/T2, where T is the time for both pumps together, T1 is the time for the first pump, and T2 is the time for the second pump.\n1/T1 = 1/18\n1/T2 = 1/9\n1/T = 1/18 + 1/9\n1/T = 1/18 + 2/18\n1/T = 3/18\n1/T = 1/6\n\nAnswer: 6",
+"ok": true,
+"done": true,
+"n": 140
+},
+{
+"kind": "worktogether",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nTwo taps fill a tub in 14 and 8 minutes. How many minutes with both taps open? Give a whole number or a fraction in lowest terms.",
+"ask": "Two taps fill a tub in 14 and 8 minutes. How many minutes with both taps open? Give a whole number or a fraction in lowest terms.",
+"text": "In short: One pump fills a pool in 14 hours, another in 8 hours. How many hours do both together need?\n\nThe rule is: 1/T = 1/T1 + 1/T2, where T is the time for both pumps together, T1 is the time for the first pump, and T2 is the time for the second pump.\n1/T1 = 1/14\n1/T2 = 1/8\n1/T = 1/14 + 1/8\n1/T = (2+7)/28\n1/T = 9/28\nT = 28/9\n\nAnswer: 28/9",
+"ok": false,
+"done": true,
+"n": 138
+},
+{
+"kind": "worktogether",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nTwo taps fill a tub in 18 and 8 minutes. How many minutes with both taps open? Give a whole number or a fraction in lowest terms.",
+"ask": "Two taps fill a tub in 18 and 8 minutes. How many minutes with both taps open? Give a whole number or a fraction in lowest terms.",
+"text": "In short: One pump fills a pool in 18 hours, another in 8 hours. How many hours do both together need?\n\nThe rule is: 1/T = 1/T1 + 1/T2, where T is the time for both pumps together, T1 is the time for the first pump, and T2 is the time for the second pump.\n1/T1 = 1/18\n1/T2 = 1/8\n1/T = 1/18 + 1/8\n1/T = 4/72 + 9/72\n1/T = 13/72\nT = 72/13\n\nAnswer: 72/13",
+"ok": true,
+"done": true,
+"n": 141
+},
+{
+"kind": "worktogether",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nTwo taps fill a tub in 14 and 20 minutes. How many minutes with both taps open? Give a whole number or a fraction in lowest terms.",
+"ask": "Two taps fill a tub in 14 and 20 minutes. How many minutes with both taps open? Give a whole number or a fraction in lowest terms.",
+"text": "In short: One pump fills a pool in 14 hours, another in 20 hours. How many hours do both together need?\n\nThe rule is: 1/T = 1/T1 + 1/T2, where T is the time for both pumps together, T1 is the time for the first pump, and T2 is the time for the second pump.\n1/T1 = 1/14\n1/T2 = 1/20\n1/T = 1/14 + 1/20\n1/T = (10/140) + (7/140)\n1/T = 17/140\nT = 140/17\n\nAnswer: 140/17",
+"ok": true,
+"done": true,
+"n": 142
+},
+{
+"kind": "worktogether",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nTwo taps fill a tub in 5 and 4 minutes. How many minutes with both taps open? Give a whole number or a fraction in lowest terms.",
+"ask": "Two taps fill a tub in 5 and 4 minutes. How many minutes with both taps open? Give a whole number or a fraction in lowest terms.",
+"text": "In short: One pump fills a pool in 5 hours, another in 4 hours. How many hours do both together need?\n\nThe rule is: 1/T = 1/T1 + 1/T2, where T is the time for both pumps together, T1 is the time for the first pump, and T2 is the time for the second pump.\n1/T1 = 1/5\n1/T2 = 1/4\n1/T = 1/5 + 1/4\n1/T = (4 + 5) / 20\n1/T = 9 / 20\nT = 20 / 9\n\nAnswer: 20/9",
+"ok": true,
+"done": true,
+"n": 143
+},
+{
+"kind": "worktogether",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nA machine finishes an order in 15 days, a second machine in 6 days. In how many days do both machines finish it when they run side by side? Give a whole number or a fraction in lowest terms.",
+"ask": "A machine finishes an order in 15 days, a second machine in 6 days. In how many days do both machines finish it when they run side by side? Give a whole number or a fraction in lowest terms.",
+"text": "In short: One pump fills a pool in 15 hours, another in 6 hours. How many hours do both together need?\n\nThe rule is: 1/T = 1/T1 + 1/T2, where T is the time for both pumps together, T1 is the time for the first pump, and T2 is the time for the second pump.\n1/T1 = 1/15\n1/T2 = 1/6\n1/T = 1/15 + 1/6\n1/T = 2/30 + 5/30\n1/T = 7/30\nT = 30/7\n\nAnswer: 30/7",
+"ok": true,
+"done": true,
+"n": 141
+},
+{
+"kind": "worktogether",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nTwo taps fill a tub in 8 and 4 minutes. How many minutes with both taps open? Give a whole number or a fraction in lowest terms.",
+"ask": "Two taps fill a tub in 8 and 4 minutes. How many minutes with both taps open? Give a whole number or a fraction in lowest terms.",
+"text": "In short: One pump fills a pool in 8 hours, another in 4 hours. How many hours do both together need?\n\nThe rule is: 1/T = 1/T1 + 1/T2, where T is the time for both pumps together, T1 is the time for the first pump, and T2 is the time for the second pump.\n1/T1 = 1/8\n1/T2 = 1/4\n1/T = 1/8 + 1/4\n1/T = 1/8 + 2/8\n1/T = 3/8\nT = 8/3\n\nAnswer: 8/3",
+"ok": true,
+"done": true,
+"n": 141
+},
+{
+"kind": "worktogether",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nA machine finishes an order in 15 days, a second machine in 5 days. In how many days do both machines finish it when they run side by side? Give a whole number or a fraction in lowest terms.",
+"ask": "A machine finishes an order in 15 days, a second machine in 5 days. In how many days do both machines finish it when they run side by side? Give a whole number or a fraction in lowest terms.",
+"text": "In short: One pump fills a pool in 15 hours, another in 5 hours. How many hours do both together need?\n\nThe rule is: 1/T = 1/T1 + 1/T2, where T is the time for both pumps together, T1 is the time for the first pump, and T2 is the time for the second pump.\n1/T1 = 1/15\n1/T2 = 1/5\n1/T = 1/15 + 1/5\n1/T = 1/15 + 3/15\n1/T = 4/15\nT = 15/4\n\nAnswer: 15/4",
+"ok": true,
+"done": true,
+"n": 141
+},
+{
+"kind": "worktogether",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nTwo taps fill a tub in 15 and 30 minutes. How many minutes with both taps open? Give a whole number or a fraction in lowest terms.",
+"ask": "Two taps fill a tub in 15 and 30 minutes. How many minutes with both taps open? Give a whole number or a fraction in lowest terms.",
+"text": "In short: One pump fills a pool in 15 hours, another in 30 hours. How many hours do both together need?\n\nThe rule is: 1/T = 1/T1 + 1/T2, where T is the time for both pumps together, T1 is the time for the first pump, and T2 is the time for the second pump.\n1/T1 = 1/15\n1/T2 = 1/30\n1/T = 1/15 + 1/30\n1/T = 2/30 + 1/30\n1/T = 3/30\n1/T = 1/10\nT = 10\n\nAnswer: 10",
+"ok": true,
+"done": true,
+"n": 145
+},
+{
+"kind": "worktogether",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nA machine finishes an order in 8 days, a second machine in 2 days. In how many days do both machines finish it when they run side by side? Give a whole number or a fraction in lowest terms.",
+"ask": "A machine finishes an order in 8 days, a second machine in 2 days. In how many days do both machines finish it when they run side by side? Give a whole number or a fraction in lowest terms.",
+"text": "In short: One pump fills a pool in 8 hours, another in 2 hours. How many hours do both together need?\n\nThe rule is: 1/T = 1/T1 + 1/T2, where T is the time for both pumps together, T1 is the time for the first pump, and T2 is the time for the second pump.\n1/T1 = 1/8\n1/T2 = 1/2\n1/T = 1/8 + 1/2\n1/T = 1/8 + 4/8\n1/T = 5/8\nT = 8/5\n\nAnswer: 8/5",
+"ok": true,
+"done": true,
+"n": 141
+},
+{
+"kind": "worktogether",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nTwo taps fill a tub in 2 and 24 minutes. How many minutes with both taps open? Give a whole number or a fraction in lowest terms.",
+"ask": "Two taps fill a tub in 2 and 24 minutes. How many minutes with both taps open? Give a whole number or a fraction in lowest terms.",
+"text": "In short: One pump fills a pool in 2 hours, another in 24 hours. How many hours do both together need?\n\nThe rule is: 1/T = 1/T1 + 1/T2, where T is the time for both pumps together, T1 is the time for the first pump, and T2 is the time for the second pump.\n1/T1 = 1/2\n1/T2 = 1/24\n1/T = 1/2 + 1/24\n1/T = 12/24 + 1/24\n1/T = 13/24\nT = 24/13\n\nAnswer: 24/13",
+"ok": true,
+"done": true,
+"n": 141
+},
+{
+"kind": "series",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nThe rows of a hall have 7, 16, 25, and so on up to 196 seats. How many seats are there in all?",
+"ask": "The rows of a hall have 7, 16, 25, and so on up to 196 seats. How many seats are there in all?",
+"text": "In short: Add up 7 + 16 + 25 + ... + 196.\n\nThe formula for the sum of an arithmetic series is: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nFirst term a1 = 7.\nLast term an = 196.\nCommon difference d = 9.\nNumber of terms n = (an - a1)/d + 1 = (196 - 7)/9 + 1 = 22.\n\nS = 22/2 * (7 + 196) = 2233.\n\nAnswer: 2233",
+"ok": true,
+"done": true,
+"n": 144
+},
+{
+"kind": "series",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nFind the total of the list 11, 14, 17, ..., 119.",
+"ask": "Find the total of the list 11, 14, 17, ..., 119.",
+"text": "In short: Add up 11 + 14 + 17 + ... + 119.\n\nThe formula for the sum of an arithmetic series is: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nFirst term a1 = 11.\nLast term an = 119.\nCommon difference d = 3.\nNumber of terms n = (an - a1)/d + 1 = (119 - 11)/3 + 1 = 37.\n\nS = 37/2 * (11 + 119) = 2405.\n\nAnswer: 2405",
+"ok": true,
+"done": true,
+"n": 144
+},
+{
+"kind": "series",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nFind the total of the list 16, 25, 34, ..., 358.",
+"ask": "Find the total of the list 16, 25, 34, ..., 358.",
+"text": "In short: Add up 16 + 25 + 34 + ... + 358.\n\nThe formula for the sum of an arithmetic series is: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nFirst term a1 = 16.\nLast term an = 358.\nCommon difference d = 9.\nNumber of terms n = (an - a1)/d + 1 = (358 - 16)/9 + 1 = 39.\n\nS = 39/2 * (16 + 358) = 7293.\n\nAnswer: 7293",
+"ok": true,
+"done": true,
+"n": 144
+},
+{
+"kind": "series",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nThe rows of a hall have 15, 21, 27, and so on up to 213 seats. How many seats are there in all?",
+"ask": "The rows of a hall have 15, 21, 27, and so on up to 213 seats. How many seats are there in all?",
+"text": "In short: Add up 15 + 21 + 27 + ... + 213.\n\nThe formula for the sum of an arithmetic series is: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nFirst term a1 = 15.\nLast term an = 213.\nCommon difference d = 6.\nNumber of terms n = (an - a1)/d + 1 = (213 - 15)/6 + 1 = 34.\n\nS = 34/2 * (15 + 213) = 3876.\n\nAnswer: 3876",
+"ok": true,
+"done": true,
+"n": 144
+},
+{
+"kind": "series",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nFind the total of the list 16, 20, 24, ..., 100.",
+"ask": "Find the total of the list 16, 20, 24, ..., 100.",
+"text": "In short: Add up 16 + 20 + 24 + ... + 100.\n\nThe formula for the sum of an arithmetic series is: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nFirst term a1 = 16.\nLast term an = 100.\nCommon difference d = 4.\nNumber of terms n = (an - a1)/d + 1 = (100 - 16)/4 + 1 = 22.\n\nS = 22/2 * (16 + 100) = 1276.\n\nAnswer: 1276",
+"ok": true,
+"done": true,
+"n": 144
+},
+{
+"kind": "series",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nFind the total of the list 16, 19, 22, ..., 106.",
+"ask": "Find the total of the list 16, 19, 22, ..., 106.",
+"text": "In short: Add up 16 + 19 + 22 + ... + 106.\n\nThe formula for the sum of an arithmetic series is: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nFirst term a1 = 16.\nLast term an = 106.\nCommon difference d = 3.\nNumber of terms n = (an - a1)/d + 1 = (106 - 16)/3 + 1 = 31.\n\nS = 31/2 * (16 + 106) = 1891.\n\nAnswer: 1891",
+"ok": true,
+"done": true,
+"n": 144
+},
+{
+"kind": "series",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nThe rows of a hall have 4, 6, 8, and so on up to 36 seats. How many seats are there in all?",
+"ask": "The rows of a hall have 4, 6, 8, and so on up to 36 seats. How many seats are there in all?",
+"text": "In short: Add up 4 + 6 + 8 + ... + 36.\n\nThe formula for the sum of an arithmetic series is: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nFirst term a1 = 4.\nLast term an = 36.\nCommon difference d = 2.\nNumber of terms n = (an - a1)/d + 1 = (36 - 4)/2 + 1 = 17.\n\nS = 17/2 * (4 + 36) = 340.\n\nAnswer: 340",
+"ok": true,
+"done": true,
+"n": 142
+},
+{
+"kind": "series",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nFind the total of the list 12, 17, 22, ..., 97.",
+"ask": "Find the total of the list 12, 17, 22, ..., 97.",
+"text": "In short: Add up 12 + 17 + 22 + ... + 97.\n\nThe formula for the sum of an arithmetic series is: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nFirst term a1 = 12.\nLast term an = 97.\nCommon difference d = 5.\nNumber of terms n = (an - a1)/d + 1 = (97 - 12)/5 + 1 = 18.\n\nS = 18/2 * (12 + 97) = 981.\n\nAnswer: 981",
+"ok": true,
+"done": true,
+"n": 142
+},
+{
+"kind": "series",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nFind the total of the list 4, 11, 18, ..., 88.",
+"ask": "Find the total of the list 4, 11, 18, ..., 88.",
+"text": "In short: Add up 4 + 11 + 18 + ... + 88.\n\nThe formula for the sum of an arithmetic series is: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nFirst term a1 = 4.\nLast term an = 88.\nCommon difference d = 7.\nNumber of terms n = (an - a1)/d + 1 = (88 - 4)/7 + 1 = 13.\n\nS = 13/2 * (4 + 88) = 598.\n\nAnswer: 598",
+"ok": true,
+"done": true,
+"n": 142
+},
+{
+"kind": "series",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nFind the total of the list 7, 12, 17, ..., 127.",
+"ask": "Find the total of the list 7, 12, 17, ..., 127.",
+"text": "In short: Add up 7 + 12 + 17 + ... + 127.\n\nThe formula for the sum of an arithmetic series is: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nFirst term a1 = 7.\nLast term an = 127.\nCommon difference d = 5.\nNumber of terms n = (an - a1)/d + 1 = (127 - 7)/5 + 1 = 25.\n\nS = 25/2 * (7 + 127) = 1675.\n\nAnswer: 1675",
+"ok": true,
+"done": true,
+"n": 144
+},
+{
+"kind": "series",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nThe rows of a hall have 20, 29, 38, and so on up to 119 seats. How many seats are there in all?",
+"ask": "The rows of a hall have 20, 29, 38, and so on up to 119 seats. How many seats are there in all?",
+"text": "In short: Add up 20 + 29 + 38 + ... + 119.\n\nThe formula for the sum of an arithmetic series is: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nFirst term a1 = 20.\nLast term an = 119.\nCommon difference d = 9.\nNumber of terms n = (an - a1)/d + 1 = (119 - 20)/9 + 1 = 12.\n\nS = 12/2 * (20 + 119) = 834.\n\nAnswer: 834",
+"ok": true,
+"done": true,
+"n": 142
+},
+{
+"kind": "series",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nFind the total of the list 3, 10, 17, ..., 136.",
+"ask": "Find the total of the list 3, 10, 17, ..., 136.",
+"text": "In short: Add up 3 + 10 + 17 + ... + 136.\n\nThe formula for the sum of an arithmetic series is: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nFirst term a1 = 3.\nLast term an = 136.\nCommon difference d = 7.\nNumber of terms n = (an - a1)/d + 1 = (136 - 3)/7 + 1 = 20.\n\nS = 20/2 * (3 + 136) = 1390.\n\nAnswer: 1390",
+"ok": true,
+"done": true,
+"n": 144
+},
+{
+"kind": "series",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nThe rows of a hall have 10, 15, 20, and so on up to 180 seats. How many seats are there in all?",
+"ask": "The rows of a hall have 10, 15, 20, and so on up to 180 seats. How many seats are there in all?",
+"text": "In short: Add up 10 + 15 + 20 + ... + 180.\n\nThe formula for the sum of an arithmetic series is: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nFirst term a1 = 10.\nLast term an = 180.\nCommon difference d = 5.\nNumber of terms n = (an - a1)/d + 1 = (180 - 10)/5 + 1 = 35.\n\nS = 35/2 * (10 + 180) = 3325.\n\nAnswer: 3325",
+"ok": true,
+"done": true,
+"n": 144
+},
+{
+"kind": "series",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nFind the total of the list 13, 22, 31, ..., 121.",
+"ask": "Find the total of the list 13, 22, 31, ..., 121.",
+"text": "In short: Add up 13 + 22 + 31 + ... + 121.\n\nThe formula for the sum of an arithmetic series is: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nFirst term a1 = 13.\nLast term an = 121.\nCommon difference d = 9.\nNumber of terms n = (an - a1)/d + 1 = (121 - 13)/9 + 1 = 13.\n\nS = 13/2 * (13 + 121) = 871.\n\nAnswer: 871",
+"ok": true,
+"done": true,
+"n": 142
+},
+{
+"kind": "series",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nFind the total of the list 6, 13, 20, ..., 188.",
+"ask": "Find the total of the list 6, 13, 20, ..., 188.",
+"text": "In short: Add up 6 + 13 + 20 + ... + 188.\n\nThe formula for the sum of an arithmetic series is: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nFirst term a1 = 6.\nLast term an = 188.\nCommon difference d = 7.\nNumber of terms n = (an - a1)/d + 1 = (188 - 6)/7 + 1 = 27.\n\nS = 27/2 * (6 + 188) = 2619.\n\nAnswer: 2619",
+"ok": true,
+"done": true,
+"n": 144
+},
+{
+"kind": "series",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nFind the total of the list 8, 14, 20, ..., 128.",
+"ask": "Find the total of the list 8, 14, 20, ..., 128.",
+"text": "In short: Add up 8 + 14 + 20 + ... + 128.\n\nThe formula for the sum of an arithmetic series is: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nFirst term a1 = 8.\nLast term an = 128.\nCommon difference d = 6.\nNumber of terms n = (an - a1)/d + 1 = (128 - 8)/6 + 1 = 21.\n\nS = 21/2 * (8 + 128) = 1428.\n\nAnswer: 1428",
+"ok": true,
+"done": true,
+"n": 144
+},
+{
+"kind": "series",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nFind the total of the list 12, 20, 28, ..., 236.",
+"ask": "Find the total of the list 12, 20, 28, ..., 236.",
+"text": "In short: Add up 12 + 20 + 28 + ... + 236.\n\nThe formula for the sum of an arithmetic series is: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nFirst term a1 = 12.\nLast term an = 236.\nCommon difference d = 8.\nNumber of terms n = (an - a1)/d + 1 = (236 - 12)/8 + 1 = 29.\n\nS = 29/2 * (12 + 236) = 3596.\n\nAnswer: 3596",
+"ok": true,
+"done": true,
+"n": 144
+},
+{
+"kind": "series",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nThe rows of a hall have 3, 9, 15, and so on up to 129 seats. How many seats are there in all?",
+"ask": "The rows of a hall have 3, 9, 15, and so on up to 129 seats. How many seats are there in all?",
+"text": "In short: Add up 3 + 9 + 15 + ... + 129.\n\nThe formula for the sum of an arithmetic series is: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nFirst term a1 = 3.\nLast term an = 129.\nCommon difference d = 6.\nNumber of terms n = (an - a1)/d + 1 = (129 - 3)/6 + 1 = 22.\n\nS = 22/2 * (3 + 129) = 1452.\n\nAnswer: 1452",
+"ok": true,
+"done": true,
+"n": 144
+},
+{
+"kind": "series",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nFind the total of the list 16, 25, 34, ..., 268.",
+"ask": "Find the total of the list 16, 25, 34, ..., 268.",
+"text": "In short: Add up 16 + 25 + 34 + ... + 268.\n\nThe formula for the sum of an arithmetic series is: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nFirst term a1 = 16.\nLast term an = 268.\nCommon difference d = 9.\nNumber of terms n = (an - a1)/d + 1 = (268 - 16)/9 + 1 = 29.\n\nS = 29/2 * (16 + 268) = 4118.\n\nAnswer: 4118",
+"ok": true,
+"done": true,
+"n": 144
+},
+{
+"kind": "series",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nThe rows of a hall have 14, 16, 18, and so on up to 76 seats. How many seats are there in all?",
+"ask": "The rows of a hall have 14, 16, 18, and so on up to 76 seats. How many seats are there in all?",
+"text": "In short: Add up 14 + 16 + 18 + ... + 76.\n\nThe formula for the sum of an arithmetic series is: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nFirst term a1 = 14.\nLast term an = 76.\nCommon difference d = 2.\nNumber of terms n = (an - a1)/d + 1 = (76 - 14)/2 + 1 = 32.\n\nS = 32/2 * (14 + 76) = 1440.\n\nAnswer: 1440",
+"ok": true,
+"done": true,
+"n": 144
+},
+{
+"kind": "clockangle",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nAt 6:00, how far apart are the hour hand and the minute hand, in degrees (the smaller angle)?",
+"ask": "At 6:00, how far apart are the hour hand and the minute hand, in degrees (the smaller angle)?",
+"text": "In short: What is the smaller angle between the hands of a clock at 6:00?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 6:00 is 180 degrees.\nMinute hand position is 0 degrees.\nDifference between the two hands is 180 degrees.\n\nAnswer: 180",
+"ok": true,
+"done": true,
+"n": 98
+},
+{
+"kind": "clockangle",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nA clock shows 10:40. Find the size of the smaller angle that its hands make, in degrees.",
+"ask": "A clock shows 10:40. Find the size of the smaller angle that its hands make, in degrees.",
+"text": "In short: What is the smaller angle between the hands of a clock at 10:40?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 10:00 is 10*30 = 300 degrees.\nHour hand moves 40*0.5 = 20 degrees in 40 minutes.\nHour hand total position is 300 + 20 = 320 degrees.\nMinute hand position is 40*6 = 240 degrees.\nDifference between the hands is 320 - 240 = 80 degrees.\n\nAnswer: 80",
+"ok": true,
+"done": true,
+"n": 146
+},
+{
+"kind": "clockangle",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nA clock shows 8:20. Find the size of the smaller angle that its hands make, in degrees.",
+"ask": "A clock shows 8:20. Find the size of the smaller angle that its hands make, in degrees.",
+"text": "In short: What is the smaller angle between the hands of a clock at 8:20?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 8:00 is 8*30 = 240 degrees.\nHour hand moves 20*0.5 = 10 degrees in 20 minutes.\nHour hand total position is 240 + 10 = 250 degrees.\nMinute hand position is 20*6 = 120 degrees.\nDifference between the hands is 250 - 120 = 130 degrees.\n\nAnswer: 130",
+"ok": true,
+"done": true,
+"n": 146
+},
+{
+"kind": "clockangle",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nAt 2:20, how far apart are the hour hand and the minute hand, in degrees (the smaller angle)?",
+"ask": "At 2:20, how far apart are the hour hand and the minute hand, in degrees (the smaller angle)?",
+"text": "In short: What is the smaller angle between the hands of a clock at 2:20?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 2:00 is 2*30 = 60 degrees.\nHour hand moves 20*0.5 = 10 degrees in 20 minutes.\nHour hand total position is 60 + 10 = 70 degrees.\nMinute hand position is 20*6 = 120 degrees.\nDifference between the hands is 120 - 70 = 50 degrees.\n\nAnswer: 50",
+"ok": true,
+"done": true,
+"n": 146
+},
+{
+"kind": "clockangle",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nAt 8:50, how far apart are the hour hand and the minute hand, in degrees (the smaller angle)?",
+"ask": "At 8:50, how far apart are the hour hand and the minute hand, in degrees (the smaller angle)?",
+"text": "In short: What is the smaller angle between the hands of a clock at 8:50?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 8:00 is 8*30 = 240 degrees.\nHour hand moves 50*0.5 = 25 degrees in 50 minutes.\nHour hand total position is 240 + 25 = 265 degrees.\nMinute hand position is 50*6 = 300 degrees.\nDifference between the hands is 300 - 265 = 35 degrees.\n\nAnswer: 35",
+"ok": true,
+"done": true,
+"n": 146
+},
+{
+"kind": "clockangle",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nA clock shows 4:00. Find the size of the smaller angle that its hands make, in degrees.",
+"ask": "A clock shows 4:00. Find the size of the smaller angle that its hands make, in degrees.",
+"text": "In short: What is the smaller angle between the hands of a clock at 4:00?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 4:00 is 4 * 30 = 120 degrees.\nMinute hand position is 0 degrees.\nDifference between the two hands is 120 - 0 = 120 degrees.\n\nAnswer: 120",
+"ok": true,
+"done": true,
+"n": 110
+},
+{
+"kind": "clockangle",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nAt 5:40, how far apart are the hour hand and the minute hand, in degrees (the smaller angle)?",
+"ask": "At 5:40, how far apart are the hour hand and the minute hand, in degrees (the smaller angle)?",
+"text": "In short: What is the smaller angle between the hands of a clock at 5:40?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 5:00 is 5*30 = 150 degrees.\nHour hand moves 40*0.5 = 20 degrees in 40 minutes.\nHour hand total position is 150 + 20 = 170 degrees.\nMinute hand position is 40*6 = 240 degrees.\nDifference between the hands is 240 - 170 = 70 degrees.\n\nAnswer: 70",
+"ok": true,
+"done": true,
+"n": 146
+},
+{
+"kind": "clockangle",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nA clock shows 9:20. Find the size of the smaller angle that its hands make, in degrees.",
+"ask": "A clock shows 9:20. Find the size of the smaller angle that its hands make, in degrees.",
+"text": "In short: What is the smaller angle between the hands of a clock at 9:20?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 9:00 is 9*30 = 270 degrees.\nHour hand moves 20*0.5 = 10 degrees in 20 minutes.\nHour hand total position is 270 + 10 = 280 degrees.\nMinute hand position is 20*6 = 120 degrees.\nDifference between the hands is 280 - 120 = 160 degrees.\n\nAnswer: 160",
+"ok": true,
+"done": true,
+"n": 146
+},
+{
+"kind": "clockangle",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nAt 11:00, how far apart are the hour hand and the minute hand, in degrees (the smaller angle)?",
+"ask": "At 11:00, how far apart are the hour hand and the minute hand, in degrees (the smaller angle)?",
+"text": "In short: What is the smaller angle between the hands of a clock at 11:00?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 11:00 is 11 * 30 = 330 degrees.\nMinute hand position is 0 degrees.\nDifference between the two hands is 330 - 0 = 330 degrees.\nSmaller angle is 330 - 360 =-30 degrees, but we take the absolute value, so 30 degrees.\n\nAnswer: 30",
+"ok": true,
+"done": true,
+"n": 136
+},
+{
+"kind": "clockangle",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nA clock shows 6:40. Find the size of the smaller angle that its hands make, in degrees.",
+"ask": "A clock shows 6:40. Find the size of the smaller angle that its hands make, in degrees.",
+"text": "In short: What is the smaller angle between the hands of a clock at 6:40?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 6:00 is 180 degrees.\nHour hand moves 40 * 0.5 = 20 degrees in 40 minutes.\nHour hand total position is 180 + 20 = 200 degrees.\nMinute hand position is 40 * 6 = 240 degrees.\nDifference between the hands is 240 - 200 = 40 degrees.\n\nAnswer: 40",
+"ok": true,
+"done": true,
+"n": 143
+},
+{
+"kind": "clockangle",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nA clock shows 2:00. Find the size of the smaller angle that its hands make, in degrees.",
+"ask": "A clock shows 2:00. Find the size of the smaller angle that its hands make, in degrees.",
+"text": "In short: What is the smaller angle between the hands of a clock at 2:00?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 2:00 is 2*30 = 60 degrees.\nMinute hand position is 0 degrees.\nDifference between the two hands is 60 - 0 = 60 degrees.\n\nAnswer: 60",
+"ok": true,
+"done": true,
+"n": 109
+},
+{
+"kind": "clockangle",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nAt 3:10, how far apart are the hour hand and the minute hand, in degrees (the smaller angle)?",
+"ask": "At 3:10, how far apart are the hour hand and the minute hand, in degrees (the smaller angle)?",
+"text": "In short: What is the smaller angle between the hands of a clock at 3:10?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 3:00 is 90 degrees.\nHour hand moves 10 * 0.5 = 5 degrees in 10 minutes.\nHour hand total position is 90 + 5 = 95 degrees.\nMinute hand position is 10 * 6 = 60 degrees.\nDifference between the hands is 95 - 60 = 35 degrees.\n\nAnswer: 35",
+"ok": true,
+"done": true,
+"n": 143
+},
+{
+"kind": "clockangle",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nAt 1:50, how far apart are the hour hand and the minute hand, in degrees (the smaller angle)?",
+"ask": "At 1:50, how far apart are the hour hand and the minute hand, in degrees (the smaller angle)?",
+"text": "In short: What is the smaller angle between the hands of a clock at 1:50?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 1:00 is 1*30 = 30 degrees.\nHour hand moves 50*0.5 = 25 degrees in 50 minutes.\nHour hand total position is 30 + 25 = 55 degrees.\nMinute hand position is 50*6 = 300 degrees.\nMinute hand total position is 300 degrees.\nDifference between the hands is 300 - 55 = 245 degrees.\nSmaller angle is 245 - 360 =-115 degrees, but we take the absolute value, so 115 degrees.\n\nAnswer: 115",
+"ok": true,
+"done": true,
+"n": 181
+},
+{
+"kind": "clockangle",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nA clock shows 9:00. Find the size of the smaller angle that its hands make, in degrees.",
+"ask": "A clock shows 9:00. Find the size of the smaller angle that its hands make, in degrees.",
+"text": "In short: What is the smaller angle between the hands of a clock at 9:00?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 9:00 is 9 * 30 = 270 degrees.\nMinute hand position is 0 degrees.\nDifference between the two hands is 270 - 0 = 270 degrees.\nSmaller angle is 270 - 360 =-90 degrees, but we take the absolute value, so 90 degrees.\n\nAnswer: 90",
+"ok": true,
+"done": true,
+"n": 136
+},
+{
+"kind": "clockangle",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nAt 3:20, how far apart are the hour hand and the minute hand, in degrees (the smaller angle)?",
+"ask": "At 3:20, how far apart are the hour hand and the minute hand, in degrees (the smaller angle)?",
+"text": "In short: What is the smaller angle between the hands of a clock at 3:20?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 3:00 is 90 degrees.\nHour hand moves 20 * 0.5 = 10 degrees in 20 minutes.\nHour hand total position is 90 + 10 = 100 degrees.\nMinute hand position is 20 * 6 = 120 degrees.\nDifference between the hands is 120 - 100 = 20 degrees.\n\nAnswer: 20",
+"ok": true,
+"done": true,
+"n": 143
+},
+{
+"kind": "clockangle",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nAt 11:40, how far apart are the hour hand and the minute hand, in degrees (the smaller angle)?",
+"ask": "At 11:40, how far apart are the hour hand and the minute hand, in degrees (the smaller angle)?",
+"text": "In short: What is the smaller angle between the hands of a clock at 11:40?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 11:00 is 11*30 = 330 degrees.\nHour hand moves 40*0.5 = 20 degrees in 40 minutes.\nHour hand total position is 330 + 20 = 350 degrees.\nMinute hand position is 40*6 = 240 degrees.\nDifference between the hands is 350 - 240 = 110 degrees.\n\nAnswer: 110",
+"ok": true,
+"done": true,
+"n": 146
+},
+{
+"kind": "clockangle",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nAt 1:20, how far apart are the hour hand and the minute hand, in degrees (the smaller angle)?",
+"ask": "At 1:20, how far apart are the hour hand and the minute hand, in degrees (the smaller angle)?",
+"text": "In short: What is the smaller angle between the hands of a clock at 1:20?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 1:00 is 1*30 = 30 degrees.\nHour hand moves 20*0.5 = 10 degrees in 20 minutes.\nHour hand total position is 30 + 10 = 40 degrees.\nMinute hand position is 20*6 = 120 degrees.\nDifference between the hands is 120 - 40 = 80 degrees.\n\nAnswer: 80",
+"ok": true,
+"done": true,
+"n": 146
+},
+{
+"kind": "clockangle",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nAt 6:10, how far apart are the hour hand and the minute hand, in degrees (the smaller angle)?",
+"ask": "At 6:10, how far apart are the hour hand and the minute hand, in degrees (the smaller angle)?",
+"text": "In short: What is the smaller angle between the hands of a clock at 6:10?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 6:00 is 180 degrees.\nHour hand moves 10 * 0.5 = 5 degrees in 10 minutes.\nHour hand total position is 180 + 5 = 185 degrees.\nMinute hand position is 10 * 6 = 60 degrees.\nDifference between the hands is 185 - 60 = 125 degrees.\n\nAnswer: 125",
+"ok": true,
+"done": true,
+"n": 143
+},
+{
+"kind": "clockangle",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nA clock shows 4:10. Find the size of the smaller angle that its hands make, in degrees.",
+"ask": "A clock shows 4:10. Find the size of the smaller angle that its hands make, in degrees.",
+"text": "In short: What is the smaller angle between the hands of a clock at 4:10?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 4:00 is 4*30 = 120 degrees.\nHour hand moves 10*0.5 = 5 degrees in 10 minutes.\nHour hand total position is 120 + 5 = 125 degrees.\nMinute hand position is 10*6 = 60 degrees.\nDifference between the hands is 125 - 60 = 65 degrees.\n\nAnswer: 65",
+"ok": true,
+"done": true,
+"n": 146
+},
+{
+"kind": "clockangle",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nAt 3:30, how far apart are the hour hand and the minute hand, in degrees (the smaller angle)?",
+"ask": "At 3:30, how far apart are the hour hand and the minute hand, in degrees (the smaller angle)?",
+"text": "In short: What is the smaller angle between the hands of a clock at 3:30?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 3:00 is 90 degrees.\nHour hand moves 30 * 0.5 = 15 degrees in 30 minutes.\nHour hand total position is 90 + 15 = 105 degrees.\nMinute hand position is 30 * 6 = 180 degrees.\nDifference between the hands is 180 - 105 = 75 degrees.\n\nAnswer: 75",
+"ok": true,
+"done": true,
+"n": 143
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. What share of all fouls belongs to each club? Show club and the share as a number between 0 and 1.",
+"ask": "SQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. What share of all fouls belongs to each club? Show club and the share as a number between 0 and 1.",
+"text": "SELECT club, SUM(fouls) * 1.0 / (SELECT SUM(fouls) FROM matches) AS share\nFROM matches\nGROUP BY club;",
+"ok": true,
+"done": true,
+"n": 34
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. For each stadium, show the stadium and its row with the largest goals: columns stadium, id.",
+"ask": "SQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. For each stadium, show the stadium and its row with the largest goals: columns stadium, id.",
+"text": "SELECT stadium, id\nFROM matches\nWHERE (stadium, goals) IN (\n  SELECT stadium, MAX(goals)\n  FROM matches\n  GROUP BY stadium\n);",
+"ok": true,
+"done": true,
+"n": 35
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. Show every club that occurs together with at least 3 different values of stadium. Column club only.",
+"ask": "SQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. Show every club that occurs together with at least 3 different values of stadium. Column club only.",
+"text": "SELECT club\nFROM matches\nGROUP BY club\nHAVING COUNT(DISTINCT stadium) >= 3;",
+"ok": true,
+"done": true,
+"n": 22
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table harvests(id INTEGER, farmer TEXT, village TEXT, crop TEXT, weight INTEGER, days INTEGER). Write one SQL query. What share of all days belongs to each crop? Show crop and the share as a number between 0 and 1.",
+"ask": "SQLite table harvests(id INTEGER, farmer TEXT, village TEXT, crop TEXT, weight INTEGER, days INTEGER). Write one SQL query. What share of all days belongs to each crop? Show crop and the share as a number between 0 and 1.",
+"text": "SELECT crop, SUM(days) * 1.0 / (SELECT SUM(days) FROM harvests) AS share\nFROM harvests\nGROUP BY crop;",
+"ok": true,
+"done": true,
+"n": 32
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. Show the 4 values of stadium with the highest average fouls. Column stadium only, highest first.",
+"ask": "SQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. Show the 4 values of stadium with the highest average fouls. Column stadium only, highest first.",
+"text": "SELECT stadium\nFROM matches\nGROUP BY stadium\nORDER BY AVG(fouls) DESC\nLIMIT 4;",
+"ok": true,
+"done": true,
+"n": 23
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table harvests(id INTEGER, farmer TEXT, village TEXT, crop TEXT, weight INTEGER, days INTEGER). Write one SQL query. Show every village that occurs together with at least 4 different values of crop. Column village only.",
+"ask": "SQLite table harvests(id INTEGER, farmer TEXT, village TEXT, crop TEXT, weight INTEGER, days INTEGER). Write one SQL query. Show every village that occurs together with at least 4 different values of crop. Column village only.",
+"text": "SELECT village\nFROM harvests\nGROUP BY village\nHAVING COUNT(DISTINCT crop) >= 4;",
+"ok": true,
+"done": true,
+"n": 23
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table exams(id INTEGER, student TEXT, school TEXT, subject TEXT, score INTEGER, minutes INTEGER). Write one SQL query. Show every student that occurs together with at least 4 different values of school. Column student only.",
+"ask": "SQLite table exams(id INTEGER, student TEXT, school TEXT, subject TEXT, score INTEGER, minutes INTEGER). Write one SQL query. Show every student that occurs together with at least 4 different values of school. Column student only.",
+"text": "SELECT student\nFROM exams\nGROUP BY student\nHAVING COUNT(DISTINCT school) >= 4;",
+"ok": true,
+"done": true,
+"n": 22
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. Show the id of every row whose fouls is above the average fouls of its own stadium.",
+"ask": "SQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. Show the id of every row whose fouls is above the average fouls of its own stadium.",
+"text": "SELECT id\nFROM matches\nWHERE fouls > (SELECT AVG(fouls) \n               FROM matches m2 \n               WHERE m2.stadium = matches.stadium);",
+"ok": true,
+"done": true,
+"n": 35
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table exams(id INTEGER, student TEXT, school TEXT, subject TEXT, score INTEGER, minutes INTEGER). Write one SQL query. Show id and the running total of minutes in the order of id.",
+"ask": "SQLite table exams(id INTEGER, student TEXT, school TEXT, subject TEXT, score INTEGER, minutes INTEGER). Write one SQL query. Show id and the running total of minutes in the order of id.",
+"text": "SELECT id, SUM(minutes) OVER (ORDER BY id) AS running_total\nFROM exams\nORDER BY id;",
+"ok": true,
+"done": true,
+"n": 23
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table harvests(id INTEGER, farmer TEXT, village TEXT, crop TEXT, weight INTEGER, days INTEGER). Write one SQL query. Show id and the running total of days in the order of id.",
+"ask": "SQLite table harvests(id INTEGER, farmer TEXT, village TEXT, crop TEXT, weight INTEGER, days INTEGER). Write one SQL query. Show id and the running total of days in the order of id.",
+"text": "SELECT id, SUM(days) OVER (ORDER BY id) AS running_total\nFROM harvests\nORDER BY id;",
+"ok": true,
+"done": true,
+"n": 24
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. For each stadium, show the stadium and its row with the largest fouls: columns stadium, id.",
+"ask": "SQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. For each stadium, show the stadium and its row with the largest fouls: columns stadium, id.",
+"text": "SELECT stadium, id\nFROM matches\nWHERE (stadium, fouls) IN (\n  SELECT stadium, MAX(fouls)\n  FROM matches\n  GROUP BY stadium\n);",
+"ok": true,
+"done": true,
+"n": 37
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table exams(id INTEGER, student TEXT, school TEXT, subject TEXT, score INTEGER, minutes INTEGER). Write one SQL query. Show the 2 values of subject with the highest average minutes. Column subject only, highest first.",
+"ask": "SQLite table exams(id INTEGER, student TEXT, school TEXT, subject TEXT, score INTEGER, minutes INTEGER). Write one SQL query. Show the 2 values of subject with the highest average minutes. Column subject only, highest first.",
+"text": "SELECT subject\nFROM exams\nGROUP BY subject\nORDER BY AVG(minutes) DESC\nLIMIT 2;",
+"ok": true,
+"done": true,
+"n": 21
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. Show the 4 values of club with the highest average goals. Column club only, highest first.",
+"ask": "SQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. Show the 4 values of club with the highest average goals. Column club only, highest first.",
+"text": "SELECT club\nFROM matches\nGROUP BY club\nORDER BY AVG(goals) DESC\nLIMIT 4;",
+"ok": true,
+"done": true,
+"n": 22
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. Show the id of every row whose goals is above the average goals of its own club.",
+"ask": "SQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. Show the id of every row whose goals is above the average goals of its own club.",
+"text": "SELECT id\nFROM matches\nWHERE goals > (SELECT AVG(goals) \n               FROM matches m2 \n               WHERE m2.club = matches.club);",
+"ok": true,
+"done": true,
+"n": 31
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. Show the 2 values of player with the highest average fouls. Column player only, highest first.",
+"ask": "SQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. Show the 2 values of player with the highest average fouls. Column player only, highest first.",
+"text": "SELECT player\nFROM matches\nGROUP BY player\nORDER BY AVG(fouls) DESC\nLIMIT 2;",
+"ok": true,
+"done": true,
+"n": 23
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. Which values of player have a total fouls above 90? Show player and the total.",
+"ask": "SQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. Which values of player have a total fouls above 90? Show player and the total.",
+"text": "SELECT player, SUM(fouls) AS total_fouls\nFROM SQLite_table\nGROUP BY player\nHAVING SUM(fouls) > 90;",
+"ok": false,
+"done": true,
+"n": 33
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table harvests(id INTEGER, farmer TEXT, village TEXT, crop TEXT, weight INTEGER, days INTEGER). Write one SQL query. Show every crop that occurs together with at least 2 different values of village. Column crop only.",
+"ask": "SQLite table harvests(id INTEGER, farmer TEXT, village TEXT, crop TEXT, weight INTEGER, days INTEGER). Write one SQL query. Show every crop that occurs together with at least 2 different values of village. Column crop only.",
+"text": "SELECT crop\nFROM harvests\nGROUP BY crop\nHAVING COUNT(DISTINCT village) >= 2;",
+"ok": true,
+"done": true,
+"n": 23
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table harvests(id INTEGER, farmer TEXT, village TEXT, crop TEXT, weight INTEGER, days INTEGER). Write one SQL query. What share of all days belongs to each village? Show village and the share as a number between 0 and 1.",
+"ask": "SQLite table harvests(id INTEGER, farmer TEXT, village TEXT, crop TEXT, weight INTEGER, days INTEGER). Write one SQL query. What share of all days belongs to each village? Show village and the share as a number between 0 and 1.",
+"text": "SELECT village, SUM(days) * 1.0 / (SELECT SUM(days) FROM harvests) AS share\nFROM harvests\nGROUP BY village;",
+"ok": true,
+"done": true,
+"n": 32
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. For each player, show the player and its row with the largest goals: columns player, id.",
+"ask": "SQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. For each player, show the player and its row with the largest goals: columns player, id.",
+"text": "SELECT player, id\nFROM matches\nWHERE (player, goals) IN (\n  SELECT player, MAX(goals)\n  FROM matches\n  GROUP BY player\n);",
+"ok": true,
+"done": true,
+"n": 34
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table exams(id INTEGER, student TEXT, school TEXT, subject TEXT, score INTEGER, minutes INTEGER). Write one SQL query. Show the id of every row whose score is above the average score of its own school.",
+"ask": "SQLite table exams(id INTEGER, student TEXT, school TEXT, subject TEXT, score INTEGER, minutes INTEGER). Write one SQL query. Show the id of every row whose score is above the average score of its own school.",
+"text": "SELECT id\nFROM exams\nWHERE score > (SELECT AVG(score) \n               FROM exams e2 \n               WHERE e2.school = exams.school);",
+"ok": true,
+"done": true,
+"n": 30
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nWhich regular expression accepts exactly the strings built from one capital letter, then a dot, then a hyphen, then either 'cat' or 'dog'? Use Python syntax.",
+"ask": "Which regular expression accepts exactly the strings built from one capital letter, then a dot, then a hyphen, then either 'cat' or 'dog'? Use Python syntax.",
+"text": "r\"^[A-Z]\\.(?:cat|dog)$\"",
+"ok": false,
+"done": true,
+"n": 13
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nWhich regular expression accepts exactly the strings built from two to four capital letters, then exactly 3 digits, then an optional plus sign? Use Python syntax.",
+"ask": "Which regular expression accepts exactly the strings built from two to four capital letters, then exactly 3 digits, then an optional plus sign? Use Python syntax.",
+"text": "r\"^[A-Z]{2,4}\\d{3}\\+?$\"",
+"ok": true,
+"done": true,
+"n": 17
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nI need a Python regex. The full text must be: exactly 6 digits, then an optional plus sign, then one vowel (a, e, i, o or u), then either 'cat' or 'dog', then a hyphen.",
+"ask": "I need a Python regex. The full text must be: exactly 6 digits, then an optional plus sign, then one vowel (a, e, i, o or u), then either 'cat' or 'dog', then a hyphen.",
+"text": "r\"^\\d{6}\\+?[aeiou]cat|-|dog\\-$\"",
+"ok": false,
+"done": true,
+"n": 18
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nI need a Python regex. The full text must be: a hyphen, then either 'cat' or 'dog', then exactly 2 digits, then a dot.",
+"ask": "I need a Python regex. The full text must be: a hyphen, then either 'cat' or 'dog', then exactly 2 digits, then a dot.",
+"text": "r\"^-?(cat|dog)\\d{2}\\.$\"",
+"ok": false,
+"done": true,
+"n": 14
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nWhich regular expression accepts exactly the strings built from a hyphen, then one vowel (a, e, i, o or u), then one or more small letters, then exactly 6 digits? Use Python syntax.",
+"ask": "Which regular expression accepts exactly the strings built from a hyphen, then one vowel (a, e, i, o or u), then one or more small letters, then exactly 6 digits? Use Python syntax.",
+"text": "r\"^-([aeiou])\\w{1,}[0-9]{6}$\"",
+"ok": false,
+"done": true,
+"n": 20
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nI need a Python regex. The full text must be: two to four capital letters, then an optional plus sign, then two to four capital letters.",
+"ask": "I need a Python regex. The full text must be: two to four capital letters, then an optional plus sign, then two to four capital letters.",
+"text": "r\"^[A-Z]{2,4}\\+?[A-Z]{2,4}$\"",
+"ok": true,
+"done": true,
+"n": 20
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nWhich regular expression accepts exactly the strings built from one or more small letters, then one capital letter, then two to four capital letters, then one or more small letters? Use Python syntax.",
+"ask": "Which regular expression accepts exactly the strings built from one or more small letters, then one capital letter, then two to four capital letters, then one or more small letters? Use Python syntax.",
+"text": "r\"^[a-z]+[A-Z][A-Z]{2,4}[a-z]+$\"",
+"ok": true,
+"done": true,
+"n": 21
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nWhich regular expression accepts exactly the strings built from an optional plus sign, then exactly 3 digits, then two to four capital letters, then one capital letter? Use Python syntax.",
+"ask": "Which regular expression accepts exactly the strings built from an optional plus sign, then exactly 3 digits, then two to four capital letters, then one capital letter? Use Python syntax.",
+"text": "r\"^\\+?[0-9]{3}[A-Z]{2,4}[A-Z]$\"",
+"ok": true,
+"done": true,
+"n": 22
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nI need a Python regex. The full text must be: one vowel (a, e, i, o or u), then one capital letter, then either 'cat' or 'dog', then a dot, then one vowel (a, e, i, o or u).",
+"ask": "I need a Python regex. The full text must be: one vowel (a, e, i, o or u), then one capital letter, then either 'cat' or 'dog', then a dot, then one vowel (a, e, i, o or u).",
+"text": "r\"^[aeiou][A-Z](cat|dog)\\.[aeiou]$\"",
+"ok": true,
+"done": true,
+"n": 18
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nWhich regular expression accepts exactly the strings built from one or more small letters, then either 'cat' or 'dog', then a hash sign? Use Python syntax.",
+"ask": "Which regular expression accepts exactly the strings built from one or more small letters, then either 'cat' or 'dog', then a hash sign? Use Python syntax.",
+"text": "r\"^[a-z]+(cat|dog)#$\"",
+"ok": true,
+"done": true,
+"n": 13
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nI need a Python regex. The full text must be: either 'cat' or 'dog', then an optional plus sign, then one or more small letters, then either 'cat' or 'dog'.",
+"ask": "I need a Python regex. The full text must be: either 'cat' or 'dog', then an optional plus sign, then one or more small letters, then either 'cat' or 'dog'.",
+"text": "r\"^(cat|dog)\\+?[a-z]+(cat|dog)$\"",
+"ok": true,
+"done": true,
+"n": 18
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nWhich regular expression accepts exactly the strings built from either 'cat' or 'dog', then one or more small letters, then one vowel (a, e, i, o or u), then a dot? Use Python syntax.",
+"ask": "Which regular expression accepts exactly the strings built from either 'cat' or 'dog', then one or more small letters, then one vowel (a, e, i, o or u), then a dot? Use Python syntax.",
+"text": "r\"^(cat|dog)[a-z]+[aeiou]\\.$\"",
+"ok": true,
+"done": true,
+"n": 16
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nI need a Python regex. The full text must be: a dot, then a hash sign, then one vowel (a, e, i, o or u).",
+"ask": "I need a Python regex. The full text must be: a dot, then a hash sign, then one vowel (a, e, i, o or u).",
+"text": "r\"^\\.#([aeiou])$\"",
+"ok": true,
+"done": true,
+"n": 9
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nWhich regular expression accepts exactly the strings built from either 'cat' or 'dog', then a hyphen, then one vowel (a, e, i, o or u)? Use Python syntax.",
+"ask": "Which regular expression accepts exactly the strings built from either 'cat' or 'dog', then a hyphen, then one vowel (a, e, i, o or u)? Use Python syntax.",
+"text": "r\"^(cat|dog)-[aeiou]$\"",
+"ok": true,
+"done": true,
+"n": 12
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nWhich regular expression accepts exactly the strings built from one capital letter, then two to four capital letters, then one capital letter, then exactly 2 digits, then two to four capital letters? Use Python syntax.",
+"ask": "Which regular expression accepts exactly the strings built from one capital letter, then two to four capital letters, then one capital letter, then exactly 2 digits, then two to four capital letters? Use Python syntax.",
+"text": "r\"^[A-Z]{1,4}[A-Z]{2,4}\\d{2}[A-Z]{2,4}$\"",
+"ok": false,
+"done": true,
+"n": 29
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nI need a Python regex. The full text must be: an optional plus sign, then a hash sign, then a dot, then an optional plus sign, then a dot.",
+"ask": "I need a Python regex. The full text must be: an optional plus sign, then a hash sign, then a dot, then an optional plus sign, then a dot.",
+"text": "r\"^\\+?#\\.+?\\.+$\"",
+"ok": false,
+"done": true,
+"n": 11
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nI need a Python regex. The full text must be: a dot, then two to four capital letters, then one capital letter, then a dot, then a hash sign.",
+"ask": "I need a Python regex. The full text must be: a dot, then two to four capital letters, then one capital letter, then a dot, then a hash sign.",
+"text": "r\"^[.][A-Z]{2,4}[A-Z]\\.$#\"",
+"ok": false,
+"done": true,
+"n": 18
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nWhich regular expression accepts exactly the strings built from one or more small letters, then a hash sign, then one vowel (a, e, i, o or u)? Use Python syntax.",
+"ask": "Which regular expression accepts exactly the strings built from one or more small letters, then a hash sign, then one vowel (a, e, i, o or u)? Use Python syntax.",
+"text": "r\"^[a-z]+#\\w*[aeiou]$\"",
+"ok": false,
+"done": true,
+"n": 13
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nI need a Python regex. The full text must be: one capital letter, then either 'cat' or 'dog', then one vowel (a, e, i, o or u).",
+"ask": "I need a Python regex. The full text must be: one capital letter, then either 'cat' or 'dog', then one vowel (a, e, i, o or u).",
+"text": "r\"^[A-Z](cat|dog)[aeiou]$\"",
+"ok": true,
+"done": true,
+"n": 14
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nI need a Python regex. The full text must be: a hyphen, then one or more small letters, then two to four capital letters, then an optional plus sign.",
+"ask": "I need a Python regex. The full text must be: a hyphen, then one or more small letters, then two to four capital letters, then an optional plus sign.",
+"text": "r\"^-([a-z]+)[A-Z]{2,4}\\+?$\"",
+"ok": true,
+"done": true,
+"n": 18
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nWhich five-field crontab entry starts a script at 15:30 on weekends (Saturday and Sunday)?",
+"ask": "Which five-field crontab entry starts a script at 15:30 on weekends (Saturday and Sunday)?",
+"text": "30 15 * * 0,6",
+"ok": true,
+"done": true,
+"n": 9
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nI want a cron line, only the five time fields, for something that happens at 14:20 on weekends (Saturday and Sunday).",
+"ask": "I want a cron line, only the five time fields, for something that happens at 14:20 on weekends (Saturday and Sunday).",
+"text": "20 14 * * 0,6",
+"ok": true,
+"done": true,
+"n": 9
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nI want a cron line, only the five time fields, for something that happens at 1:15 every Tuesday and Wednesday.",
+"ask": "I want a cron line, only the five time fields, for something that happens at 1:15 every Tuesday and Wednesday.",
+"text": "15 1 * * 2,3",
+"ok": true,
+"done": true,
+"n": 9
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nI want a cron line, only the five time fields, for something that happens at 12:20 on the first day of every 6th month, starting in January.",
+"ask": "I want a cron line, only the five time fields, for something that happens at 12:20 on the first day of every 6th month, starting in January.",
+"text": "20 12 1 1,7 *",
+"ok": true,
+"done": true,
+"n": 10
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nI want a cron line, only the five time fields, for something that happens at 7:10 every Sunday and Saturday.",
+"ask": "I want a cron line, only the five time fields, for something that happens at 7:10 every Sunday and Saturday.",
+"text": "10 7 * * 0,6",
+"ok": true,
+"done": true,
+"n": 9
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nI want a cron line, only the five time fields, for something that happens at minute 10 of every 6th hour, starting at midnight.",
+"ask": "I want a cron line, only the five time fields, for something that happens at minute 10 of every 6th hour, starting at midnight.",
+"text": "10 0/6 * * *",
+"ok": true,
+"done": true,
+"n": 8
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nI want a cron line, only the five time fields, for something that happens every 5 minutes during the hours from 9 to 20 on weekdays (Monday to Friday).",
+"ask": "I want a cron line, only the five time fields, for something that happens every 5 minutes during the hours from 9 to 20 on weekdays (Monday to Friday).",
+"text": "*/5 9-20 * * 1-5",
+"ok": true,
+"done": true,
+"n": 12
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nI want a cron line, only the five time fields, for something that happens at 15:50 every Sunday and Monday.",
+"ask": "I want a cron line, only the five time fields, for something that happens at 15:50 every Sunday and Monday.",
+"text": "50 15 * * 0,2",
+"ok": false,
+"done": true,
+"n": 9
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nWhich five-field crontab entry starts a script at 20:30 every Tuesday and Wednesday?",
+"ask": "Which five-field crontab entry starts a script at 20:30 every Tuesday and Wednesday?",
+"text": "30 20 * * 2,3",
+"ok": true,
+"done": true,
+"n": 9
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nWhich five-field crontab entry starts a script at 7:15 every Thursday and Friday?",
+"ask": "Which five-field crontab entry starts a script at 7:15 every Thursday and Friday?",
+"text": "15 7 * * 3,4",
+"ok": false,
+"done": true,
+"n": 9
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nI want a cron line, only the five time fields, for something that happens at 17:05 every Tuesday and Saturday.",
+"ask": "I want a cron line, only the five time fields, for something that happens at 17:05 every Tuesday and Saturday.",
+"text": "5 17 * * 2,6",
+"ok": true,
+"done": true,
+"n": 9
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nI want a cron line, only the five time fields, for something that happens at 8:50 on the first day of every 3rd month, starting in January.",
+"ask": "I want a cron line, only the five time fields, for something that happens at 8:50 on the first day of every 3rd month, starting in January.",
+"text": "50 8 1 1,4,7,10 *",
+"ok": true,
+"done": true,
+"n": 14
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nWhich five-field crontab entry starts a script at 22:45 on the first day of every 6th month, starting in January?",
+"ask": "Which five-field crontab entry starts a script at 22:45 on the first day of every 6th month, starting in January?",
+"text": "45 22 1 1,7 *",
+"ok": true,
+"done": true,
+"n": 10
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nI want a cron line, only the five time fields, for something that happens at minute 15 of every 4th hour, starting at midnight.",
+"ask": "I want a cron line, only the five time fields, for something that happens at minute 15 of every 4th hour, starting at midnight.",
+"text": "15 0/4 * * *",
+"ok": true,
+"done": true,
+"n": 8
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nWhich five-field crontab entry starts a script at 21:00 on the first day of every 4th month, starting in January?",
+"ask": "Which five-field crontab entry starts a script at 21:00 on the first day of every 4th month, starting in January?",
+"text": "0 21 1 1,5,9 *",
+"ok": true,
+"done": true,
+"n": 12
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nWhich five-field crontab entry starts a script at minute 30 of every 2nd hour, starting at midnight?",
+"ask": "Which five-field crontab entry starts a script at minute 30 of every 2nd hour, starting at midnight?",
+"text": "30 0/2 * * *",
+"ok": true,
+"done": true,
+"n": 8
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nI want a cron line, only the five time fields, for something that happens every 15 minutes during the hours from 10 to 19 on weekdays (Monday to Friday).",
+"ask": "I want a cron line, only the five time fields, for something that happens every 15 minutes during the hours from 10 to 19 on weekdays (Monday to Friday).",
+"text": "*/15 10-19 * * 1-5",
+"ok": true,
+"done": true,
+"n": 12
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nI want a cron line, only the five time fields, for something that happens at 14:50 every Monday and Friday.",
+"ask": "I want a cron line, only the five time fields, for something that happens at 14:50 every Monday and Friday.",
+"text": "50 14 * * 1,5",
+"ok": true,
+"done": true,
+"n": 9
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nWhich five-field crontab entry starts a script at 14:50 on the first day of every 6th month, starting in January?",
+"ask": "Which five-field crontab entry starts a script at 14:50 on the first day of every 6th month, starting in January?",
+"text": "50 14 1 1,7 *",
+"ok": true,
+"done": true,
+"n": 10
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nWhich five-field crontab entry starts a script at 23:05 every Tuesday and Wednesday?",
+"ask": "Which five-field crontab entry starts a script at 23:05 every Tuesday and Wednesday?",
+"text": "5 23 * * 2,3",
+"ok": true,
+"done": true,
+"n": 9
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nGive the strftime format (Python) that prints datetime(2014, 6, 25, 16, 45, 48) as '25 06 (Wednesday)'.",
+"ask": "Give the strftime format (Python) that prints datetime(2014, 6, 25, 16, 45, 48) as '25 06 (Wednesday)'.",
+"text": "d.strftime(\"%d %m (%A)\")",
+"ok": true,
+"done": true,
+"n": 9
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nFor d = datetime(2017, 12, 27, 16, 47, 44) in Python I want the text 'December (Wednesday)_16:47'. What format string must I pass to strftime?",
+"ask": "For d = datetime(2017, 12, 27, 16, 47, 44) in Python I want the text 'December (Wednesday)_16:47'. What format string must I pass to strftime?",
+"text": "d.strftime(\"%B (%A)_%H:%M\")",
+"ok": true,
+"done": true,
+"n": 12
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nGive the strftime format (Python) that prints datetime(2006, 11, 14, 19, 36, 47) as '2006/Nov'.",
+"ask": "Give the strftime format (Python) that prints datetime(2006, 11, 14, 19, 36, 47) as '2006/Nov'.",
+"text": "d.strftime(\"%Y/%b\")",
+"ok": true,
+"done": true,
+"n": 7
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nFor d = datetime(2012, 4, 16, 19, 32, 41) in Python I want the text 'Monday 12_16_04'. What format string must I pass to strftime?",
+"ask": "For d = datetime(2012, 4, 16, 19, 32, 41) in Python I want the text 'Monday 12_16_04'. What format string must I pass to strftime?",
+"text": "d.strftime(\"%A %m_%d_%y\")",
+"ok": false,
+"done": true,
+"n": 11
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nFor d = datetime(2024, 9, 16, 20, 32, 41) in Python I want the text '260'. What format string must I pass to strftime?",
+"ask": "For d = datetime(2024, 9, 16, 20, 32, 41) in Python I want the text '260'. What format string must I pass to strftime?",
+"text": "d.strftime(\"%H%M\")",
+"ok": false,
+"done": true,
+"n": 6
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nGive the strftime format (Python) that prints datetime(2021, 3, 16, 14, 31, 59) as 'Tue 2021-16-Mar at 02:31 PM'.",
+"ask": "Give the strftime format (Python) that prints datetime(2021, 3, 16, 14, 31, 59) as 'Tue 2021-16-Mar at 02:31 PM'.",
+"text": "d.strftime(\"%a %Y-%d-%b at %I:%M %p\")",
+"ok": true,
+"done": true,
+"n": 18
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nGive the strftime format (Python) that prints datetime(2020, 3, 18, 23, 58, 38) as 'Wed, Mar.18'.",
+"ask": "Give the strftime format (Python) that prints datetime(2020, 3, 18, 23, 58, 38) as 'Wed, Mar.18'.",
+"text": "d.strftime(\"%a, %b.%d\")",
+"ok": true,
+"done": true,
+"n": 10
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nFor d = datetime(2007, 2, 25, 20, 58, 45) in Python I want the text 'February.25.07'. What format string must I pass to strftime?",
+"ask": "For d = datetime(2007, 2, 25, 20, 58, 45) in Python I want the text 'February.25.07'. What format string must I pass to strftime?",
+"text": "d.strftime(\"%B.%d.%y\")",
+"ok": true,
+"done": true,
+"n": 9
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nGive the strftime format (Python) that prints datetime(2018, 5, 15, 15, 58, 42) as '15 May 18'.",
+"ask": "Give the strftime format (Python) that prints datetime(2018, 5, 15, 15, 58, 42) as '15 May 18'.",
+"text": "d.strftime(\"%H %b %y\")",
+"ok": false,
+"done": true,
+"n": 9
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nFor d = datetime(2022, 1, 18, 22, 48, 50) in Python I want the text 'Tue 018.2022'. What format string must I pass to strftime?",
+"ask": "For d = datetime(2022, 1, 18, 22, 48, 50) in Python I want the text 'Tue 018.2022'. What format string must I pass to strftime?",
+"text": "d.strftime(\"%a %j.%Y\")",
+"ok": true,
+"done": true,
+"n": 9
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nGive the strftime format (Python) that prints datetime(2028, 3, 17, 13, 55, 50) as '28.March at 01 PM'.",
+"ask": "Give the strftime format (Python) that prints datetime(2028, 3, 17, 13, 55, 50) as '28.March at 01 PM'.",
+"text": "d.strftime(\"%y.%B at %I %p\")",
+"ok": true,
+"done": true,
+"n": 12
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nFor d = datetime(2024, 5, 16, 15, 53, 42) in Python I want the text '16-05-2024 at 15:53'. What format string must I pass to strftime?",
+"ask": "For d = datetime(2024, 5, 16, 15, 53, 42) in Python I want the text '16-05-2024 at 15:53'. What format string must I pass to strftime?",
+"text": "d.strftime(\"%d-%m-%Y at %H:%M\")",
+"ok": true,
+"done": true,
+"n": 14
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nGive the strftime format (Python) that prints datetime(2008, 12, 15, 17, 43, 52) as '350'.",
+"ask": "Give the strftime format (Python) that prints datetime(2008, 12, 15, 17, 43, 52) as '350'.",
+"text": "d.strftime(\"%H%M\")",
+"ok": false,
+"done": true,
+"n": 6
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nGive the strftime format (Python) that prints datetime(2028, 9, 16, 16, 46, 52) as 'Saturday, Sep 16 2028'.",
+"ask": "Give the strftime format (Python) that prints datetime(2028, 9, 16, 16, 46, 52) as 'Saturday, Sep 16 2028'.",
+"text": "d.strftime(\"%A, %b %d %Y\")",
+"ok": true,
+"done": true,
+"n": 12
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nGive the strftime format (Python) that prints datetime(2020, 3, 20, 13, 40, 34) as 'March'.",
+"ask": "Give the strftime format (Python) that prints datetime(2020, 3, 20, 13, 40, 34) as 'March'.",
+"text": "d.strftime(\"%B\")",
+"ok": true,
+"done": true,
+"n": 5
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nFor d = datetime(2012, 1, 23, 16, 52, 36) in Python I want the text 'Jan-23, Mon, 04:52 PM'. What format string must I pass to strftime?",
+"ask": "For d = datetime(2012, 1, 23, 16, 52, 36) in Python I want the text 'Jan-23, Mon, 04:52 PM'. What format string must I pass to strftime?",
+"text": "d.strftime(\"%b-%d, %a, %I:%M %p\")",
+"ok": true,
+"done": true,
+"n": 17
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nGive the strftime format (Python) that prints datetime(2025, 12, 20, 18, 37, 45) as 'Dec 2025 06:37 PM'.",
+"ask": "Give the strftime format (Python) that prints datetime(2025, 12, 20, 18, 37, 45) as 'Dec 2025 06:37 PM'.",
+"text": "d.strftime(\"%b %Y %I:%M %p\")",
+"ok": true,
+"done": true,
+"n": 13
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nGive the strftime format (Python) that prints datetime(2012, 7, 19, 18, 42, 36) as '19072012'.",
+"ask": "Give the strftime format (Python) that prints datetime(2012, 7, 19, 18, 42, 36) as '19072012'.",
+"text": "d.strftime(\"%Y%m%d\")",
+"ok": false,
+"done": true,
+"n": 7
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nFor d = datetime(2026, 8, 28, 14, 56, 59) in Python I want the text 'August 28 at 14:56'. What format string must I pass to strftime?",
+"ask": "For d = datetime(2026, 8, 28, 14, 56, 59) in Python I want the text 'August 28 at 14:56'. What format string must I pass to strftime?",
+"text": "d.strftime(\"%B %d at %H:%M\")",
+"ok": true,
+"done": true,
+"n": 12
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nFor d = datetime(2014, 7, 15, 17, 36, 51) in Python I want the text 'Jul'. What format string must I pass to strftime?",
+"ask": "For d = datetime(2014, 7, 15, 17, 36, 51) in Python I want the text 'Jul'. What format string must I pass to strftime?",
+"text": "d.strftime(\"%b\")",
+"ok": true,
+"done": true,
+"n": 5
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nOne Python expression, please, with words (strings), nums (integers) and d (string to integer): the sum of every 2th number in nums, starting with the first one.",
+"ask": "One Python expression, please, with words (strings), nums (integers) and d (string to integer): the sum of every 2th number in nums, starting with the first one.",
+"text": "sum(nums[::2])",
+"ok": true,
+"done": true,
+"n": 6
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nOne Python expression, please, with words (strings), nums (integers) and d (string to integer): a string with the first letter of every word that ends with 'l'.",
+"ask": "One Python expression, please, with words (strings), nums (integers) and d (string to integer): a string with the first letter of every word that ends with 'l'.",
+"text": "''.join(word[0] for word in words if word.endswith('l'))",
+"ok": true,
+"done": true,
+"n": 16
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nIn Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns nums cut into lists of 2 neighbouring numbers each (the last one may be shorter)?",
+"ask": "In Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns nums cut into lists of 2 neighbouring numbers each (the last one may be shorter)?",
+"text": "[nums[i:i+2] for i in range(0, len(nums), 2)]",
+"ok": true,
+"done": true,
+"n": 20
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nIn Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns the sum of every 3th number in nums, starting with the first one?",
+"ask": "In Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns the sum of every 3th number in nums, starting with the first one?",
+"text": "sum(nums[i] for i in range(0, len(nums), 3))",
+"ok": true,
+"done": true,
+"n": 17
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nIn Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns the sum of every 4th number in nums, starting with the first one?",
+"ask": "In Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns the sum of every 4th number in nums, starting with the first one?",
+"text": "sum(nums[i] for i in range(0, len(nums), 4))",
+"ok": true,
+"done": true,
+"n": 17
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nOne Python expression, please, with words (strings), nums (integers) and d (string to integer): the 2 words with the most vowels, most vowels first, ties in their original order.",
+"ask": "One Python expression, please, with words (strings), nums (integers) and d (string to integer): the 2 words with the most vowels, most vowels first, ties in their original order.",
+"text": "sorted(words, key=lambda word: sum(1 for char in word if char.lower() in 'aeiou'), reverse=True)[:2]",
+"ok": true,
+"done": true,
+"n": 28
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nIn Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns a list of pairs (position, number) for the numbers in nums that are smaller than 8?",
+"ask": "In Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns a list of pairs (position, number) for the numbers in nums that are smaller than 8?",
+"text": "[(i, num) for i, num in enumerate(nums) if num < 8]",
+"ok": true,
+"done": true,
+"n": 19
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nIn Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns a list of pairs (position, number) for the numbers in nums that are smaller than 10?",
+"ask": "In Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns a list of pairs (position, number) for the numbers in nums that are smaller than 10?",
+"text": "[(i, num) for i, num in enumerate(nums) if num < 10]",
+"ok": true,
+"done": true,
+"n": 19
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nIn Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns nums cut into lists of 4 neighbouring numbers each (the last one may be shorter)?",
+"ask": "In Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns nums cut into lists of 4 neighbouring numbers each (the last one may be shorter)?",
+"text": "[nums[i:i+4] for i in range(0, len(nums), 4)]",
+"ok": true,
+"done": true,
+"n": 20
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nOne Python expression, please, with words (strings), nums (integers) and d (string to integer): a string with the first letter of every word that ends with 'o'.",
+"ask": "One Python expression, please, with words (strings), nums (integers) and d (string to integer): a string with the first letter of every word that ends with 'o'.",
+"text": "''.join(word[0] for word in words if word.endswith('o'))",
+"ok": true,
+"done": true,
+"n": 16
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nIn Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns the keys of d whose value is above 7, in alphabetical order?",
+"ask": "In Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns the keys of d whose value is above 7, in alphabetical order?",
+"text": "sorted([k for k, v in d.items() if v > 7])",
+"ok": true,
+"done": true,
+"n": 17
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nIn Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns the 2 words with the most vowels, most vowels first, ties in their original order?",
+"ask": "In Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns the 2 words with the most vowels, most vowels first, ties in their original order?",
+"text": "sorted(words, key=lambda word: sum(1 for char in word if char.lower() in 'aeiou'), reverse=True)[:2]",
+"ok": true,
+"done": true,
+"n": 28
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nOne Python expression, please, with words (strings), nums (integers) and d (string to integer): the words that are longer than 5 letters, sorted from Z to A.",
+"ask": "One Python expression, please, with words (strings), nums (integers) and d (string to integer): the words that are longer than 5 letters, sorted from Z to A.",
+"text": "sorted([word for word in words if len(word) > 5], reverse=True)",
+"ok": true,
+"done": true,
+"n": 18
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nIn Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns a dictionary from word to length, only for the words that contain the letter 'd'?",
+"ask": "In Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns a dictionary from word to length, only for the words that contain the letter 'd'?",
+"text": "{word: len(word) for word in words if 'd' in word}",
+"ok": true,
+"done": true,
+"n": 17
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nIn Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns a dictionary from word to length, only for the words that contain the letter 'l'?",
+"ask": "In Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns a dictionary from word to length, only for the words that contain the letter 'l'?",
+"text": "{word: len(word) for word in words if 'l' in word}",
+"ok": true,
+"done": true,
+"n": 17
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nOne Python expression, please, with words (strings), nums (integers) and d (string to integer): a list of pairs (position, number) for the numbers in nums that are smaller than 8.",
+"ask": "One Python expression, please, with words (strings), nums (integers) and d (string to integer): a list of pairs (position, number) for the numbers in nums that are smaller than 8.",
+"text": "[(i, num) for i, num in enumerate(nums) if num < 8]",
+"ok": true,
+"done": true,
+"n": 19
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nOne Python expression, please, with words (strings), nums (integers) and d (string to integer): a list of pairs (position, number) for the numbers in nums that are smaller than 11.",
+"ask": "One Python expression, please, with words (strings), nums (integers) and d (string to integer): a list of pairs (position, number) for the numbers in nums that are smaller than 11.",
+"text": "[(i, num) for i, num in enumerate(nums) if num < 11]",
+"ok": true,
+"done": true,
+"n": 19
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nIn Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns the keys of d whose value is above 9, in alphabetical order?",
+"ask": "In Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns the keys of d whose value is above 9, in alphabetical order?",
+"text": "sorted([k for k, v in d.items() if v > 9])",
+"ok": true,
+"done": true,
+"n": 17
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nOne Python expression, please, with words (strings), nums (integers) and d (string to integer): a dictionary from word to length, only for the words that contain the letter 's'.",
+"ask": "One Python expression, please, with words (strings), nums (integers) and d (string to integer): a dictionary from word to length, only for the words that contain the letter 's'.",
+"text": "{word: len(word) for word in words if 's' in word}",
+"ok": true,
+"done": true,
+"n": 17
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nOne Python expression, please, with words (strings), nums (integers) and d (string to integer): the running totals of nums as a list.",
+"ask": "One Python expression, please, with words (strings), nums (integers) and d (string to integer): the running totals of nums as a list.",
+"text": "[nums[:i+1].sum() for i in range(len(nums))]",
+"ok": false,
+"done": true,
+"n": 16
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nWrite a single pandas expression. The columns of df are id, farmer, village, crop, weight, days. Result: a Series with the number of different values of crop for every village.",
+"ask": "Write a single pandas expression. The columns of df are id, farmer, village, crop, weight, days. Result: a Series with the number of different values of crop for every village.",
+"text": "df.groupby('village')['crop'].nunique()",
+"ok": true,
+"done": true,
+"n": 11
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nYou have a pandas DataFrame df (columns id, farmer, village, crop, weight, days). Which single expression returns the rows of the groups of crop that have at least 4 rows?",
+"ask": "You have a pandas DataFrame df (columns id, farmer, village, crop, weight, days). Which single expression returns the rows of the groups of crop that have at least 4 rows?",
+"text": "df[df['crop'].isin(df['crop'].value_counts()[df['crop'].value_counts() >= 4].index)]",
+"ok": true,
+"done": true,
+"n": 26
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nWrite a single pandas expression. The columns of df are id, farmer, village, crop, weight, days. Result: the rows whose weight is above the average weight of their own village.",
+"ask": "Write a single pandas expression. The columns of df are id, farmer, village, crop, weight, days. Result: the rows whose weight is above the average weight of their own village.",
+"text": "df[df['weight'] > df.groupby('village')['weight'].transform('mean')]",
+"ok": true,
+"done": true,
+"n": 18
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nWrite a single pandas expression. The columns of df are id, student, school, subject, score, minutes. Result: the rows whose score is above the average score of their own student.",
+"ask": "Write a single pandas expression. The columns of df are id, student, school, subject, score, minutes. Result: the rows whose score is above the average score of their own student.",
+"text": "df[df['score'] > df.groupby('student')['score'].transform('mean')]",
+"ok": true,
+"done": true,
+"n": 17
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nWrite a single pandas expression. The columns of df are id, player, club, stadium, goals, fouls. Result: the row with the largest goals of every club.",
+"ask": "Write a single pandas expression. The columns of df are id, player, club, stadium, goals, fouls. Result: the row with the largest goals of every club.",
+"text": "df.loc[df.groupby('club')['goals'].idxmax()]",
+"ok": true,
+"done": true,
+"n": 12
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nWrite a single pandas expression. The columns of df are id, student, school, subject, score, minutes. Result: a Series with the running total of score inside each school, in the order of the rows.",
+"ask": "Write a single pandas expression. The columns of df are id, student, school, subject, score, minutes. Result: a Series with the running total of score inside each school, in the order of the rows.",
+"text": "df.groupby('school')['score'].cumsum()",
+"ok": true,
+"done": true,
+"n": 10
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nWrite a single pandas expression. The columns of df are id, farmer, village, crop, weight, days. Result: the rows of the groups of crop that have at least 2 rows.",
+"ask": "Write a single pandas expression. The columns of df are id, farmer, village, crop, weight, days. Result: the rows of the groups of crop that have at least 2 rows.",
+"text": "df[df.groupby('crop')['weight'].count() >= 2]",
+"ok": false,
+"done": true,
+"n": 14
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nWrite a single pandas expression. The columns of df are id, player, club, stadium, goals, fouls. Result: the rows whose goals is above the average goals of their own player.",
+"ask": "Write a single pandas expression. The columns of df are id, player, club, stadium, goals, fouls. Result: the rows whose goals is above the average goals of their own player.",
+"text": "df[df['goals'] > df.groupby('player')['goals'].transform('mean')]",
+"ok": true,
+"done": true,
+"n": 17
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nYou have a pandas DataFrame df (columns id, farmer, village, crop, weight, days). Which single expression returns a Series with the total weight of every crop?",
+"ask": "You have a pandas DataFrame df (columns id, farmer, village, crop, weight, days). Which single expression returns a Series with the total weight of every crop?",
+"text": "df.groupby('crop')['weight'].sum()",
+"ok": true,
+"done": true,
+"n": 9
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nYou have a pandas DataFrame df (columns id, farmer, village, crop, weight, days). Which single expression returns a Series with the running total of weight inside each farmer, in the order of the rows?",
+"ask": "You have a pandas DataFrame df (columns id, farmer, village, crop, weight, days). Which single expression returns a Series with the running total of weight inside each farmer, in the order of the rows?",
+"text": "df.groupby('farmer')['weight'].cumsum()",
+"ok": true,
+"done": true,
+"n": 11
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nYou have a pandas DataFrame df (columns id, player, club, stadium, goals, fouls). Which single expression returns the rows of the groups of player that have at least 2 rows?",
+"ask": "You have a pandas DataFrame df (columns id, player, club, stadium, goals, fouls). Which single expression returns the rows of the groups of player that have at least 2 rows?",
+"text": "df[df.groupby('player')['id'].nunique() >= 2]",
+"ok": false,
+"done": true,
+"n": 15
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nWrite a single pandas expression. The columns of df are id, farmer, village, crop, weight, days. Result: the 4 most frequent values of farmer as a list.",
+"ask": "Write a single pandas expression. The columns of df are id, farmer, village, crop, weight, days. Result: the 4 most frequent values of farmer as a list.",
+"text": "df['farmer'].value_counts().nlargest(4).index.tolist()",
+"ok": true,
+"done": true,
+"n": 16
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nYou have a pandas DataFrame df (columns id, student, school, subject, score, minutes). Which single expression returns the rows whose score is above the average score of their own student?",
+"ask": "You have a pandas DataFrame df (columns id, student, school, subject, score, minutes). Which single expression returns the rows whose score is above the average score of their own student?",
+"text": "df[df['score'] > df.groupby('student')['score'].transform('mean')]",
+"ok": true,
+"done": true,
+"n": 17
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nWrite a single pandas expression. The columns of df are id, student, school, subject, score, minutes. Result: a Series with the share of every subject in the whole score.",
+"ask": "Write a single pandas expression. The columns of df are id, student, school, subject, score, minutes. Result: a Series with the share of every subject in the whole score.",
+"text": "df.groupby('subject')['score'].sum() / df['score'].sum()",
+"ok": true,
+"done": true,
+"n": 16
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nYou have a pandas DataFrame df (columns id, player, club, stadium, goals, fouls). Which single expression returns a Series with the rank of every row by goals (largest is 1, ties get the smallest rank)?",
+"ask": "You have a pandas DataFrame df (columns id, player, club, stadium, goals, fouls). Which single expression returns a Series with the rank of every row by goals (largest is 1, ties get the smallest rank)?",
+"text": "df['goals'].rank(method='min', ascending=False)",
+"ok": true,
+"done": true,
+"n": 12
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nWrite a single pandas expression. The columns of df are id, student, school, subject, score, minutes. Result: the student with the highest average minutes.",
+"ask": "Write a single pandas expression. The columns of df are id, student, school, subject, score, minutes. Result: the student with the highest average minutes.",
+"text": "df.groupby('student')['minutes'].mean().idxmax()",
+"ok": true,
+"done": true,
+"n": 12
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nYou have a pandas DataFrame df (columns id, student, school, subject, score, minutes). Which single expression returns a Series with the rank of every row by minutes (largest is 1, ties get the smallest rank)?",
+"ask": "You have a pandas DataFrame df (columns id, student, school, subject, score, minutes). Which single expression returns a Series with the rank of every row by minutes (largest is 1, ties get the smallest rank)?",
+"text": "df['minutes'].rank(method='min', ascending=False)",
+"ok": true,
+"done": true,
+"n": 12
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nYou have a pandas DataFrame df (columns id, farmer, village, crop, weight, days). Which single expression returns a Series with the number of different values of crop for every village?",
+"ask": "You have a pandas DataFrame df (columns id, farmer, village, crop, weight, days). Which single expression returns a Series with the number of different values of crop for every village?",
+"text": "df.groupby('village')['crop'].nunique()",
+"ok": true,
+"done": true,
+"n": 11
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nYou have a pandas DataFrame df (columns id, farmer, village, crop, weight, days). Which single expression returns a Series with the share of every crop in the whole days?",
+"ask": "You have a pandas DataFrame df (columns id, farmer, village, crop, weight, days). Which single expression returns a Series with the share of every crop in the whole days?",
+"text": "df.groupby('crop')['days'].sum() / df['days'].sum()",
+"ok": true,
+"done": true,
+"n": 16
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nWrite a single pandas expression. The columns of df are id, player, club, stadium, goals, fouls. Result: the row with the largest fouls of every player.",
+"ask": "Write a single pandas expression. The columns of df are id, player, club, stadium, goals, fouls. Result: the row with the largest fouls of every player.",
+"text": "df.loc[df.groupby('player')['fouls'].idxmax()]",
+"ok": true,
+"done": true,
+"n": 14
+},
+{
+"kind": "lastletters",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nWhat do you get when you write down the final letter of every word in 'notebook harbor insect violin' in order?",
+"ask": "What do you get when you write down the final letter of every word in 'notebook harbor insect violin' in order?",
+"text": "In short: Take the last letter of each word in 'notebook harbor insect violin' and join them.\n\nnotebook: n, o, t, e, b, o, o, k -> k\nharbor: h, a, r, b, o, r -> r\ninsect: i, n, s, e, c, t -> t\nviolin: v, i, o, l, i, n -> n\nTogether: k-r-t-n\n\nAnswer: krtn",
+"ok": true,
+"done": true,
+"n": 105
+},
+{
+"kind": "lastletters",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nConcatenate the ending letters of these words: 'blanket yellow insect copper icicle'.",
+"ask": "Concatenate the ending letters of these words: 'blanket yellow insect copper icicle'.",
+"text": "In short: Take the last letter of each word in 'blanket yellow insect copper icicle' and join them.\n\nblanket: b, l, a, n, k, e, t -> t\nyellow: y, e, l, l, o, w -> w\ninsect: i, n, s, e, c, t -> t\ncopper: c, o, p, p, e, r -> r\nicicle: i, c, i, c, l, e -> e\nTogether: t-w-t-r-e\n\nAnswer: twtre",
+"ok": true,
+"done": true,
+"n": 122
+},
+{
+"kind": "lastletters",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nConcatenate the ending letters of these words: 'zebra barrel ribbon yellow oyster'.",
+"ask": "Concatenate the ending letters of these words: 'zebra barrel ribbon yellow oyster'.",
+"text": "In short: Take the last letter of each word in 'zebra barrel ribbon yellow oyster' and join them.\n\nzebra: z, e, b, r, a -> a\nbarrel: b, a, r, r, e, l -> l\nribbon: r, i, b, b, o, n -> n\nyellow: y, e, l, l, o, w -> w\noyster: o, s, t, e, r -> r\nTogether: a-l-n-w-r\n\nAnswer: alnwr",
+"ok": true,
+"done": true,
+"n": 116
+},
+{
+"kind": "lastletters",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nConcatenate the ending letters of these words: 'yellow wagon dinner blanket ticket'.",
+"ask": "Concatenate the ending letters of these words: 'yellow wagon dinner blanket ticket'.",
+"text": "In short: Take the last letter of each word in 'yellow wagon dinner blanket ticket' and join them.\n\nyellow: y, e, l, l, o, w -> w\nwagon: w, a, g, o, n -> n\ndinner: d, i, n, n, e, r -> r\nblanket: b, l, a, n, k, e, t -> t\nticket: t, i, c, k, e, t -> t\nTogether: w-n-r-t-t\n\nAnswer: wnrtt",
+"ok": true,
+"done": true,
+"n": 117
+},
+{
+"kind": "lastletters",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nWhat do you get when you write down the final letter of every word in 'walnut wagon tunnel violin desert' in order?",
+"ask": "What do you get when you write down the final letter of every word in 'walnut wagon tunnel violin desert' in order?",
+"text": "In short: Take the last letter of each word in 'walnut wagon tunnel violin desert' and join them.\n\nwalnut: w, a, l, n, u, t -> t\nwagon: w, a, g, o, n -> n\ntunnel: t, u, n, n, e, l -> l\nviolin: v, i, o, l, i, n -> n\ndesert: d, e, s, e, r, t -> t\nTogether: t-n-l-n-t\n\nAnswer: tnlnt",
+"ok": true,
+"done": true,
+"n": 118
+},
+{
+"kind": "lastletters",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nConcatenate the ending letters of these words: 'parrot desert insect shadow walnut kitchen'.",
+"ask": "Concatenate the ending letters of these words: 'parrot desert insect shadow walnut kitchen'.",
+"text": "In short: Take the last letter of each word in 'parrot desert insect shadow walnut kitchen' and join them.\n\nparrot: p, a, r, r, o, t -> t\ndesert: d, e, s, e, r, t -> t\ninsect: i, n, s, e, c, t -> t\nshadow: s, h, a, d, o, w -> w\nwalnut: w, a, l, n, u, t -> t\nkitchen: k, i, t, c, h, e, n -> n\nTogether: t-t-t-w-t-n\n\nAnswer: tttwtn",
+"ok": true,
+"done": true,
+"n": 142
+},
+{
+"kind": "lastletters",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nConcatenate the ending letters of these words: 'desert glacier violin icicle'.",
+"ask": "Concatenate the ending letters of these words: 'desert glacier violin icicle'.",
+"text": "In short: Take the last letter of each word in 'desert glacier violin icicle' and join them.\n\ndesert: d, e, s, e, r, t -> t\nglacier: g, l, a, c, i, e, r -> r\nviolin: v, i, o, l, i, n -> n\nicicle: i, c, i, c, l, e -> e\nTogether: t-r-n-e\n\nAnswer: trne",
+"ok": true,
+"done": true,
+"n": 104
+},
+{
+"kind": "lastletters",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nConcatenate the ending letters of these words: 'goblet glacier carpet quarry icicle'.",
+"ask": "Concatenate the ending letters of these words: 'goblet glacier carpet quarry icicle'.",
+"text": "In short: Take the last letter of each word in 'goblet glacier carpet quarry icicle' and join them.\n\ngoblet: g, o, b, l, e, t -> t\nglacier: g, l, a, c, i, e, r -> r\ncarpet: c, a, r, p, e, t -> t\nquarry: q, u, a, r, r, y -> y\nicicle: i, c, i, c, l, e -> e\nTogether: t-r-t-y-e\n\nAnswer: trtye",
+"ok": true,
+"done": true,
+"n": 126
+},
+{
+"kind": "lastletters",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nWhat do you get when you write down the final letter of every word in 'blanket ribbon goblet lantern' in order?",
+"ask": "What do you get when you write down the final letter of every word in 'blanket ribbon goblet lantern' in order?",
+"text": "In short: Take the last letter of each word in 'blanket ribbon goblet lantern' and join them.\n\nblanket: b, l, a, n, k, e, t -> t\nribbon: r, i, b, b, o, n -> n\ngoblet: g, o, b, l, e, t -> t\nlantern: l, a, n, t, e, r, n -> n\nTogether: t-n-t-n\n\nAnswer: tntn",
+"ok": true,
+"done": true,
+"n": 107
+},
+{
+"kind": "lastletters",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nConcatenate the ending letters of these words: 'jewel blanket insect umbrella'.",
+"ask": "Concatenate the ending letters of these words: 'jewel blanket insect umbrella'.",
+"text": "In short: Take the last letter of each word in 'jewel blanket insect umbrella' and join them.\n\njewel: j, e, w, e, l -> l\nblanket: b, l, a, n, k, e, t -> t\ninsect: i, n, s, e, c, t -> t\numbrella: u, m, b, r, e, l, l, a -> a\nTogether: l-t-t-a\n\nAnswer: ltta",
+"ok": true,
+"done": true,
+"n": 107
+},
+{
+"kind": "lastletters",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nConcatenate the ending letters of these words: 'elbow oyster wagon insect'.",
+"ask": "Concatenate the ending letters of these words: 'elbow oyster wagon insect'.",
+"text": "In short: Take the last letter of each word in 'elbow oyster wagon insect' and join them.\n\nelbow: e, l, b, o, w -> w\noyster: o, y, s, t, e, r -> r\nwagon: w, a, g, o, n -> n\ninsect: i, n, s, e, c, t -> t\nTogether: w-r-n-t\n\nAnswer: wrnt",
+"ok": true,
+"done": true,
+"n": 97
+},
+{
+"kind": "lastletters",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nWhat do you get when you write down the final letter of every word in 'jewel quarry helmet parrot' in order?",
+"ask": "What do you get when you write down the final letter of every word in 'jewel quarry helmet parrot' in order?",
+"text": "In short: Take the last letter of each word in 'jewel quarry helmet parrot' and join them.\n\njewel: j, e, w, e, l -> l\nquarry: q, u, a, r, r, y -> y\nhelmet: h, e, l, m, e, t -> t\nparrot: p, a, r, r, o, t -> t\nTogether: l-y-t-t\n\nAnswer: lytt",
+"ok": true,
+"done": true,
+"n": 102
+},
+{
+"kind": "lastletters",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nConcatenate the ending letters of these words: 'jungle ribbon falcon wagon kitchen ticket'.",
+"ask": "Concatenate the ending letters of these words: 'jungle ribbon falcon wagon kitchen ticket'.",
+"text": "In short: Take the last letter of each word in 'jungle ribbon falcon wagon kitchen ticket' and join them.\n\njungle: j, u, n, g, l, e -> e\nribbon: r, i, b, b, o, n -> n\nfalcon: f, a, l, c, o, n -> n\nwagon: w, a, g, o, n -> n\nkitchen: k, i, t, c, h, e, n -> n\nticket: t, i, c, k, e, t -> t\nTogether: e-n-n-n-t\n\nAnswer: ennnt",
+"ok": false,
+"done": true,
+"n": 136
+},
+{
+"kind": "lastletters",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nWhat do you get when you write down the final letter of every word in 'helmet wagon icicle desert' in order?",
+"ask": "What do you get when you write down the final letter of every word in 'helmet wagon icicle desert' in order?",
+"text": "In short: Take the last letter of each word in 'helmet wagon icicle desert' and join them.\n\nhelmet: h, e, l, m, e, t -> t\nwagon: w, a, g, o, n -> n\nicicle: i, c, i, c, l, e -> e\ndesert: d, e, s, e, r, t -> t\nTogether: t-n-e-t\n\nAnswer: tnet",
+"ok": true,
+"done": true,
+"n": 99
+},
+{
+"kind": "lastletters",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nWhat do you get when you write down the final letter of every word in 'dinner icicle lantern violin helmet' in order?",
+"ask": "What do you get when you write down the final letter of every word in 'dinner icicle lantern violin helmet' in order?",
+"text": "In short: Take the last letter of each word in 'dinner icicle lantern violin helmet' and join them.\n\ndinner: d, i, n, n, e, r -> r\nicicle: i, c, i, c, l, e -> e\nlantern: l, a, n, t, e, r, n -> n\nviolin: v, i, o, l, i, n -> n\nhelmet: h, e, l, m, e, t -> t\nTogether: r-e-n-n-n-t\n\nAnswer: rennnt",
+"ok": false,
+"done": true,
+"n": 125
+},
+{
+"kind": "lastletters",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nWhat do you get when you write down the final letter of every word in 'magnet wagon jungle glacier harbor' in order?",
+"ask": "What do you get when you write down the final letter of every word in 'magnet wagon jungle glacier harbor' in order?",
+"text": "In short: Take the last letter of each word in 'magnet wagon jungle glacier harbor' and join them.\n\nmagnet: m, a, g, n, e, t -> t\nwagon: w, a, g, o, n -> n\njungle: j, u, n, g, l, e -> e\nglacier: g, l, a, c, i, e, r -> r\nharbor: h, a, r, b, o, r -> r\nTogether: t-n-e-r-r\n\nAnswer: tnerr",
+"ok": true,
+"done": true,
+"n": 119
+},
+{
+"kind": "lastletters",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nConcatenate the ending letters of these words: 'quarry oyster desert shadow walnut jungle'.",
+"ask": "Concatenate the ending letters of these words: 'quarry oyster desert shadow walnut jungle'.",
+"text": "In short: Take the last letter of each word in 'quarry oyster desert shadow walnut jungle' and join them.\n\nquarry: q, u, q, u, r, y -> y\noyster: o, y, s, t, e, r -> r\ndesert: d, e, s, e, r, t -> t\nshadow: s, h, a, d, o, w -> w\nwalnut: w, a, l, n, u, t -> t\njungle: j, u, n, g, l, e -> e\nTogether: y-r-t-w-t-e\n\nAnswer: yrtwte",
+"ok": true,
+"done": true,
+"n": 141
+},
+{
+"kind": "lastletters",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nWhat do you get when you write down the final letter of every word in 'kitchen insect valley oyster violin umbrella' in order?",
+"ask": "What do you get when you write down the final letter of every word in 'kitchen insect valley oyster violin umbrella' in order?",
+"text": "In short: Take the last letter of each word in 'kitchen insect valley oyster violin umbrella' and join them.\n\nkitchen: k, i, t, c, h, e, n -> n\ninsect: i, n, s, e, c, t -> t\nvalley: v, a, l, l, e, y -> y\noyster: o, s, t, e, r -> r\nviolin: v, i, o, l, i, n -> n\numbrella: u, m, b, r, e, l, l, a -> a\nTogether: n-t-y-r-n-a\n\nAnswer: ntyrna",
+"ok": true,
+"done": true,
+"n": 145
+},
+{
+"kind": "lastletters",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nConcatenate the ending letters of these words: 'ribbon carpet valley zebra feather umbrella'.",
+"ask": "Concatenate the ending letters of these words: 'ribbon carpet valley zebra feather umbrella'.",
+"text": "In short: Take the last letter of each word in 'ribbon carpet valley zebra feather umbrella' and join them.\n\nribbon: r, i, b, b, o, n -> n\ncarpet: c, a, r, p, e, t -> t\nvalley: v, a, l, l, e, y -> y\nzebra: z, e, b, r, a -> a\nfeather: f, e, a, t, h, e, r -> r\numbrella: u, m, b, r, e, l, l, a -> a\nTogether: n-t-y-a-r-a\n\nAnswer: ntyara",
+"ok": true,
+"done": true,
+"n": 143
+},
+{
+"kind": "lastletters",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nWhat do you get when you write down the final letter of every word in 'falcon harbor wagon shadow barrel' in order?",
+"ask": "What do you get when you write down the final letter of every word in 'falcon harbor wagon shadow barrel' in order?",
+"text": "In short: Take the last letter of each word in 'falcon harbor wagon shadow barrel' and join them.\n\nfalcon: f, a, l, c, o, n -> n\nharbor: h, a, r, b, o, r -> r\nwagon: w, a, g, o, n -> n\nshadow: s, h, a, d, o, w -> w\nbarrel: b, a, r, r, e, l -> l\nTogether: n-r-n-w-l\n\nAnswer: nrnwl",
+"ok": true,
+"done": true,
+"n": 117
+},
+{
+"kind": "countletter",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nIn 'kitchendinner', how often do you find the letter 'n'?",
+"ask": "In 'kitchendinner', how often do you find the letter 'n'?",
+"text": "In short: How many times does the letter 'n' occur in 'kitchendinner'?\n\nLetter by letter: k, i, t, c, h, e, n (1), d, i, n (2), n (3), e, r.\n\nAnswer: 3",
+"ok": true,
+"done": true,
+"n": 61
+},
+{
+"kind": "countletter",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nHow many 'e's are there in 'coppermagnet'?",
+"ask": "How many 'e's are there in 'coppermagnet'?",
+"text": "In short: How many times does the letter 'e' occur in 'coppermagnet'?\n\nLetter by letter: c, o, p, p, e (1), r, m, a, g, n, e (2), t.\n\nAnswer: 2",
+"ok": true,
+"done": true,
+"n": 57
+},
+{
+"kind": "countletter",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nHow many 'c's are there in 'iciclevalley'?",
+"ask": "How many 'c's are there in 'iciclevalley'?",
+"text": "In short: How many times does the letter 'c' occur in 'iciclevalley'?\n\nLetter by letter: i, c (1), i, c (2), l, e, v, a, l, e, y.\n\nAnswer: 2",
+"ok": true,
+"done": true,
+"n": 55
+},
+{
+"kind": "countletter",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nHow many 'a's are there in 'valleyparrot'?",
+"ask": "How many 'a's are there in 'valleyparrot'?",
+"text": "In short: How many times does the letter 'a' occur in 'valleyparrot'?\n\nLetter by letter: v, a (1), l, l, e, y, p, a (2), r, r, o, t.\n\nAnswer: 2",
+"ok": true,
+"done": true,
+"n": 58
+},
+{
+"kind": "countletter",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nHow many 'r's are there in 'kitchenquarry'?",
+"ask": "How many 'r's are there in 'kitchenquarry'?",
+"text": "In short: How many times does the letter 'r' occur in 'kitchenquarry'?\n\nLetter by letter: k, i, t, c, h, e, n, q, u, a, r (1), r (2).\n\nAnswer: 2",
+"ok": true,
+"done": true,
+"n": 57
+},
+{
+"kind": "countletter",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nIn 'harborribbon', how often do you find the letter 'o'?",
+"ask": "In 'harborribbon', how often do you find the letter 'o'?",
+"text": "In short: How many times does the letter 'o' occur in 'harborribbon'?\n\nLetter by letter: h, a, r, b, o (1), r, i, b, b, o (2), o (3), n.\n\nAnswer: 3",
+"ok": false,
+"done": true,
+"n": 58
+},
+{
+"kind": "countletter",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nHow many 'l's are there in 'parrotvalley'?",
+"ask": "How many 'l's are there in 'parrotvalley'?",
+"text": "In short: How many times does the letter 'l' occur in 'parrotvalley'?\n\nLetter by letter: p, a, r, r, o, t, v, a, l (1), l (2), e, y.\n\nAnswer: 2",
+"ok": true,
+"done": true,
+"n": 57
+},
+{
+"kind": "countletter",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nIn 'helmetumbrella', how often do you find the letter 'e'?",
+"ask": "In 'helmetumbrella', how often do you find the letter 'e'?",
+"text": "In short: How many times does the letter 'e' occur in 'helmetumbrella'?\n\nLetter by letter: h, e (1), l, m, e (2), t, u, m, b, r, e (3), l, l, a.\n\nAnswer: 3",
+"ok": true,
+"done": true,
+"n": 63
+},
+{
+"kind": "countletter",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nHow many 'o's are there in 'shadownotebook'?",
+"ask": "How many 'o's are there in 'shadownotebook'?",
+"text": "In short: How many times does the letter 'o' occur in 'shadownotebook'?\n\nLetter by letter: s, h, a, d, o (1), w, n, o (2), t, e, b, o (3), o (4), k.\n\nAnswer: 4",
+"ok": true,
+"done": true,
+"n": 66
+},
+{
+"kind": "countletter",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nHow many 't's are there in 'ticketparrot'?",
+"ask": "How many 't's are there in 'ticketparrot'?",
+"text": "In short: How many times does the letter 't' occur in 'ticketparrot'?\n\nLetter by letter: t (1), i, c, k, e, t (2), p, a, r, r, o, t (3).\n\nAnswer: 3",
+"ok": true,
+"done": true,
+"n": 58
+},
+{
+"kind": "countletter",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nIn 'helmetvalley', how often do you find the letter 'e'?",
+"ask": "In 'helmetvalley', how often do you find the letter 'e'?",
+"text": "In short: How many times does the letter 'e' occur in 'helmetvalley'?\n\nLetter by letter: h, e (1), l, m, e (2), t, v, a, l, l, e (3), y.\n\nAnswer: 3",
+"ok": true,
+"done": true,
+"n": 59
+},
+{
+"kind": "countletter",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nHow many 'l's are there in 'lanternblanket'?",
+"ask": "How many 'l's are there in 'lanternblanket'?",
+"text": "In short: How many times does the letter 'l' occur in 'lanternblanket'?\n\nLetter by letter: l (1), a, n, t, e, r, n, b, l, a, n, k, e, t.\n\nAnswer: 1",
+"ok": false,
+"done": true,
+"n": 59
+},
+{
+"kind": "countletter",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nHow many 'r's are there in 'parrotviolin'?",
+"ask": "How many 'r's are there in 'parrotviolin'?",
+"text": "In short: How many times does the letter 'r' occur in 'parrotviolin'?\n\nLetter by letter: p, a, r (1), r (2), o, t, t, v, i, o, l, i, n.\n\nAnswer: 2",
+"ok": true,
+"done": true,
+"n": 59
+},
+{
+"kind": "countletter",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nHow many 'e's are there in 'blanketjewel'?",
+"ask": "How many 'e's are there in 'blanketjewel'?",
+"text": "In short: How many times does the letter 'e' occur in 'blanketjewel'?\n\nLetter by letter: b, l, a, n, k, e (1), t, j, e (2), w, e (3), l.\n\nAnswer: 3",
+"ok": true,
+"done": true,
+"n": 60
+},
+{
+"kind": "countletter",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nHow many 'p's are there in 'copperhelmet'?",
+"ask": "How many 'p's are there in 'copperhelmet'?",
+"text": "In short: How many times does the letter 'p' occur in 'copperhelmet'?\n\nLetter by letter: c, o, p (1), p (2), e, r, h, e, l, m, e, t.\n\nAnswer: 2",
+"ok": true,
+"done": true,
+"n": 57
+},
+{
+"kind": "countletter",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nIn 'carpetvalley', how often do you find the letter 'e'?",
+"ask": "In 'carpetvalley', how often do you find the letter 'e'?",
+"text": "In short: How many times does the letter 'e' occur in 'carpetvalley'?\n\nLetter by letter: c, a, r, p, e (1), t, v, a, l, l, e (2), y.\n\nAnswer: 2",
+"ok": true,
+"done": true,
+"n": 57
+},
+{
+"kind": "countletter",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nIn 'dinnerquarry', how often do you find the letter 'r'?",
+"ask": "In 'dinnerquarry', how often do you find the letter 'r'?",
+"text": "In short: How many times does the letter 'r' occur in 'dinnerquarry'?\n\nLetter by letter: d, i, n, n, e, r (1), q, u, a, r (2), r (3), y.\n\nAnswer: 3",
+"ok": true,
+"done": true,
+"n": 59
+},
+{
+"kind": "countletter",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nIn 'iciclezebra', how often do you find the letter 'e'?",
+"ask": "In 'iciclezebra', how often do you find the letter 'e'?",
+"text": "In short: How many times does the letter 'e' occur in 'iciclezebra'?\n\nLetter by letter: i, c, i, c, l, e (1), z, e (2), b, r, a.\n\nAnswer: 2",
+"ok": true,
+"done": true,
+"n": 55
+},
+{
+"kind": "countletter",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nHow many 'e's are there in 'desertjewel'?",
+"ask": "How many 'e's are there in 'desertjewel'?",
+"text": "In short: How many times does the letter 'e' occur in 'desertjewel'?\n\nLetter by letter: d, e (1), s, e (2), r, t, j, w, e (3), l.\n\nAnswer: 3",
+"ok": false,
+"done": true,
+"n": 56
+},
+{
+"kind": "countletter",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nHow many 'a's are there in 'zebrawalnut'?",
+"ask": "How many 'a's are there in 'zebrawalnut'?",
+"text": "In short: How many times does the letter 'a' occur in 'zebrawalnut'?\n\nLetter by letter: z, e, b, r, a (1), w, a (2), l, n, u, t.\n\nAnswer: 2",
+"ok": true,
+"done": true,
+"n": 56
+},
+{
+"kind": "swaps",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nGus has the carpet, Hana has the barrel, Ivo has the tunnel, Jill has the harbor. Next, Gus and Hana swap, then Hana and Ivo swap, then Gus and Jill swap, then Ivo and Hana swap, then Jill and Hana swap. Name the thing that Jill has after all swaps.",
+"ask": "Gus has the carpet, Hana has the barrel, Ivo has the tunnel, Jill has the harbor. Next, Gus and Hana swap, then Hana and Ivo swap, then Gus and Jill swap, then Ivo and Hana swap, then Jill and Hana swap. Name the thing that Jill has after all swaps.",
+"text": "The rule is to track the swaps of items between people.\n\nGus has the carpet, Hana has the barrel, Ivo has the tunnel, Jill has the harbor.\nGus and Hana swap: Gus has the barrel, Hana has the carpet, Ivo has the tunnel, Jill has the harbor.\nHana and Ivo swap: Gus has the barrel, Hana has the tunnel, Ivo has the carpet, Jill has the harbor.\nGus and Jill swap: Gus has the harbor, Hana has the tunnel, Ivo has the carpet, Jill has the barrel.\nIvo and Hana swap: Gus has the harbor, Hana has the carpet, Ivo has the tunnel, Jill has the barrel.\nJill and Hana swap: Gus has the harbor, Hana has the barrel, Ivo has the tunnel, Jill has the carpet.\n\nAnswer: carpet",
+"ok": true,
+"done": true,
+"n": 182
+},
+{
+"kind": "swaps",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nIn the beginning Gus has the lantern, Hana has the notebook, Ivo has the jungle, Jill has the icicle. After that Hana and Jill swap, then Hana and Gus swap, then Ivo and Hana swap, then Jill and Gus swap, then Jill and Hana swap. What is in the hands of Hana in the end?",
+"ask": "In the beginning Gus has the lantern, Hana has the notebook, Ivo has the jungle, Jill has the icicle. After that Hana and Jill swap, then Hana and Gus swap, then Ivo and Hana swap, then Jill and Gus swap, then Jill and Hana swap. What is in the hands of Hana in the end?",
+"text": "The rule is to track the swaps of items between people.\n\nGus has the lantern, Hana has the notebook, Ivo has the jungle, Jill has the icicle.\nHana and Jill swap: Gus has the lantern, Hana has the icicle, Ivo has the jungle, Jill has the notebook.\nHana and Gus swap: Gus has the icicle, Hana has the lantern, Ivo has the jungle, Jill has the notebook.\nIvo and Hana swap: Gus has the icicle, Hana has the jungle, Ivo has the lantern, Jill has the notebook.\nJill and Gus swap: Gus has the notebook, Hana has the jungle, Ivo has the lantern, Jill has the icicle.\nJill and Hana swap: Gus has the notebook, Hana has the icicle, Ivo has the lantern, Jill has the jungle.\n\nAnswer: icicle",
+"ok": true,
+"done": true,
+"n": 187
+},
+{
+"kind": "swaps",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nGus has the jewel, Hana has the dinner, Ivo has the ticket, Jill has the anchor. Next, Ivo and Jill swap, then Jill and Ivo swap, then Hana and Gus swap, then Ivo and Jill swap, then Ivo and Hana swap. Name the thing that Gus has after all swaps.",
+"ask": "Gus has the jewel, Hana has the dinner, Ivo has the ticket, Jill has the anchor. Next, Ivo and Jill swap, then Jill and Ivo swap, then Hana and Gus swap, then Ivo and Jill swap, then Ivo and Hana swap. Name the thing that Gus has after all swaps.",
+"text": "The rule is to track the swaps of items between people.\n\nGus has the jewel, Hana has the dinner, Ivo has the ticket, Jill has the anchor.\nIvo and Jill swap: Gus has the jewel, Hana has the dinner, Ivo has the anchor, Jill has the ticket.\nJill and Ivo swap: Gus has the jewel, Hana has the dinner, Ivo has the ticket, Jill has the anchor.\nHana and Gus swap: Gus has the dinner, Hana has the jewel, Ivo has the ticket, Jill has the anchor.\nIvo and Jill swap: Gus has the dinner, Hana has the jewel, Ivo has the anchor, Jill has the ticket.\nIvo and Hana swap: Gus has the dinner, Hana has the anchor, Ivo has the jewel, Jill has the ticket.\n\nAnswer: dinner",
+"ok": true,
+"done": true,
+"n": 180
+},
+{
+"kind": "swaps",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nIn the beginning Gus has the harbor, Hana has the yellow, Ivo has the violin, Jill has the tunnel. After that Jill and Ivo swap, then Hana and Jill swap, then Gus and Ivo swap, then Hana and Jill swap, then Jill and Gus swap. What is in the hands of Gus in the end?",
+"ask": "In the beginning Gus has the harbor, Hana has the yellow, Ivo has the violin, Jill has the tunnel. After that Jill and Ivo swap, then Hana and Jill swap, then Gus and Ivo swap, then Hana and Jill swap, then Jill and Gus swap. What is in the hands of Gus in the end?",
+"text": "The rule is to track the swaps of items between people.\n\nGus has the harbor, Hana has the yellow, Ivo has the violin, Jill has the tunnel.\nJill and Ivo swap: Gus has the harbor, Hana has the yellow, Ivo has the tunnel, Jill has the violin.\nHana and Jill swap: Gus has the harbor, Hana has the violin, Ivo has the tunnel, Jill has the yellow.\nGus and Ivo swap: Gus has the tunnel, Hana has the violin, Ivo has the harbor, Jill has the yellow.\nHana and Jill swap: Gus has the tunnel, Hana has the yellow, Ivo has the harbor, Jill has the violin.\nJill and Gus swap: Gus has the violin, Hana has the yellow, Ivo has the harbor, Jill has the tunnel.\n\nAnswer: violin",
+"ok": true,
+"done": true,
+"n": 180
+},
+{
+"kind": "swaps",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nIn the beginning Gus has the goblet, Hana has the magnet, Ivo has the kitchen, Jill has the icicle. After that Hana and Ivo swap, then Gus and Ivo swap, then Gus and Ivo swap, then Hana and Ivo swap, then Ivo and Jill swap. What is in the hands of Ivo in the end?",
+"ask": "In the beginning Gus has the goblet, Hana has the magnet, Ivo has the kitchen, Jill has the icicle. After that Hana and Ivo swap, then Gus and Ivo swap, then Gus and Ivo swap, then Hana and Ivo swap, then Ivo and Jill swap. What is in the hands of Ivo in the end?",
+"text": "The rule is to track the swaps of items between people.\n\nGus has the goblet, Hana has the magnet, Ivo has the kitchen, Jill has the icicle.\nHana and Ivo swap: Gus has the goblet, Hana has the kitchen, Ivo has the magnet, Jill has the icicle.\nGus and Ivo swap: Gus has the magnet, Hana has the kitchen, Ivo has the goblet, Jill has the icicle.\nGus and Ivo swap: Gus has the goblet, Hana has the kitchen, Ivo has the magnet, Jill has the icicle.\nHana and Ivo swap: Gus has the goblet, Hana has the magnet, Ivo has the kitchen, Jill has the icicle.\nIvo and Jill swap: Gus has the goblet, Hana has the magnet, Ivo has the icicle, Jill has the kitchen.\n\nAnswer: icicle",
+"ok": true,
+"done": true,
+"n": 195
+},
+{
+"kind": "swaps",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nIn the beginning Gus has the oyster, Hana has the insect, Ivo has the helmet, Jill has the anchor. After that Hana and Ivo swap, then Gus and Jill swap, then Hana and Gus swap, then Jill and Hana swap, then Ivo and Jill swap. What is in the hands of Jill in the end?",
+"ask": "In the beginning Gus has the oyster, Hana has the insect, Ivo has the helmet, Jill has the anchor. After that Hana and Ivo swap, then Gus and Jill swap, then Hana and Gus swap, then Jill and Hana swap, then Ivo and Jill swap. What is in the hands of Jill in the end?",
+"text": "The rule is to track the swaps of items between people.\n\nGus has the oyster, Hana has the insect, Ivo has the helmet, Jill has the anchor.\nHana and Ivo swap: Gus has the oyster, Hana has the helmet, Ivo has the insect, Jill has the anchor.\nGus and Jill swap: Gus has the anchor, Hana has the helmet, Ivo has the insect, Jill has the oyster.\nHana and Gus swap: Gus has the helmet, Hana has the anchor, Ivo has the insect, Jill has the oyster.\nHana and Gus swap: Gus has the anchor, Hana has the helmet, Ivo has the insect, Jill has the oyster.\nJill and Hana swap: Gus has the anchor, Hana has the oyster, Ivo has the insect, Jill has the helmet.\nIvo and Jill swap: Gus has the anchor, Hana has the oyster",
+"ok": false,
+"done": false,
+"n": 200
+},
+{
+"kind": "swaps",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nIn the beginning Gus has the icicle, Hana has the oyster, Ivo has the valley, Jill has the copper. After that Jill and Hana swap, then Jill and Ivo swap, then Gus and Jill swap, then Jill and Ivo swap, then Hana and Ivo swap. What is in the hands of Ivo in the end?",
+"ask": "In the beginning Gus has the icicle, Hana has the oyster, Ivo has the valley, Jill has the copper. After that Jill and Hana swap, then Jill and Ivo swap, then Gus and Jill swap, then Jill and Ivo swap, then Hana and Ivo swap. What is in the hands of Ivo in the end?",
+"text": "The rule is to track the swaps of items between people.\n\nGus has the icicle, Hana has the oyster, Ivo has the valley, Jill has the copper.\nJill and Hana swap: Gus has the icicle, Hana has the copper, Ivo has the valley, Jill has the oyster.\nJill and Ivo swap: Gus has the icicle, Hana has the copper, Ivo has the oyster, Jill has the valley.\nGus and Jill swap: Gus has the valley, Hana has the copper, Ivo has the oyster, Jill has the icicle.\nJill and Ivo swap: Gus has the valley, Hana has the copper, Ivo has the icicle, Jill has the oyster.\nHana and Ivo swap: Gus has the valley, Hana has the icicle, Ivo has the copper, Jill has the oyster.\n\nAnswer: copper",
+"ok": true,
+"done": true,
+"n": 194
+},
+{
+"kind": "swaps",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nIn the beginning Gus has the copper, Hana has the blanket, Ivo has the goblet, Jill has the barrel. After that Hana and Gus swap, then Gus and Ivo swap, then Gus and Hana swap, then Hana and Jill swap, then Ivo and Hana swap. What is in the hands of Ivo in the end?",
+"ask": "In the beginning Gus has the copper, Hana has the blanket, Ivo has the goblet, Jill has the barrel. After that Hana and Gus swap, then Gus and Ivo swap, then Gus and Hana swap, then Hana and Jill swap, then Ivo and Hana swap. What is in the hands of Ivo in the end?",
+"text": "The rule is to track the swaps of items between people.\n\nGus has copper, Hana has blanket, Ivo has goblet, Jill has barrel.\nHana and Gus swap: Gus has blanket, Hana has copper, Ivo has goblet, Jill has barrel.\nGus and Ivo swap: Gus has goblet, Hana has copper, Ivo has blanket, Jill has barrel.\nGus and Hana swap: Gus has copper, Hana has goblet, Ivo has blanket, Jill has barrel.\nHana and Jill swap: Gus has copper, Hana has barrel, Ivo has blanket, Jill has goblet.\nIvo and Hana swap: Gus has copper, Hana has blanket, Ivo has barrel, Jill has goblet.\n\nAnswer: barrel",
+"ok": true,
+"done": true,
+"n": 163
+},
+{
+"kind": "swaps",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nGus has the jewel, Hana has the umbrella, Ivo has the quarry, Jill has the tunnel. Next, Gus and Jill swap, then Gus and Jill swap, then Ivo and Jill swap, then Gus and Ivo swap, then Jill and Ivo swap. Name the thing that Ivo has after all swaps.",
+"ask": "Gus has the jewel, Hana has the umbrella, Ivo has the quarry, Jill has the tunnel. Next, Gus and Jill swap, then Gus and Jill swap, then Ivo and Jill swap, then Gus and Ivo swap, then Jill and Ivo swap. Name the thing that Ivo has after all swaps.",
+"text": "The rule is to track the swaps of items between people.\n\nGus has the jewel, Hana has the umbrella, Ivo has the quarry, Jill has the tunnel.\nGus and Jill swap: Gus has the tunnel, Hana has the umbrella, Ivo has the quarry, Jill has the jewel.\nGus and Jill swap: Gus has the jewel, Hana has the umbrella, Ivo has the quarry, Jill has the tunnel.\nIvo and Jill swap: Gus has the jewel, Hana has the umbrella, Ivo has the tunnel, Jill has the quarry.\nGus and Ivo swap: Gus has the tunnel, Hana has the umbrella, Ivo has the jewel, Jill has the quarry.\nJill and Ivo swap: Gus has the jewel, Hana has the umbrella, Ivo has the quarry, Jill has the jewel.\n\nAnswer: jewel",
+"ok": false,
+"done": true,
+"n": 180
+},
+{
+"kind": "swaps",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nGus has the zebra, Hana has the desert, Ivo has the elbow, Jill has the umbrella. Next, Ivo and Gus swap, then Hana and Jill swap, then Gus and Ivo swap, then Ivo and Gus swap, then Jill and Gus swap. Name the thing that Gus has after all swaps.",
+"ask": "Gus has the zebra, Hana has the desert, Ivo has the elbow, Jill has the umbrella. Next, Ivo and Gus swap, then Hana and Jill swap, then Gus and Ivo swap, then Ivo and Gus swap, then Jill and Gus swap. Name the thing that Gus has after all swaps.",
+"text": "The rule is to track the swaps of items between people.\n\nGus has the zebra, Hana has the desert, Ivo has the elbow, Jill has the umbrella.\nIvo and Gus swap: Gus has the elbow, Hana has the desert, Ivo has the zebra, Jill has the umbrella.\nHana and Jill swap: Gus has the elbow, Hana has the umbrella, Ivo has the zebra, Jill has the desert.\nGus and Ivo swap: Gus has the zebra, Hana has the umbrella, Ivo has the elbow, Jill has the desert.\nIvo and Gus swap: Gus has the elbow, Hana has the umbrella, Ivo has the zebra, Jill has the desert.\nJill and Gus swap: Gus has the desert, Hana has the umbrella, Ivo has the zebra, Jill has the elbow.\n\nAnswer: desert",
+"ok": true,
+"done": true,
+"n": 185
+},
+{
+"kind": "swaps",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nIn the beginning Gus has the elbow, Hana has the blanket, Ivo has the parrot, Jill has the carpet. After that Hana and Ivo swap, then Gus and Jill swap, then Ivo and Hana swap, then Jill and Hana swap, then Hana and Gus swap. What is in the hands of Gus in the end?",
+"ask": "In the beginning Gus has the elbow, Hana has the blanket, Ivo has the parrot, Jill has the carpet. After that Hana and Ivo swap, then Gus and Jill swap, then Ivo and Hana swap, then Jill and Hana swap, then Hana and Gus swap. What is in the hands of Gus in the end?",
+"text": "The rule is to track the swaps of items between people.\n\nGus has the elbow, Hana has the blanket, Ivo has the parrot, Jill has the carpet.\nHana and Ivo swap: Gus has the elbow, Hana has the parrot, Ivo has the blanket, Jill has the carpet.\nGus and Jill swap: Gus has the carpet, Hana has the parrot, Ivo has the blanket, Jill has the elbow.\nIvo and Hana swap: Gus has the carpet, Hana has the blanket, Ivo has the parrot, Jill has the elbow.\nJill and Hana swap: Gus has the carpet, Hana has the elbow, Ivo has the parrot, Jill has the blanket.\nHana and Gus swap: Gus has the elbow, Hana has the carpet, Ivo has the parrot, Jill has the blanket.\n\nAnswer: elbow",
+"ok": true,
+"done": true,
+"n": 187
+},
+{
+"kind": "swaps",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nIn the beginning Gus has the glacier, Hana has the kitchen, Ivo has the tunnel, Jill has the magnet. After that Jill and Hana swap, then Gus and Hana swap, then Hana and Gus swap, then Jill and Gus swap, then Hana and Gus swap. What is in the hands of Jill in the end?",
+"ask": "In the beginning Gus has the glacier, Hana has the kitchen, Ivo has the tunnel, Jill has the magnet. After that Jill and Hana swap, then Gus and Hana swap, then Hana and Gus swap, then Jill and Gus swap, then Hana and Gus swap. What is in the hands of Jill in the end?",
+"text": "The rule is to track the swaps of items between people.\n\nGus has the glacier, Hana has the kitchen, Ivo has the tunnel, Jill has the magnet.\nJill and Hana swap: Gus has the glacier, Hana has the magnet, Ivo has the tunnel, Jill has the kitchen.\nGus and Hana swap: Gus has the magnet, Hana has the glacier, Ivo has the tunnel, Jill has the kitchen.\nHana and Gus swap: Gus has the glacier, Hana has the magnet, Ivo has the tunnel, Jill has the kitchen.\nJill and Gus swap: Gus has the kitchen, Hana has the magnet, Ivo has the tunnel, Jill has the glacier.\nHana and Gus swap: Gus has the magnet, Hana has the kitchen, Ivo has the tunnel, Jill has the glacier.\n\nAnswer: glacier",
+"ok": true,
+"done": true,
+"n": 180
+},
+{
+"kind": "swaps",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nGus has the valley, Hana has the insect, Ivo has the shadow, Jill has the zebra. Next, Jill and Ivo swap, then Ivo and Hana swap, then Ivo and Gus swap, then Ivo and Gus swap, then Jill and Gus swap. Name the thing that Hana has after all swaps.",
+"ask": "Gus has the valley, Hana has the insect, Ivo has the shadow, Jill has the zebra. Next, Jill and Ivo swap, then Ivo and Hana swap, then Ivo and Gus swap, then Ivo and Gus swap, then Jill and Gus swap. Name the thing that Hana has after all swaps.",
+"text": "The rule is to track the swaps of items between people.\n\nGus has the valley, Hana has the insect, Ivo has the shadow, Jill has the zebra.\nJill and Ivo swap: Gus has the valley, Hana has the insect, Ivo has the zebra, Jill has the shadow.\nIvo and Hana swap: Gus has the valley, Hana has the zebra, Ivo has the insect, Jill has the shadow.\nIvo and Gus swap: Gus has the insect, Hana has the zebra, Ivo has the valley, Jill has the shadow.\nIvo and Gus swap: Gus has the valley, Hana has the zebra, Ivo has the insect, Jill has the shadow.\nJill and Gus swap: Gus has the shadow, Hana has the zebra, Ivo has the insect, Jill has the valley.\n\nAnswer: zebra",
+"ok": true,
+"done": true,
+"n": 187
+},
+{
+"kind": "swaps",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nIn the beginning Gus has the ticket, Hana has the parrot, Ivo has the shadow, Jill has the anchor. After that Ivo and Hana swap, then Hana and Ivo swap, then Ivo and Hana swap, then Hana and Ivo swap, then Jill and Gus swap. What is in the hands of Hana in the end?",
+"ask": "In the beginning Gus has the ticket, Hana has the parrot, Ivo has the shadow, Jill has the anchor. After that Ivo and Hana swap, then Hana and Ivo swap, then Ivo and Hana swap, then Hana and Ivo swap, then Jill and Gus swap. What is in the hands of Hana in the end?",
+"text": "The rule is to track the swaps of items between people.\n\nGus has the ticket, Hana has the parrot, Ivo has the shadow, Jill has the anchor.\nIvo and Hana swap: Gus has the ticket, Hana has the shadow, Ivo has the parrot, Jill has the anchor.\nHana and Ivo swap: Gus has the ticket, Hana has the parrot, Ivo has the shadow, Jill has the anchor.\nIvo and Hana swap: Gus has the ticket, Hana has the shadow, Ivo has the parrot, Jill has the anchor.\nHana and Ivo swap: Gus has the ticket, Hana has the parrot, Ivo has the shadow, Jill has the anchor.\nIvo and Hana swap: Gus has the ticket, Hana has the shadow, Ivo has the parrot, Jill has the anchor.\nJill and Gus swap: Gus has the anchor, Hana has",
+"ok": false,
+"done": false,
+"n": 200
+},
+{
+"kind": "swaps",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nIn the beginning Gus has the ribbon, Hana has the helmet, Ivo has the ticket, Jill has the tunnel. After that Gus and Hana swap, then Jill and Ivo swap, then Gus and Hana swap, then Ivo and Hana swap, then Hana and Gus swap. What is in the hands of Gus in the end?",
+"ask": "In the beginning Gus has the ribbon, Hana has the helmet, Ivo has the ticket, Jill has the tunnel. After that Gus and Hana swap, then Jill and Ivo swap, then Gus and Hana swap, then Ivo and Hana swap, then Hana and Gus swap. What is in the hands of Gus in the end?",
+"text": "The rule is to track the swaps of items between people.\n\nGus has the ribbon, Hana has the helmet, Ivo has the ticket, Jill has the tunnel.\nGus and Hana swap: Gus has the helmet, Hana has the ribbon, Ivo has the ticket, Jill has the tunnel.\nJill and Ivo swap: Gus has the helmet, Hana has the ribbon, Ivo has the tunnel, Jill has the ticket.\nGus and Hana swap: Gus has the ribbon, Hana has the helmet, Ivo has the tunnel, Jill has the ticket.\nIvo and Hana swap: Gus has the ribbon, Hana has the tunnel, Ivo has the helmet, Jill has the ticket.\nHana and Gus swap: Gus has the tunnel, Hana has the ribbon, Ivo has the helmet, Jill has the ticket.\n\nAnswer: tunnel",
+"ok": true,
+"done": true,
+"n": 182
+},
+{
+"kind": "swaps",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nIn the beginning Gus has the insect, Hana has the notebook, Ivo has the wagon, Jill has the feather. After that Ivo and Hana swap, then Gus and Jill swap, then Gus and Hana swap, then Ivo and Gus swap, then Jill and Gus swap. What is in the hands of Jill in the end?",
+"ask": "In the beginning Gus has the insect, Hana has the notebook, Ivo has the wagon, Jill has the feather. After that Ivo and Hana swap, then Gus and Jill swap, then Gus and Hana swap, then Ivo and Gus swap, then Jill and Gus swap. What is in the hands of Jill in the end?",
+"text": "The rule is to track the swaps of items between people.\n\nGus has the insect, Hana has the notebook, Ivo has the wagon, Jill has the feather.\nIvo and Hana swap: Gus has the insect, Hana has the wagon, Ivo has the notebook, Jill has the feather.\nGus and Jill swap: Gus has the feather, Hana has the wagon, Ivo has the notebook, Jill has the insect.\nGus and Hana swap: Gus has the wagon, Hana has the feather, Ivo has the notebook, Jill has the insect.\nIvo and Gus swap: Gus has the notebook, Hana has the feather, Ivo has the wagon, Jill has the insect.\nJill and Gus swap: Gus has the insect, Hana has the feather, Ivo has the wagon, Jill has the notebook.\n\nAnswer: notebook",
+"ok": true,
+"done": true,
+"n": 180
+},
+{
+"kind": "swaps",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nGus has the copper, Hana has the desert, Ivo has the valley, Jill has the falcon. Next, Jill and Ivo swap, then Jill and Gus swap, then Jill and Gus swap, then Hana and Gus swap, then Hana and Gus swap. Name the thing that Jill has after all swaps.",
+"ask": "Gus has the copper, Hana has the desert, Ivo has the valley, Jill has the falcon. Next, Jill and Ivo swap, then Jill and Gus swap, then Jill and Gus swap, then Hana and Gus swap, then Hana and Gus swap. Name the thing that Jill has after all swaps.",
+"text": "The rule is to track the swaps of items between people.\n\nGus has copper, Hana has desert, Ivo has valley, Jill has falcon.\nJill and Ivo swap: Gus has copper, Hana has desert, Ivo has falcon, Jill has valley.\nJill and Gus swap: Gus has valley, Hana has desert, Ivo has falcon, Jill has copper.\nJill and Gus swap: Gus has copper, Hana has desert, Ivo has falcon, Jill has valley.\nHana and Gus swap: Gus has desert, Hana has copper, Ivo has falcon, Jill has valley.\nHana and Gus swap: Gus has copper, Hana has desert, Ivo has falcon, Jill has valley.\n\nAnswer: valley",
+"ok": true,
+"done": true,
+"n": 161
+},
+{
+"kind": "swaps",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nGus has the shadow, Hana has the anchor, Ivo has the jungle, Jill has the quarry. Next, Ivo and Jill swap, then Jill and Ivo swap, then Hana and Gus swap, then Gus and Hana swap, then Gus and Ivo swap. Name the thing that Hana has after all swaps.",
+"ask": "Gus has the shadow, Hana has the anchor, Ivo has the jungle, Jill has the quarry. Next, Ivo and Jill swap, then Jill and Ivo swap, then Hana and Gus swap, then Gus and Hana swap, then Gus and Ivo swap. Name the thing that Hana has after all swaps.",
+"text": "The rule is to track the swaps of items between people.\n\nGus has the shadow, Hana has the anchor, Ivo has the jungle, Jill has the quarry.\nIvo and Jill swap: Gus has the shadow, Hana has the anchor, Ivo has the quarry, Jill has the jungle.\nJill and Ivo swap: Gus has the shadow, Hana has the anchor, Ivo has the jungle, Jill has the quarry.\nHana and Gus swap: Gus has the anchor, Hana has the shadow, Ivo has the jungle, Jill has the quarry.\nGus and Hana swap: Gus has the shadow, Hana has the anchor, Ivo has the jungle, Jill has the quarry.\nGus and Ivo swap: Gus has the jungle, Hana has the anchor, Ivo has the shadow, Jill has the quarry.\n\nAnswer: anchor",
+"ok": true,
+"done": true,
+"n": 181
+},
+{
+"kind": "swaps",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nIn the beginning Gus has the icicle, Hana has the goblet, Ivo has the desert, Jill has the oyster. After that Gus and Hana swap, then Jill and Gus swap, then Gus and Hana swap, then Jill and Hana swap, then Gus and Hana swap. What is in the hands of Gus in the end?",
+"ask": "In the beginning Gus has the icicle, Hana has the goblet, Ivo has the desert, Jill has the oyster. After that Gus and Hana swap, then Jill and Gus swap, then Gus and Hana swap, then Jill and Hana swap, then Gus and Hana swap. What is in the hands of Gus in the end?",
+"text": "The rule is to track the swaps of items between people.\n\nGus has the icicle, Hana has the goblet, Ivo has the desert, Jill has the oyster.\nGus and Hana swap: Gus has the goblet, Hana has the icicle, Ivo has the desert, Jill has the oyster.\nJill and Gus swap: Gus has the oyster, Hana has the icicle, Ivo has the desert, Jill has the goblet.\nGus and Hana swap: Gus has the icicle, Hana has the oyster, Ivo has the desert, Jill has the goblet.\nJill and Hana swap: Gus has the icicle, Hana has the goblet, Ivo has the desert, Jill has the oyster.\nGus and Hana swap: Gus has the goblet, Hana has the icicle, Ivo has the desert, Jill has the oyster.\nJill and",
+"ok": false,
+"done": false,
+"n": 200
+},
+{
+"kind": "swaps",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nGus has the desert, Hana has the barrel, Ivo has the magnet, Jill has the elbow. Next, Gus and Hana swap, then Ivo and Hana swap, then Ivo and Gus swap, then Ivo and Jill swap, then Hana and Gus swap. Name the thing that Ivo has after all swaps.",
+"ask": "Gus has the desert, Hana has the barrel, Ivo has the magnet, Jill has the elbow. Next, Gus and Hana swap, then Ivo and Hana swap, then Ivo and Gus swap, then Ivo and Jill swap, then Hana and Gus swap. Name the thing that Ivo has after all swaps.",
+"text": "The rule is to track the swaps of items between people.\n\nGus has the desert, Hana has the barrel, Ivo has the magnet, Jill has the elbow.\nGus and Hana swap: Gus has the barrel, Hana has the desert, Ivo has the magnet, Jill has the elbow.\nIvo and Hana swap: Gus has the barrel, Hana has the magnet, Ivo has the desert, Jill has the elbow.\nIvo and Gus swap: Gus has the desert, Hana has the magnet, Ivo has the barrel, Jill has the elbow.\nIvo and Jill swap: Gus has the barrel, Hana has the magnet, Ivo has the elbow, Jill has the barrel.\nHana and Gus swap: Gus has the magnet, Hana has the barrel, Ivo has the elbow, Jill has the barrel.\n\nAnswer: elbow",
+"ok": true,
+"done": true,
+"n": 180
+},
+{
+"kind": "roman",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nHow would the Romans write the number 459?",
+"ask": "How would the Romans write the number 459?",
+"text": "In short: What is 459 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n459 = 400 + 50 + 9.\n400 = CD.\n50 = L.\n9 = IX.\nTogether: CD-L-IX\n\nAnswer: CDLIX",
+"ok": true,
+"done": true,
+"n": 72
+},
+{
+"kind": "roman",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nHow would the Romans write the number 2856?",
+"ask": "How would the Romans write the number 2856?",
+"text": "In short: What is 2856 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n2856 = 2000 + 800 + 50 + 6.\n2000 = MM.\n800 = DCC.\n50 = L.\n6 = VI.\nTogether: MM-DCC-L-VI\n\nAnswer: MMDCCLVI",
+"ok": false,
+"done": true,
+"n": 87
+},
+{
+"kind": "roman",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nTurn 3327 into a Roman numeral.",
+"ask": "Turn 3327 into a Roman numeral.",
+"text": "In short: What is 3327 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n3327 = 3000 + 300 + 20 + 7.\n3000 = MMM.\n300 = CCC.\n20 = XX.\n7 = VII.\nTogether: MMM-CCC-XX-VII\n\nAnswer: MMMCCCXXVII",
+"ok": true,
+"done": true,
+"n": 88
+},
+{
+"kind": "roman",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nTurn 2599 into a Roman numeral.",
+"ask": "Turn 2599 into a Roman numeral.",
+"text": "In short: What is 2599 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n2599 = 2000 + 500 + 90 + 9.\n2000 = MM.\n500 = D.\n90 = XC.\n9 = IX.\nTogether: MM-D-XC-IX\n\nAnswer: MMDXCIX",
+"ok": true,
+"done": true,
+"n": 86
+},
+{
+"kind": "roman",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nTurn 2427 into a Roman numeral.",
+"ask": "Turn 2427 into a Roman numeral.",
+"text": "In short: What is 2427 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n2427 = 2000 + 400 + 20 + 7.\n2000 = MM.\n400 = CD.\n20 = XX.\n7 = VII.\nTogether: MM-CD-XX-VII\n\nAnswer: MMCDXXVII",
+"ok": true,
+"done": true,
+"n": 88
+},
+{
+"kind": "roman",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nTurn 2089 into a Roman numeral.",
+"ask": "Turn 2089 into a Roman numeral.",
+"text": "In short: What is 2089 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n2089 = 2000 + 80 + 9.\n2000 = MM.\n80 = LXXX.\n9 = IX.\nTogether: MM-LXXX-IX\n\nAnswer: MMLXXXIX",
+"ok": true,
+"done": true,
+"n": 79
+},
+{
+"kind": "roman",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nTurn 490 into a Roman numeral.",
+"ask": "Turn 490 into a Roman numeral.",
+"text": "In short: What is 490 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n490 = 400 + 90.\n400 = CD.\n90 = XC.\nTogether: CD-XC\n\nAnswer: CDXC",
+"ok": true,
+"done": true,
+"n": 63
+},
+{
+"kind": "roman",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nTurn 547 into a Roman numeral.",
+"ask": "Turn 547 into a Roman numeral.",
+"text": "In short: What is 547 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n547 = 500 + 40 + 7.\n500 = D.\n40 = XL.\n7 = VII.\nTogether: D-XL-VII\n\nAnswer: DXLVII",
+"ok": true,
+"done": true,
+"n": 73
+},
+{
+"kind": "roman",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nHow would the Romans write the number 2849?",
+"ask": "How would the Romans write the number 2849?",
+"text": "In short: What is 2849 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n2849 = 2000 + 800 + 40 + 9.\n2000 = MM.\n800 = DCC.\n40 = XL.\n9 = IX.\nTogether: MM-DCC-XL-IX\n\nAnswer: MMDCCXLIX",
+"ok": false,
+"done": true,
+"n": 89
+},
+{
+"kind": "roman",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nHow would the Romans write the number 2144?",
+"ask": "How would the Romans write the number 2144?",
+"text": "In short: What is 2144 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n2144 = 2000 + 100 + 40 + 4.\n2000 = MM.\n100 = C.\n40 = XL.\n4 = IV.\nTogether: MM-C-XL-IV\n\nAnswer: MMCXLIV",
+"ok": true,
+"done": true,
+"n": 85
+},
+{
+"kind": "roman",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nTurn 800 into a Roman numeral.",
+"ask": "Turn 800 into a Roman numeral.",
+"text": "In short: What is 800 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n800 = 700 + 100.\n700 = DCC.\n100 = C.\nTogether: DCC-C\n\nAnswer: DCCC",
+"ok": true,
+"done": true,
+"n": 64
+},
+{
+"kind": "roman",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nTurn 2875 into a Roman numeral.",
+"ask": "Turn 2875 into a Roman numeral.",
+"text": "In short: What is 2875 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n2875 = 2000 + 800 + 70 + 5.\n2000 = MM.\n800 = DCC.\n70 = LXX.\n5 = V.\nTogether: MM-DCC-LXX-V\n\nAnswer: MMDCCLXXV",
+"ok": false,
+"done": true,
+"n": 89
+},
+{
+"kind": "roman",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nTurn 215 into a Roman numeral.",
+"ask": "Turn 215 into a Roman numeral.",
+"text": "In short: What is 215 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n215 = 200 + 10 + 5.\n200 = CC.\n10 = X.\n5 = V.\nTogether: CC-X-V\n\nAnswer: CCXV",
+"ok": true,
+"done": true,
+"n": 71
+},
+{
+"kind": "roman",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nTurn 269 into a Roman numeral.",
+"ask": "Turn 269 into a Roman numeral.",
+"text": "In short: What is 269 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n269 = 200 + 60 + 9.\n200 = CC.\n60 = LX.\n9 = IX.\nTogether: CC-LX-IX\n\nAnswer: CCLXIX",
+"ok": true,
+"done": true,
+"n": 74
+},
+{
+"kind": "roman",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nHow would the Romans write the number 1397?",
+"ask": "How would the Romans write the number 1397?",
+"text": "In short: What is 1397 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n1397 = 1000 + 300 + 90 + 7.\n1000 = M.\n300 = CCC.\n90 = XC.\n7 = VII.\nTogether: M-CCC-XC-VII\n\nAnswer: MCCCXCVII",
+"ok": true,
+"done": true,
+"n": 88
+},
+{
+"kind": "roman",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nTurn 634 into a Roman numeral.",
+"ask": "Turn 634 into a Roman numeral.",
+"text": "In short: What is 634 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n634 = 600 + 30 + 4.\n600 = DC.\n30 = XXX.\n4 = IV.\nTogether: DC-XXX-IV\n\nAnswer: DCXXXIV",
+"ok": true,
+"done": true,
+"n": 73
+},
+{
+"kind": "roman",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nTurn 726 into a Roman numeral.",
+"ask": "Turn 726 into a Roman numeral.",
+"text": "In short: What is 726 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n726 = 700 + 20 + 6.\n700 = DCC.\n20 = XX.\n6 = VI.\nTogether: DCC-XX-VI\n\nAnswer: DCCXXVI",
+"ok": true,
+"done": true,
+"n": 76
+},
+{
+"kind": "roman",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nTurn 1060 into a Roman numeral.",
+"ask": "Turn 1060 into a Roman numeral.",
+"text": "In short: What is 1060 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n1060 = 1000 + 60 + 0.\n1000 = M.\n60 = LX.\n0 = 0.\nTogether: M-LX-0\n\nAnswer: MLX",
+"ok": true,
+"done": true,
+"n": 77
+},
+{
+"kind": "roman",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nTurn 1704 into a Roman numeral.",
+"ask": "Turn 1704 into a Roman numeral.",
+"text": "In short: What is 1704 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n1704 = 1000 + 700 + 4.\n1000 = M.\n700 = DCC.\n4 = IV.\nTogether: M-DCC-IV\n\nAnswer: MDCCIV",
+"ok": true,
+"done": true,
+"n": 78
+},
+{
+"kind": "roman",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nHow would the Romans write the number 2151?",
+"ask": "How would the Romans write the number 2151?",
+"text": "In short: What is 2151 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n2151 = 2000 + 100 + 50 + 1.\n2000 = MM.\n100 = C.\n50 = L.\n1 = I.\nTogether: MM-C-L-I\n\nAnswer: MMCLI",
+"ok": true,
+"done": true,
+"n": 82
+},
+{
+"kind": "shift",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nReplace each letter of 'harbor' by the letter that comes 5 places later in the alphabet.",
+"ask": "Replace each letter of 'harbor' by the letter that comes 5 places later in the alphabet.",
+"text": "In short: Move every letter of 'harbor' forward by 5 places in the alphabet (z is followed by a).\n\nh: i 1, j 2, k 3, l 4, m 5 -> m\na: b 1, c 2, d 3, e 4, f 5 -> f\nr: s 1, t 2, u 3, v 4, w 5 -> w\nb: c 1, d 2, e 3, f 4, g 5 -> g\no: p 1, q 2, r 3, s 4, t 5 -> t\nr: s 1, t 2, u 3, v 4, w 5 -> w\nTogether: m-f-w-g-t-w\n\nAnswer: mfwgtw",
+"ok": true,
+"done": true,
+"n": 185
+},
+{
+"kind": "shift",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nWrite 'ticket' in a Caesar cipher with shift 1.",
+"ask": "Write 'ticket' in a Caesar cipher with shift 1.",
+"text": "In short: Move every letter of 'ticket' forward by 1 places in the alphabet (z is followed by a).\n\nt: u 1 -> u\ni: j 1 -> j\nc: d 1 -> d\nk: l 1 -> l\ne: f 1 -> f\nt: u 1 -> u\nTogether: u-j-d-l-f-u\n\nAnswer: ujdlfu",
+"ok": true,
+"done": true,
+"n": 88
+},
+{
+"kind": "shift",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nWrite 'falcon' in a Caesar cipher with shift 2.",
+"ask": "Write 'falcon' in a Caesar cipher with shift 2.",
+"text": "In short: Move every letter of 'falcon' forward by 2 places in the alphabet (z is followed by a).\n\nf: g 1, h 2 -> h\na: b 1, c 2 -> c\nl: m 1, n 2 -> n\nc: d 1, e 2 -> e\no: p 1, q 2 -> q\nn: o 1, p 2 -> p\nTogether: h-c-n-e-q-p\n\nAnswer: hcneqp",
+"ok": true,
+"done": true,
+"n": 112
+},
+{
+"kind": "shift",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nWrite 'parrot' in a Caesar cipher with shift 2.",
+"ask": "Write 'parrot' in a Caesar cipher with shift 2.",
+"text": "In short: Move every letter of 'parrot' forward by 2 places in the alphabet (z is followed by a).\n\np: q 1, r 2 -> r\na: b 1, c 2 -> c\nr: s 1, t 2 -> t\nr: s 1, t 2 -> t\no: p 1, q 2 -> q\nt: u 1, v 2 -> v\nt: u 1, v 2 -> v\nTogether: r-c-t-t-q-v-v\n\nAnswer: rcttqvv",
+"ok": false,
+"done": true,
+"n": 127
+},
+{
+"kind": "shift",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nReplace each letter of 'lantern' by the letter that comes 1 places later in the alphabet.",
+"ask": "Replace each letter of 'lantern' by the letter that comes 1 places later in the alphabet.",
+"text": "In short: Move every letter of 'lantern' forward by 1 places in the alphabet (z is followed by a).\n\nl: m 1 -> m\na: b 1 -> b\nn: o 1 -> o\nt: u 1 -> u\ne: f 1 -> f\nr: s 1 -> s\nn: o 1 -> o\nTogether: m-b-o-u-f-s-o\n\nAnswer: mboufso",
+"ok": true,
+"done": true,
+"n": 98
+},
+{
+"kind": "shift",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nWrite 'umbrella' in a Caesar cipher with shift 2.",
+"ask": "Write 'umbrella' in a Caesar cipher with shift 2.",
+"text": "In short: Move every letter of 'umbrella' forward by 2 places in the alphabet (z is followed by a).\n\nu: v 1, w 2 -> w\nu: v 1, w 2 -> w\nm: n 1, o 2 -> o\nb: c 1, d 2 -> d\nr: s 1, t 2 -> t\nr: s 1, t 2 -> t\ne: f 1, g 2 -> g\nl: m 1, n 2 -> n\nl: m 1, n 2 -> n\na: b 1, c 2 -> c\nTogether: w-w-o-d-t-t-g-n-n-c\n\nAnswer: wwodttgnnc",
+"ok": false,
+"done": true,
+"n": 166
+},
+{
+"kind": "shift",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nWrite 'blanket' in a Caesar cipher with shift 1.",
+"ask": "Write 'blanket' in a Caesar cipher with shift 1.",
+"text": "In short: Move every letter of 'blanket' forward by 1 places in the alphabet (z is followed by a).\n\nb: c 1 -> c\nl: m 1 -> m\na: b 1 -> b\nn: o 1 -> o\nk: l 1 -> l\ne: f 1 -> f\nt: u 1 -> u\nTogether: c-m-b-o-l-f-u\n\nAnswer: cmbolfu",
+"ok": true,
+"done": true,
+"n": 97
+},
+{
+"kind": "shift",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nWrite 'valley' in a Caesar cipher with shift 1.",
+"ask": "Write 'valley' in a Caesar cipher with shift 1.",
+"text": "In short: Move every letter of 'valley' forward by 1 places in the alphabet (z is followed by a).\n\nv: w 1 -> w\na: b 1 -> b\nl: m 1 -> m\nl: m 1 -> m\ne: f 1 -> f\ny: z 1 -> z\nTogether: w-b-m-m-f-z\n\nAnswer: wbmmfz",
+"ok": true,
+"done": true,
+"n": 89
+},
+{
+"kind": "shift",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nWrite 'magnet' in a Caesar cipher with shift 4.",
+"ask": "Write 'magnet' in a Caesar cipher with shift 4.",
+"text": "In short: Move every letter of 'magnet' forward by 4 places in the alphabet (z is followed by a).\n\nm: n 1, o 2, p 3, q 4 -> q\na: b 1, c 2, d 3, e 4 -> e\ng: h 1, i 2, j 3, k 4 -> k\nn: o 1, p 2, q 3, r 4 -> r\ne: f 1, g 2, h 3, i 4 -> i\nt: u 1, v 2, w 3, x 4 -> x\nTogether: q-e-k-r-i-x\n\nAnswer: qekrix",
+"ok": true,
+"done": true,
+"n": 160
+},
+{
+"kind": "shift",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nWrite 'feather' in a Caesar cipher with shift 4.",
+"ask": "Write 'feather' in a Caesar cipher with shift 4.",
+"text": "In short: Move every letter of 'feather' forward by 4 places in the alphabet (z is followed by a).\n\nf: g 1, h 2, i 3, j 4 -> j\ne: f 1, g 2, h 3, i 4 -> i\na: b 1, c 2, d 3, e 4 -> e\nt: u 1, v 2, w 3, x 4 -> x\nh: i 1, j 2, k 3, l 4 -> l\ne: f 1, g 2, h 3, i 4 -> i\nr: s 1, t 2, u 3, v 4 -> v\nTogether: j-i-e-e-x-l-i-v\n\nAnswer: jieexliv",
+"ok": false,
+"done": true,
+"n": 183
+},
+{
+"kind": "shift",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nWrite 'harbor' in a Caesar cipher with shift 2.",
+"ask": "Write 'harbor' in a Caesar cipher with shift 2.",
+"text": "In short: Move every letter of 'harbor' forward by 2 places in the alphabet (z is followed by a).\n\nh: i 1, j 2 -> j\na: b 1, c 2 -> c\nr: s 1, t 2 -> t\nb: c 1, d 2 -> d\no: p 1, q 2 -> q\nr: s 1, t 2 -> t\nTogether: j-c-t-d-q-t\n\nAnswer: jctdqt",
+"ok": true,
+"done": true,
+"n": 113
+},
+{
+"kind": "shift",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nWrite 'goblet' in a Caesar cipher with shift 4.",
+"ask": "Write 'goblet' in a Caesar cipher with shift 4.",
+"text": "In short: Move every letter of 'goblet' forward by 4 places in the alphabet (z is followed by a).\n\ng: h 1, i 2, j 3, k 4 -> k\no: p 1, q 2, r 3, s 4 -> s\nb: c 1, d 2, e 3, f 4 -> f\nl: m 1, n 2, o 3, p 4 -> p\ne: f 1, g 2, h 3, i 4 -> i\nt: u 1, v 2, w 3, x 4 -> x\nTogether: k-s-f-p-i-x\n\nAnswer: ksfpix",
+"ok": true,
+"done": true,
+"n": 161
+},
+{
+"kind": "shift",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nWrite 'valley' in a Caesar cipher with shift 2.",
+"ask": "Write 'valley' in a Caesar cipher with shift 2.",
+"text": "In short: Move every letter of 'valley' forward by 2 places in the alphabet (z is followed by a).\n\nv: w 1, x 2 -> x\na: b 1, c 2 -> c\nl: m 1, n 2 -> n\nl: m 1, n 2 -> n\ne: f 1, g 2 -> g\ny: z 1, a 2 -> a\nTogether: x-c-n-n-g-a\n\nAnswer: xcnnga",
+"ok": true,
+"done": true,
+"n": 112
+},
+{
+"kind": "shift",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nReplace each letter of 'umbrella' by the letter that comes 1 places later in the alphabet.",
+"ask": "Replace each letter of 'umbrella' by the letter that comes 1 places later in the alphabet.",
+"text": "In short: Move every letter of 'umbrella' forward by 1 places in the alphabet (z is followed by a).\n\nu: v 1 -> v\nu: v 1 -> v\nm: n 1 -> n\nb: c 1 -> c\nr: s 1 -> s\nr: s 1 -> s\ne: f 1 -> f\nl: m 1 -> m\nl: m 1 -> m\na: b 1 -> b\nTogether: v-v-n-c-s-s-f-m-m-b\n\nAnswer: vvncssfmmb",
+"ok": false,
+"done": true,
+"n": 126
+},
+{
+"kind": "shift",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nReplace each letter of 'oyster' by the letter that comes 3 places later in the alphabet.",
+"ask": "Replace each letter of 'oyster' by the letter that comes 3 places later in the alphabet.",
+"text": "In short: Move every letter of 'oyster' forward by 3 places in the alphabet (z is followed by a).\n\no: p 1, q 2, r 3 -> r\ny: z 1, a 2, b 3 -> b\ns: t 1, u 2, v 3 -> v\nt: u 1, v 2, w 3 -> w\ne: f 1, g 2, h 3 -> h\nr: s 1, t 2, u 3 -> u\nTogether: r-b-v-w-h-u\n\nAnswer: rbvwhu",
+"ok": true,
+"done": true,
+"n": 137
+},
+{
+"kind": "shift",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nReplace each letter of 'quarry' by the letter that comes 4 places later in the alphabet.",
+"ask": "Replace each letter of 'quarry' by the letter that comes 4 places later in the alphabet.",
+"text": "In short: Move every letter of 'quarry' forward by 4 places in the alphabet (z is followed by a).\n\nq: r 1, s 2, t 3, u 4 -> u\nu: v 1, w 2, x 3, y 4 -> y\nr: s 1, t 2, u 3, v 4 -> v\nr: s 1, t 2, u 3, v 4 -> v\ny: z 1, a 2, b 3, c 4 -> c\nTogether: u-y-v-v-c\n\nAnswer: uyvvc",
+"ok": false,
+"done": true,
+"n": 139
+},
+{
+"kind": "shift",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nReplace each letter of 'copper' by the letter that comes 1 places later in the alphabet.",
+"ask": "Replace each letter of 'copper' by the letter that comes 1 places later in the alphabet.",
+"text": "In short: Move every letter of 'copper' forward by 1 places in the alphabet (z is followed by a).\n\nc: d 1 -> d\no: p 1 -> p\no: p 1 -> p\np: q 1 -> q\ne: f 1 -> f\nr: s 1 -> s\nTogether: d-p-p-q-f-s\n\nAnswer: dppqfs",
+"ok": false,
+"done": true,
+"n": 89
+},
+{
+"kind": "shift",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nReplace each letter of 'dinner' by the letter that comes 4 places later in the alphabet.",
+"ask": "Replace each letter of 'dinner' by the letter that comes 4 places later in the alphabet.",
+"text": "In short: Move every letter of 'dinner' forward by 4 places in the alphabet (z is followed by a).\n\nd: e 1, f 2, g 3, h 4 -> h\ni: j 1, k 2, l 3, m 4 -> m\nn: o 1, p 2, q 3, r 4 -> r\nn: o 1, p 2, q 3, r 4 -> r\ne: f 1, g 2, h 3, i 4 -> i\nr: s 1, t 2, u 3, v 4 -> v\nTogether: h-m-r-r-i-v\n\nAnswer: hmrriv",
+"ok": true,
+"done": true,
+"n": 160
+},
+{
+"kind": "shift",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nReplace each letter of 'jewel' by the letter that comes 1 places later in the alphabet.",
+"ask": "Replace each letter of 'jewel' by the letter that comes 1 places later in the alphabet.",
+"text": "In short: Move every letter of 'jewel' forward by 1 places in the alphabet (z is followed by a).\n\nj: k 1 -> k\ne: f 1 -> f\nw: x 1 -> x\ne: f 1 -> f\nl: m 1 -> m\nTogether: k-f-x-f-m\n\nAnswer: kfxfm",
+"ok": true,
+"done": true,
+"n": 80
+},
+{
+"kind": "shift",
+"q": "Solve this step by step, briefly. End with a line 'Answer:' and only the result.\n\nReplace each letter of 'glacier' by the letter that comes 2 places later in the alphabet.",
+"ask": "Replace each letter of 'glacier' by the letter that comes 2 places later in the alphabet.",
+"text": "In short: Move every letter of 'glacier' forward by 2 places in the alphabet (z is followed by a).\n\ng: h 1, i 2 -> i\nl: m 1, n 2 -> n\na: b 1, c 2 -> c\nc: d 1, e 2 -> e\ni: j 1, k 2 -> k\ne: f 1, g 2 -> g\nr: s 1, t 2 -> t\nTogether: i-n-c-e-k-g-t\n\nAnswer: incekgt",
+"ok": true,
+"done": true,
+"n": 125
+}
+]

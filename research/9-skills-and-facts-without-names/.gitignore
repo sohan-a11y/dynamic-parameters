@@ -1,0 +1,6 @@
+!data/
+data/*.parquet
+out/
+*.so
+__pycache__/
+sizes.json

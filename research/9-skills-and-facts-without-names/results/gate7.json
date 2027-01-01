@@ -1,0 +1,1092 @@
+{
+"score": {
+"shift": {
+"alone": [
+1,
+0
+],
+"v1s": [
+4,
+6
+],
+"v4": [
+7,
+11
+]
+},
+"lastletters": {
+"alone": [
+1,
+2
+],
+"v1s": [
+8,
+15
+]
+},
+"roman": {
+"alone": [
+3,
+8
+],
+"v1s": [
+5,
+14
+]
+}
+},
+"tasks": {
+"shift": [
+8,
+16
+],
+"lastletters": [
+8,
+16
+],
+"roman": [
+8,
+16
+]
+},
+"best": {
+"shift": "v4",
+"lastletters": "v1s",
+"roman": "v1s"
+},
+"n": 8,
+"answers": [
+{
+"kind": "shift",
+"ask": "Encode 'kettle' with a Caesar shift of 4.",
+"everyday": false,
+"alone": [
+"To encode 'kettle' with a Caesar shift of 4, we shift each letter 4 positions forward in the alphabet.\n\nk -> m\ne -> i\nt -> x\nt -> x\nl -> p\ne -> i\n\nAnswer: mxip",
+false
+],
+"v1s": [
+"In short: Move every letter of 'kettle' forward by 4 places in the alphabet (z is followed by a).\n\nk: l, m, n, o, p -> p\ne: f, g, h, i, j -> j\nt: u, v, w, x, y -> y\nt: u, v, w, x, y -> y\nl: m, n, o, p, q -> q\ne: f, g, h, i, j -> j\nTogether: p-j-y-y-q-j\n\nAnswer: pjyyqj",
+false
+],
+"v4": [
+"In short: Move every letter of 'kettle' forward by 4 places in the alphabet (z is followed by a).\n\nk: l 1, m 2, n 3, o 4 -> o\ne: f 1, g 2, h 3, i 4 -> i\nt: u 1, v 2, w 3, x 4 -> x\nt: u 1, v 2, w 3, x 4 -> x\nl: m 1, n 2, o 3, p 4 -> p\ne: f 1, g 2, h 3, i 4 -> i\nTogether: o-i-x-x-p-i\n\nAnswer: oixxpi",
+true
+]
+},
+{
+"kind": "shift",
+"ask": "Move every letter of 'river' forward by 5 places in the alphabet (z is followed by a).",
+"everyday": false,
+"alone": [
+"To move every letter of 'river' forward by 5 places in the alphabet, we get:\n\nr -> s\ni -> m\nv -> y\ne -> j\nr -> u\n\nAnswer: smyju",
+false
+],
+"v1s": [
+"In short: Move every letter of 'river' forward by 5 places in the alphabet (z is followed by a).\n\nr: s, t, u, v, w -> w\ni: j, k, l, m, n -> n\nv: w, x, y, z, a -> a\ne: f, g, h, i, j -> j\nr: s, t, u, v, w -> w\nTogether: w-n-a-j-w\n\nAnswer: wnajw",
+true
+],
+"v4": [
+"In short: Move every letter of 'river' forward by 5 places in the alphabet (z is followed by a).\n\nr: s 1, t 2, u 3, v 4, w 5 -> w\ni: j 1, k 2, l 3, m 4, n 5 -> n\nv: w 1, x 2, y 3, z 4, a 5 -> a\ne: f 1, g 2, h 3, i 4, j 5 -> j\nr: s 1, t 2, u 3, v 4, w 5 -> w\nTogether: w-n-a-j-w\n\nAnswer: wnajw",
+true
+]
+},
+{
+"kind": "shift",
+"ask": "Move every letter of 'pencil' forward by 4 places in the alphabet (z is followed by a).",
+"everyday": false,
+"alone": [
+"p -> r\ne -> i\nn -> t\nc -> g\ni -> m\nl -> n\n\nAnswer: ritingtnm",
+false
+],
+"v1s": [
+"In short: Move every letter of 'pencil' forward by 4 places in the alphabet (z is followed by a).\n\np: q, r, s, t -> t\ne: f, g, h, i -> i\nn: o, p, q, r -> r\nc: d, e, f, g -> g\ni: j, k, l, m -> m\nl: m, n, o, p -> p\nTogether: t-i-r-g-m-p\n\nAnswer: tirgmp",
+true
+],
+"v4": [
+"In short: Move every letter of 'pencil' forward by 4 places in the alphabet (z is followed by a).\n\np: q 1, r 2, s 3, t 4 -> t\ne: f 1, g 2, h 3, i 4 -> i\nn: o 1, p 2, q 3, r 4 -> r\nc: d 1, e 2, f 3, g 4 -> g\ni: j 1, k 2, l 3, m 4 -> m\nl: m 1, n 2, o 3, p 4 -> p\nTogether: t-i-r-g-m-p\n\nAnswer: tirgmp",
+true
+]
+},
+{
+"kind": "shift",
+"ask": "Encode 'saddle' with a Caesar shift of 4.",
+"everyday": false,
+"alone": [
+"To encode 'saddle' with a Caesar shift of 4, we shift each letter 4 positions forward in the alphabet.\n\ns -> t\na -> e\nd -> h\nd -> h\nl -> p\ne -> i\n\nThe encoded word is 'tehipi'.\n\nAnswer: tehipi",
+false
+],
+"v1s": [
+"In short: Move every letter of 'saddle' forward by 4 places in the alphabet (z is followed by a).\n\ns: t, u, v, w, x -> x\na: b, c, d, e, f -> f\nd: e, f, g, h, i -> i\nd: e, f, g, h, i -> i\nl: m, n, o, p, q -> q\ne: f, g, h, i, j -> j\nTogether: x-f-i-i-q-j\n\nAnswer: xfiiqj",
+false
+],
+"v4": [
+"In short: Move every letter of 'saddle' forward by 4 places in the alphabet (z is followed by a).\n\ns: t 1, u 2, v 3, w 4 -> w\na: b 1, c 2, d 3, e 4 -> e\nd: e 1, f 2, g 3, h 4 -> h\nd: e 1, f 2, g 3, h 4 -> h\nl: m 1, n 2, o 3, p 4 -> p\ne: f 1, g 2, h 3, i 4 -> i\nTogether: w-e-h-h-p-i\n\nAnswer: wehhpi",
+true
+]
+},
+{
+"kind": "shift",
+"ask": "Move every letter of 'quilt' forward by 2 places in the alphabet (z is followed by a).",
+"everyday": false,
+"alone": [
+"To move every letter of 'quilt' forward by 2 places in the alphabet, we get:\n\nq -> s\nu -> w\ni -> k\nl -> n\nt -> v\n\nAnswer: swknv",
+true
+],
+"v1s": [
+"In short: Move every letter of 'quilt' forward by 2 places in the alphabet (z is followed by a).\n\nq: r, s -> s\nu: v, w -> w\ni: j, k -> k\nl: m, n -> n\nt: u, v -> v\nTogether: s-w-k-n-v\n\nAnswer: swknv",
+true
+],
+"v4": [
+"In short: Move every letter of 'quilt' forward by 2 places in the alphabet (z is followed by a).\n\nq: r 1, s 2 -> s\nu: v 1, w 2 -> w\ni: j 1, k 2 -> k\nl: m 1, n 2 -> n\nt: u 1, v 2 -> v\nTogether: s-w-k-n-v\n\nAnswer: swknv",
+true
+]
+},
+{
+"kind": "shift",
+"ask": "Encode 'candle' with a Caesar shift of 2.",
+"everyday": false,
+"alone": [
+"To encode 'candle' with a Caesar shift of 2, we shift each letter 2 positions forward in the alphabet. \n\nc -> f\na -> c\nn -> p\nd -> f\nl -> n\ne -> g\n\nAnswer: fcpfneg",
+false
+],
+"v1s": [
+"In short: Move every letter of 'candle' forward by 2 places in the alphabet (z is followed by a).\n\nc: d, e -> e\na: b, c -> c\nn: o, p -> p\nd: e, f -> f\nl: m, n -> n\ne: f, g -> g\nTogether: e-c-p-f-n-g\n\nAnswer: ecpfng",
+true
+],
+"v4": [
+"In short: Move every letter of 'candle' forward by 2 places in the alphabet (z is followed by a).\n\nc: d 1, e 2 -> e\na: b 1, c 2 -> c\nn: o 1, p 2 -> p\nd: e 1, f 2 -> f\nl: m 1, n 2 -> n\ne: f 1, g 2 -> g\nTogether: e-c-p-f-n-g\n\nAnswer: ecpfng",
+true
+]
+},
+{
+"kind": "shift",
+"ask": "Encode 'button' with a Caesar shift of 4.",
+"everyday": false,
+"alone": [
+"To encode 'button' with a Caesar shift of 4, we shift each letter 4 positions forward in the alphabet.\n\nb -> f\nu -> w\nt -> x\nt -> x\no -> s\nn -> t\n\nAnswer: fxxts",
+false
+],
+"v1s": [
+"In short: Move every letter of 'button' forward by 4 places in the alphabet (z is followed by a).\n\nb: c, d, e -> e\nu: v, w, x -> x\nt: u, v, w -> w\nt: u, v, w -> w\no: p, q, r -> r\nn: o, p, q -> q\nTogether: e-x-w-w-r-q\n\nAnswer: exwwrq",
+false
+],
+"v4": [
+"In short: Move every letter of 'button' forward by 4 places in the alphabet (z is followed by a).\n\nb: c 1, d 2, e 3, f 4 -> f\nu: v 1, w 2, x 3, y 4 -> y\nt: u 1, v 2, w 3, x 4 -> x\nt: u 1, v 2, w 3, x 4 -> x\no: p 1, q 2, r 3, s 4 -> s\nn: o 1, p 2, q 3, r 4 -> r\nTogether: f-y-x-x-s-r\n\nAnswer: fyxxsr",
+true
+]
+},
+{
+"kind": "shift",
+"ask": "Encode 'guitar' with a Caesar shift of 5.",
+"everyday": false,
+"alone": [
+"To encode 'guitar' with a Caesar shift of 5, we shift each letter 5 positions forward in the alphabet.\n\ng -> j\nu -> x\na -> f\nr -> w\nt -> x\n\nAnswer: jxfwx",
+false
+],
+"v1s": [
+"In short: Move every letter of 'guitar' forward by 5 places in the alphabet (z is followed by a).\n\ng: h, i, j, k, l -> l\nu: v, w, x, y, z -> z\na: b, c, d, e, f -> f\nr: s, t, u, v, w -> w\nTogether: l-z-f-w\n\nAnswer: lzfw",
+false
+],
+"v4": [
+"In short: Move every letter of 'guitar' forward by 5 places in the alphabet (z is followed by a).\n\ng: h 1, i 2, j 3, k 4, l 5 -> l\nu: v 1, w 2, x 3, y 4, z 5 -> z\nt: u 1, v 2, w 3, x 4, y 5 -> y\na: b 1, c 2, d 3, e 4, f 5 -> f\nr: s 1, t 2, u 3, v 4, w 5 -> w\nTogether: l-z-y-f-w\n\nAnswer: lzyfw",
+false
+]
+},
+{
+"kind": "lastletters",
+"ask": "Take the last letter of each word in 'engine hammer quilt window monkey ocean' and join them.",
+"everyday": false,
+"alone": [
+"E, R, T, W, Y, N\n\nAnswer: ERTWYN",
+true
+],
+"v1s": [
+"In short: Take the last letter of each word in 'engine hammer quilt window monkey ocean' and join them.\n\nengine: e, i, n, g, e -> e\nhammer: h, a, m, m, e, r -> r\nquilt: q, u, i, l, t -> t\nwindow: w, i, n, d, o, w -> w\nmonkey: m, o, n, k, e, y -> y\nocean: o, c, e, a, n -> n\nTogether: e-r-t-w-y-n\n\nAnswer: ertwyn",
+true
+]
+},
+{
+"kind": "lastletters",
+"ask": "Join the last letters of the words 'saddle orange silver pepper stone'.",
+"everyday": false,
+"alone": [
+"The last letters of the words are: E, E, R, R, E, E\n\nJoining them together: EERREEE\n\nAnswer: EERREEE",
+false
+],
+"v1s": [
+"In short: Take the last letter of each word in 'saddle orange silver pepper stone' and join them.\n\nsaddle: s, a, d, d, l, e -> e\norange: o, r, a, n, g, e -> e\nsilver: s, i, l, v, e, r -> r\npepper: p, e, p, p, e, r -> r\nstone: s, t, o, n, e -> e\nTogether: e-e-r-r-e\n\nAnswer: eerre",
+true
+]
+},
+{
+"kind": "lastletters",
+"ask": "Join the last letters of the words 'ladder forest engine needle orange jacket'.",
+"everyday": false,
+"alone": [
+"D-E-R-O-N-E\n\nAnswer: DERO",
+false
+],
+"v1s": [
+"In short: Take the last letter of each word in 'ladder forest engine needle orange jacket' and join them.\n\nladder: l, a, d, d, e, r -> r\nforest: f, o, r, e, s, t -> t\nengine: e, n, g, i, n, e -> e\nneedle: n, e, e, d, l, e -> e\norange: o, r, a, n, g, e -> e\njacket: j, a, c, k, e, t -> t\nTogether: r-t-e-e-e-t\n\nAnswer: rteeet",
+true
+]
+},
+{
+"kind": "lastletters",
+"ask": "Join the last letters of the words 'saddle quilt hammer window'.",
+"everyday": false,
+"alone": [
+"D-E-W\n\nAnswer: Dew",
+false
+],
+"v1s": [
+"In short: Take the last letter of each word in 'saddle quilt hammer window' and join them.\n\nsaddle: s, a, d, d, l, e -> e\nquilt: q, u, i, l, t -> t\nhammer: h, a, m, m, e, r -> r\nwindow: w, i, n, d, o, w -> w\nTogether: e-t-r-w\n\nAnswer: etrw",
+true
+]
+},
+{
+"kind": "lastletters",
+"ask": "Take the last letter of each word in 'kettle ladder castle market button hammer' and join them.",
+"everyday": false,
+"alone": [
+"E, R, E, T, N, R, R\n\nAnswer: ERTERRR",
+false
+],
+"v1s": [
+"In short: Take the last letter of each word in 'kettle ladder castle market button hammer' and join them.\n\nkettle: k, e, t, t, l, e -> e\nladder: l, a, d, d, e, r -> r\ncastle: c, a, s, t, l, e -> e\nmarket: m, a, r, k, e, t -> t\nbutton: b, u, t, t, o, n -> n\nhammer: h, a, m, m, e, r -> r\nTogether: e-r-e-t-n-r\n\nAnswer: eretnr",
+true
+]
+},
+{
+"kind": "lastletters",
+"ask": "Take the last letter of each word in 'orange stone kettle garden' and join them.",
+"everyday": false,
+"alone": [
+"E, E, E, D\n\nAnswer: EED",
+false
+],
+"v1s": [
+"In short: Take the last letter of each word in 'orange stone kettle garden' and join them.\n\norange: o, r, a, n, g, e -> e\nstone: s, t, o, n, e -> e\nkettle: k, e, t, t, l, e -> e\ngarden: g, a, r, d, e, n -> n\nTogether: e-e-e-n\n\nAnswer: eeen",
+true
+]
+},
+{
+"kind": "lastletters",
+"ask": "Join the last letters of the words 'market garden island monkey'.",
+"everyday": false,
+"alone": [
+"L N Y\n\nAnswer: LNY",
+false
+],
+"v1s": [
+"In short: Take the last letter of each word in 'market garden island monkey' and join them.\n\nmarket: m, a, r, k, e, t -> t\ngarden: g, a, r, d, e, n -> n\nisland: i, s, l, a, n, d -> d\nmonkey: m, o, n, k, e, y -> y\nTogether: t-n-d-y\n\nAnswer: tndy",
+true
+]
+},
+{
+"kind": "lastletters",
+"ask": "Join the last letters of the words 'ocean hammer saddle planet stone'.",
+"everyday": false,
+"alone": [
+"N D E T S\n\nAnswer: NDEDTS",
+false
+],
+"v1s": [
+"In short: Take the last letter of each word in 'ocean hammer saddle planet stone' and join them.\n\nocean: o, c, e, a, n -> n\nhammer: h, a, m, m, e, r -> r\nsaddle: s, a, d, d, l, e -> e\nplanet: p, l, a, n, e, t -> t\nstone: s, t, o, n, e -> e\nTogether: n-r-e-t-e\n\nAnswer: nrete",
+true
+]
+},
+{
+"kind": "roman",
+"ask": "What is 1260 in Roman numerals?",
+"everyday": false,
+"alone": [
+"MCCLX\n\nAnswer:",
+true
+],
+"v1s": [
+"In short: What is 1260 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n1260 = 1000 + 200 + 60.\n1000 = M.\n200 = CC.\n60 = LX.\nTogether: M-CC-LX\n\nAnswer: MCCLX",
+true
+]
+},
+{
+"kind": "roman",
+"ask": "What is 2811 in Roman numerals?",
+"everyday": false,
+"alone": [
+"MMDXI\n\nAnswer:",
+false
+],
+"v1s": [
+"In short: What is 2811 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n2811 = 2000 + 800 + 10 + 1.\n2000 = MM.\n800 = DCC.\n10 = X.\n1 = I.\nTogether: MM-DCC-X-I\n\nAnswer: MMDCCXI",
+false
+]
+},
+{
+"kind": "roman",
+"ask": "What is 1884 in Roman numerals?",
+"everyday": false,
+"alone": [
+"MMDCCLXXXIV\n\nAnswer:",
+false
+],
+"v1s": [
+"In short: What is 1884 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n1884 = 1000 + 800 + 80 + 4.\n1000 = M.\n800 = DCC.\n80 = LXXX.\n4 = IV.\nTogether: M-DCC-LXXX-IV\n\nAnswer: MDCCLXXXIV",
+false
+]
+},
+{
+"kind": "roman",
+"ask": "Write 1195 as a Roman numeral.",
+"everyday": false,
+"alone": [
+"MCMXCV",
+false
+],
+"v1s": [
+"In short: What is 1195 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n1195 = 1000 + 100 + 90 + 5.\n1000 = M.\n100 = C.\n90 = XC.\n5 = V.\nTogether: M-C-XC-V\n\nAnswer: MCXCV",
+true
+]
+},
+{
+"kind": "roman",
+"ask": "What is 2995 in Roman numerals?",
+"everyday": false,
+"alone": [
+"2995 = MMCMXCV\n\nAnswer: MMCMXCV",
+true
+],
+"v1s": [
+"In short: What is 2995 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n2995 = 2000 + 900 + 90 + 5.\n2000 = MM.\n900 = CM.\n90 = XC.\n5 = V.\nTogether: MM-CM-XC-V\n\nAnswer: MMCMXCV",
+true
+]
+},
+{
+"kind": "roman",
+"ask": "Write 365 as a Roman numeral.",
+"everyday": false,
+"alone": [
+"CCCLXV",
+true
+],
+"v1s": [
+"In short: What is 365 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n365 = 300 + 60 + 5.\n300 = CCC.\n60 = LX.\n5 = V.\nTogether: CCC-LX-V\n\nAnswer: CCCLXV",
+true
+]
+},
+{
+"kind": "roman",
+"ask": "Write 221 as a Roman numeral.",
+"everyday": false,
+"alone": [
+"MMXXI\n\nAnswer:",
+false
+],
+"v1s": [
+"In short: What is 221 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n221 = 200 + 10 + 1.\n200 = CC.\n10 = X.\n1 = I.\nTogether: CC-X-I\n\nAnswer: CCXI",
+false
+]
+},
+{
+"kind": "roman",
+"ask": "Write 2470 as a Roman numeral.",
+"everyday": false,
+"alone": [
+"MCDLXX",
+false
+],
+"v1s": [
+"In short: What is 2470 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n2470 = 2000 + 400 + 70.\n2000 = MM.\n400 = CD.\n70 = LXX.\nTogether: MM-CD-LXX\n\nAnswer: MMCDLXX",
+true
+]
+},
+{
+"kind": "shift",
+"ask": "Code the word 'uncle': a becomes f, b becomes g, and so on.",
+"everyday": true,
+"alone": [
+"To code the word 'uncle', we replace each letter with the letter three positions ahead of it in the alphabet:\n\nu -> x\nn -> q\nc -> f\nl -> o\ne -> h\n\nAnswer: xqfoh",
+false
+],
+"v1s": [
+"In short: Move every letter of 'uncle' forward by 5 places in the alphabet (z is followed by a).\n\nu: v, w, x, y, z -> z\nn: o, p, q, r, s -> s\nc: d, e, f, g, h -> h\nl: m, n, o, p, q -> q\ne: f, g, h, i, j -> j\nTogether: z-s-h-q-j\n\nAnswer: zshqj",
+true
+],
+"v4": [
+"In short: Move every letter of 'uncle' forward by 5 places in the alphabet (z is followed by a).\n\nu: v 1, w 2, x 3, y 4, z 5 -> z\nn: o 1, p 2, q 3, r 4, s 5 -> s\nc: d 1, e 2, f 3, g 4, h 5 -> h\nl: m 1, n 2, o 3, p 4, q 5 -> q\ne: f 1, g 2, h 3, i 4, j 5 -> j\nTogether: z-s-h-q-j\n\nAnswer: zshqj",
+true
+]
+},
+{
+"kind": "shift",
+"ask": "If every letter goes 3 steps on in the alphabet, what does 'window' turn into?",
+"everyday": true,
+"alone": [
+"To find the new letters, add 3 to each letter's position in the alphabet:\n\nW (23) + 3 = V (26)\nI (9) + 3 = L (12)\nN (14) + 3 = O (17)\nD (4) + 3 = G (7)\nO (15) + 3 = R (18)\nW (23) + 3 = Z (26)\n\nAnswer: V L O G R Z",
+false
+],
+"v1s": [
+"In short: Move every letter of 'window' forward by 3 places in the alphabet (z is followed by a).\n\nw: x, y, z -> z\ni: j, k, l -> l\nn: o, p, q -> q\nd: e, f, g -> g\no: p, q, r -> r\nw: x, y, z -> z\nTogether: z-l-q-g-r-z\n\nAnswer: zlqgrz",
+true
+],
+"v4": [
+"In short: Move every letter of 'window' forward by 3 places in the alphabet (z is followed by a).\n\nw: x 1, y 2, z 3 -> z\ni: j 1, k 2, l 3 -> l\nn: o 1, p 2, q 3 -> q\nd: e 1, f 2, g 3 -> g\no: p 1, q 2, r 3 -> r\nw: x 1, y 2, z 3 -> z\nTogether: z-l-q-g-r-z\n\nAnswer: zlqgrz",
+true
+]
+},
+{
+"kind": "shift",
+"ask": "In our club we write f for a, g for b, h for c and so on. How do we write 'chair'?",
+"everyday": true,
+"alone": [
+"To write 'chair', we replace each letter with the corresponding letter in the alphabet, so it becomes 'c-h-a-i-r'.\n\nAnswer: c-h-a-i-r",
+false
+],
+"v1s": [
+"In short: Move every letter of 'chair' forward by 1 places in the alphabet (z is followed by a).\n\nc: d -> d\nh: i -> i\na: b -> b\ni: j -> j\nr: s -> s\nTogether: d-i-b-j-s\n\nAnswer: dibjs",
+false
+],
+"v4": [
+"In short: Move every letter of 'chair' forward by 2 places in the alphabet (z is followed by a).\n\nc: d 1, e 2 -> e\nh: i 1, j 2 -> j\na: b 1, c 2 -> c\ni: j 1, k 2 -> k\nr: s 1, t 2 -> t\nTogether: e-j-c-k-t\n\nAnswer: ejckt",
+false
+]
+},
+{
+"kind": "shift",
+"ask": "Put the letter that comes 5 steps later in the alphabet for every letter of 'summer' (after z comes a).",
+"everyday": true,
+"alone": [
+"S -> V\nU -> X\nM -> Q\nE -> J\nR -> W\n\nAnswer: VQJW",
+false
+],
+"v1s": [
+"In short: Move every letter of 'summer' forward by 5 places in the alphabet (z is followed by a).\n\ns: t, u, v, w, x -> x\nu: v, w, x, y, z -> z\nm: n, o, p, q, r -> r\nm: n, o, p, q, r -> r\ne: f, g, h, i, j -> j\nr: s, t, u, v, w -> w\nTogether: x-r-j-w\n\nAnswer: xrjw",
+false
+],
+"v4": [
+"In short: Move every letter of 'summer' forward by 5 places in the alphabet (z is followed by a).\n\ns: t 1, u 2, v 3, w 4, x 5 -> x\nu: v 1, w 2, x 3, y 4, z 5 -> z\nm: n 1, o 2, p 3, q 4, r 5 -> r\nm: n 1, o 2, p 3, q 4, r 5 -> r\ne: f 1, g 2, h 3, i 4, j 5 -> j\nr: s 1, t 2, u 3, v 4, w 5 -> w\nTogether: x-z-r-r-j-w\n\nAnswer: xzrrjw",
+true
+]
+},
+{
+"kind": "shift",
+"ask": "Code the word 'queen': a becomes c, b becomes d, and so on.",
+"everyday": true,
+"alone": [
+"q -> u\ne -> r\ne -> r\nn -> o\n\nAnswer: urro",
+false
+],
+"v1s": [
+"In short: Move every letter of 'queen' forward by 3 places in the alphabet (z is followed by a).\n\nq: r, s, t -> t\nu: v, w, x -> x\ne: f, g, h -> h\ne: f, g, h -> h\nn: o, p, q -> q\nTogether: t-x-h-h-q\n\nAnswer: txhhq",
+false
+],
+"v4": [
+"In short: Move every letter of 'queen' forward by 2 places in the alphabet (z is followed by a).\n\nq: r 1, s 2 -> s\nu: v 1, w 2 -> w\ne: f 1, g 2 -> g\ne: f 1, g 2 -> g\nn: o 1, p 2 -> p\nTogether: s-w-g-g-p\n\nAnswer: swggp",
+true
+]
+},
+{
+"kind": "shift",
+"ask": "Move each letter of 'wooden' 3 steps forward in the alphabet.",
+"everyday": true,
+"alone": [
+"W -> B\nO -> R\nO -> R\nD -> G\nE -> H\nN -> Q\n\nAnswer: BRRGHQ",
+false
+],
+"v1s": [
+"In short: Move every letter of 'wooden' forward by 3 places in the alphabet (z is followed by a).\n\nw: x, y, z -> z\no: p, q, r -> r\no: p, q, r -> r\nd: e, f, g -> g\ne: f, g, h -> h\nn: o, p, q -> q\nTogether: z-r-r-g-h-q\n\nAnswer: zrrghq",
+true
+],
+"v4": [
+"In short: Move every letter of 'wooden' forward by 3 places in the alphabet (z is followed by a).\n\nw: x 1, y 2, z 3 -> z\no: p 1, q 2, r 3 -> r\no: p 1, q 2, r 3 -> r\nd: e 1, f 2, g 3 -> g\ne: f 1, g 2, h 3 -> h\nn: o 1, p 2, q 3 -> q\nTogether: z-r-r-g-h-q\n\nAnswer: zrrghq",
+true
+]
+},
+{
+"kind": "shift",
+"ask": "If every letter goes 3 steps on in the alphabet, what does 'seven' turn into?",
+"everyday": true,
+"alone": [
+"To find the new letter, we need to move 3 steps forward in the alphabet from 'S'. \n\nS -> T (1 step)\nT -> U (2 steps)\nU -> V (3 steps)\n\nAnswer: V",
+false
+],
+"v1s": [
+"In short: Move every letter of 'seven' forward by 3 places in the alphabet (z is followed by a).\n\ns: t, u, v -> v\ne: f, g, h -> h\nv: w, x, y -> y\ne: f, g, h -> h\nn: o, p, q -> q\nTogether: v-h-y-q\n\nAnswer: vhyq",
+false
+],
+"v4": [
+"In short: Move every letter of 'seven' forward by 3 places in the alphabet (z is followed by a).\n\ns: t 1, u 2, v 3 -> v\ne: f 1, g 2, h 3 -> h\ne: f 1, g 2, h 3 -> h\nn: o 1, p 2, q 3 -> q\nTogether: v-h-h-q\n\nAnswer: vhhq",
+false
+]
+},
+{
+"kind": "shift",
+"ask": "Put the letter that comes 2 steps later in the alphabet for every letter of 'seven' (after z comes a).",
+"everyday": true,
+"alone": [
+"S -> T\nE -> F\nV -> W\nE -> F\nN -> O\n\nAnswer: TFWOF",
+false
+],
+"v1s": [
+"In short: Move every letter of 'seven' forward by 2 places in the alphabet (z is followed by a).\n\ns: t, u -> u\ne: f, g -> g\nv: w, x -> x\ne: f, g -> g\nn: o, p -> p\nTogether: u-g-x-g-p\n\nAnswer: ugxgp",
+true
+],
+"v4": [
+"In short: Move every letter of 'seven' forward by 2 places in the alphabet (z is followed by a).\n\ns: t 1, u 2 -> u\ne: f 1, g 2 -> g\nv: w 1, x 2 -> x\ne: f 1, g 2 -> g\nn: o 1, p 2 -> p\nTogether: u-g-x-g-p\n\nAnswer: ugxgp",
+true
+]
+},
+{
+"kind": "shift",
+"ask": "Move each letter of 'winter' 1 step forward in the alphabet.",
+"everyday": true,
+"alone": [
+"W -> X\nI -> J\nN -> O\nT -> U\nE -> F\nR -> S\n\nAnswer: XJOSUF",
+false
+],
+"v1s": [
+"In short: Move every letter of 'winter' forward by 1 places in the alphabet (z is followed by a).\n\nw: x -> x\ni: j -> j\nn: o -> o\nt: u -> u\ne: f -> f\nr: s -> s\nTogether: x-j-o-u-f-s\n\nAnswer: xjoufs",
+true
+],
+"v4": [
+"In short: Move every letter of 'winter' forward by 1 places in the alphabet (z is followed by a).\n\nw: x 1 -> x\ni: j 1 -> j\nn: o 1 -> o\nt: u 1 -> u\ne: f 1 -> f\nr: s 1 -> s\nTogether: x-j-o-u-f-s\n\nAnswer: xjoufs",
+true
+]
+},
+{
+"kind": "shift",
+"ask": "Write 'dream' in a Caesar code of 5.",
+"everyday": true,
+"alone": [
+"To write 'dream' in a Caesar code of 5, we shift each letter 5 positions forward in the alphabet.\n\nd -> i\nr -> u\ne -> j\na -> f\nm -> q\n\nAnswer: iujfq",
+false
+],
+"v1s": [
+"In short: Move every letter of 'dream' forward by 5 places in the alphabet (z is followed by a).\n\nd: e -> f -> g -> h -> i -> j -> k -> l -> m -> n -> o -> p -> q -> r -> s -> t -> u -> v -> w -> x -> y -> z -> a -> b -> c -> d -> e -> f -> g -> h -> i -> j -> k -> l -> m -> n -> o -> p -> q -> r -> s -> t -> u -> v -> w -> x -> y -> z -> a -> b -> c -> d -> e -> f -> g -> h -> i -> j -> k -> l -> m -> n -> o -> p -> q -> r -> s -> t -> u -> v -> w -> x -> y -> z -> a -> b -> c -> d -> e -> f -> g -> h -> i -> j -> k -> l -> m",
+false
+],
+"v4": [
+"In short: Move every letter of 'dream' forward by 5 places in the alphabet (z is followed by a).\n\nd: e 1, f 2, g 3, h 4, i 5 -> i\nr: s 1, t 2, u 3, v 4, w 5 -> w\ne: f 1, g 2, h 3, i 4, j 5 -> j\na: b 1, c 2, d 3, e 4, f 5 -> f\nm: n 1, o 2, p 3, q 4, r 5 -> r\nTogether: i-w-j-f-r\n\nAnswer: iwjfr",
+true
+]
+},
+{
+"kind": "shift",
+"ask": "Code the word 'number': a becomes e, b becomes f, and so on.",
+"everyday": true,
+"alone": [
+"n -> u\nu -> v\nm -> o\nm -> o\ne -> f\nr -> s\nr -> s\n\nAnswer: uvooefsos",
+false
+],
+"v1s": [
+"In short: Move every letter of 'number' forward by 5 places in the alphabet (z is followed by a).\n\nn: o, p, q, r, s -> s\nu: v, w, x, y, z -> z\nm: n, o, p, q, r -> r\nb: c, d, e, f, g -> g\ne: f, g, h, i, j -> j\nr: s, t, u, v, w -> w\nTogether: s-z-r-g-j-w\n\nAnswer: szrgjw",
+false
+],
+"v4": [
+"In short: Move every letter of 'number' forward by 4 places in the alphabet (z is followed by a).\n\nn: o 1, p 2, q 3, r 4 -> r\nu: v 1, w 2, x 3, y 4 -> y\nm: n 1, o 2, p 3, q 4 -> q\nb: c 1, d 2, e 3, f 4 -> f\ne: f 1, g 2, h 3, i 4 -> i\nr: s 1, t 2, u 3, v 4 -> v\nTogether: r-y-q-f-i-v\n\nAnswer: ryqfiv",
+true
+]
+},
+{
+"kind": "shift",
+"ask": "If every letter goes 3 steps on in the alphabet, what does 'forest' turn into?",
+"everyday": true,
+"alone": [
+"To find the new letters, add 3 to each letter's position in the alphabet.\n\nf = 6 + 3 = 9 = i\no = 15 + 3 = 18 = r\nr = 18 + 3 = 21 = u\ne = 5 + 3 = 8 = h\ns = 19 + 3 = 22 = v\nt = 20 + 3 = 23 = x\n\nAnswer: iruveh",
+false
+],
+"v1s": [
+"In short: Move every letter of 'forest' forward by 3 places in the alphabet (z is followed by a).\n\nf: g, h, i -> i\no: p, q, r -> r\nr: s, t, u -> u\ne: f, g, h -> h\ns: t, u, v -> v\nt: u, v, w -> w\nTogether: i-r-u-h-v-w\n\nAnswer: iruhvw",
+true
+],
+"v4": [
+"In short: Move every letter of 'forest' forward by 3 places in the alphabet (z is followed by a).\n\nf: g 1, h 2, i 3 -> i\no: p 1, q 2, r 3 -> r\nr: s 1, t 2, u 3 -> u\ne: f 1, g 2, h 3 -> h\ns: t 1, u 2, v 3 -> v\nt: u 1, v 2, w 3 -> w\nTogether: i-r-u-h-v-w\n\nAnswer: iruhvw",
+true
+]
+},
+{
+"kind": "shift",
+"ask": "Write 'yellow' in a Caesar code of 2.",
+"everyday": true,
+"alone": [
+"To write 'yellow' in a Caesar code of 2, shift each letter 2 positions forward in the alphabet.\n\ny -> z\ne -> g\nl -> n\nl -> n\no -> q\n\nAnswer: zgnnq",
+false
+],
+"v1s": [
+"In short: Move every letter of 'yellow' forward by 2 places in the alphabet (z is followed by a).\n\ny: z -> z\ne: f -> f\nl: m -> m\nl: m -> m\no: p -> p\nw: x -> x\nTogether: f-m-m-p-x\n\nAnswer: fmmpx",
+false
+],
+"v4": [
+"In short: Move every letter of 'yellow' forward by 2 places in the alphabet (z is followed by a).\n\ny: z 1, a 2 -> a\ne: f 1, g 2 -> g\nl: m 1, n 2 -> n\nl: m 1, n 2 -> n\no: p 1, q 2 -> q\nw: x 1, y 2 -> y\nTogether: a-g-n-n-q-y\n\nAnswer: agnnqy",
+true
+]
+},
+{
+"kind": "shift",
+"ask": "In our club we write e for a, f for b, g for c and so on. How do we write 'winter'?",
+"everyday": true,
+"alone": [
+"w = i, n = m, t = t, e = a, r = r\n\nAnswer: wimtar",
+false
+],
+"v1s": [
+"In short: Move every letter of 'winter' forward by 5 places in the alphabet (z is followed by a).\n\nw: x, y, z, a, b -> b\ni: j, k, l, m, n -> n\nn: o, p, q, r, s -> s\nt: u, v, w, x, y -> y\ne: f, g, h, i, j -> j\nr: s, t, u, v, w -> w\nTogether: b-n-s-y-j-w\n\nAnswer: bnsyjw",
+false
+],
+"v4": [
+"In short: Move every letter of 'winter' forward by 2 places in the alphabet (z is followed by a).\n\nw: x 1, y 2 -> y\ni: j 1, k 2 -> k\nn: o 1, p 2 -> p\nt: u 1, v 2 -> v\ne: f 1, g 2 -> g\nr: s 1, t 2 -> t\nTogether: y-k-p-v-g-t\n\nAnswer: ykpvgt",
+false
+]
+},
+{
+"kind": "shift",
+"ask": "In our club we write d for a, e for b, f for c and so on. How do we write 'wooden'?",
+"everyday": true,
+"alone": [
+"To write 'wooden', we replace each letter with the corresponding letter in the alphabet, so it becomes 'w-o-o-d-e-n' which translates to 'w-o-o-d-e-n'.\n\nAnswer: w-o-o-d-e-n",
+false
+],
+"v1s": [
+"In short: Move every letter of 'wooden' forward by 1 places in the alphabet (z is followed by a).\n\nw: x -> x\no: p -> p\no: p -> p\nd: e -> e\ne: f -> f\nn: o -> o\nTogether: x-p-p-e-f-o\n\nAnswer: xppefo",
+false
+],
+"v4": [
+"In short: Move every letter of 'wooden' forward by 2 places in the alphabet (z is followed by a).\n\nw: x 1, y 2 -> y\no: p 1, q 2 -> q\no: p 1, q 2 -> q\nd: e 1, f 2 -> f\ne: f 1, g 2 -> g\nn: o 1, p 2 -> p\nTogether: y-q-q-f-g-p\n\nAnswer: yqqfgp",
+false
+]
+},
+{
+"kind": "shift",
+"ask": "In our club we write e for a, f for b, g for c and so on. How do we write 'black'?",
+"everyday": true,
+"alone": [
+"Answer: k",
+false
+],
+"v1s": [
+"In short: Move every letter of 'black' forward by 5 places in the alphabet (z is followed by a).\n\nb: c, d, e, f, g -> g\nl: m, n, o, p, q -> q\na: b, c, d, e, f -> f\nc: d, e, f, g, h -> h\nk: l, m, n, o, p -> p\nTogether: g-q-f-h-p\n\nAnswer: gqfhp",
+false
+],
+"v4": [
+"In short: Move every letter of 'black' forward by 2 places in the alphabet (z is followed by a).\n\nb: c 1, d 2 -> d\nl: m 1, n 2 -> n\na: b 1, c 2 -> c\nc: d 1, e 2 -> e\nk: l 1, m 2 -> m\nTogether: d-n-c-e-m\n\nAnswer: dncem",
+false
+]
+},
+{
+"kind": "lastletters",
+"ask": "Write down the final letter of every word and nothing else: train, field, heart, water, yellow, black.",
+"everyday": true,
+"alone": [
+"n\nd\nt\nr\nw\nw",
+false
+],
+"v1s": [
+"In short: Take the last letter of each word in 'train field heart water yellow black' and join them.\n\ntrain: t, r, a, i, n -> n\nfield: f, i, e, l, d -> d\nheart: h, e, a, r, t -> t\nwater: w, a, t, e, r -> r\nyellow: y, e, l, l, o, w -> w\nblack: b, l, a, c, k -> k\nTogether: n-d-t-r-w-k\n\nAnswer: ndtrwk",
+true
+]
+},
+{
+"kind": "lastletters",
+"ask": "Look at where each of these words ends: carpet, silver, tiger, cloud and table. Which letters do you find there, in this order?",
+"everyday": true,
+"alone": [
+"The words end with the letters: t, r, r, d, and e.\n\nAnswer: t-r-r-d-e",
+true
+],
+"v1s": [
+"In short: Take the last letter of each word in 'carpet silver tiger cloud table' and join them.\n\ncarpet: c, a, r, p, e, t -> t\nsilver: s, i, l, v, e, r -> r\ntiger: t, i, g, e, r -> r\ncloud: c, l, o, u, d -> d\ntable: t, a, b, l, e -> e\nTogether: t-r-r-d-e\n\nAnswer: trrde",
+true
+]
+},
+{
+"kind": "lastletters",
+"ask": "What do the last letters of heart, ladder, tiger, summer and valley spell?",
+"everyday": true,
+"alone": [
+"T-A-R-S-V\n\nAnswer: TARSV",
+false
+],
+"v1s": [
+"In short: Take the last letter of each word in 'heart ladder tiger summer valley' and join them.\n\nheart: h, e, a, r, t -> t\nladder: l, a, d, d, e, r -> r\ntiger: t, i, g, e, r -> r\nsummer: s, u, m, m, e, r -> r\nvalley: v, a, l, l, e, y -> y\nTogether: t-r-r-r-y\n\nAnswer: trrry",
+true
+]
+},
+{
+"kind": "lastletters",
+"ask": "Write down the final letter of every word and nothing else: early, water, black, eagle.",
+"everyday": true,
+"alone": [
+"Y, R, K, E",
+true
+],
+"v1s": [
+"In short: Take the last letter of each word in 'early water black eagle' and join them.\n\nearly: e, r, l, y -> y\nwater: w, a, t, e, r -> r\nblack: b, l, a, c, k -> k\neagle: e, a, g, l, e -> e\nTogether: y-r-k-e\n\nAnswer: yrke",
+true
+]
+},
+{
+"kind": "lastletters",
+"ask": "What do the last letters of small, mouse, number and ladder spell?",
+"everyday": true,
+"alone": [
+"L, E, R, R\n\nAnswer: RER",
+false
+],
+"v1s": [
+"In short: Take the last letter of each word in 'small mouse number ladder' and join them.\n\nsmall: s, m, a, l, l -> l\nmouse: m, o, u, s, e -> e\nnumber: n, u, m, b, e, r -> r\nladder: l, a, d, d, e, r -> r\nTogether: l-e-r-r\n\nAnswer: lerr",
+true
+]
+},
+{
+"kind": "lastletters",
+"ask": "If I read only the last letter of each word in 'small silver garden queen golden bread', what do I get?",
+"everyday": true,
+"alone": [
+"L, R, D, N, G, D, N\n\nAnswer: LRDNGDN",
+false
+],
+"v1s": [
+"In short: Take the last letter of each word in 'small silver garden queen golden bread' and join them.\n\nsmall: s, m, a, l, l -> l\nsilver: s, i, l, v, e, r -> r\ngarden: g, a, r, d, e, n -> n\nqueen: q, u, e, e, n -> n\ngolden: g, o, l, d, e, n -> n\nbread: b, r, e, a, d -> d\nTogether: l-r-n-n-n-d\n\nAnswer: lrnnnd",
+true
+]
+},
+{
+"kind": "lastletters",
+"ask": "Take the end letter of each word in 'carpet field piano green' and put them together.",
+"everyday": true,
+"alone": [
+"T, D, O, N\n\nAnswer: TDO",
+false
+],
+"v1s": [
+"In short: Take the last letter of each word in 'carpet field piano green' and join them.\n\ncarpet: c, a, r, p, e, t -> t\nfield: f, i, e, l, d -> d\npiano: p, i, a, n, o -> o\ngreen: g, r, e, e, n -> n\nTogether: t-d-o-n\n\nAnswer: tdon",
+true
+]
+},
+{
+"kind": "lastletters",
+"ask": "My riddle: 'grass cloud window piano summer uncle'. Only the very last letter of each word counts. What is the solution?",
+"everyday": true,
+"alone": [
+"Solve the riddle step by step:\n\n1. Take the last letter of each word: 's', 'd', 'w', 'r', 'e'\n2. Arrange the letters in alphabetical order: 'd', 'e', 'r', 's', 'w'\n3. The solution is the first letter of each word in the new order: 'd', 'e', 'r', 's', 'w' becomes 'deer sw'\n\nAnswer: deer sw",
+false
+],
+"v1s": [
+"In short: Take the last letter of each word in 'grass cloud window piano summer uncle' and join them.\n\ngrass: g, r, a, s, s -> s\ncloud: c, l, o, u, d -> d\nwindow: w, i, n, d, o, w -> w\npiano: p, i, a, n, o -> o\nsummer: s, u, m, m, e, r -> r\nuncle: u, n, c, l, e -> e\nTogether: s-d-w-o-r-e\n\nAnswer: sdwore",
+true
+]
+},
+{
+"kind": "lastletters",
+"ask": "If I read only the last letter of each word in 'chair jacket happy', what do I get?",
+"everyday": true,
+"alone": [
+"R, T, Y\n\nAnswer: RYT",
+false
+],
+"v1s": [
+"In short: Take the last letter of each word in 'chair jacket happy' and join them.\n\nchair: c, h, a, i, r -> r\njacket: j, a, c, k, e, t -> t\nhappy: h, a, p, p, y -> y\nTogether: r-t-y\n\nAnswer: rty",
+true
+]
+},
+{
+"kind": "lastletters",
+"ask": "Last letters only, in one word: wooden, garden, dream.",
+"everyday": true,
+"alone": [
+"D, N, M",
+false
+],
+"v1s": [
+"In short: Take the last letter of each word in 'wooden garden dream' and join them.\n\nwooden: w, o, o, d, e, n -> n\ngarden: g, a, r, d, e, n -> n\ndream: d, r, e, a, m -> m\nTogether: n-n-m\n\nAnswer: nnm",
+true
+]
+},
+{
+"kind": "lastletters",
+"ask": "What do the last letters of uncle, happy, world, tiger, river and wooden spell?",
+"everyday": true,
+"alone": [
+"E, Y, D, R, R, D\n\nAnswer: RRD",
+false
+],
+"v1s": [
+"In short: Take the last letter of each word in 'uncle happy world tiger river wooden' and join them.\n\nuncle: u, n, c, l, e -> e\nhappy: h, a, p, p, y -> y\nworld: w, o, r, l, d -> d\ntiger: t, i, g, e, r -> r\nriver: r, i, v, e, r -> r\nwooden: w, o, o, d, e, n -> n\nTogether: e-y-d-r-r-n\n\nAnswer: eydrrn",
+true
+]
+},
+{
+"kind": "lastletters",
+"ask": "Last letters only, in one word: orange, yellow, ladder, river, garden, uncle.",
+"everyday": true,
+"alone": [
+"E, W, R, R, N, E\n\nAnswer: EWRRE",
+false
+],
+"v1s": [
+"In short: Take the last letter of each word in 'orange yellow ladder river garden uncle' and join them.\n\norange: o, r, a, n, g, e -> e\nyellow: y, e, l, l, o, w -> w\nladder: l, a, d, d, e, r -> r\nriver: r, i, v, e, r -> r\ngarden: g, a, r, d, e, n -> n\nuncle: u, n, c, l, e -> e\nTogether: e-w-r-r-n-e\n\nAnswer: ewrrne",
+true
+]
+},
+{
+"kind": "lastletters",
+"ask": "What do the last letters of garden, river, table, eagle, button and water spell?",
+"everyday": true,
+"alone": [
+"N, R, E, E, N, R\n\nAnswer: RENNER",
+false
+],
+"v1s": [
+"In short: Take the last letter of each word in 'garden river table eagle button water' and join them.\n\ngarden: g, a, r, d, e, n -> n\nriver: r, i, v, e, r -> r\ntable: t, a, b, l, e -> e\neagle: e, a, g, l, e -> e\nbutton: b, u, t, t, o, n -> n\nwater: w, a, t, e, r -> r\nTogether: n-r-e-e-n-r\n\nAnswer: nreenr",
+true
+]
+},
+{
+"kind": "lastletters",
+"ask": "The password is made of the last letters of these words: table, happy, yellow, planet and bridge. What is it?",
+"everyday": true,
+"alone": [
+"E, Y, W, N, E\n\nAnswer: EYWEEN",
+false
+],
+"v1s": [
+"In short: Take the last letter of each word in 'table happy yellow planet bridge' and join them.\n\ntable: t, a, b, l, e -> e\nhappy: h, a, p, p, y -> y\nyellow: y, e, l, l, o -> o\nplanet: p, l, a, n, e, t -> t\nbridge: b, r, i, d, g, e -> e\nTogether: e-y-o-t-e\n\nAnswer: eyote",
+false
+]
+},
+{
+"kind": "lastletters",
+"ask": "Last letters only, in one word: needle, field, river, black.",
+"everyday": true,
+"alone": [
+"D, D, R, K",
+false
+],
+"v1s": [
+"In short: Take the last letter of each word in 'needle field river black' and join them.\n\nneedle: n, e, e, d, l, e -> e\nfield: f, i, e, l, d -> d\nriver: r, i, v, e, r -> r\nblack: b, l, a, c, k -> k\nTogether: e-d-r-k\n\nAnswer: edrk",
+true
+]
+},
+{
+"kind": "lastletters",
+"ask": "The password is made of the last letters of these words: button, piano, lemon and island. What is it?",
+"everyday": true,
+"alone": [
+"N-O-L-I\n\nAnswer: NOLI",
+false
+],
+"v1s": [
+"In short: Take the last letter of each word in 'button piano lemon island' and join them.\n\nbutton: b, u, t, t, o, n -> n\npiano: p, i, a, n, o -> o\nlemon: l, e, m, o, n -> n\nisland: i, s, l, a, n, d -> d\nTogether: n-o-n-d\n\nAnswer: nond",
+true
+]
+},
+{
+"kind": "roman",
+"ask": "Give me 2072 the Roman way.",
+"everyday": true,
+"alone": [
+"Step 1: Divide 2072 by 1000, quotient = 2, remainder = 72.\nStep 2: Divide 72 by 100, quotient = 0, remainder = 72.\nStep 3: Divide 72 by 10, quotient = 7, remainder = 2.\nStep 4: Divide 2 by 1, quotient = 2, remainder = 0.\n\nAnswer: MMDCCLXXII",
+false
+],
+"v1s": [
+"In short: What is 2072 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n2072 = 2000 + 70 + 2.\n2000 = MM.\n70 = LXX.\n2 = II.\nTogether: MM-LXX-II\n\nAnswer: MMLXXII",
+true
+]
+},
+{
+"kind": "roman",
+"ask": "Pope number 51: which Roman numeral does he get?",
+"everyday": true,
+"alone": [
+"LVI\n\nAnswer: LVI",
+false
+],
+"v1s": [
+"In short: What is 51 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n51 = 50 + 1.\n50 = L.\n1 = I.\nTogether: L-I\n\nAnswer: LI",
+true
+]
+},
+{
+"kind": "roman",
+"ask": "Give me 641 the Roman way.",
+"everyday": true,
+"alone": [
+"Answer: DCXLII",
+false
+],
+"v1s": [
+"In short: What is 641 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n641 = 600 + 40 + 1.\n600 = DC.\n40 = XL.\n1 = I.\nTogether: DC-XL-I\n\nAnswer: DCXLI",
+true
+]
+},
+{
+"kind": "roman",
+"ask": "Which Roman numeral is 17?",
+"everyday": true,
+"alone": [
+"XVII",
+true
+],
+"v1s": [
+"In short: What is 17 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n17 = 10 + 7.\n10 = X.\n7 = VII.\nTogether: X-VII\n\nAnswer: XVII",
+true
+]
+},
+{
+"kind": "roman",
+"ask": "71 as a Roman numeral, please.",
+"everyday": true,
+"alone": [
+"LXXI\n\nAnswer:",
+true
+],
+"v1s": [
+"In short: What is 71 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n71 = 70 + 1.\n70 = LXX.\n1 = I.\nTogether: LXX-I\n\nAnswer: LXXI",
+true
+]
+},
+{
+"kind": "roman",
+"ask": "The monument was finished in 1949. What does the Roman number on it look like?",
+"everyday": true,
+"alone": [
+"Answer: MCMXLIX",
+true
+],
+"v1s": [
+"In short: What is 1949 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n1949 = 1000 + 900 + 40 + 9.\n1000 = M.\n900 = CM.\n40 = XL.\n9 = IX.\nTogether: M-CM-XL-IX\n\nAnswer: MCMXLIX",
+true
+]
+},
+{
+"kind": "roman",
+"ask": "Which Roman numeral is 1549?",
+"everyday": true,
+"alone": [
+"MDLXLIX\n\nAnswer:",
+false
+],
+"v1s": [
+"In short: What is 1549 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n1549 = 1000 + 500 + 40 + 9.\n1000 = M.\n500 = D.\n40 = XL.\n9 = IX.\nTogether: M-D-XL-IX\n\nAnswer: MDXLIX",
+true
+]
+},
+{
+"kind": "roman",
+"ask": "1377 as a Roman numeral, please.",
+"everyday": true,
+"alone": [
+"MCCCLXXVII\n\nAnswer:",
+true
+],
+"v1s": [
+"In short: What is 1377 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n1377 = 1000 + 300 + 70 + 7.\n1000 = M.\n300 = CCC.\n70 = LXX.\n7 = VII.\nTogether: M-CCC-LXX-VII\n\nAnswer: MCCCLXXVII",
+true
+]
+},
+{
+"kind": "roman",
+"ask": "Which Roman numeral is 14?",
+"everyday": true,
+"alone": [
+"XIV",
+true
+],
+"v1s": [
+"In short: What is 14 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n14 = 10 + 4.\n10 = X.\n4 = IV.\nTogether: X-IV\n\nAnswer: XIV",
+true
+]
+},
+{
+"kind": "roman",
+"ask": "Give me 56 the Roman way.",
+"everyday": true,
+"alone": [
+"LVI\n\nAnswer:",
+true
+],
+"v1s": [
+"In short: What is 56 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n56 = 50 + 6.\n50 = L.\n6 = VI.\nTogether: L-VI\n\nAnswer: LVI",
+true
+]
+},
+{
+"kind": "roman",
+"ask": "Which Roman numeral is 582?",
+"everyday": true,
+"alone": [
+"Answer: DLXXXII",
+true
+],
+"v1s": [
+"In short: What is 582 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n582 = 500 + 80 + 2.\n500 = D.\n80 = LXXX.\n2 = II.\nTogether: D-LXXX-II\n\nAnswer: DLXXXII",
+true
+]
+},
+{
+"kind": "roman",
+"ask": "Change 1494 into a Roman number.",
+"everyday": true,
+"alone": [
+"1494 = 1000 + 400 + 90 + 4 = MCMXCIV\n\nAnswer: MCMXCIV",
+false
+],
+"v1s": [
+"In short: What is 1494 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n1494 = 1000 + 400 + 90 + 4.\n1000 = M.\n400 = CD.\n90 = XC.\n4 = IV.\nTogether: M-CD-XC-IV\n\nAnswer: MCDXCIV",
+true
+]
+},
+{
+"kind": "roman",
+"ask": "I want 816 in Roman numerals on a cake. What do I write?",
+"everyday": true,
+"alone": [
+"CCCXVI\n\nAnswer:",
+false
+],
+"v1s": [
+"In short: What is 816 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n816 = 800 + 10 + 6.\n800 = DCC.\n10 = X.\n6 = VI.\nTogether: DCC-X-VI\n\nAnswer: DCCXVI",
+false
+]
+},
+{
+"kind": "roman",
+"ask": "I want 832 in Roman numerals on a cake. What do I write?",
+"everyday": true,
+"alone": [
+"CCCXXII\n\nAnswer:",
+false
+],
+"v1s": [
+"In short: What is 832 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n832 = 800 + 30 + 2.\n800 = DCC.\n30 = XXX.\n2 = II.\nTogether: DCC-XXX-II\n\nAnswer: DCCXXXII",
+false
+]
+},
+{
+"kind": "roman",
+"ask": "The monument was finished in 1710. What does the Roman number on it look like?",
+"everyday": true,
+"alone": [
+"Answer: MDCX",
+false
+],
+"v1s": [
+"In short: What is 1710 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n1710 = 1000 + 700 + 10.\n1000 = M.\n700 = DCC.\n10 = X.\nTogether: M-DCC-X\n\nAnswer: MDCCX",
+true
+]
+},
+{
+"kind": "roman",
+"ask": "Change 73 into a Roman number.",
+"everyday": true,
+"alone": [
+"Step 1: Divide 73 by 100, quotient = 0, remainder = 73\nStep 2: Divide 73 by 10, quotient = 7, remainder = 3\nStep 3: Write the Roman numerals for the quotients and remainders in descending order\n  7 tens = 70\n  3 ones = 3\nStep 4: Combine the Roman numerals\n  LXXIII\n\nAnswer: LXXIII",
+true
+],
+"v1s": [
+"In short: What is 73 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n73 = 70 + 3.\n70 = LXX.\n3 = III.\nTogether: LXX-III\n\nAnswer: LXXIII",
+true
+]
+}
+]
+}

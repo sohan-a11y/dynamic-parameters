@@ -1,0 +1,86 @@
+{
+ "sql": [
+  [
+   "SQLite table orders(id INTEGER, customer TEXT, city TEXT, product TEXT, amount INTEGER, price INTEGER). Write one SQL query. Show the 3 values of product with the highest average price. Column product only, highest first.",
+   "```sql\nSELECT product\nFROM orders\nGROUP BY product\nORDER BY AVG(price) DESC\nLIMIT 3;\n```"
+  ],
+  [
+   "SQLite table sales(id INTEGER, seller TEXT, region TEXT, item TEXT, units INTEGER, revenue INTEGER). Write one SQL query. Show every seller that occurs together with at least 4 different values of item. Column seller only.",
+   "```sql\nSELECT seller\nFROM sales\nGROUP BY seller\nHAVING COUNT(DISTINCT item) >= 4;\n```"
+  ],
+  [
+   "SQLite table sales(id INTEGER, seller TEXT, region TEXT, item TEXT, units INTEGER, revenue INTEGER). Write one SQL query. Show the 4 values of seller with the highest average revenue. Column seller only, highest first.",
+   "```sql\nSELECT seller\nFROM sales\nGROUP BY seller\nORDER BY AVG(revenue) DESC\nLIMIT 4;\n```"
+  ]
+ ],
+ "regex": [
+  [
+   "Write a regular expression (Python) that matches a whole string made of: one or more small letters, then a dot, then a hyphen, then one capital letter, then two to four capital letters.",
+   "```python\nimport re\n\npattern = r'^[a-z]+"
+  ],
+  [
+   "Write a regular expression (Python) that matches a whole string made of: two to four capital letters, then one or more small letters, then either 'cat' or 'dog'.",
+   "```python\nimport re\n\npattern = r'^[A-Z]{2,4}[a-z]+(cat|dog)$'\n```"
+  ],
+  [
+   "Give a Python regex for strings that consist of one or more small letters, then a hyphen, then one capital letter.",
+   "```\n^[a-z]+-[A-Z]$\n```"
+  ]
+ ],
+ "cron": [
+  [
+   "Write a cron schedule (five fields) for a job that runs every 10 minutes during the hours from 8 to 20 on weekdays (Monday to Friday).",
+   "```cron\n*/10 8-20 * * 1-5\n```"
+  ],
+  [
+   "Write a cron schedule (five fields) for a job that runs at 1:10 on day 21 of every month.",
+   "10 1 21 * *"
+  ],
+  [
+   "Give the cron expression with five fields for: at 23:20 on day 21 of every month.",
+   "20 23 21 * *"
+  ]
+ ],
+ "strftime": [
+  [
+   "Python: d is datetime(2023, 12, 26, 16, 59, 32). Write the strftime format string that turns d into 'Dec 23'.",
+   "```python\nd.strftime('%b %d')\n```"
+  ],
+  [
+   "In Python, d = datetime(2002, 6, 23, 13, 42, 59). Which format string for d.strftime gives 'Sunday, 23-Jun'?",
+   "```python\nd.strftime('%A, %d-%b')\n```"
+  ],
+  [
+   "In Python, d = datetime(2028, 2, 17, 18, 45, 44). Which format string for d.strftime gives '17-02-28_18:45:44'?",
+   "```python\nd.strftime('%d-%m-%y_%H:%M:%S')\n```"
+  ]
+ ],
+ "expression": [
+  [
+   "Given words (list of strings), nums (list of integers) and d (dictionary from string to integer), write a single Python expression for a dictionary from word to length, only for the words that contain the letter 'a'.",
+   "```python\n{word: len(word) for word in words if 'a' in word}\n```"
+  ],
+  [
+   "Given words (list of strings), nums (list of integers) and d (dictionary from string to integer), write a single Python expression for a dictionary with the keys and values of d swapped.",
+   "```python\n{v: k for k, v in d.items()}\n```"
+  ],
+  [
+   "Python: words is a list of words, nums a list of integers, d a dictionary from strings to integers. Write one expression that gives the words that are longer than 3 letters, sorted from Z to A.",
+   "```python\nsorted([word for word in words if len(word) > 3], reverse=True)\n```"
+  ]
+ ],
+ "pandas": [
+  [
+   "df is a pandas DataFrame with the columns id, driver, town, vehicle, distance, fuel. Write one expression that gives the rows whose distance is above the average distance of their own driver.",
+   "```python\ndf[df['distance'] > df.groupby('driver')['distance'].transform('mean')]\n```"
+  ],
+  [
+   "pandas: df has the columns id, customer, city, product, amount, price. One expression for the product with the highest average amount.",
+   "```python\ndf.loc[df.groupby('product')['amount'].idxmax()]\n```"
+  ],
+  [
+   "pandas: df has the columns id, driver, town, vehicle, distance, fuel. One expression for a Series with the running total of fuel inside each vehicle, in the order of the rows.",
+   "```python\ndf.groupby('vehicle')['fuel'].cumsum()\n```"
+  ]
+ ]
+}

@@ -1,0 +1,1082 @@
+[
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. What share of all fouls belongs to each club? Show club and the share as a number between 0 and 1.",
+"ask": "SQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. What share of all fouls belongs to each club? Show club and the share as a number between 0 and 1.",
+"text": "```sql\nSELECT club, SUM(fouls) * 1.0 / (SELECT SUM(fouls) FROM matches) AS share\nFROM matches\nGROUP BY club;\n```",
+"ok": true,
+"done": true,
+"n": 38
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. For each stadium, show the stadium and its row with the largest goals: columns stadium, id.",
+"ask": "SQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. For each stadium, show the stadium and its row with the largest goals: columns stadium, id.",
+"text": "```sql\nSELECT stadium, id\nFROM matches\nWHERE (stadium, goals) IN (\n  SELECT stadium, MAX(goals)\n  FROM matches\n  GROUP BY stadium\n);\n```",
+"ok": true,
+"done": true,
+"n": 39
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. Show every club that occurs together with at least 3 different values of stadium. Column club only.",
+"ask": "SQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. Show every club that occurs together with at least 3 different values of stadium. Column club only.",
+"text": "```sql\nSELECT club\nFROM matches\nGROUP BY club\nHAVING COUNT(DISTINCT stadium) >= 3;\n```",
+"ok": true,
+"done": true,
+"n": 26
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table harvests(id INTEGER, farmer TEXT, village TEXT, crop TEXT, weight INTEGER, days INTEGER). Write one SQL query. What share of all days belongs to each crop? Show crop and the share as a number between 0 and 1.",
+"ask": "SQLite table harvests(id INTEGER, farmer TEXT, village TEXT, crop TEXT, weight INTEGER, days INTEGER). Write one SQL query. What share of all days belongs to each crop? Show crop and the share as a number between 0 and 1.",
+"text": "```sql\nSELECT crop, SUM(days) / (SELECT SUM(days) FROM harvests) AS share\nFROM harvests\nGROUP BY crop;\n```",
+"ok": false,
+"done": true,
+"n": 31
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. Show the 4 values of stadium with the highest average fouls. Column stadium only, highest first.",
+"ask": "SQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. Show the 4 values of stadium with the highest average fouls. Column stadium only, highest first.",
+"text": "```sql\nSELECT stadium\nFROM matches\nGROUP BY stadium\nORDER BY AVG(fouls) DESC\nLIMIT 4;\n```",
+"ok": true,
+"done": true,
+"n": 27
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table harvests(id INTEGER, farmer TEXT, village TEXT, crop TEXT, weight INTEGER, days INTEGER). Write one SQL query. Show every village that occurs together with at least 4 different values of crop. Column village only.",
+"ask": "SQLite table harvests(id INTEGER, farmer TEXT, village TEXT, crop TEXT, weight INTEGER, days INTEGER). Write one SQL query. Show every village that occurs together with at least 4 different values of crop. Column village only.",
+"text": "```sql\nSELECT village\nFROM harvests\nGROUP BY village\nHAVING COUNT(DISTINCT crop) >= 4;\n```",
+"ok": true,
+"done": true,
+"n": 27
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table exams(id INTEGER, student TEXT, school TEXT, subject TEXT, score INTEGER, minutes INTEGER). Write one SQL query. Show every student that occurs together with at least 4 different values of school. Column student only.",
+"ask": "SQLite table exams(id INTEGER, student TEXT, school TEXT, subject TEXT, score INTEGER, minutes INTEGER). Write one SQL query. Show every student that occurs together with at least 4 different values of school. Column student only.",
+"text": "```sql\nSELECT student\nFROM exams\nGROUP BY student\nHAVING COUNT(DISTINCT school) >= 4;\n```",
+"ok": true,
+"done": true,
+"n": 26
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. Show the id of every row whose fouls is above the average fouls of its own stadium.",
+"ask": "SQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. Show the id of every row whose fouls is above the average fouls of its own stadium.",
+"text": "```sql\nSELECT m.id\nFROM matches m\nWHERE m.fouls > (SELECT AVG(fouls) \n                 FROM matches \n                 WHERE stadium = m.stadium);\n```",
+"ok": true,
+"done": true,
+"n": 38
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table exams(id INTEGER, student TEXT, school TEXT, subject TEXT, score INTEGER, minutes INTEGER). Write one SQL query. Show id and the running total of minutes in the order of id.",
+"ask": "SQLite table exams(id INTEGER, student TEXT, school TEXT, subject TEXT, score INTEGER, minutes INTEGER). Write one SQL query. Show id and the running total of minutes in the order of id.",
+"text": "```sql\nSELECT id, SUM(minutes) OVER (ORDER BY id) AS running_total\nFROM exams\nORDER BY id;\n```",
+"ok": true,
+"done": true,
+"n": 27
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table harvests(id INTEGER, farmer TEXT, village TEXT, crop TEXT, weight INTEGER, days INTEGER). Write one SQL query. Show id and the running total of days in the order of id.",
+"ask": "SQLite table harvests(id INTEGER, farmer TEXT, village TEXT, crop TEXT, weight INTEGER, days INTEGER). Write one SQL query. Show id and the running total of days in the order of id.",
+"text": "```sql\nSELECT id, SUM(days) OVER (ORDER BY id) AS running_total\nFROM harvests\nORDER BY id;\n```",
+"ok": true,
+"done": true,
+"n": 28
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. For each stadium, show the stadium and its row with the largest fouls: columns stadium, id.",
+"ask": "SQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. For each stadium, show the stadium and its row with the largest fouls: columns stadium, id.",
+"text": "```sql\nSELECT stadium, id\nFROM matches\nWHERE (stadium, fouls) IN (\n  SELECT stadium, MAX(fouls)\n  FROM matches\n  GROUP BY stadium\n);\n```",
+"ok": true,
+"done": true,
+"n": 41
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table exams(id INTEGER, student TEXT, school TEXT, subject TEXT, score INTEGER, minutes INTEGER). Write one SQL query. Show the 2 values of subject with the highest average minutes. Column subject only, highest first.",
+"ask": "SQLite table exams(id INTEGER, student TEXT, school TEXT, subject TEXT, score INTEGER, minutes INTEGER). Write one SQL query. Show the 2 values of subject with the highest average minutes. Column subject only, highest first.",
+"text": "```sql\nSELECT subject\nFROM exams\nGROUP BY subject\nORDER BY AVG(minutes) DESC\nLIMIT 2;\n```",
+"ok": true,
+"done": true,
+"n": 25
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. Show the 4 values of club with the highest average goals. Column club only, highest first.",
+"ask": "SQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. Show the 4 values of club with the highest average goals. Column club only, highest first.",
+"text": "```sql\nSELECT club\nFROM matches\nGROUP BY club\nORDER BY AVG(goals) DESC\nLIMIT 4;\n```",
+"ok": true,
+"done": true,
+"n": 26
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. Show the id of every row whose goals is above the average goals of its own club.",
+"ask": "SQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. Show the id of every row whose goals is above the average goals of its own club.",
+"text": "```sql\nSELECT id\nFROM matches\nWHERE goals > (SELECT AVG(goals) \n               FROM matches m2 \n               WHERE m2.club = matches.club);\n```",
+"ok": true,
+"done": true,
+"n": 35
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. Show the 2 values of player with the highest average fouls. Column player only, highest first.",
+"ask": "SQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. Show the 2 values of player with the highest average fouls. Column player only, highest first.",
+"text": "```sql\nSELECT player\nFROM matches\nWHERE (fouls, player) IN (\n  SELECT fouls, player\n  FROM matches\n  GROUP BY player\n  ORDER BY AVG(fouls) DESC\n  LIMIT 2\n);\n```",
+"ok": true,
+"done": true,
+"n": 52
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. Which values of player have a total fouls above 90? Show player and the total.",
+"ask": "SQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. Which values of player have a total fouls above 90? Show player and the total.",
+"text": "```sql\nSELECT player, SUM(fouls) AS total_fouls\nFROM SQLite_table\nGROUP BY player\nHAVING SUM(fouls) > 90;\n```",
+"ok": false,
+"done": true,
+"n": 37
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table harvests(id INTEGER, farmer TEXT, village TEXT, crop TEXT, weight INTEGER, days INTEGER). Write one SQL query. Show every crop that occurs together with at least 2 different values of village. Column crop only.",
+"ask": "SQLite table harvests(id INTEGER, farmer TEXT, village TEXT, crop TEXT, weight INTEGER, days INTEGER). Write one SQL query. Show every crop that occurs together with at least 2 different values of village. Column crop only.",
+"text": "```sql\nSELECT crop\nFROM harvests\nGROUP BY crop\nHAVING COUNT(DISTINCT village) >= 2;\n```",
+"ok": true,
+"done": true,
+"n": 27
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table harvests(id INTEGER, farmer TEXT, village TEXT, crop TEXT, weight INTEGER, days INTEGER). Write one SQL query. What share of all days belongs to each village? Show village and the share as a number between 0 and 1.",
+"ask": "SQLite table harvests(id INTEGER, farmer TEXT, village TEXT, crop TEXT, weight INTEGER, days INTEGER). Write one SQL query. What share of all days belongs to each village? Show village and the share as a number between 0 and 1.",
+"text": "```sql\nSELECT village, SUM(days) / (SELECT SUM(days) FROM harvests) AS share\nFROM harvests\nGROUP BY village;\n```",
+"ok": false,
+"done": true,
+"n": 31
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. For each player, show the player and its row with the largest goals: columns player, id.",
+"ask": "SQLite table matches(id INTEGER, player TEXT, club TEXT, stadium TEXT, goals INTEGER, fouls INTEGER). Write one SQL query. For each player, show the player and its row with the largest goals: columns player, id.",
+"text": "```sql\nSELECT player, id\nFROM matches\nWHERE (player, goals) IN (\n  SELECT player, MAX(goals)\n  FROM matches\n  GROUP BY player\n);\n```",
+"ok": true,
+"done": true,
+"n": 38
+},
+{
+"kind": "sql",
+"q": "Reply with only the code, nothing else.\n\nSQLite table exams(id INTEGER, student TEXT, school TEXT, subject TEXT, score INTEGER, minutes INTEGER). Write one SQL query. Show the id of every row whose score is above the average score of its own school.",
+"ask": "SQLite table exams(id INTEGER, student TEXT, school TEXT, subject TEXT, score INTEGER, minutes INTEGER). Write one SQL query. Show the id of every row whose score is above the average score of its own school.",
+"text": "```sql\nSELECT id\nFROM exams\nWHERE score > (SELECT AVG(score) \n               FROM exams e2 \n               WHERE e2.school = exams.school);\n```",
+"ok": true,
+"done": true,
+"n": 34
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nWhich regular expression accepts exactly the strings built from one capital letter, then a dot, then a hyphen, then either 'cat' or 'dog'? Use Python syntax.",
+"ask": "Which regular expression accepts exactly the strings built from one capital letter, then a dot, then a hyphen, then either 'cat' or 'dog'? Use Python syntax.",
+"text": "```python\nimport re\n\npattern = r'^[A-Z]\\.[A-Z]-((cat|dog))$'\n```",
+"ok": false,
+"done": true,
+"n": 26
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nWhich regular expression accepts exactly the strings built from two to four capital letters, then exactly 3 digits, then an optional plus sign? Use Python syntax.",
+"ask": "Which regular expression accepts exactly the strings built from two to four capital letters, then exactly 3 digits, then an optional plus sign? Use Python syntax.",
+"text": "```python\nimport re\n\npattern = r'^[A-Z]{2,4}\\d{3}(?:\\+)?$'\n```",
+"ok": true,
+"done": true,
+"n": 28
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nI need a Python regex. The full text must be: exactly 6 digits, then an optional plus sign, then one vowel (a, e, i, o or u), then either 'cat' or 'dog', then a hyphen.",
+"ask": "I need a Python regex. The full text must be: exactly 6 digits, then an optional plus sign, then one vowel (a, e, i, o or u), then either 'cat' or 'dog', then a hyphen.",
+"text": "```python\nimport re\n\npattern = r'^\\d{6}(?:\\+)?[aeiou](cat|dog)-'\n```",
+"ok": true,
+"done": true,
+"n": 29
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nI need a Python regex. The full text must be: a hyphen, then either 'cat' or 'dog', then exactly 2 digits, then a dot.",
+"ask": "I need a Python regex. The full text must be: a hyphen, then either 'cat' or 'dog', then exactly 2 digits, then a dot.",
+"text": "```python\nimport re\n\npattern = r'^-?(cat|dog)\\d{2}\\.$'\n```",
+"ok": false,
+"done": true,
+"n": 23
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nWhich regular expression accepts exactly the strings built from a hyphen, then one vowel (a, e, i, o or u), then one or more small letters, then exactly 6 digits? Use Python syntax.",
+"ask": "Which regular expression accepts exactly the strings built from a hyphen, then one vowel (a, e, i, o or u), then one or more small letters, then exactly 6 digits? Use Python syntax.",
+"text": "```python\nimport re\n\npattern = r'^-?[aeiou]-+[a-z]+(\\d{6})$'\n```",
+"ok": false,
+"done": true,
+"n": 27
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nI need a Python regex. The full text must be: two to four capital letters, then an optional plus sign, then two to four capital letters.",
+"ask": "I need a Python regex. The full text must be: two to four capital letters, then an optional plus sign, then two to four capital letters.",
+"text": "```python\nimport re\n\npattern = r'^[A-Z]{2,4}\\+?[A-Z]{2,4}$'\n```",
+"ok": true,
+"done": true,
+"n": 29
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nWhich regular expression accepts exactly the strings built from one or more small letters, then one capital letter, then two to four capital letters, then one or more small letters? Use Python syntax.",
+"ask": "Which regular expression accepts exactly the strings built from one or more small letters, then one capital letter, then two to four capital letters, then one or more small letters? Use Python syntax.",
+"text": "```python\nimport re\n\npattern = r'^[a-z]+[A-Z][A-Z]{2,4}[a-z]+$'\n```",
+"ok": true,
+"done": true,
+"n": 30
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nWhich regular expression accepts exactly the strings built from an optional plus sign, then exactly 3 digits, then two to four capital letters, then one capital letter? Use Python syntax.",
+"ask": "Which regular expression accepts exactly the strings built from an optional plus sign, then exactly 3 digits, then two to four capital letters, then one capital letter? Use Python syntax.",
+"text": "```python\nimport re\n\npattern = r'^\\+?[0-9]{3}[A-Z]{2,4}[A-Z]$'\n```",
+"ok": true,
+"done": true,
+"n": 31
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nI need a Python regex. The full text must be: one vowel (a, e, i, o or u), then one capital letter, then either 'cat' or 'dog', then a dot, then one vowel (a, e, i, o or u).",
+"ask": "I need a Python regex. The full text must be: one vowel (a, e, i, o or u), then one capital letter, then either 'cat' or 'dog', then a dot, then one vowel (a, e, i, o or u).",
+"text": "```python\nimport re\n\npattern = r'^([aeiou])([A-Z])(cat|dog)\\.$([aeiou])$'\n```",
+"ok": false,
+"done": true,
+"n": 30
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nWhich regular expression accepts exactly the strings built from one or more small letters, then either 'cat' or 'dog', then a hash sign? Use Python syntax.",
+"ask": "Which regular expression accepts exactly the strings built from one or more small letters, then either 'cat' or 'dog', then a hash sign? Use Python syntax.",
+"text": "```python\nimport re\n\npattern = r'^[a-z]+(?:cat|dog)$#'\n```",
+"ok": false,
+"done": true,
+"n": 22
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nI need a Python regex. The full text must be: either 'cat' or 'dog', then an optional plus sign, then one or more small letters, then either 'cat' or 'dog'.",
+"ask": "I need a Python regex. The full text must be: either 'cat' or 'dog', then an optional plus sign, then one or more small letters, then either 'cat' or 'dog'.",
+"text": "```python\nimport re\n\npattern = r'^(cat|dog)\\+?[a-z]+(cat|dog)$'\n```",
+"ok": true,
+"done": true,
+"n": 27
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nWhich regular expression accepts exactly the strings built from either 'cat' or 'dog', then one or more small letters, then one vowel (a, e, i, o or u), then a dot? Use Python syntax.",
+"ask": "Which regular expression accepts exactly the strings built from either 'cat' or 'dog', then one or more small letters, then one vowel (a, e, i, o or u), then a dot? Use Python syntax.",
+"text": "```python\nimport re\n\npattern = r'^(cat|dog)[a-z]+[aeiou]\\.$'\n```",
+"ok": true,
+"done": true,
+"n": 25
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nI need a Python regex. The full text must be: a dot, then a hash sign, then one vowel (a, e, i, o or u).",
+"ask": "I need a Python regex. The full text must be: a dot, then a hash sign, then one vowel (a, e, i, o or u).",
+"text": "```python\nimport re\n\npattern = r'^\\.[#][aeiou]$'\n```",
+"ok": true,
+"done": true,
+"n": 19
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nWhich regular expression accepts exactly the strings built from either 'cat' or 'dog', then a hyphen, then one vowel (a, e, i, o or u)? Use Python syntax.",
+"ask": "Which regular expression accepts exactly the strings built from either 'cat' or 'dog', then a hyphen, then one vowel (a, e, i, o or u)? Use Python syntax.",
+"text": "```python\nimport re\n\npattern = r'^(cat|dog)-[aeiou]$'\n```",
+"ok": true,
+"done": true,
+"n": 21
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nWhich regular expression accepts exactly the strings built from one capital letter, then two to four capital letters, then one capital letter, then exactly 2 digits, then two to four capital letters? Use Python syntax.",
+"ask": "Which regular expression accepts exactly the strings built from one capital letter, then two to four capital letters, then one capital letter, then exactly 2 digits, then two to four capital letters? Use Python syntax.",
+"text": "```python\nimport re\n\npattern = r'^[A-Z]{1,4}[A-Z]{2,4}\\d{2}[A-Z]{2,4}$'\n```",
+"ok": false,
+"done": true,
+"n": 38
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nI need a Python regex. The full text must be: an optional plus sign, then a hash sign, then a dot, then an optional plus sign, then a dot.",
+"ask": "I need a Python regex. The full text must be: an optional plus sign, then a hash sign, then a dot, then an optional plus sign, then a dot.",
+"text": "```python\nr'^\\+?#\\.[\\+]?\\.'\n```",
+"ok": true,
+"done": true,
+"n": 16
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nI need a Python regex. The full text must be: a dot, then two to four capital letters, then one capital letter, then a dot, then a hash sign.",
+"ask": "I need a Python regex. The full text must be: a dot, then two to four capital letters, then one capital letter, then a dot, then a hash sign.",
+"text": "```python\nimport re\n\npattern = r'^\\.[A-Z]{2,4}[A-Z]\\.$'\n```",
+"ok": false,
+"done": true,
+"n": 25
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nWhich regular expression accepts exactly the strings built from one or more small letters, then a hash sign, then one vowel (a, e, i, o or u)? Use Python syntax.",
+"ask": "Which regular expression accepts exactly the strings built from one or more small letters, then a hash sign, then one vowel (a, e, i, o or u)? Use Python syntax.",
+"text": "```python\nimport re\n\npattern = r'^[a-z]+#$([aeiou])$'\n```",
+"ok": false,
+"done": true,
+"n": 22
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nI need a Python regex. The full text must be: one capital letter, then either 'cat' or 'dog', then one vowel (a, e, i, o or u).",
+"ask": "I need a Python regex. The full text must be: one capital letter, then either 'cat' or 'dog', then one vowel (a, e, i, o or u).",
+"text": "```python\nimport re\n\npattern = r'^[A-Z](cat|dog)[aeiou]$'\n```",
+"ok": true,
+"done": true,
+"n": 23
+},
+{
+"kind": "regex",
+"q": "Reply with only the code, nothing else.\n\nI need a Python regex. The full text must be: a hyphen, then one or more small letters, then two to four capital letters, then an optional plus sign.",
+"ask": "I need a Python regex. The full text must be: a hyphen, then one or more small letters, then two to four capital letters, then an optional plus sign.",
+"text": "```python\nimport re\n\npattern = r'^-+[a-z]+\\+[A-Z]{2,4}$'\n```",
+"ok": false,
+"done": true,
+"n": 25
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nWhich five-field crontab entry starts a script at 15:30 on weekends (Saturday and Sunday)?",
+"ask": "Which five-field crontab entry starts a script at 15:30 on weekends (Saturday and Sunday)?",
+"text": "30 15 * * 0,6",
+"ok": true,
+"done": true,
+"n": 9
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nI want a cron line, only the five time fields, for something that happens at 14:20 on weekends (Saturday and Sunday).",
+"ask": "I want a cron line, only the five time fields, for something that happens at 14:20 on weekends (Saturday and Sunday).",
+"text": "20 14 * * 0,6",
+"ok": true,
+"done": true,
+"n": 9
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nI want a cron line, only the five time fields, for something that happens at 1:15 every Tuesday and Wednesday.",
+"ask": "I want a cron line, only the five time fields, for something that happens at 1:15 every Tuesday and Wednesday.",
+"text": "15 1 * * 2,4",
+"ok": false,
+"done": true,
+"n": 9
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nI want a cron line, only the five time fields, for something that happens at 12:20 on the first day of every 6th month, starting in January.",
+"ask": "I want a cron line, only the five time fields, for something that happens at 12:20 on the first day of every 6th month, starting in January.",
+"text": "20 12 1 1,7,13,19,25,31 *",
+"ok": false,
+"done": true,
+"n": 18
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nI want a cron line, only the five time fields, for something that happens at 7:10 every Sunday and Saturday.",
+"ask": "I want a cron line, only the five time fields, for something that happens at 7:10 every Sunday and Saturday.",
+"text": "10 7 * * 0,6",
+"ok": true,
+"done": true,
+"n": 9
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nI want a cron line, only the five time fields, for something that happens at minute 10 of every 6th hour, starting at midnight.",
+"ask": "I want a cron line, only the five time fields, for something that happens at minute 10 of every 6th hour, starting at midnight.",
+"text": "10 0/6 * * *",
+"ok": true,
+"done": true,
+"n": 8
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nI want a cron line, only the five time fields, for something that happens every 5 minutes during the hours from 9 to 20 on weekdays (Monday to Friday).",
+"ask": "I want a cron line, only the five time fields, for something that happens every 5 minutes during the hours from 9 to 20 on weekdays (Monday to Friday).",
+"text": "*/5 9-20 * * 1-5",
+"ok": true,
+"done": true,
+"n": 12
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nI want a cron line, only the five time fields, for something that happens at 15:50 every Sunday and Monday.",
+"ask": "I want a cron line, only the five time fields, for something that happens at 15:50 every Sunday and Monday.",
+"text": "50 15 * * 0,6",
+"ok": false,
+"done": true,
+"n": 9
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nWhich five-field crontab entry starts a script at 20:30 every Tuesday and Wednesday?",
+"ask": "Which five-field crontab entry starts a script at 20:30 every Tuesday and Wednesday?",
+"text": "30 20 * * 2,3",
+"ok": true,
+"done": true,
+"n": 9
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nWhich five-field crontab entry starts a script at 7:15 every Thursday and Friday?",
+"ask": "Which five-field crontab entry starts a script at 7:15 every Thursday and Friday?",
+"text": "15 7 * * 3,5",
+"ok": false,
+"done": true,
+"n": 9
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nI want a cron line, only the five time fields, for something that happens at 17:05 every Tuesday and Saturday.",
+"ask": "I want a cron line, only the five time fields, for something that happens at 17:05 every Tuesday and Saturday.",
+"text": "5 17 * * 2,6",
+"ok": true,
+"done": true,
+"n": 9
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nI want a cron line, only the five time fields, for something that happens at 8:50 on the first day of every 3rd month, starting in January.",
+"ask": "I want a cron line, only the five time fields, for something that happens at 8:50 on the first day of every 3rd month, starting in January.",
+"text": "50 8 1 1,4,7,10 *",
+"ok": true,
+"done": true,
+"n": 14
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nWhich five-field crontab entry starts a script at 22:45 on the first day of every 6th month, starting in January?",
+"ask": "Which five-field crontab entry starts a script at 22:45 on the first day of every 6th month, starting in January?",
+"text": "45 22 1 1,7,13,19,25,31 *",
+"ok": false,
+"done": true,
+"n": 18
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nI want a cron line, only the five time fields, for something that happens at minute 15 of every 4th hour, starting at midnight.",
+"ask": "I want a cron line, only the five time fields, for something that happens at minute 15 of every 4th hour, starting at midnight.",
+"text": "15 0/4 * * *",
+"ok": true,
+"done": true,
+"n": 8
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nWhich five-field crontab entry starts a script at 21:00 on the first day of every 4th month, starting in January?",
+"ask": "Which five-field crontab entry starts a script at 21:00 on the first day of every 4th month, starting in January?",
+"text": "0 0 21 1,5,9 *",
+"ok": false,
+"done": true,
+"n": 12
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nWhich five-field crontab entry starts a script at minute 30 of every 2nd hour, starting at midnight?",
+"ask": "Which five-field crontab entry starts a script at minute 30 of every 2nd hour, starting at midnight?",
+"text": "30 0/2 * * *",
+"ok": true,
+"done": true,
+"n": 8
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nI want a cron line, only the five time fields, for something that happens every 15 minutes during the hours from 10 to 19 on weekdays (Monday to Friday).",
+"ask": "I want a cron line, only the five time fields, for something that happens every 15 minutes during the hours from 10 to 19 on weekdays (Monday to Friday).",
+"text": "*/15 10-19 * * 1-5",
+"ok": true,
+"done": true,
+"n": 12
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nI want a cron line, only the five time fields, for something that happens at 14:50 every Monday and Friday.",
+"ask": "I want a cron line, only the five time fields, for something that happens at 14:50 every Monday and Friday.",
+"text": "50 14 * * 1,5",
+"ok": true,
+"done": true,
+"n": 9
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nWhich five-field crontab entry starts a script at 14:50 on the first day of every 6th month, starting in January?",
+"ask": "Which five-field crontab entry starts a script at 14:50 on the first day of every 6th month, starting in January?",
+"text": "50 14 1 1,7,13,19,25,31 *",
+"ok": false,
+"done": true,
+"n": 18
+},
+{
+"kind": "cron",
+"q": "Reply with only the code, nothing else.\n\nWhich five-field crontab entry starts a script at 23:05 every Tuesday and Wednesday?",
+"ask": "Which five-field crontab entry starts a script at 23:05 every Tuesday and Wednesday?",
+"text": "5 23 * * 2,3",
+"ok": true,
+"done": true,
+"n": 9
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nGive the strftime format (Python) that prints datetime(2014, 6, 25, 16, 45, 48) as '25 06 (Wednesday)'.",
+"ask": "Give the strftime format (Python) that prints datetime(2014, 6, 25, 16, 45, 48) as '25 06 (Wednesday)'.",
+"text": "```python\ndatetime(2014, 6, 25, 16, 45, 48).strftime('%d %m (%A)')\n```",
+"ok": true,
+"done": true,
+"n": 32
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nFor d = datetime(2017, 12, 27, 16, 47, 44) in Python I want the text 'December (Wednesday)_16:47'. What format string must I pass to strftime?",
+"ask": "For d = datetime(2017, 12, 27, 16, 47, 44) in Python I want the text 'December (Wednesday)_16:47'. What format string must I pass to strftime?",
+"text": "```python\nd.strftime('%B (%a)_%H:%M')\n```",
+"ok": false,
+"done": true,
+"n": 16
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nGive the strftime format (Python) that prints datetime(2006, 11, 14, 19, 36, 47) as '2006/Nov'.",
+"ask": "Give the strftime format (Python) that prints datetime(2006, 11, 14, 19, 36, 47) as '2006/Nov'.",
+"text": "```python\ndatetime(2006, 11, 14, 19, 36, 47).strftime('%Y/%b')\n```",
+"ok": true,
+"done": true,
+"n": 30
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nFor d = datetime(2012, 4, 16, 19, 32, 41) in Python I want the text 'Monday 12_16_04'. What format string must I pass to strftime?",
+"ask": "For d = datetime(2012, 4, 16, 19, 32, 41) in Python I want the text 'Monday 12_16_04'. What format string must I pass to strftime?",
+"text": "```python\nd.strftime('%A %m_%d_%y')\n```",
+"ok": false,
+"done": true,
+"n": 15
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nFor d = datetime(2024, 9, 16, 20, 32, 41) in Python I want the text '260'. What format string must I pass to strftime?",
+"ask": "For d = datetime(2024, 9, 16, 20, 32, 41) in Python I want the text '260'. What format string must I pass to strftime?",
+"text": "```python\nd.strftime('%j')\n```",
+"ok": true,
+"done": true,
+"n": 9
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nGive the strftime format (Python) that prints datetime(2021, 3, 16, 14, 31, 59) as 'Tue 2021-16-Mar at 02:31 PM'.",
+"ask": "Give the strftime format (Python) that prints datetime(2021, 3, 16, 14, 31, 59) as 'Tue 2021-16-Mar at 02:31 PM'.",
+"text": "```python\ndatetime(2021, 3, 16, 14, 31, 59).strftime('%a %Y-%d-%b at %I:%M %p')\n```",
+"ok": true,
+"done": true,
+"n": 41
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nGive the strftime format (Python) that prints datetime(2020, 3, 18, 23, 58, 38) as 'Wed, Mar.18'.",
+"ask": "Give the strftime format (Python) that prints datetime(2020, 3, 18, 23, 58, 38) as 'Wed, Mar.18'.",
+"text": "```python\ndatetime(2020, 3, 18, 23, 58, 38).strftime('%a, %b.%d')\n```",
+"ok": true,
+"done": true,
+"n": 33
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nFor d = datetime(2007, 2, 25, 20, 58, 45) in Python I want the text 'February.25.07'. What format string must I pass to strftime?",
+"ask": "For d = datetime(2007, 2, 25, 20, 58, 45) in Python I want the text 'February.25.07'. What format string must I pass to strftime?",
+"text": "```python\nd.strftime('%B.%d.%y')\n```",
+"ok": true,
+"done": true,
+"n": 13
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nGive the strftime format (Python) that prints datetime(2018, 5, 15, 15, 58, 42) as '15 May 18'.",
+"ask": "Give the strftime format (Python) that prints datetime(2018, 5, 15, 15, 58, 42) as '15 May 18'.",
+"text": "```python\ndatetime(2018, 5, 15, 15, 58, 42).strftime('%d %b %y')\n```",
+"ok": true,
+"done": true,
+"n": 32
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nFor d = datetime(2022, 1, 18, 22, 48, 50) in Python I want the text 'Tue 018.2022'. What format string must I pass to strftime?",
+"ask": "For d = datetime(2022, 1, 18, 22, 48, 50) in Python I want the text 'Tue 018.2022'. What format string must I pass to strftime?",
+"text": "```python\nd.strftime('%a %d.%Y')\n```",
+"ok": false,
+"done": true,
+"n": 13
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nGive the strftime format (Python) that prints datetime(2028, 3, 17, 13, 55, 50) as '28.March at 01 PM'.",
+"ask": "Give the strftime format (Python) that prints datetime(2028, 3, 17, 13, 55, 50) as '28.March at 01 PM'.",
+"text": "```python\ndatetime(2028, 3, 17, 13, 55, 50).strftime('%y.%b at %I %p')\n```",
+"ok": false,
+"done": true,
+"n": 35
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nFor d = datetime(2024, 5, 16, 15, 53, 42) in Python I want the text '16-05-2024 at 15:53'. What format string must I pass to strftime?",
+"ask": "For d = datetime(2024, 5, 16, 15, 53, 42) in Python I want the text '16-05-2024 at 15:53'. What format string must I pass to strftime?",
+"text": "```python\nd.strftime('%d-%m-%Y at %H:%M')\n```",
+"ok": true,
+"done": true,
+"n": 18
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nGive the strftime format (Python) that prints datetime(2008, 12, 15, 17, 43, 52) as '350'.",
+"ask": "Give the strftime format (Python) that prints datetime(2008, 12, 15, 17, 43, 52) as '350'.",
+"text": "```python\ndatetime(2008, 12, 15, 17, 43, 52).strftime('%j')\n```",
+"ok": true,
+"done": true,
+"n": 28
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nGive the strftime format (Python) that prints datetime(2028, 9, 16, 16, 46, 52) as 'Saturday, Sep 16 2028'.",
+"ask": "Give the strftime format (Python) that prints datetime(2028, 9, 16, 16, 46, 52) as 'Saturday, Sep 16 2028'.",
+"text": "```python\ndatetime(2028, 9, 16, 16, 46, 52).strftime('%A, %b %d %Y')\n```",
+"ok": true,
+"done": true,
+"n": 35
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nGive the strftime format (Python) that prints datetime(2020, 3, 20, 13, 40, 34) as 'March'.",
+"ask": "Give the strftime format (Python) that prints datetime(2020, 3, 20, 13, 40, 34) as 'March'.",
+"text": "```python\ndatetime(2020, 3, 20, 13, 40, 34).strftime('%B')\n```",
+"ok": true,
+"done": true,
+"n": 28
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nFor d = datetime(2012, 1, 23, 16, 52, 36) in Python I want the text 'Jan-23, Mon, 04:52 PM'. What format string must I pass to strftime?",
+"ask": "For d = datetime(2012, 1, 23, 16, 52, 36) in Python I want the text 'Jan-23, Mon, 04:52 PM'. What format string must I pass to strftime?",
+"text": "```python\nd.strftime('%b-%d, %a, %I:%M %p')\n```",
+"ok": true,
+"done": true,
+"n": 21
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nGive the strftime format (Python) that prints datetime(2025, 12, 20, 18, 37, 45) as 'Dec 2025 06:37 PM'.",
+"ask": "Give the strftime format (Python) that prints datetime(2025, 12, 20, 18, 37, 45) as 'Dec 2025 06:37 PM'.",
+"text": "```python\ndatetime(2025, 12, 20, 18, 37, 45).strftime('%b %Y %I:%M %p')\n```",
+"ok": true,
+"done": true,
+"n": 36
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nGive the strftime format (Python) that prints datetime(2012, 7, 19, 18, 42, 36) as '19072012'.",
+"ask": "Give the strftime format (Python) that prints datetime(2012, 7, 19, 18, 42, 36) as '19072012'.",
+"text": "```python\ndatetime(2012, 7, 19, 18, 42, 36).strftime('%Y%m%d')\n```",
+"ok": false,
+"done": true,
+"n": 30
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nFor d = datetime(2026, 8, 28, 14, 56, 59) in Python I want the text 'August 28 at 14:56'. What format string must I pass to strftime?",
+"ask": "For d = datetime(2026, 8, 28, 14, 56, 59) in Python I want the text 'August 28 at 14:56'. What format string must I pass to strftime?",
+"text": "```python\nd.strftime('%B %d at %H:%M')\n```",
+"ok": true,
+"done": true,
+"n": 16
+},
+{
+"kind": "strftime",
+"q": "Reply with only the code, nothing else.\n\nFor d = datetime(2014, 7, 15, 17, 36, 51) in Python I want the text 'Jul'. What format string must I pass to strftime?",
+"ask": "For d = datetime(2014, 7, 15, 17, 36, 51) in Python I want the text 'Jul'. What format string must I pass to strftime?",
+"text": "```python\nd.strftime('%b')\n```",
+"ok": true,
+"done": true,
+"n": 9
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nOne Python expression, please, with words (strings), nums (integers) and d (string to integer): the sum of every 2th number in nums, starting with the first one.",
+"ask": "One Python expression, please, with words (strings), nums (integers) and d (string to integer): the sum of every 2th number in nums, starting with the first one.",
+"text": "```python\nsum(nums[::2])\n```",
+"ok": true,
+"done": true,
+"n": 10
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nOne Python expression, please, with words (strings), nums (integers) and d (string to integer): a string with the first letter of every word that ends with 'l'.",
+"ask": "One Python expression, please, with words (strings), nums (integers) and d (string to integer): a string with the first letter of every word that ends with 'l'.",
+"text": "```python\n''.join([word[0] for word in words if word.endswith('l')])\n```",
+"ok": true,
+"done": true,
+"n": 21
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nIn Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns nums cut into lists of 2 neighbouring numbers each (the last one may be shorter)?",
+"ask": "In Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns nums cut into lists of 2 neighbouring numbers each (the last one may be shorter)?",
+"text": "```python\n[nums[i:i+2] for i in range(0, len(nums), 2)]\n```",
+"ok": true,
+"done": true,
+"n": 24
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nIn Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns the sum of every 3th number in nums, starting with the first one?",
+"ask": "In Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns the sum of every 3th number in nums, starting with the first one?",
+"text": "```python\nsum(nums[i] for i in range(0, len(nums), 3))\n```",
+"ok": true,
+"done": true,
+"n": 21
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nIn Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns the sum of every 4th number in nums, starting with the first one?",
+"ask": "In Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns the sum of every 4th number in nums, starting with the first one?",
+"text": "```python\nsum(nums[i] for i in range(0, len(nums), 4))\n```",
+"ok": true,
+"done": true,
+"n": 21
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nOne Python expression, please, with words (strings), nums (integers) and d (string to integer): the 2 words with the most vowels, most vowels first, ties in their original order.",
+"ask": "One Python expression, please, with words (strings), nums (integers) and d (string to integer): the 2 words with the most vowels, most vowels first, ties in their original order.",
+"text": "```python\nsorted(words, key=lambda word: sum(1 for char in word if char.lower() in 'aeiou'), reverse=True)[:2]\n```",
+"ok": true,
+"done": true,
+"n": 32
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nIn Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns a list of pairs (position, number) for the numbers in nums that are smaller than 8?",
+"ask": "In Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns a list of pairs (position, number) for the numbers in nums that are smaller than 8?",
+"text": "```python\n[(i, num) for i, num in enumerate(nums) if num < 8]\n```",
+"ok": true,
+"done": true,
+"n": 23
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nIn Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns a list of pairs (position, number) for the numbers in nums that are smaller than 10?",
+"ask": "In Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns a list of pairs (position, number) for the numbers in nums that are smaller than 10?",
+"text": "```python\n[(i, num) for i, num in enumerate(nums) if num < 10]\n```",
+"ok": true,
+"done": true,
+"n": 23
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nIn Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns nums cut into lists of 4 neighbouring numbers each (the last one may be shorter)?",
+"ask": "In Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns nums cut into lists of 4 neighbouring numbers each (the last one may be shorter)?",
+"text": "```python\n[nums[i:i+4] for i in range(0, len(nums), 4)]\n```",
+"ok": true,
+"done": true,
+"n": 24
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nOne Python expression, please, with words (strings), nums (integers) and d (string to integer): a string with the first letter of every word that ends with 'o'.",
+"ask": "One Python expression, please, with words (strings), nums (integers) and d (string to integer): a string with the first letter of every word that ends with 'o'.",
+"text": "```python\n''.join([word[0] for word in words if word.endswith('o')])\n```",
+"ok": true,
+"done": true,
+"n": 21
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nIn Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns the keys of d whose value is above 7, in alphabetical order?",
+"ask": "In Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns the keys of d whose value is above 7, in alphabetical order?",
+"text": "```python\nsorted([k for k, v in d.items() if v > 7])\n```",
+"ok": true,
+"done": true,
+"n": 21
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nIn Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns the 2 words with the most vowels, most vowels first, ties in their original order?",
+"ask": "In Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns the 2 words with the most vowels, most vowels first, ties in their original order?",
+"text": "```python\nsorted(words, key=lambda word: sum(1 for char in word if char.lower() in 'aeiou'), reverse=True)[:2]\n```",
+"ok": true,
+"done": true,
+"n": 32
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nOne Python expression, please, with words (strings), nums (integers) and d (string to integer): the words that are longer than 5 letters, sorted from Z to A.",
+"ask": "One Python expression, please, with words (strings), nums (integers) and d (string to integer): the words that are longer than 5 letters, sorted from Z to A.",
+"text": "```python\nsorted([word for word in words if len(word) > 5], reverse=True)\n```",
+"ok": true,
+"done": true,
+"n": 22
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nIn Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns a dictionary from word to length, only for the words that contain the letter 'd'?",
+"ask": "In Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns a dictionary from word to length, only for the words that contain the letter 'd'?",
+"text": "```python\n{word: len(word) for word in words if 'd' in word}\n```",
+"ok": true,
+"done": true,
+"n": 21
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nIn Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns a dictionary from word to length, only for the words that contain the letter 'l'?",
+"ask": "In Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns a dictionary from word to length, only for the words that contain the letter 'l'?",
+"text": "```python\n{word: len(word) for word in words if 'l' in word}\n```",
+"ok": true,
+"done": true,
+"n": 21
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nOne Python expression, please, with words (strings), nums (integers) and d (string to integer): a list of pairs (position, number) for the numbers in nums that are smaller than 8.",
+"ask": "One Python expression, please, with words (strings), nums (integers) and d (string to integer): a list of pairs (position, number) for the numbers in nums that are smaller than 8.",
+"text": "```python\n[(i, num) for i, num in enumerate(nums) if num < 8]\n```",
+"ok": true,
+"done": true,
+"n": 23
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nOne Python expression, please, with words (strings), nums (integers) and d (string to integer): a list of pairs (position, number) for the numbers in nums that are smaller than 11.",
+"ask": "One Python expression, please, with words (strings), nums (integers) and d (string to integer): a list of pairs (position, number) for the numbers in nums that are smaller than 11.",
+"text": "```python\n[(i, num) for i, num in enumerate(nums) if num < 11]\n```",
+"ok": true,
+"done": true,
+"n": 23
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nIn Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns the keys of d whose value is above 9, in alphabetical order?",
+"ask": "In Python you have words (list of str), nums (list of int) and d (dict of str to int). Which one-line expression returns the keys of d whose value is above 9, in alphabetical order?",
+"text": "```python\nsorted([k for k, v in d.items() if v > 9])\n```",
+"ok": true,
+"done": true,
+"n": 21
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nOne Python expression, please, with words (strings), nums (integers) and d (string to integer): a dictionary from word to length, only for the words that contain the letter 's'.",
+"ask": "One Python expression, please, with words (strings), nums (integers) and d (string to integer): a dictionary from word to length, only for the words that contain the letter 's'.",
+"text": "```python\n{word: len(word) for word in words if 's' in word}\n```",
+"ok": true,
+"done": true,
+"n": 21
+},
+{
+"kind": "expression",
+"q": "Reply with only the code, nothing else.\n\nOne Python expression, please, with words (strings), nums (integers) and d (string to integer): the running totals of nums as a list.",
+"ask": "One Python expression, please, with words (strings), nums (integers) and d (string to integer): the running totals of nums as a list.",
+"text": "```python\n[itertools.accumulate(nums)]\n```",
+"ok": false,
+"done": true,
+"n": 10
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nWrite a single pandas expression. The columns of df are id, farmer, village, crop, weight, days. Result: a Series with the number of different values of crop for every village.",
+"ask": "Write a single pandas expression. The columns of df are id, farmer, village, crop, weight, days. Result: a Series with the number of different values of crop for every village.",
+"text": "```python\ndf.groupby('village')['crop'].nunique()\n```",
+"ok": true,
+"done": true,
+"n": 15
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nYou have a pandas DataFrame df (columns id, farmer, village, crop, weight, days). Which single expression returns the rows of the groups of crop that have at least 4 rows?",
+"ask": "You have a pandas DataFrame df (columns id, farmer, village, crop, weight, days). Which single expression returns the rows of the groups of crop that have at least 4 rows?",
+"text": "```python\ndf.groupby('crop').filter(lambda x: len(x) >= 4)\n```",
+"ok": true,
+"done": true,
+"n": 20
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nWrite a single pandas expression. The columns of df are id, farmer, village, crop, weight, days. Result: the rows whose weight is above the average weight of their own village.",
+"ask": "Write a single pandas expression. The columns of df are id, farmer, village, crop, weight, days. Result: the rows whose weight is above the average weight of their own village.",
+"text": "```python\ndf[df['weight'] > df.groupby('village')['weight'].transform('mean')]\n```",
+"ok": true,
+"done": true,
+"n": 22
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nWrite a single pandas expression. The columns of df are id, student, school, subject, score, minutes. Result: the rows whose score is above the average score of their own student.",
+"ask": "Write a single pandas expression. The columns of df are id, student, school, subject, score, minutes. Result: the rows whose score is above the average score of their own student.",
+"text": "```python\ndf[df['score'] > df.groupby('student')['score'].transform('mean')]\n```",
+"ok": true,
+"done": true,
+"n": 21
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nWrite a single pandas expression. The columns of df are id, player, club, stadium, goals, fouls. Result: the row with the largest goals of every club.",
+"ask": "Write a single pandas expression. The columns of df are id, player, club, stadium, goals, fouls. Result: the row with the largest goals of every club.",
+"text": "```python\ndf.loc[df.groupby('club')['goals'].idxmax()]\n```",
+"ok": true,
+"done": true,
+"n": 16
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nWrite a single pandas expression. The columns of df are id, student, school, subject, score, minutes. Result: a Series with the running total of score inside each school, in the order of the rows.",
+"ask": "Write a single pandas expression. The columns of df are id, student, school, subject, score, minutes. Result: a Series with the running total of score inside each school, in the order of the rows.",
+"text": "```python\ndf.groupby('school')['score'].cumsum()\n```",
+"ok": true,
+"done": true,
+"n": 14
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nWrite a single pandas expression. The columns of df are id, farmer, village, crop, weight, days. Result: the rows of the groups of crop that have at least 2 rows.",
+"ask": "Write a single pandas expression. The columns of df are id, farmer, village, crop, weight, days. Result: the rows of the groups of crop that have at least 2 rows.",
+"text": "```python\ndf.groupby('crop').filter(lambda x: len(x) >= 2)\n```",
+"ok": true,
+"done": true,
+"n": 20
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nWrite a single pandas expression. The columns of df are id, player, club, stadium, goals, fouls. Result: the rows whose goals is above the average goals of their own player.",
+"ask": "Write a single pandas expression. The columns of df are id, player, club, stadium, goals, fouls. Result: the rows whose goals is above the average goals of their own player.",
+"text": "```python\ndf[df['goals'] > df.groupby('player')['goals'].transform('mean')]\n```",
+"ok": true,
+"done": true,
+"n": 21
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nYou have a pandas DataFrame df (columns id, farmer, village, crop, weight, days). Which single expression returns a Series with the total weight of every crop?",
+"ask": "You have a pandas DataFrame df (columns id, farmer, village, crop, weight, days). Which single expression returns a Series with the total weight of every crop?",
+"text": "```python\ndf.groupby('crop')['weight'].sum()\n```",
+"ok": true,
+"done": true,
+"n": 13
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nYou have a pandas DataFrame df (columns id, farmer, village, crop, weight, days). Which single expression returns a Series with the running total of weight inside each farmer, in the order of the rows?",
+"ask": "You have a pandas DataFrame df (columns id, farmer, village, crop, weight, days). Which single expression returns a Series with the running total of weight inside each farmer, in the order of the rows?",
+"text": "```python\ndf.groupby('farmer')['weight'].cumsum()\n```",
+"ok": true,
+"done": true,
+"n": 15
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nYou have a pandas DataFrame df (columns id, player, club, stadium, goals, fouls). Which single expression returns the rows of the groups of player that have at least 2 rows?",
+"ask": "You have a pandas DataFrame df (columns id, player, club, stadium, goals, fouls). Which single expression returns the rows of the groups of player that have at least 2 rows?",
+"text": "```python\ndf.groupby('player').filter(lambda x: len(x) >= 2)\n```",
+"ok": true,
+"done": true,
+"n": 20
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nWrite a single pandas expression. The columns of df are id, farmer, village, crop, weight, days. Result: the 4 most frequent values of farmer as a list.",
+"ask": "Write a single pandas expression. The columns of df are id, farmer, village, crop, weight, days. Result: the 4 most frequent values of farmer as a list.",
+"text": "```python\ndf['farmer'].value_counts().nlargest(4).index.tolist()\n```",
+"ok": true,
+"done": true,
+"n": 20
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nYou have a pandas DataFrame df (columns id, student, school, subject, score, minutes). Which single expression returns the rows whose score is above the average score of their own student?",
+"ask": "You have a pandas DataFrame df (columns id, student, school, subject, score, minutes). Which single expression returns the rows whose score is above the average score of their own student?",
+"text": "```python\ndf[df['score'] > df.groupby('student')['score'].transform('mean')]\n```",
+"ok": true,
+"done": true,
+"n": 21
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nWrite a single pandas expression. The columns of df are id, student, school, subject, score, minutes. Result: a Series with the share of every subject in the whole score.",
+"ask": "Write a single pandas expression. The columns of df are id, student, school, subject, score, minutes. Result: a Series with the share of every subject in the whole score.",
+"text": "```python\ndf.groupby('subject')['score'].sum() / df['score'].sum()\n```",
+"ok": true,
+"done": true,
+"n": 20
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nYou have a pandas DataFrame df (columns id, player, club, stadium, goals, fouls). Which single expression returns a Series with the rank of every row by goals (largest is 1, ties get the smallest rank)?",
+"ask": "You have a pandas DataFrame df (columns id, player, club, stadium, goals, fouls). Which single expression returns a Series with the rank of every row by goals (largest is 1, ties get the smallest rank)?",
+"text": "```python\ndf['goals'].rank(method='min', ascending=False)\n```",
+"ok": true,
+"done": true,
+"n": 16
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nWrite a single pandas expression. The columns of df are id, student, school, subject, score, minutes. Result: the student with the highest average minutes.",
+"ask": "Write a single pandas expression. The columns of df are id, student, school, subject, score, minutes. Result: the student with the highest average minutes.",
+"text": "```python\ndf.loc[df.groupby('student')['minutes'].mean().idxmax()]\n```",
+"ok": false,
+"done": true,
+"n": 18
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nYou have a pandas DataFrame df (columns id, student, school, subject, score, minutes). Which single expression returns a Series with the rank of every row by minutes (largest is 1, ties get the smallest rank)?",
+"ask": "You have a pandas DataFrame df (columns id, student, school, subject, score, minutes). Which single expression returns a Series with the rank of every row by minutes (largest is 1, ties get the smallest rank)?",
+"text": "```python\ndf['minutes'].rank(method='min', ascending=False)\n```",
+"ok": true,
+"done": true,
+"n": 16
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nYou have a pandas DataFrame df (columns id, farmer, village, crop, weight, days). Which single expression returns a Series with the number of different values of crop for every village?",
+"ask": "You have a pandas DataFrame df (columns id, farmer, village, crop, weight, days). Which single expression returns a Series with the number of different values of crop for every village?",
+"text": "```python\ndf.groupby('village')['crop'].nunique()\n```",
+"ok": true,
+"done": true,
+"n": 15
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nYou have a pandas DataFrame df (columns id, farmer, village, crop, weight, days). Which single expression returns a Series with the share of every crop in the whole days?",
+"ask": "You have a pandas DataFrame df (columns id, farmer, village, crop, weight, days). Which single expression returns a Series with the share of every crop in the whole days?",
+"text": "```python\ndf['days'] / df['days'].sum()\n```",
+"ok": false,
+"done": true,
+"n": 15
+},
+{
+"kind": "pandas",
+"q": "Reply with only the code, nothing else.\n\nWrite a single pandas expression. The columns of df are id, player, club, stadium, goals, fouls. Result: the row with the largest fouls of every player.",
+"ask": "Write a single pandas expression. The columns of df are id, player, club, stadium, goals, fouls. Result: the row with the largest fouls of every player.",
+"text": "```python\ndf.loc[df.groupby('player')['fouls'].idxmax()]\n```",
+"ok": true,
+"done": true,
+"n": 18
+}
+]

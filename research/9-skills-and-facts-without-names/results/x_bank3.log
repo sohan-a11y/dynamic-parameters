@@ -1,0 +1,2 @@
+  exam: 300 questions read by the small model, 1s
+RESULT bank3_right_20-40_calc | remainder 20  worktogether 19  series 20  clockangle 20  sql 19  regex 12  cron 18  strftime 15  expression 19  pandas 18  lastletters 18  countletter 17  swaps 16  roman 17  shift 14 | ALL 262 of 300 | 444s, words 77, finished 297

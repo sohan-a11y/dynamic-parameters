@@ -1,7 +1,7 @@
 """Shows drafts with the giant's corrections: word{giant's word chance}"""
 import torch, json, sys
 from tokenizers import Tokenizer
-tok = Tokenizer.from_file("/home/claude/hf/L3/tokenizer.json"); D = torch.load(f"out/{sys.argv[1]}.pt", weights_only=False)["T"]; R = json.load(open(f"out/{sys.argv[1]}.json")); K = sys.argv[2].split(","); n = int(sys.argv[3]); c = {}
+tok = Tokenizer.from_file(os.path.join(os.environ["SMALL"], "tokenizer.json")); D = torch.load(f"out/{sys.argv[1]}.pt", weights_only=False)["T"]; R = json.load(open(f"out/{sys.argv[1]}.json")); K = sys.argv[2].split(","); n = int(sys.argv[3]); c = {}
 for t, r in zip(D, R):
     if r["kind"] not in K: continue
     c[r["kind"]] = c.get(r["kind"], 0) + 1

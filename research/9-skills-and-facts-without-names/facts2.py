@@ -4,7 +4,7 @@ facts2.py keys SET                                        which state finds the 
 facts2.py press out SET place(q|p) layer steps lr         one new neuron for every question that the small model answers differently from the giant; it acts at the last word of the question (q) or of the prompt (p)
 facts2.py test out SET                                    the questions in the same and in other words: small model alone, with the called neuron, and the giant"""
 from writer import *; from learn2 import *; import pandas as pd, random, gc
-HERE = "/home/claude/skill"; SHORT = "Reply with only the answer, nothing else.\n\n"; PICK = "Reply with only the right option, copied word for word, nothing else.\n\n"
+SHORT = "Reply with only the answer, nothing else.\n\n"; PICK = "Reply with only the right option, copied word for word, nothing else.\n\n"
 def sciq(n, seed=5, skip=0):
     d = pd.read_parquet(f"{HERE}/data/sciq_train.parquet"); r = random.Random(seed); K = list(range(len(d))); r.shuffle(K); o, seen = [], set()
     for k in K:

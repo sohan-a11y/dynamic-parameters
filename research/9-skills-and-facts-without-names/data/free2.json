@@ -1,0 +1,212 @@
+{
+ "remainder": [
+  {
+   "q": "We are 250 people and every bus takes 48. How many people sit in the last bus?",
+   "a": "10"
+  },
+  {
+   "q": "Divide 7777 by 19 and tell me only what remains.",
+   "a": "6"
+  },
+  {
+   "q": "A roll has 1000 cm of ribbon. I cut pieces of 35 cm. How many cm stay on the roll?",
+   "a": "20"
+  }
+ ],
+ "worktogether": [
+  {
+   "q": "Mum cooks the jam in 6 hours, grandma in 4. They work side by side this time. How many hours until it is ready?",
+   "a": "12/5"
+  },
+  {
+   "q": "One tap needs 15 minutes for the bath, the other one 10. I open both. After how many minutes is it full?",
+   "a": "6"
+  },
+  {
+   "q": "Robot A paints a wall in 9 hours, robot B in 18 hours. How long do they take as a team?",
+   "a": "6"
+  }
+ ],
+ "series": [
+  {
+   "q": "A runner does 3 km on day one and 2 km more every day, until the last day with 25 km. How many km is that in total?",
+   "a": "168"
+  },
+  {
+   "q": "What is 10 + 14 + 18 and so on up to 90?",
+   "a": "1050"
+  },
+  {
+   "q": "Cans are stacked: 1 in the top row, 3 in the next, 5 in the next, and 27 in the bottom row. How many cans are there?",
+   "a": "196"
+  }
+ ],
+ "clockangle": [
+  {
+   "q": "It is ten past nine. How many degrees lie between hour hand and minute hand, on the smaller side?",
+   "a": "145"
+  },
+  {
+   "q": "The kitchen clock shows 1:30. Tell me the angle of its hands.",
+   "a": "135"
+  },
+  {
+   "q": "At 7:20, what angle do the two hands of a clock make?",
+   "a": "100"
+  }
+ ],
+ "roman": [
+  {
+   "q": "The stone says it was built in 1672. How would that be carved in Roman numerals?",
+   "a": "MDCLXXII"
+  },
+  {
+   "q": "Roman numeral for 449, please.",
+   "a": "CDXLIX"
+  },
+  {
+   "q": "Chapter 88 needs a Roman number. Which one?",
+   "a": "LXXXVIII"
+  }
+ ],
+ "countletter": [
+  {
+   "q": "Look at the word 'banana'. How many times do you see an a?",
+   "a": "3"
+  },
+  {
+   "q": "Is the letter e in 'cheesecake' there often? Give me the number.",
+   "a": "4"
+  },
+  {
+   "q": "In 'parallelogram', count the l.",
+   "a": "3"
+  }
+ ],
+ "lastletters": [
+  {
+   "q": "Write one word made of the last letters of: cat, sugar, menu, hotel.",
+   "a": "TRUL"
+  },
+  {
+   "q": "My secret code is the final letter of each word in 'green apple salad box'. What is the code?",
+   "a": "NEDX"
+  },
+  {
+   "q": "What do the end letters of 'moon river sky band' spell?",
+   "a": "NRYD"
+  }
+ ],
+ "swaps": [
+  {
+   "q": "Mia has the red pen, Leo the blue one and Zoe the green one. Mia and Zoe swap. After that Leo and Mia swap. Which pen does Leo have now?",
+   "a": "green"
+  },
+  {
+   "q": "Three cups stand on a table: Al drinks tea, Bo coffee and Cy milk. Al and Bo switch cups, then Al and Cy switch cups. What is Cy drinking at the end?",
+   "a": "coffee"
+  },
+  {
+   "q": "Before the game Nia holds the star, Omar the moon and Pia the sun. First Omar and Pia trade cards, then Nia and Omar. Who holds the sun now?",
+   "a": "Nia"
+  }
+ ],
+ "shift": [
+  {
+   "q": "Move each letter of 'cat' one step forward in the alphabet. What do you get?",
+   "a": "DBU"
+  },
+  {
+   "q": "Hide the word 'moon' with a shift of 2 letters.",
+   "a": "OQQP"
+  },
+  {
+   "q": "If a becomes c and b becomes d, what does 'dog' become?",
+   "a": "FQI"
+  }
+ ],
+ "sql": [
+  {
+   "q": "Table trips(id, driver, town, distance). Which SQL gives me, for each driver, how many trips he made?",
+   "a": "count per driver"
+  },
+  {
+   "q": "SQL please: from sales(id, seller, region, units) I want the regions whose units add up to more than 500.",
+   "a": "having sum > 500"
+  },
+  {
+   "q": "There is a table orders(id, customer, city, amount). Show me the average amount for each city, biggest first.",
+   "a": "avg per city desc"
+  }
+ ],
+ "regex": [
+  {
+   "q": "Regex for a text that is exactly five digits and nothing else?",
+   "a": "five digits"
+  },
+  {
+   "q": "I want to check in Python that a code looks like AB-123: two big letters, a hyphen, three digits.",
+   "a": "two capitals - 3 digits"
+  },
+  {
+   "q": "Which regex matches one or more small letters followed by one vowel and a dot at the end?",
+   "a": "[a-z]+[aeiou]\\."
+  }
+ ],
+ "cron": [
+  {
+   "q": "Start my report at half past six in the evening on every weekday. What is the cron line?",
+   "a": "30 18 * * 1-5"
+  },
+  {
+   "q": "Cron: every 5 minutes, all day long, please.",
+   "a": "*/5 * * * *"
+  },
+  {
+   "q": "The cleanup should happen at 4:15 on the first day of each month. How does that look in crontab?",
+   "a": "15 4 1 * *"
+  }
+ ],
+ "strftime": [
+  {
+   "q": "I need dates like 31.12.2026 from a Python datetime. Which strftime format is that?",
+   "a": "%d.%m.%Y"
+  },
+  {
+   "q": "How do I print only the weekday and the time, like 'Friday 18:30', with strftime?",
+   "a": "%A %H:%M"
+  },
+  {
+   "q": "File names should look like 20260704_0915. What do I pass to strftime?",
+   "a": "%Y%m%d_%H%M"
+  }
+ ],
+ "expression": [
+  {
+   "q": "words is a list of strings. Give me one Python expression for a dictionary from each word to how long it is.",
+   "a": "{w: len(w) for w in words}"
+  },
+  {
+   "q": "One line of Python: the squares of all even numbers in nums.",
+   "a": "[x**2 for x in nums if x % 2 == 0]"
+  },
+  {
+   "q": "d is a dictionary with numbers as values. One expression for the list of keys whose value is over 10?",
+   "a": "[k for k, v in d.items() if v > 10]"
+  }
+ ],
+ "pandas": [
+  {
+   "q": "df has city and price. How do I get the highest price per city with pandas?",
+   "a": "groupby city price max"
+  },
+  {
+   "q": "pandas: how many different customers are there in df for each city?",
+   "a": "groupby city customer nunique"
+  },
+  {
+   "q": "From df I want the 5 rows with the biggest amount. What is the pandas expression?",
+   "a": "nlargest(5, amount)"
+  }
+ ]
+}

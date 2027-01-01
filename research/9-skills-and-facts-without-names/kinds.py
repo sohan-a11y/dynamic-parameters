@@ -156,6 +156,8 @@ def roman(r, t):
 def shift(r, t): w = r.choice(P2 if t else P1); k = r.randint(1, 5); return pick(r, (["Move every letter of '{}' forward by {} places in the alphabet (z is followed by a).", "Encode '{}' with a Caesar shift of {}."], ["Replace each letter of '{}' by the letter that comes {} places later in the alphabet.", "Write '{}' in a Caesar cipher with shift {}."]), t).format(w, k), dict(text="".join(chr((ord(c) - 97 + k) % 26 + 97) for c in w))
 del KINDS["base"], KINDS["dice"]
 # ---------------------------------------------------------------- marking
+# the kinds in which the small model is weak and the giant strong (measured on practice problems)
+WEAK = ["remainder", "binary", "worktogether", "arrangements", "series", "clockangle", "sql", "regex", "cron", "strftime", "output", "expression", "pandas", "wordsort", "lastletters", "countletter", "swaps", "brackets", "roman", "shift"]
 def final(x):
     """the line with the answer. If nothing stands after 'Answer:', the line before it counts"""
     x = re.sub(r"\\boxed\{([^{}]*)\}", r"\1", x.replace("**", "").replace("$", "")); m = list(re.finditer(r"answer\s*:\s*", x, re.I))

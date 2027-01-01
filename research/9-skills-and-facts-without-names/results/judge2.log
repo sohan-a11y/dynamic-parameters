@@ -1,0 +1,45 @@
+right neuron most alike: 97.6% of 124 checked new wordings, 96.0% of 149 everyday wordings
+from 0.3: called right 96.8%, called wrong 2.4% (checked wordings) | everyday wordings right 91.9% | other questions that call something 15.4% of 545
+from 0.35: called right 96.8%, called wrong 2.4% (checked wordings) | everyday wordings right 88.6% | other questions that call something 10.3% of 545
+from 0.4: called right 91.1%, called wrong 2.4% (checked wordings) | everyday wordings right 85.9% | other questions that call something 8.3% of 545
+from 0.45: called right 87.9%, called wrong 1.6% (checked wordings) | everyday wordings right 82.6% | other questions that call something 5.9% of 545
+from 0.5: called right 83.9%, called wrong 1.6% (checked wordings) | everyday wordings right 78.5% | other questions that call something 5.0% of 545
+from 0.55: called right 75.0%, called wrong 1.6% (checked wordings) | everyday wordings right 75.2% | other questions that call something 2.9% of 545
+from 0.6: called right 66.9%, called wrong 1.6% (checked wordings) | everyday wordings right 68.5% | other questions that call something 2.2% of 545
+
+with two keys for each neuron (the question and its everyday wording):
+the better of both right neuron most alike 98.4%
+  from 0.35: called right 98.4%, called wrong 1.6% | other questions that call something 11.4%
+  from 0.4: called right 94.4%, called wrong 1.6% | other questions that call something 9.0%
+  from 0.45: called right 91.1%, called wrong 1.6% | other questions that call something 6.4%
+  from 0.5: called right 87.1%, called wrong 1.6% | other questions that call something 5.3%
+  from 0.55: called right 78.2%, called wrong 1.6% | other questions that call something 3.3%
+the middle of both right neuron most alike 98.4%
+  from 0.35: called right 98.4%, called wrong 1.6% | other questions that call something 10.1%
+  from 0.4: called right 96.0%, called wrong 1.6% | other questions that call something 8.1%
+  from 0.45: called right 91.1%, called wrong 1.6% | other questions that call something 5.5%
+  from 0.5: called right 86.3%, called wrong 1.6% | other questions that call something 3.5%
+  from 0.55: called right 78.2%, called wrong 1.6% | other questions that call something 2.4%
+the most alike other questions:
+  0.87 | On a standard dartboard, which number lies between 4 and 6? | calls: On a standard dartboard, which number lies between 12 and 20?
+  0.78 | Which fruit is also known as the alligator pear? | calls: Which fruit has the alternative name the alligator pear?
+  0.78 | Who is the patron saint of lost causes? | calls: Who is the patron saint of dancers?
+  0.75 | What is a female gerbil called? | calls: What is a female skunk called?
+  0.74 | What is the collective noun for a group of frogs? | calls: What is the collective noun for a group of alligators?
+  0.71 | What cocktail is made with advocaat and lemonade? | calls: Which cocktail consists of rum, curacao and lime juice?
+  0.64 | What is carnophobia the fear of? | calls: What is thalassophobia a fear of?
+  0.63 | What is the result of raising any number to the power of zero? | calls: The number ten raised to the power of one hundred is known by what name?
+  0.63 | What is four-fifths divided by four-fifths? | calls: What is a third divided by a half?
+  0.62 | What is a group of jellyfish called? | calls: What is the collective noun for a group of alligators?
+  0.59 | What is the collective name for a group of hawks or falcons? | calls: What is the collective noun for a group of alligators?
+  0.58 | What are joints in which the bones are connected by a band of connective tissue? | calls: What is the name for the flexible, connective tissue found in the joints between bones?
+plain  likeness 0.3 yes 0.64: first half found 82.1%, others 2.9% | bank: found 91.1% of 124, others that call 3.3% of 545
+plain  likeness 0.35 yes 0.58: first half found 87.7%, others 2.9% | bank: found 93.5% of 124, others that call 3.7% of 545
+plain  likeness 0.4 yes 0.54: first half found 84.4%, others 2.6% | bank: found 91.9% of 124, others that call 4.4% of 545
+shots  likeness 0.3 yes 0.64: first half found 89.7%, others 2.9% | bank: found 94.4% of 124, others that call 2.6% of 545
+shots  likeness 0.35 yes 0.54: first half found 90.7%, others 2.9% | bank: found 96.0% of 124, others that call 2.8% of 545
+shots  likeness 0.4 yes 0.34: first half found 86.8%, others 2.9% | bank: found 95.2% of 124, others that call 6.1% of 545
+swap   likeness 0.3 yes 0.52: first half found 85.1%, others 2.9% | bank: found 86.3% of 124, others that call 3.3% of 545
+swap   likeness 0.35 yes 0.48: first half found 87.1%, others 2.6% | bank: found 87.9% of 124, others that call 2.4% of 545
+swap   likeness 0.4 yes 0.34: first half found 85.8%, others 2.9% | bank: found 91.9% of 124, others that call 5.1% of 545
+DONE

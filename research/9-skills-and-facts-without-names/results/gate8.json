@@ -1,0 +1,256 @@
+{
+"best": {
+"remainder": "v1s",
+"worktogether": "v1s",
+"series": "v1s",
+"clockangle": "v1s",
+"sql": "v2c",
+"regex": "v3",
+"cron": "v2c",
+"strftime": "v3",
+"expression": "v2c",
+"pandas": "v2c",
+"lastletters": "v1s",
+"countletter": "v1s",
+"swaps": "v1s",
+"roman": "v1s",
+"shift": "v4"
+},
+"score": {
+"remainder": {
+"alone": [
+6,
+5
+],
+"bank2": [
+8,
+14
+],
+"v1s": [
+8,
+16
+]
+},
+"worktogether": {
+"alone": [
+3,
+2
+],
+"bank2": [
+8,
+12
+],
+"v1s": [
+8,
+13
+]
+},
+"series": {
+"alone": [
+5,
+5
+],
+"bank2": [
+8,
+14
+],
+"v1s": [
+8,
+16
+]
+},
+"clockangle": {
+"alone": [
+2,
+5
+],
+"bank2": [
+7,
+9
+],
+"v1s": [
+8,
+13
+]
+},
+"sql": {
+"alone": [
+2,
+5
+],
+"bank2": [
+8,
+9
+],
+"v1c": [
+8,
+13
+],
+"v2c": [
+8,
+15
+]
+},
+"regex": {
+"alone": [
+3,
+8
+],
+"bank2": [
+5,
+8
+],
+"v1c": [
+5,
+10
+],
+"v2c": [
+7,
+10
+],
+"v3": [
+7,
+9
+]
+},
+"cron": {
+"alone": [
+2,
+3
+],
+"bank2": [
+7,
+6
+],
+"v1c": [
+7,
+9
+],
+"v2c": [
+7,
+11
+]
+},
+"strftime": {
+"alone": [
+3,
+4
+],
+"bank2": [
+5,
+4
+],
+"v1c": [
+3,
+6
+],
+"v2c": [
+2,
+5
+],
+"v3": [
+4,
+12
+]
+},
+"expression": {
+"alone": [
+2,
+6
+],
+"bank2": [
+7,
+12
+],
+"v1c": [
+7,
+13
+],
+"v2c": [
+8,
+15
+]
+},
+"pandas": {
+"alone": [
+2,
+7
+],
+"bank2": [
+6,
+11
+],
+"v1c": [
+8,
+13
+],
+"v2c": [
+8,
+14
+]
+},
+"lastletters": {
+"alone": [
+1,
+2
+],
+"v1s": [
+8,
+15
+]
+},
+"countletter": {
+"alone": [
+4,
+13
+],
+"bank2": [
+4,
+7
+],
+"v1s": [
+7,
+12
+]
+},
+"swaps": {
+"alone": [
+3,
+6
+],
+"bank2": [
+8,
+5
+],
+"v1s": [
+7,
+13
+]
+},
+"roman": {
+"alone": [
+3,
+8
+],
+"v1s": [
+5,
+14
+]
+},
+"shift": {
+"alone": [
+1,
+0
+],
+"v1s": [
+4,
+6
+],
+"v4": [
+7,
+11
+]
+}
+},
+"n": 8
+}

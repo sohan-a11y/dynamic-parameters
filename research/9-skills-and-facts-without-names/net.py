@@ -1,6 +1,7 @@
 """The small model with sockets for called parts. Every row of a batch can carry its own part, so many skills are pressed or tested at once.
 Forms of a part: vec (a vector after each layer), post (low-rank map of the stream after a layer), lora (low-rank change of the model's own matrices), neur (new neurons beside its own)."""
-import sys, os, json; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "one")); os.environ.setdefault("SMALL", "/home/claude/hf/L3")
+import sys, os, json; HERE = os.path.dirname(os.path.abspath(__file__)); ONE = os.path.join(HERE, "..", "8-one-neuron-per-name"); sys.path.append(ONE); os.makedirs("out", exist_ok=True)
+def scratch(name): """a place for big files that are deleted afterwards"""; return os.path.join(os.environ.get("SCRATCH", "out"), name)
 from small import *; from calc import Pocket
 PRE = "<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\n"; POST = "<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n"
 class Part:

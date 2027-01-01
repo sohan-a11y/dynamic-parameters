@@ -1,0 +1,9 @@
+keys and calls 356s
+159 questions call something else than before
+RESULT facts without a name       149 questions | called the right thing 137 | right: small model alone 57, with its bank 104 | right answers lost 3
+RESULT names                      100 questions | called the right thing 79 | right: small model alone 18, with its bank 39 | right answers lost 1
+RESULT other kinds of problems     70 questions | called the right thing 69 | right: small model alone 52, with its bank 52 | right answers lost 1
+RESULT other quiz questions       150 questions | called the right thing 144 | right: small model alone 72, with its bank 68 | right answers lost 4
+RESULT skills                     190 questions | called the right thing 150 | right: small model alone 65, with its bank 142 | right answers lost 6
+RESULT word problems               60 questions | called the right thing 60 | right: small model alone 44, with its bank 44 | right answers lost 0
+DONE all 719: alone 308, with the bank 449; 684s

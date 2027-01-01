@@ -1,7 +1,7 @@
 """Practice: the small model solves many practice problems with its part (or in its own way, if that works better); a program checks the answers; what was right is pressed again. Test problems are never used here.
 usage: practise.py gate part[,part] n seed out [kinds]           which way is best for each kind, on n practice problems (small model alone or one of the parts)
        practise.py solve part gatefile n seed tries out  tries problems with the better way, keeps right solutions; writes also the part from which the pressing starts"""
-from rounds import *; from lessons import WEAK
+from rounds import *
 def ask_all(S, T, part, which, most=200, temp=0, seed=0, calc=True):
     O = S.gen([S.prompt(p["q"]) for p in T], part, which, most=most, temp=temp, seed=seed, batch=128, calc=calc); return [(o, d, bool(right(p["kind"], p["a"], S.text(o), p["q"]))) for p, (o, d) in zip(T, O)]
 if __name__ == "__main__":

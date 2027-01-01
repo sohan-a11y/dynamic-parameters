@@ -1,7 +1,7 @@
 """Practice without the giant. The small model has the giant's worked example before its eyes and solves many practice problems, each several times. What most of its own tries agree on is taken as right (nobody looks at the right answers).
 usage: practice.py ways evening+evening n seed        tries every worked example on n problems: which one suits the small model best?
        practice.py solve out worked n seed tries      solves n problems per kind with the chosen way and keeps the solutions that agree       practice.py shots worked n                     for comparison: the test problems with the giant's worked examples as text in front of the question (nothing is pressed)"""
-from net import *; from kinds import *; from lessons import WEAK; from worked import WAYS, STEPS, CODE, talk_; import collections, re
+from net import *; from kinds import *; from worked import WAYS, STEPS, CODE, talk_; import collections, re
 def norm_(t):
     """the final answer of a solution, in a form that can be compared"""
     z = re.sub(r"[`*$\\]+", "", final(t)).strip().lower()

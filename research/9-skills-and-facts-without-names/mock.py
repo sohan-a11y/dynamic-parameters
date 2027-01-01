@@ -3,7 +3,7 @@ from learn2 import *; from kinds import *; from calc import Pocket; import gc
 class Mock:
     def __init__(s, S, T, name, batch=80):
         """T: problems. The keys and values of the questions are kept in a scratch file"""
-        s.S, s.T = S, T; P = [S.prompt(p["q"]) for p in T]; O = sorted(range(len(P)), key=lambda k: len(P[k])); s.G = [O[a:a + batch] for a in range(0, len(O), batch)]; s.P = P; s.f = f"/home/claude/skill/tmp_{name}"; CS = S.cs(4096); t0 = time.time(); S.pack()
+        s.S, s.T = S, T; P = [S.prompt(p["q"]) for p in T]; O = sorted(range(len(P)), key=lambda k: len(P[k])); s.G = [O[a:a + batch] for a in range(0, len(O), batch)]; s.P = P; s.f = scratch(f"tmp_{name}"); CS = S.cs(4096); t0 = time.time(); S.pack()
         for j, K in enumerate(s.G):
             if os.path.exists(f"{s.f}_{j}.pt"): continue
             Tp = max(len(P[k]) - 1 for k in K); pad = torch.tensor([Tp - len(P[k]) + 1 for k in K]); x = S.emb[torch.tensor([[0] * int(p) + P[k][:-1] for k, p in zip(K, pad)])].float(); see = torch.arange(Tp)[None] >= pad[:, None]; ro = [c[(torch.arange(Tp)[None] - pad[:, None]).clamp_min(0)][:, None] for c in CS]; m = ((torch.ones(Tp, Tp, dtype=torch.bool).tril()[None] & see[:, None]) | torch.eye(Tp, dtype=torch.bool)[None])[:, None]; kv = []

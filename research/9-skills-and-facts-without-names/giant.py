@@ -1,12 +1,17 @@
 """A normal giant that writes while it streams past. Its 4-bit version (40 GB for 70 billion parameters) is read from Hugging Face piece by piece; a piece is used for all texts at once and then dropped.
 What it has already read of a text (its keys and values) is kept in a scratch file, so a further reading only works on the new words."""
-import sys, os, ctypes, json; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "one"))
+import sys, os, ctypes, json; sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "8-one-neuron-per-name"))
 import numpy as np
 from weights import *; from tokenizers import Tokenizer
-D4 = ctypes.CDLL(os.path.join(os.path.dirname(os.path.abspath(__file__)), "dec4.so")); PK = np.array([0, 2, 4, 6, 1, 3, 5, 7], np.uint8); ptr = lambda a: a.ctypes.data_as(ctypes.c_void_p)
+SO_ = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dec4.so")
+try:                                                                           # the fast unpacker of 4-bit weights is built once. Only the giant needs it, not ask.py
+    if not os.path.exists(SO_): import subprocess; subprocess.run(["g++", "-O3", "-march=native", "-fopenmp", "-shared", "-fPIC", "-o", SO_, SO_[:-3] + ".cpp"], check=True, capture_output=True)
+    D4 = ctypes.CDLL(SO_)
+except Exception: D4 = None
+PK = np.array([0, 2, 4, 6, 1, 3, 5, 7], np.uint8); ptr = lambda a: a.ctypes.data_as(ctypes.c_void_p)
 MATS = ["self_attn.q_proj", "self_attn.k_proj", "self_attn.v_proj", "self_attn.o_proj", "mlp.gate_proj", "mlp.up_proj", "mlp.down_proj"]
 class Giant:
-    def __init__(s, repo="casperhansen/llama-3.3-70b-instruct-awq", cap=30000, store="/home/claude/skill/kv.bin", look=3, threads=64, go_on=False):
+    def __init__(s, repo="casperhansen/llama-3.3-70b-instruct-awq", cap=30000, store="out/kv.bin", look=3, threads=64, go_on=False):
         s.S = Src(repo, threads=threads); c = s.c = s.S.cfg; s.d = c["hidden_size"]; s.nh = c["num_attention_heads"]; s.nk = c["num_key_value_heads"]; s.hd = c.get("head_dim") or s.d // s.nh; s.eps = c["rms_norm_eps"]; s.nl = c["num_hidden_layers"]; s.ff = c["intermediate_size"]; s.look = look; s.tok = Tokenizer.from_str(s.S.file("tokenizer.json").decode()); s.names = set(s.S.names()); s.cap = cap; s.used = 0
         s.kv = np.memmap(store, np.int16, "r+" if go_on else "w+", shape=(s.nl, cap, 2, s.nk * s.hd)) if store else [np.zeros((cap, 2, s.nk * s.hd), np.int16)] * s.nl; s.buf = {}      # store=None: everything is read only once, so nothing has to be kept
     def raw(s, L):

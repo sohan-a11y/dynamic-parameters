@@ -1,0 +1,9780 @@
+[
+{
+"kind": "sql",
+"ask": "Add up the revenue for each region and show both. (SQLite, table sales(id, seller, region, item, units, revenue))",
+"share": 1,
+"good": [
+[
+4963,
+5654,
+11,
+31835,
+5921,
+7287,
+8,
+5871,
+2860,
+1311,
+7287,
+198,
+31193,
+6763,
+198,
+42580,
+7866,
+5654,
+26
+]
+],
+"text": "SELECT region, SUM(revenue) AS total_revenue\nFROM sales\nGROUP BY region;"
+},
+{
+"kind": "sql",
+"ask": "Table concerts(id, band, hall, genre, tickets, minutes). How many rows are there for each genre? SQL please.",
+"share": 1,
+"good": [
+[
+4963,
+17779,
+11,
+24945,
+29771,
+5871,
+1661,
+11189,
+198,
+31193,
+47679,
+198,
+42580,
+7866,
+17779,
+26
+]
+],
+"text": "SELECT genre, COUNT(*) AS num_rows\nFROM concerts\nGROUP BY genre;"
+},
+{
+"kind": "sql",
+"ask": "How do I write this in SQL? Count the rows per region, with the region in front. My table: sales(id, seller, region, item, units, revenue).",
+"share": 1,
+"good": [
+[
+4963,
+5654,
+11,
+24945,
+29771,
+5871,
+2872,
+3259,
+198,
+31193,
+6763,
+198,
+42580,
+7866,
+5654,
+198,
+13715,
+7866,
+5654,
+26
+]
+],
+"text": "SELECT region, COUNT(*) AS row_count\nFROM sales\nGROUP BY region\nORDER BY region;"
+},
+{
+"kind": "sql",
+"ask": "Show each part with the gap between its highest and its lowest cost. (SQLite, table repairs(id, mechanic, garage, part, hours, cost))",
+"share": 1,
+"good": [
+[
+4963,
+961,
+11,
+8498,
+63243,
+8,
+482,
+17116,
+63243,
+8,
+5871,
+2853,
+52890,
+198,
+31193,
+31286,
+198,
+42580,
+7866,
+961,
+26
+]
+],
+"text": "SELECT part, MAX(cost) - MIN(cost) AS cost_gap\nFROM repairs\nGROUP BY part;"
+},
+{
+"kind": "sql",
+"ask": "How do I write this in SQL? Show each region and which part of the total units it has (0 to 1). My table: sales(id, seller, region, item, units, revenue).",
+"share": 1,
+"good": [
+[
+4963,
+5654,
+11,
+31835,
+84165,
+8,
+353,
+220,
+16,
+13,
+15,
+611,
+320,
+4963,
+31835,
+84165,
+8,
+4393,
+6763,
+8,
+5871,
+21801,
+198,
+31193,
+6763,
+198,
+42580,
+7866,
+5654,
+26
+]
+],
+"text": "SELECT region, SUM(units) * 1.0 / (SELECT SUM(units) FROM sales) AS proportion\nFROM sales\nGROUP BY region;"
+},
+{
+"kind": "sql",
+"ask": "Table sales(id, seller, region, item, units, revenue). Which rows have more revenue than the average row? Just the ids. SQL please.",
+"share": 1,
+"good": [
+[
+4963,
+887,
+198,
+31193,
+6763,
+198,
+27611,
+13254,
+871,
+320,
+4963,
+71514,
+5921,
+7287,
+8,
+4393,
+6763,
+1237
+]
+],
+"text": "SELECT id\nFROM sales\nWHERE revenue > (SELECT AVG(revenue) FROM sales);"
+},
+{
+"kind": "sql",
+"ask": "How do I write this in SQL? I only want the regions where no row has more than 35 revenue. My table: sales(id, seller, region, item, units, revenue).",
+"share": 1,
+"good": [
+[
+4963,
+5654,
+198,
+31193,
+6763,
+198,
+42580,
+7866,
+5654,
+198,
+73339,
+1753,
+8498,
+5921,
+7287,
+8,
+2717,
+220,
+1758,
+26
+]
+],
+"text": "SELECT region\nFROM sales\nGROUP BY region\nHAVING MAX(revenue) <= 35;"
+},
+{
+"kind": "sql",
+"ask": "Show each seller with the gap between its highest and its lowest revenue. (SQLite, table sales(id, seller, region, item, units, revenue))",
+"share": 1,
+"good": [
+[
+4963,
+23703,
+11,
+8498,
+5921,
+7287,
+8,
+482,
+17116,
+5921,
+7287,
+8,
+5871,
+13254,
+52890,
+198,
+31193,
+6763,
+198,
+42580,
+7866,
+23703,
+26
+]
+],
+"text": "SELECT seller, MAX(revenue) - MIN(revenue) AS revenue_gap\nFROM sales\nGROUP BY seller;"
+},
+{
+"kind": "sql",
+"ask": "How do I write this in SQL? The average tickets for each hall, highest first. My table: concerts(id, band, hall, genre, tickets, minutes).",
+"share": 1,
+"good": [
+[
+4963,
+14321,
+11,
+71514,
+1175,
+17938,
+8,
+5871,
+20291,
+92936,
+198,
+31193,
+47679,
+198,
+42580,
+7866,
+14321,
+198,
+13715,
+7866,
+20291,
+92936,
+16477,
+26
+]
+],
+"text": "SELECT hall, AVG(tickets) AS avg_tickets\nFROM concerts\nGROUP BY hall\nORDER BY avg_tickets DESC;"
+},
+{
+"kind": "sql",
+"ask": "SQL: I want the ids of all rows with an above-average age. The table is members(id, name, club, town, age, fee).",
+"share": 1,
+"good": [
+[
+4963,
+887,
+198,
+31193,
+3697,
+198,
+27611,
+4325,
+871,
+2456,
+220,
+19638,
+71514,
+67695,
+340,
+220,
+4393,
+3697,
+198,
+1237
+]
+],
+"text": "SELECT id\nFROM members\nWHERE age > (\n  SELECT AVG(age)\n  FROM members\n);"
+},
+{
+"kind": "sql",
+"ask": "SQL: Show each driver with the gap between its highest and its lowest fuel. The table is trips(id, driver, town, vehicle, distance, fuel).",
+"share": 1,
+"good": [
+[
+4963,
+5696,
+11,
+8498,
+968,
+4088,
+8,
+482,
+17116,
+968,
+4088,
+8,
+5871,
+10633,
+52890,
+198,
+31193,
+23277,
+198,
+42580,
+7866,
+5696,
+26
+]
+],
+"text": "SELECT driver, MAX(fuel) - MIN(fuel) AS fuel_gap\nFROM trips\nGROUP BY driver;"
+},
+{
+"kind": "sql",
+"ask": "How do I write this in SQL? What is the total tickets per hall? My table: concerts(id, band, hall, genre, tickets, minutes).",
+"share": 1,
+"good": [
+[
+4963,
+14321,
+11,
+31835,
+1175,
+17938,
+8,
+5871,
+2860,
+92936,
+198,
+31193,
+47679,
+198,
+42580,
+7866,
+14321,
+26
+]
+],
+"text": "SELECT hall, SUM(tickets) AS total_tickets\nFROM concerts\nGROUP BY hall;"
+},
+{
+"kind": "sql",
+"ask": "I have a SQL table trips with the columns id, driver, town, vehicle, distance, fuel. For every driver, which row has the biggest distance? I need the driver and the id.",
+"share": 1,
+"good": [
+[
+4963,
+5696,
+11,
+887,
+198,
+31193,
+23277,
+198,
+27611,
+320,
+12804,
+11,
+6138,
+8,
+2006,
+2456,
+220,
+19638,
+5696,
+11,
+8498,
+51649,
+340,
+220,
+4393,
+23277,
+198,
+220,
+27968,
+7866,
+5696,
+198,
+1237
+]
+],
+"text": "SELECT driver, id\nFROM trips\nWHERE (driver, distance) IN (\n  SELECT driver, MAX(distance)\n  FROM trips\n  GROUP BY driver\n);"
+},
+{
+"kind": "sql",
+"ask": "How many rows are there for each driver? (SQLite, table trips(id, driver, town, vehicle, distance, fuel))",
+"share": 1,
+"good": [
+[
+4963,
+5696,
+11,
+24945,
+29771,
+5871,
+2872,
+3259,
+198,
+31193,
+23277,
+198,
+42580,
+7866,
+5696,
+26
+]
+],
+"text": "SELECT driver, COUNT(*) AS row_count\nFROM trips\nGROUP BY driver;"
+},
+{
+"kind": "sql",
+"ask": "I have a SQL table sales with the columns id, seller, region, item, units, revenue. How far apart are the largest and the smallest units of each item? Show the item and the difference.",
+"share": 1,
+"good": [
+[
+4963,
+1537,
+11,
+8498,
+84165,
+8,
+482,
+17116,
+84165,
+8,
+5871,
+6811,
+198,
+31193,
+6763,
+198,
+42580,
+7866,
+1537,
+26
+]
+],
+"text": "SELECT item, MAX(units) - MIN(units) AS difference\nFROM sales\nGROUP BY item;"
+},
+{
+"kind": "sql",
+"ask": "I have a SQL table concerts with the columns id, band, hall, genre, tickets, minutes. Only the genres whose minutes adds up to more than 102, please, nothing else.",
+"share": 1,
+"good": [
+[
+4963,
+17779,
+198,
+31193,
+47679,
+198,
+42580,
+7866,
+17779,
+198,
+73339,
+1753,
+31835,
+77759,
+8,
+871,
+220,
+4278,
+26
+]
+],
+"text": "SELECT genre\nFROM concerts\nGROUP BY genre\nHAVING SUM(minutes) > 102;"
+},
+{
+"kind": "sql",
+"ask": "Which rows have more tickets than the average row? Just the ids. (SQLite, table concerts(id, band, hall, genre, tickets, minutes))",
+"share": 1,
+"good": [
+[
+4963,
+887,
+198,
+31193,
+47679,
+198,
+27611,
+14741,
+871,
+320,
+4963,
+71514,
+1175,
+17938,
+8,
+4393,
+47679,
+1237
+]
+],
+"text": "SELECT id\nFROM concerts\nWHERE tickets > (SELECT AVG(tickets) FROM concerts);"
+},
+{
+"kind": "sql",
+"ask": "I have a SQL table repairs with the columns id, mechanic, garage, part, hours, cost. Who or what is number one in total hours: I want just the one garage.",
+"share": 1,
+"good": [
+[
+4963,
+19833,
+198,
+31193,
+31286,
+198,
+42580,
+7866,
+19833,
+198,
+13715,
+7866,
+31835,
+70697,
+8,
+16477,
+198,
+58200,
+220,
+16,
+26
+]
+],
+"text": "SELECT garage\nFROM repairs\nGROUP BY garage\nORDER BY SUM(hours) DESC\nLIMIT 1;"
+},
+{
+"kind": "sql",
+"ask": "List the vehicles that have 4 or more different towns, without any other column. (SQLite, table trips(id, driver, town, vehicle, distance, fuel))",
+"share": 1,
+"good": [
+[
+4963,
+7458,
+198,
+31193,
+23277,
+198,
+42580,
+7866,
+7458,
+198,
+73339,
+1753,
+24945,
+5549,
+3931,
+46419,
+6424,
+8,
+2669,
+220,
+19,
+26
+]
+],
+"text": "SELECT vehicle\nFROM trips\nGROUP BY vehicle\nHAVING COUNT(DISTINCT town) >= 4;"
+},
+{
+"kind": "sql",
+"ask": "Table repairs(id, mechanic, garage, part, hours, cost). Show each mechanic and which part of the total hours it has (0 to 1). SQL please.",
+"share": 1,
+"good": [
+[
+4963,
+45239,
+11,
+31835,
+70697,
+8,
+353,
+220,
+16,
+13,
+15,
+611,
+320,
+4963,
+31835,
+70697,
+8,
+4393,
+31286,
+8,
+5871,
+961,
+3659,
+11017,
+198,
+31193,
+31286,
+198,
+42580,
+7866,
+45239,
+26
+]
+],
+"text": "SELECT mechanic, SUM(hours) * 1.0 / (SELECT SUM(hours) FROM repairs) AS part_of_total\nFROM repairs\nGROUP BY mechanic;"
+},
+{
+"kind": "sql",
+"ask": "Table repairs(id, mechanic, garage, part, hours, cost). The ids of the rows that beat the average cost within their own mechanic. SQL please.",
+"share": 1,
+"good": [
+[
+4963,
+887,
+198,
+31193,
+31286,
+198,
+27611,
+2853,
+871,
+320,
+4963,
+71514,
+63243,
+8,
+720,
+2342,
+4393,
+31286,
+436,
+17,
+720,
+2342,
+5401,
+436,
+17,
+749,
+4842,
+32370,
+284,
+31286,
+749,
+4842,
+32370,
+1237
+]
+],
+"text": "SELECT id\nFROM repairs\nWHERE cost > (SELECT AVG(cost) \n               FROM repairs r2 \n               WHERE r2.mechanic = repairs.mechanic);"
+},
+{
+"kind": "sql",
+"ask": "Show the towns that occur no more than 3 times, only the name of the town. (SQLite, table trips(id, driver, town, vehicle, distance, fuel))",
+"share": 1,
+"good": [
+[
+4963,
+6424,
+198,
+31193,
+23277,
+198,
+42580,
+7866,
+6424,
+198,
+73339,
+1753,
+24945,
+1175,
+785,
+8,
+2717,
+220,
+18,
+26
+]
+],
+"text": "SELECT town\nFROM trips\nGROUP BY town\nHAVING COUNT(town) <= 3;"
+},
+{
+"kind": "sql",
+"ask": "How do I write this in SQL? Which drivers have at most 4 rows? Only the driver. My table: trips(id, driver, town, vehicle, distance, fuel).",
+"share": 1,
+"good": [
+[
+4963,
+5696,
+198,
+31193,
+23277,
+198,
+42580,
+7866,
+5696,
+198,
+73339,
+1753,
+24945,
+29771,
+2717,
+220,
+19,
+26
+]
+],
+"text": "SELECT driver\nFROM trips\nGROUP BY driver\nHAVING COUNT(*) <= 4;"
+},
+{
+"kind": "sql",
+"ask": "Table trips(id, driver, town, vehicle, distance, fuel). How far apart are the largest and the smallest distance of each driver? Show the driver and the difference. SQL please.",
+"share": 1,
+"good": [
+[
+4963,
+5696,
+11,
+8498,
+51649,
+8,
+482,
+17116,
+51649,
+8,
+5871,
+6811,
+198,
+31193,
+23277,
+198,
+42580,
+7866,
+5696,
+26
+]
+],
+"text": "SELECT driver, MAX(distance) - MIN(distance) AS difference\nFROM trips\nGROUP BY driver;"
+},
+{
+"kind": "sql",
+"ask": "Table flights(id, airline, origin, aircraft, seats, delay). Show each aircraft and which part of the total seats it has (0 to 1). SQL please.",
+"share": 1,
+"good": [
+[
+4963,
+14467,
+11,
+31835,
+10698,
+1900,
+8,
+353,
+220,
+16,
+13,
+15,
+611,
+320,
+4963,
+31835,
+10698,
+1900,
+8,
+4393,
+25952,
+8,
+5871,
+21801,
+198,
+31193,
+25952,
+198,
+42580,
+7866,
+14467,
+26
+]
+],
+"text": "SELECT aircraft, SUM(seats) * 1.0 / (SELECT SUM(seats) FROM flights) AS proportion\nFROM flights\nGROUP BY aircraft;"
+},
+{
+"kind": "sql",
+"ask": "List the names that have 2 or more different clubs, without any other column. (SQLite, table members(id, name, club, town, age, fee))",
+"share": 1,
+"good": [
+[
+4963,
+836,
+198,
+31193,
+3697,
+198,
+42580,
+7866,
+836,
+198,
+73339,
+1753,
+24945,
+5549,
+3931,
+46419,
+6469,
+8,
+2669,
+220,
+17,
+26
+]
+],
+"text": "SELECT name\nFROM members\nGROUP BY name\nHAVING COUNT(DISTINCT club) >= 2;"
+},
+{
+"kind": "sql",
+"ask": "Which drivers come with at least 3 different towns? Only the driver. (SQLite, table trips(id, driver, town, vehicle, distance, fuel))",
+"share": 1,
+"good": [
+[
+4963,
+5696,
+198,
+31193,
+23277,
+198,
+42580,
+7866,
+5696,
+198,
+73339,
+1753,
+24945,
+5549,
+3931,
+46419,
+6424,
+8,
+2669,
+220,
+18,
+26
+]
+],
+"text": "SELECT driver\nFROM trips\nGROUP BY driver\nHAVING COUNT(DISTINCT town) >= 3;"
+},
+{
+"kind": "sql",
+"ask": "What is the total revenue per seller? (SQLite, table sales(id, seller, region, item, units, revenue))",
+"share": 1,
+"good": [
+[
+4963,
+23703,
+11,
+31835,
+5921,
+7287,
+8,
+5871,
+2860,
+1311,
+7287,
+198,
+31193,
+6763,
+198,
+42580,
+7866,
+23703,
+26
+]
+],
+"text": "SELECT seller, SUM(revenue) AS total_revenue\nFROM sales\nGROUP BY seller;"
+},
+{
+"kind": "sql",
+"ask": "SQL: Show each driver and which part of the total distance it has (0 to 1). The table is trips(id, driver, town, vehicle, distance, fuel).",
+"share": 1,
+"good": [
+[
+4963,
+5696,
+11,
+720,
+996,
+31835,
+51649,
+8,
+353,
+220,
+16,
+13,
+15,
+611,
+320,
+4963,
+31835,
+51649,
+8,
+4393,
+23277,
+8,
+5871,
+961,
+3659,
+11017,
+20029,
+198,
+31193,
+23277,
+198,
+42580,
+7866,
+5696,
+26
+]
+],
+"text": "SELECT driver, \n       SUM(distance) * 1.0 / (SELECT SUM(distance) FROM trips) AS part_of_total_distance\nFROM trips\nGROUP BY driver;"
+},
+{
+"kind": "sql",
+"ask": "I only want the towns where no row has more than 35 age. (SQLite, table members(id, name, club, town, age, fee))",
+"share": 1,
+"good": [
+[
+4963,
+6424,
+198,
+31193,
+3697,
+198,
+42580,
+7866,
+6424,
+198,
+73339,
+1753,
+8498,
+67695,
+8,
+2717,
+220,
+1758,
+26
+]
+],
+"text": "SELECT town\nFROM members\nGROUP BY town\nHAVING MAX(age) <= 35;"
+},
+{
+"kind": "sql",
+"ask": "How do I write this in SQL? Show the bands that occur no more than 4 times, only the name of the band. My table: concerts(id, band, hall, genre, tickets, minutes).",
+"share": 1,
+"good": [
+[
+4963,
+7200,
+198,
+31193,
+47679,
+198,
+42580,
+7866,
+7200,
+198,
+73339,
+1753,
+24945,
+1921,
+438,
+8,
+2717,
+220,
+19,
+26
+]
+],
+"text": "SELECT band\nFROM concerts\nGROUP BY band\nHAVING COUNT(band) <= 4;"
+},
+{
+"kind": "sql",
+"ask": "SQL: Which rows lie above the average seats of their own airline? Only the ids. The table is flights(id, airline, origin, aircraft, seats, delay).",
+"share": 1,
+"good": [
+[
+4963,
+887,
+198,
+31193,
+25952,
+198,
+27611,
+16712,
+871,
+320,
+4963,
+71514,
+10698,
+1900,
+8,
+720,
+2342,
+4393,
+25952,
+282,
+17,
+720,
+2342,
+5401,
+282,
+17,
+61602,
+1074,
+284,
+25952,
+61602,
+1074,
+1237
+]
+],
+"text": "SELECT id\nFROM flights\nWHERE seats > (SELECT AVG(seats) \n               FROM flights f2 \n               WHERE f2.airline = flights.airline);"
+},
+{
+"kind": "sql",
+"ask": "Give me the second largest different fuel. (SQLite, table trips(id, driver, town, vehicle, distance, fuel))",
+"share": 1,
+"good": [
+[
+4963,
+60186,
+10633,
+198,
+31193,
+23277,
+198,
+13715,
+7866,
+10633,
+16477,
+198,
+58200,
+220,
+16,
+49204,
+220,
+16,
+26
+]
+],
+"text": "SELECT DISTINCT fuel\nFROM trips\nORDER BY fuel DESC\nLIMIT 1 OFFSET 1;"
+},
+{
+"kind": "sql",
+"ask": "How do I write this in SQL? For every region, which row has the biggest revenue? I need the region and the id. My table: sales(id, seller, region, item, units, revenue).",
+"share": 1,
+"good": [
+[
+4963,
+5654,
+11,
+887,
+198,
+31193,
+6763,
+198,
+27611,
+320,
+4030,
+11,
+13254,
+8,
+2006,
+2456,
+220,
+19638,
+5654,
+11,
+8498,
+5921,
+7287,
+340,
+220,
+4393,
+6763,
+198,
+220,
+27968,
+7866,
+5654,
+198,
+1237
+]
+],
+"text": "SELECT region, id\nFROM sales\nWHERE (region, revenue) IN (\n  SELECT region, MAX(revenue)\n  FROM sales\n  GROUP BY region\n);"
+},
+{
+"kind": "sql",
+"ask": "How do I write this in SQL? How many rows are there for each vehicle? My table: trips(id, driver, town, vehicle, distance, fuel).",
+"share": 1,
+"good": [
+[
+4963,
+7458,
+11,
+24945,
+29771,
+5871,
+2872,
+3259,
+198,
+31193,
+23277,
+198,
+42580,
+7866,
+7458,
+26
+]
+],
+"text": "SELECT vehicle, COUNT(*) AS row_count\nFROM trips\nGROUP BY vehicle;"
+},
+{
+"kind": "sql",
+"ask": "I have a SQL table sales with the columns id, seller, region, item, units, revenue. Which sellers never had a revenue above 28? Only the seller.",
+"share": 1,
+"good": [
+[
+4963,
+23703,
+198,
+31193,
+6763,
+198,
+42580,
+7866,
+23703,
+198,
+73339,
+1753,
+8498,
+5921,
+7287,
+8,
+2717,
+220,
+1591,
+26
+]
+],
+"text": "SELECT seller\nFROM sales\nGROUP BY seller\nHAVING MAX(revenue) <= 28;"
+},
+{
+"kind": "sql",
+"ask": "I have a SQL table members with the columns id, name, club, town, age, fee. For each town I want to know the number of different names.",
+"share": 1,
+"good": [
+[
+4963,
+6424,
+11,
+24945,
+5549,
+3931,
+46419,
+836,
+8,
+5871,
+1661,
+9366,
+198,
+31193,
+3697,
+198,
+42580,
+7866,
+6424,
+26
+]
+],
+"text": "SELECT town, COUNT(DISTINCT name) AS num_names\nFROM members\nGROUP BY town;"
+},
+{
+"kind": "sql",
+"ask": "Table flights(id, airline, origin, aircraft, seats, delay). Which rows lie above the average delay of their own airline? Only the ids. SQL please.",
+"share": 1,
+"good": [
+[
+4963,
+887,
+198,
+31193,
+25952,
+198,
+27611,
+7781,
+871,
+320,
+4963,
+71514,
+61444,
+8,
+720,
+2342,
+4393,
+25952,
+282,
+17,
+720,
+2342,
+5401,
+282,
+17,
+61602,
+1074,
+284,
+25952,
+61602,
+1074,
+1237
+]
+],
+"text": "SELECT id\nFROM flights\nWHERE delay > (SELECT AVG(delay) \n               FROM flights f2 \n               WHERE f2.airline = flights.airline);"
+},
+{
+"kind": "sql",
+"ask": "Table concerts(id, band, hall, genre, tickets, minutes). For every genre, which row has the biggest minutes? I need the genre and the id. SQL please.",
+"share": 1,
+"good": [
+[
+4963,
+17779,
+11,
+887,
+198,
+31193,
+47679,
+198,
+27611,
+320,
+34713,
+11,
+4520,
+8,
+2006,
+2456,
+220,
+19638,
+17779,
+11,
+8498,
+77759,
+340,
+220,
+4393,
+47679,
+198,
+220,
+27968,
+7866,
+17779,
+198,
+1237
+]
+],
+"text": "SELECT genre, id\nFROM concerts\nWHERE (genre, minutes) IN (\n  SELECT genre, MAX(minutes)\n  FROM concerts\n  GROUP BY genre\n);"
+},
+{
+"kind": "sql",
+"ask": "I have a SQL table concerts with the columns id, band, hall, genre, tickets, minutes. I only want the halls where no row has more than 32 minutes.",
+"share": 1,
+"good": [
+[
+4963,
+14321,
+198,
+31193,
+47679,
+198,
+42580,
+7866,
+14321,
+198,
+73339,
+1753,
+8498,
+77759,
+8,
+2717,
+220,
+843,
+26
+]
+],
+"text": "SELECT hall\nFROM concerts\nGROUP BY hall\nHAVING MAX(minutes) <= 32;"
+},
+{
+"kind": "sql",
+"ask": "Table sales(id, seller, region, item, units, revenue). Show each region with the gap between its highest and its lowest revenue. SQL please.",
+"share": 1,
+"good": [
+[
+4963,
+5654,
+11,
+8498,
+5921,
+7287,
+8,
+482,
+17116,
+5921,
+7287,
+8,
+5871,
+13254,
+52890,
+198,
+31193,
+6763,
+198,
+42580,
+7866,
+5654,
+26
+]
+],
+"text": "SELECT region, MAX(revenue) - MIN(revenue) AS revenue_gap\nFROM sales\nGROUP BY region;"
+},
+{
+"kind": "sql",
+"ask": "Count the rows per region, with the region in front. (SQLite, table sales(id, seller, region, item, units, revenue))",
+"share": 1,
+"good": [
+[
+4963,
+5654,
+11,
+24945,
+29771,
+5871,
+2872,
+3259,
+198,
+31193,
+6763,
+198,
+42580,
+7866,
+5654,
+26
+]
+],
+"text": "SELECT region, COUNT(*) AS row_count\nFROM sales\nGROUP BY region;"
+},
+{
+"kind": "sql",
+"ask": "SQL: I want the ids of all rows with an above-average cost. The table is repairs(id, mechanic, garage, part, hours, cost).",
+"share": 1,
+"good": [
+[
+4963,
+887,
+198,
+31193,
+31286,
+198,
+27611,
+2853,
+871,
+2456,
+220,
+19638,
+71514,
+63243,
+340,
+220,
+4393,
+31286,
+198,
+1237
+]
+],
+"text": "SELECT id\nFROM repairs\nWHERE cost > (\n  SELECT AVG(cost)\n  FROM repairs\n);"
+},
+{
+"kind": "sql",
+"ask": "Table concerts(id, band, hall, genre, tickets, minutes). Which rows have more minutes than the average row? Just the ids. SQL please.",
+"share": 1,
+"good": [
+[
+4963,
+887,
+198,
+31193,
+47679,
+198,
+27611,
+4520,
+871,
+320,
+4963,
+71514,
+77759,
+8,
+4393,
+47679,
+1237
+]
+],
+"text": "SELECT id\nFROM concerts\nWHERE minutes > (SELECT AVG(minutes) FROM concerts);"
+},
+{
+"kind": "sql",
+"ask": "SQL: Which genres come with at least 4 different halls? Only the genre. The table is concerts(id, band, hall, genre, tickets, minutes).",
+"share": 1,
+"good": [
+[
+4963,
+17779,
+198,
+31193,
+47679,
+198,
+42580,
+7866,
+17779,
+198,
+73339,
+1753,
+24945,
+5549,
+3931,
+46419,
+14321,
+8,
+2669,
+220,
+19,
+26
+]
+],
+"text": "SELECT genre\nFROM concerts\nGROUP BY genre\nHAVING COUNT(DISTINCT hall) >= 4;"
+},
+{
+"kind": "sql",
+"ask": "I have a SQL table concerts with the columns id, band, hall, genre, tickets, minutes. The ids of the rows that beat the average minutes within their own hall.",
+"share": 1,
+"good": [
+[
+4963,
+887,
+198,
+31193,
+47679,
+198,
+27611,
+4520,
+871,
+320,
+4963,
+71514,
+77759,
+8,
+720,
+1733,
+4393,
+47679,
+272,
+17,
+720,
+1733,
+5401,
+272,
+17,
+870,
+543,
+284,
+47679,
+870,
+543,
+1237
+]
+],
+"text": "SELECT id\nFROM concerts\nWHERE minutes > (SELECT AVG(minutes) \n                  FROM concerts c2 \n                  WHERE c2.hall = concerts.hall);"
+},
+{
+"kind": "sql",
+"ask": "How do I write this in SQL? Who or what is number one in total hours: I want just the one garage. My table: repairs(id, mechanic, garage, part, hours, cost).",
+"share": 1,
+"good": [
+[
+4963,
+19833,
+198,
+31193,
+31286,
+198,
+42580,
+7866,
+19833,
+198,
+13715,
+7866,
+31835,
+70697,
+8,
+16477,
+198,
+58200,
+220,
+16,
+26
+]
+],
+"text": "SELECT garage\nFROM repairs\nGROUP BY garage\nORDER BY SUM(hours) DESC\nLIMIT 1;"
+},
+{
+"kind": "sql",
+"ask": "I have a SQL table sales with the columns id, seller, region, item, units, revenue. How many different sellers does each region have?",
+"share": 1,
+"good": [
+[
+4963,
+5654,
+11,
+24945,
+5549,
+3931,
+46419,
+23703,
+8,
+5871,
+1661,
+646,
+25812,
+198,
+31193,
+6763,
+198,
+42580,
+7866,
+5654,
+26
+]
+],
+"text": "SELECT region, COUNT(DISTINCT seller) AS num_sellers\nFROM sales\nGROUP BY region;"
+},
+{
+"kind": "sql",
+"ask": "SQL: Who or what is number one in total delay: I want just the one origin. The table is flights(id, airline, origin, aircraft, seats, delay).",
+"share": 1,
+"good": [
+[
+4963,
+6371,
+198,
+31193,
+25952,
+198,
+42580,
+7866,
+6371,
+198,
+13715,
+7866,
+31835,
+61444,
+8,
+16477,
+198,
+58200,
+220,
+16,
+26
+]
+],
+"text": "SELECT origin\nFROM flights\nGROUP BY origin\nORDER BY SUM(delay) DESC\nLIMIT 1;"
+},
+{
+"kind": "sql",
+"ask": "How do I write this in SQL? The ids of the rows that beat the average fee within their own town. My table: members(id, name, club, town, age, fee).",
+"share": 1,
+"good": [
+[
+4963,
+887,
+198,
+31193,
+3697,
+198,
+27611,
+11307,
+871,
+320,
+4963,
+71514,
+968,
+2176,
+8,
+720,
+1078,
+4393,
+3697,
+296,
+17,
+720,
+1078,
+5401,
+296,
+17,
+739,
+785,
+284,
+3697,
+739,
+785,
+1237
+]
+],
+"text": "SELECT id\nFROM members\nWHERE fee > (SELECT AVG(fee) \n              FROM members m2 \n              WHERE m2.town = members.town);"
+},
+{
+"kind": "sql",
+"ask": "Table flights(id, airline, origin, aircraft, seats, delay). Which rows lie above the average seats of their own aircraft? Only the ids. SQL please.",
+"share": 1,
+"good": [
+[
+4963,
+887,
+198,
+31193,
+25952,
+198,
+27611,
+16712,
+871,
+320,
+4963,
+71514,
+10698,
+1900,
+8,
+720,
+2342,
+4393,
+25952,
+282,
+17,
+720,
+2342,
+5401,
+282,
+17,
+61602,
+7868,
+284,
+25952,
+61602,
+7868,
+1237
+]
+],
+"text": "SELECT id\nFROM flights\nWHERE seats > (SELECT AVG(seats) \n               FROM flights f2 \n               WHERE f2.aircraft = flights.aircraft);"
+},
+{
+"kind": "sql",
+"ask": "Table members(id, name, club, town, age, fee). Show the towns that occur no more than 5 times, only the name of the town. SQL please.",
+"share": 1,
+"good": [
+[
+4963,
+6424,
+198,
+31193,
+3697,
+198,
+42580,
+7866,
+6424,
+198,
+73339,
+1753,
+24945,
+1175,
+785,
+8,
+2717,
+220,
+20,
+26
+]
+],
+"text": "SELECT town\nFROM members\nGROUP BY town\nHAVING COUNT(town) <= 5;"
+},
+{
+"kind": "sql",
+"ask": "Which mechanic has the largest total hours? Only the mechanic. (SQLite, table repairs(id, mechanic, garage, part, hours, cost))",
+"share": 1,
+"good": [
+[
+4963,
+45239,
+198,
+31193,
+31286,
+198,
+42580,
+7866,
+45239,
+198,
+13715,
+7866,
+31835,
+70697,
+8,
+16477,
+198,
+58200,
+220,
+16,
+26
+]
+],
+"text": "SELECT mechanic\nFROM repairs\nGROUP BY mechanic\nORDER BY SUM(hours) DESC\nLIMIT 1;"
+},
+{
+"kind": "sql",
+"ask": "SQLite table trips(id INTEGER, driver TEXT, town TEXT, vehicle TEXT, distance INTEGER, fuel INTEGER). Write one SQL query. Show the id of every row whose distance is above the average distance of its own vehicle.",
+"share": 1,
+"good": [
+[
+4963,
+887,
+198,
+31193,
+23277,
+198,
+27611,
+6138,
+871,
+320,
+4963,
+71514,
+51649,
+8,
+720,
+4391,
+4393,
+23277,
+259,
+17,
+720,
+4391,
+5401,
+259,
+17,
+70701,
+284,
+23277,
+70701,
+1237
+]
+],
+"text": "SELECT id\nFROM trips\nWHERE distance > (SELECT AVG(distance) \n                   FROM trips t2 \n                   WHERE t2.vehicle = trips.vehicle);"
+},
+{
+"kind": "sql",
+"ask": "SQLite table orders(id INTEGER, customer TEXT, city TEXT, product TEXT, amount INTEGER, price INTEGER). Write one SQL query. Show the id of every row whose price is above the average price of its own city.",
+"share": 1,
+"good": [
+[
+4963,
+887,
+198,
+31193,
+10373,
+198,
+27611,
+3430,
+871,
+320,
+4963,
+71514,
+45846,
+8,
+720,
+2342,
+4393,
+10373,
+297,
+17,
+720,
+2342,
+5401,
+297,
+17,
+27473,
+284,
+10373,
+27473,
+1237
+]
+],
+"text": "SELECT id\nFROM orders\nWHERE price > (SELECT AVG(price) \n               FROM orders o2 \n               WHERE o2.city = orders.city);"
+},
+{
+"kind": "sql",
+"ask": "SQLite table orders(id INTEGER, customer TEXT, city TEXT, product TEXT, amount INTEGER, price INTEGER). Write one SQL query. Show every city that occurs together with at least 3 different values of customer. Column city only.",
+"share": 1,
+"good": [
+[
+4963,
+3363,
+198,
+31193,
+10373,
+198,
+42580,
+7866,
+3363,
+198,
+73339,
+1753,
+24945,
+5549,
+3931,
+46419,
+6130,
+8,
+2669,
+220,
+18,
+26
+]
+],
+"text": "SELECT city\nFROM orders\nGROUP BY city\nHAVING COUNT(DISTINCT customer) >= 3;"
+},
+{
+"kind": "sql",
+"ask": "SQLite table sales(id INTEGER, seller TEXT, region TEXT, item TEXT, units INTEGER, revenue INTEGER). Write one SQL query. Show the 4 values of item with the highest average units. Column item only, highest first.",
+"share": 1,
+"good": [
+[
+4963,
+1537,
+198,
+31193,
+6763,
+198,
+42580,
+7866,
+1537,
+198,
+13715,
+7866,
+71514,
+84165,
+8,
+16477,
+198,
+58200,
+220,
+19,
+26
+]
+],
+"text": "SELECT item\nFROM sales\nGROUP BY item\nORDER BY AVG(units) DESC\nLIMIT 4;"
+},
+{
+"kind": "sql",
+"ask": "SQLite table sales(id INTEGER, seller TEXT, region TEXT, item TEXT, units INTEGER, revenue INTEGER). Write one SQL query. Which values of item have a total units above 40? Show item and the total.",
+"share": 1,
+"good": [
+[
+4963,
+1537,
+11,
+31835,
+84165,
+8,
+5871,
+2860,
+29445,
+198,
+31193,
+6763,
+198,
+42580,
+7866,
+1537,
+198,
+73339,
+1753,
+31835,
+84165,
+8,
+871,
+220,
+1272,
+26
+]
+],
+"text": "SELECT item, SUM(units) AS total_units\nFROM sales\nGROUP BY item\nHAVING SUM(units) > 40;"
+},
+{
+"kind": "sql",
+"ask": "SQLite table trips(id INTEGER, driver TEXT, town TEXT, vehicle TEXT, distance INTEGER, fuel INTEGER). Write one SQL query. Which values of town have a total fuel above 125? Show town and the total.",
+"share": 1,
+"good": [
+[
+4963,
+6424,
+11,
+31835,
+968,
+4088,
+8,
+5871,
+2860,
+766,
+4088,
+198,
+31193,
+23277,
+198,
+42580,
+7866,
+6424,
+198,
+73339,
+1753,
+31835,
+968,
+4088,
+8,
+871,
+220,
+6549,
+26
+]
+],
+"text": "SELECT town, SUM(fuel) AS total_fuel\nFROM trips\nGROUP BY town\nHAVING SUM(fuel) > 125;"
+},
+{
+"kind": "sql",
+"ask": "SQLite table orders(id INTEGER, customer TEXT, city TEXT, product TEXT, amount INTEGER, price INTEGER). Write one SQL query. Show id and the running total of price in the order of id.",
+"share": 1,
+"good": [
+[
+4963,
+887,
+11,
+31835,
+45846,
+8,
+36564,
+320,
+13715,
+7866,
+887,
+8,
+5871,
+4401,
+11017,
+198,
+31193,
+10373,
+198,
+13715,
+7866,
+887,
+26
+]
+],
+"text": "SELECT id, SUM(price) OVER (ORDER BY id) AS running_total\nFROM orders\nORDER BY id;"
+},
+{
+"kind": "sql",
+"ask": "SQLite table sales(id INTEGER, seller TEXT, region TEXT, item TEXT, units INTEGER, revenue INTEGER). Write one SQL query. Show the second largest different value of units.",
+"share": 1,
+"good": [
+[
+4963,
+60186,
+8316,
+198,
+31193,
+6763,
+198,
+13715,
+7866,
+8316,
+16477,
+198,
+58200,
+220,
+16,
+49204,
+220,
+16,
+26
+]
+],
+"text": "SELECT DISTINCT units\nFROM sales\nORDER BY units DESC\nLIMIT 1 OFFSET 1;"
+},
+{
+"kind": "sql",
+"ask": "SQLite table orders(id INTEGER, customer TEXT, city TEXT, product TEXT, amount INTEGER, price INTEGER). Write one SQL query. Show the 3 values of customer with the highest average amount. Column customer only, highest first.",
+"share": 1,
+"good": [
+[
+4963,
+6130,
+198,
+31193,
+10373,
+198,
+42580,
+7866,
+6130,
+198,
+13715,
+7866,
+71514,
+35089,
+8,
+16477,
+198,
+58200,
+220,
+18,
+26
+]
+],
+"text": "SELECT customer\nFROM orders\nGROUP BY customer\nORDER BY AVG(amount) DESC\nLIMIT 3;"
+},
+{
+"kind": "sql",
+"ask": "SQLite table trips(id INTEGER, driver TEXT, town TEXT, vehicle TEXT, distance INTEGER, fuel INTEGER). Write one SQL query. Show every driver that occurs together with at least 2 different values of vehicle. Column driver only.",
+"share": 1,
+"good": [
+[
+4963,
+5696,
+198,
+31193,
+23277,
+198,
+42580,
+7866,
+5696,
+198,
+73339,
+1753,
+24945,
+5549,
+3931,
+46419,
+7458,
+8,
+2669,
+220,
+17,
+26
+]
+],
+"text": "SELECT driver\nFROM trips\nGROUP BY driver\nHAVING COUNT(DISTINCT vehicle) >= 2;"
+},
+{
+"kind": "sql",
+"ask": "SQLite table trips(id INTEGER, driver TEXT, town TEXT, vehicle TEXT, distance INTEGER, fuel INTEGER). Write one SQL query. Show the id of every row whose distance is above the average distance of its own driver.",
+"share": 1,
+"good": [
+[
+4963,
+887,
+198,
+31193,
+23277,
+198,
+27611,
+6138,
+871,
+320,
+4963,
+71514,
+51649,
+8,
+720,
+4391,
+4393,
+23277,
+259,
+17,
+720,
+4391,
+5401,
+259,
+17,
+21491,
+284,
+23277,
+21491,
+1237
+]
+],
+"text": "SELECT id\nFROM trips\nWHERE distance > (SELECT AVG(distance) \n                   FROM trips t2 \n                   WHERE t2.driver = trips.driver);"
+},
+{
+"kind": "sql",
+"ask": "SQLite table trips(id INTEGER, driver TEXT, town TEXT, vehicle TEXT, distance INTEGER, fuel INTEGER). Write one SQL query. Show id and the running total of fuel in the order of id.",
+"share": 1,
+"good": [
+[
+4963,
+887,
+11,
+31835,
+968,
+4088,
+8,
+36564,
+320,
+13715,
+7866,
+887,
+8,
+5871,
+4401,
+11017,
+198,
+31193,
+23277,
+198,
+13715,
+7866,
+887,
+26
+]
+],
+"text": "SELECT id, SUM(fuel) OVER (ORDER BY id) AS running_total\nFROM trips\nORDER BY id;"
+},
+{
+"kind": "sql",
+"ask": "SQLite table orders(id INTEGER, customer TEXT, city TEXT, product TEXT, amount INTEGER, price INTEGER). Write one SQL query. Show the id of every row whose amount is above the average amount of its own product.",
+"share": 1,
+"good": [
+[
+4963,
+887,
+198,
+31193,
+10373,
+198,
+27611,
+3392,
+871,
+320,
+4963,
+71514,
+35089,
+8,
+720,
+338,
+4393,
+10373,
+297,
+17,
+720,
+338,
+5401,
+297,
+17,
+12377,
+284,
+10373,
+12377,
+1237
+]
+],
+"text": "SELECT id\nFROM orders\nWHERE amount > (SELECT AVG(amount) \n                 FROM orders o2 \n                 WHERE o2.product = orders.product);"
+},
+{
+"kind": "regex",
+"ask": "How do I check with a regex that a text consists of one digit, then a slash, then five capital letters, then a colon, then at least one small letter? An example is 7/FFMAH:xh.",
+"share": 1,
+"good": [
+[
+25928,
+67,
+45610,
+32,
+11419,
+15731,
+20,
+92,
+7407,
+64,
+9319,
+66878
+]
+],
+"text": "^\\d/[A-Z]{5}:[a-z]+$"
+},
+{
+"kind": "regex",
+"ask": "How do I check with a regex that a text consists of one or more digits, followed by the ending .mp3 or .xml? An example is 2064.mp3.",
+"share": 1,
+"good": [
+[
+25928,
+67,
+93242,
+13,
+1331,
+18,
+91,
+19362,
+6591,
+15437
+]
+],
+"text": "^\\d+(\\.mp3|\\.xml)$"
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like 12_left.doc: one or more digits, then an underscore, then the word yes or the word left, then the ending .doc or .xml.",
+"share": 1,
+"good": [
+[
+25928,
+67,
+10,
+8526,
+9891,
+91,
+2414,
+10929,
+13127,
+5349,
+91,
+6591,
+15437
+]
+],
+"text": "^\\d+_(yes|left)\\.(doc|xml)$"
+},
+{
+"kind": "regex",
+"ask": "Regex for four digits and the ending .xml or .pdf, nothing before and nothing after. For example 5148.pdf.",
+"share": 1,
+"good": [
+[
+25928,
+67,
+90,
+19,
+11281,
+13127,
+6591,
+91,
+12091,
+15437
+]
+],
+"text": "^\\d{4}\\.(xml|pdf)$"
+},
+{
+"kind": "regex",
+"ask": "Which pattern do I give to re.fullmatch if the text has to be one or more digits, followed by the ending .csv?",
+"share": 1,
+"good": [
+[
+25928,
+67,
+10,
+19362,
+18596,
+3
+]
+],
+"text": "^\\d+\\.csv$"
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: LBM/IYF. So three capital letters, then a slash, then three capital letters. What is the regular expression?",
+"share": 1,
+"good": [
+[
+28836,
+32,
+11419,
+15731,
+18,
+92,
+4844,
+58,
+32,
+11419,
+15731,
+18,
+32816
+]
+],
+"text": "^[A-Z]{3}\\/[A-Z]{3}$"
+},
+{
+"kind": "regex",
+"ask": "Regex for one digit, then a dot, then two small letters, then the ending .pdf, nothing before and nothing after. For example 7.tl.pdf.",
+"share": 1,
+"good": [
+[
+25928,
+67,
+19362,
+70835,
+64,
+9319,
+15731,
+17,
+11281,
+13,
+12091,
+3
+]
+],
+"text": "^\\d\\.+[a-z]{2}\\.pdf$"
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: gf.mp3. So at least one small letter and at the end the ending .mp3. What is the regular expression?",
+"share": 1,
+"good": [
+[
+28836,
+64,
+9319,
+7727,
+19362,
+1331,
+18,
+3
+]
+],
+"text": "^[a-z]+\\.mp3$"
+},
+{
+"kind": "regex",
+"ask": "Which pattern do I give to re.fullmatch if the text has to be six small letters, followed by a hyphen, followed by one or more digits, followed by a slash, followed by the letters FJW?",
+"share": 1,
+"good": [
+[
+28836,
+64,
+9319,
+15731,
+21,
+20312,
+59,
+67,
+10,
+4844,
+37,
+41,
+54,
+3
+]
+],
+"text": "^[a-z]{6}-\\d+\\/FJW$"
+},
+{
+"kind": "regex",
+"ask": "Which pattern do I give to re.fullmatch if the text has to be three small letters, then a space, then the letters LSH?",
+"share": 1,
+"good": [
+[
+28836,
+64,
+9319,
+15731,
+18,
+92,
+1144,
+86,
+9,
+7416,
+39,
+3
+]
+],
+"text": "^[a-z]{3} \\w*LSH$"
+},
+{
+"kind": "regex",
+"ask": "Which pattern do I give to re.fullmatch if the text has to be two capital letters, a hyphen, a capital letter and at the end the ending .doc or .csv?",
+"share": 1,
+"good": [
+[
+28836,
+32,
+11419,
+15731,
+17,
+20312,
+58,
+32,
+11419,
+18444,
+13127,
+5349,
+91,
+18596,
+15437
+]
+],
+"text": "^[A-Z]{2}-[A-Z]\\.(doc|csv)$"
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like zely.mp3: four small letters and at the end the ending .mp3.",
+"share": 1,
+"good": [
+[
+28836,
+64,
+9319,
+15731,
+19,
+11281,
+13127,
+1331,
+18,
+15437
+]
+],
+"text": "^[a-z]{4}\\.(mp3)$"
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: KYA.pdf. So the letters KYA, followed by the ending .pdf or .gif. What is the regular expression?",
+"share": 1,
+"good": [
+[
+28836,
+32,
+11419,
+15731,
+18,
+11281,
+13127,
+12091,
+91,
+34286,
+15437
+]
+],
+"text": "^[A-Z]{3}\\.(pdf|gif)$"
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: 9 73.doc. So one digit, a space, one to three digits and at the end the ending .doc. What is the regular expression?",
+"share": 1,
+"good": [
+[
+25928,
+67,
+510,
+15,
+12,
+24,
+15731,
+16,
+11,
+18,
+11281,
+13,
+5349,
+3
+]
+],
+"text": "^\\d [0-9]{1,3}\\.doc$"
+},
+{
+"kind": "regex",
+"ask": "Regex for five small letters, a colon and at the end one to three digits, nothing before and nothing after. For example jgjvt:1.",
+"share": 1,
+"good": [
+[
+28836,
+64,
+9319,
+15731,
+20,
+92,
+7407,
+15,
+12,
+24,
+15731,
+16,
+11,
+18,
+32816
+]
+],
+"text": "^[a-z]{5}:[0-9]{1,3}$"
+},
+{
+"kind": "regex",
+"ask": "Which pattern do I give to re.fullmatch if the text has to be six capital letters and at the end the ending .xml?",
+"share": 1,
+"good": [
+[
+28836,
+32,
+11419,
+15731,
+21,
+11281,
+13,
+6591,
+3
+]
+],
+"text": "^[A-Z]{6}\\.xml$"
+},
+{
+"kind": "regex",
+"ask": "Which pattern do I give to re.fullmatch if the text has to be three small letters, followed by a colon, followed by a capital letter?",
+"share": 1,
+"good": [
+[
+28836,
+64,
+9319,
+15731,
+18,
+92,
+7407,
+32,
+11419,
+95380
+]
+],
+"text": "^[a-z]{3}:[A-Z]$"
+},
+{
+"kind": "regex",
+"ask": "Regex for the letters ZMX, followed by a space, followed by the letters ZMX, nothing before and nothing after. For example ZMX ZMX.",
+"share": 1,
+"good": [
+[
+13571,
+57,
+30523,
+10929,
+82,
+13666,
+57,
+30523,
+15437
+]
+],
+"text": "^(ZMX)\\s+(ZMX)$"
+},
+{
+"kind": "regex",
+"ask": "How do I check with a regex that a text consists of one to three digits and the ending .mp3 or .csv? An example is 0.csv.",
+"share": 1,
+"good": [
+[
+25928,
+67,
+90,
+16,
+11,
+18,
+92,
+11781,
+13,
+1331,
+18,
+91,
+19362,
+18596,
+15437
+]
+],
+"text": "^\\d{1,3}(\\.mp3|\\.csv)$"
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like 467-966: three digits, a hyphen and at the end three digits.",
+"share": 1,
+"good": [
+[
+25928,
+67,
+90,
+18,
+20312,
+59,
+67,
+90,
+18,
+32816
+]
+],
+"text": "^\\d{3}-\\d{3}$"
+},
+{
+"kind": "regex",
+"ask": "Which pattern do I give to re.fullmatch if the text has to be the word left or the word right, followed by the ending .mp3 or .xml?",
+"share": 1,
+"good": [
+[
+13571,
+2414,
+91,
+1315,
+10929,
+13127,
+1331,
+18,
+91,
+6591,
+15437
+]
+],
+"text": "^(left|right)\\.(mp3|xml)$"
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: 52/tdoox.zip. So two digits, a slash, at least one small letter and the ending .zip or .xml. What is the regular expression?",
+"share": 1,
+"good": [
+[
+28836,
+15,
+12,
+24,
+15731,
+17,
+4572,
+58,
+64,
+9319,
+7727,
+11781,
+13,
+10169,
+91,
+19362,
+6591,
+15437
+]
+],
+"text": "^[0-9]{2}/[a-z]+(\\.zip|\\.xml)$"
+},
+{
+"kind": "regex",
+"ask": "How do I check with a regex that a text consists of the word left or the word south, followed by the ending .csv? An example is south.csv.",
+"share": 1,
+"good": [
+[
+13571,
+2414,
+91,
+67584,
+10929,
+13,
+18596,
+3
+]
+],
+"text": "^(left|south)\\.csv$"
+},
+{
+"kind": "regex",
+"ask": "Regex for one or more digits, followed by a space, followed by one digit, nothing before and nothing after. For example 292 0.",
+"share": 1,
+"good": [
+[
+25928,
+67,
+10,
+1144,
+67,
+3
+]
+],
+"text": "^\\d+ \\d$"
+},
+{
+"kind": "regex",
+"ask": "Regex for one or more digits, followed by the ending .csv, nothing before and nothing after. For example 7395.csv.",
+"share": 1,
+"good": [
+[
+25928,
+67,
+10,
+19362,
+18596,
+3
+]
+],
+"text": "^\\d+\\.csv$"
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: 23640/Y.55589. So five digits, followed by a slash, followed by a capital letter, followed by a dot, followed by five digits. What is the regular expression?",
+"share": 1,
+"good": [
+[
+28836,
+15,
+12,
+24,
+15731,
+20,
+92,
+78635,
+32,
+11419,
+18444,
+8032,
+15,
+12,
+24,
+15731,
+20,
+5525,
+3
+]
+],
+"text": "^[0-9]{5}(/[A-Z]\\.[0-9]{5})$"
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like bk.doc: at least one small letter and the ending .doc.",
+"share": 1,
+"good": [
+[
+28836,
+64,
+9319,
+7727,
+19362,
+5349,
+3
+]
+],
+"text": "^[a-z]+\\.doc$"
+},
+{
+"kind": "regex",
+"ask": "Regex for two capital letters, then the ending .csv, nothing before and nothing after. For example BI.csv.",
+"share": 1,
+"good": [
+[
+28836,
+32,
+11419,
+15731,
+17,
+11281,
+13,
+18596,
+3
+]
+],
+"text": "^[A-Z]{2}\\.csv$"
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like rmg.mp3: at least one small letter, followed by the ending .mp3.",
+"share": 1,
+"good": [
+[
+28836,
+64,
+9319,
+7727,
+19362,
+1331,
+18,
+3
+]
+],
+"text": "^[a-z]+\\.mp3$"
+},
+{
+"kind": "regex",
+"ask": "Which pattern do I give to re.fullmatch if the text has to be at least one small letter, then the ending .pdf or .xml?",
+"share": 1,
+"good": [
+[
+28836,
+64,
+9319,
+7727,
+11781,
+13,
+12091,
+91,
+19362,
+6591,
+15437
+]
+],
+"text": "^[a-z]+(\\.pdf|\\.xml)$"
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: 6/N. So one digit, followed by a slash, followed by a capital letter. What is the regular expression?",
+"share": 1,
+"good": [
+[
+28836,
+15,
+12,
+24,
+7727,
+45610,
+32,
+11419,
+95380
+]
+],
+"text": "^[0-9]+/[A-Z]$"
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: 727-83979. So one to three digits, then a hyphen, then five digits. What is the regular expression?",
+"share": 1,
+"good": [
+[
+25928,
+67,
+90,
+16,
+11,
+18,
+20312,
+59,
+67,
+90,
+20,
+32816
+]
+],
+"text": "^\\d{1,3}-\\d{5}$"
+},
+{
+"kind": "regex",
+"ask": "How do I check with a regex that a text consists of three capital letters, a dot and one digit? An example is FJU.6.",
+"share": 1,
+"good": [
+[
+28836,
+32,
+11419,
+15731,
+18,
+89095,
+15,
+12,
+24,
+95380
+]
+],
+"text": "^[A-Z]{3}\\.[0-9]$"
+},
+{
+"kind": "regex",
+"ask": "Regex for one or more digits, then the ending .csv or .pdf, nothing before and nothing after. For example 06.csv.",
+"share": 1,
+"good": [
+[
+25928,
+67,
+93242,
+13,
+18596,
+91,
+19362,
+12091,
+15437
+]
+],
+"text": "^\\d+(\\.csv|\\.pdf)$"
+},
+{
+"kind": "regex",
+"ask": "How do I check with a regex that a text consists of a capital letter, followed by a hyphen, followed by one to three digits? An example is U-67.",
+"share": 1,
+"good": [
+[
+28836,
+32,
+11419,
+11958,
+59,
+67,
+90,
+16,
+11,
+18,
+32816
+]
+],
+"text": "^[A-Z]-\\d{1,3}$"
+},
+{
+"kind": "regex",
+"ask": "How do I check with a regex that a text consists of one digit, then an underscore, then a capital letter? An example is 4_V.",
+"share": 1,
+"good": [
+[
+25928,
+67,
+12147,
+32,
+11419,
+95380
+]
+],
+"text": "^\\d_[A-Z]$"
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: P.csv. So a capital letter and the ending .csv or .gif. What is the regular expression?",
+"share": 1,
+"good": [
+[
+28836,
+32,
+11419,
+18444,
+13127,
+18596,
+91,
+34286,
+15437
+]
+],
+"text": "^[A-Z]\\.(csv|gif)$"
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: 218_CDU. So one or more digits, followed by an underscore, followed by the letters CDU. What is the regular expression?",
+"share": 1,
+"good": [
+[
+25928,
+67,
+10,
+8526,
+6620,
+52,
+15437
+]
+],
+"text": "^\\d+_(CDU)$"
+},
+{
+"kind": "regex",
+"ask": "How do I check with a regex that a text consists of one digit, then the ending .pdf? An example is 6.pdf.",
+"share": 1,
+"good": [
+[
+25928,
+67,
+19362,
+12091,
+3
+]
+],
+"text": "^\\d\\.pdf$"
+},
+{
+"kind": "regex",
+"ask": "Write a regular expression (Python) that matches a whole string made of: two to four capital letters, then a dot, then exactly 4 digits.",
+"share": 1,
+"good": [
+[
+28836,
+32,
+11419,
+15731,
+17,
+11,
+19,
+89095,
+15,
+12,
+24,
+15731,
+19,
+32816
+]
+],
+"text": "^[A-Z]{2,4}\\.[0-9]{4}$"
+},
+{
+"kind": "regex",
+"ask": "Write a regular expression (Python) that matches a whole string made of: a hash sign, then one or more small letters, then one vowel (a, e, i, o or u).",
+"share": 1,
+"good": [
+[
+61,
+2,
+2625,
+64,
+9319,
+7727,
+6758,
+6043,
+99355,
+95380
+]
+],
+"text": "^#([a-z]+)[aeiou]$"
+},
+{
+"kind": "regex",
+"ask": "Give a Python regex for strings that consist of one capital letter, then a hyphen, then exactly 4 digits.",
+"share": 1,
+"good": [
+[
+28836,
+32,
+11419,
+11958,
+58,
+15,
+12,
+24,
+15731,
+19,
+32816
+]
+],
+"text": "^[A-Z]-[0-9]{4}$"
+},
+{
+"kind": "regex",
+"ask": "Write a regular expression (Python) that matches a whole string made of: one capital letter, then exactly 5 digits, then one vowel (a, e, i, o or u), then either 'cat' or 'dog', then a hyphen.",
+"share": 1,
+"good": [
+[
+28836,
+32,
+11419,
+18444,
+67,
+90,
+20,
+44489,
+6043,
+99355,
+9725,
+4719,
+91,
+18964,
+7435,
+3
+]
+],
+"text": "^[A-Z]\\d{5}[aeiou](cat|dog)-$"
+},
+{
+"kind": "regex",
+"ask": "Write a regular expression (Python) that matches a whole string made of: one or more small letters, then exactly 6 digits, then a hash sign, then two to four capital letters.",
+"share": 1,
+"good": [
+[
+28836,
+64,
+9319,
+7727,
+58,
+15,
+12,
+24,
+15731,
+21,
+92,
+13657,
+32,
+11419,
+15731,
+17,
+11,
+19,
+32816
+]
+],
+"text": "^[a-z]+[0-9]{6}#[A-Z]{2,4}$"
+},
+{
+"kind": "regex",
+"ask": "Write a regular expression (Python) that matches a whole string made of: a hash sign, then a dot, then an optional plus sign, then either 'cat' or 'dog'.",
+"share": 1,
+"good": [
+[
+61,
+2,
+19362,
+93242,
+10,
+12106,
+7,
+4719,
+91,
+18964,
+15437
+]
+],
+"text": "^#\\.+(\\+)?(cat|dog)$"
+},
+{
+"kind": "regex",
+"ask": "Write a regular expression (Python) that matches a whole string made of: a hyphen, then one or more small letters, then a hyphen.",
+"share": 1,
+"good": [
+[
+50409,
+2625,
+64,
+9319,
+7727,
+7435,
+3
+]
+],
+"text": "^-([a-z]+)-$"
+},
+{
+"kind": "regex",
+"ask": "Write a regular expression (Python) that matches a whole string made of: two to four capital letters, then either 'cat' or 'dog', then one or more small letters.",
+"share": 1,
+"good": [
+[
+28836,
+32,
+11419,
+15731,
+17,
+11,
+19,
+26628,
+4719,
+91,
+18964,
+6758,
+64,
+9319,
+66878
+]
+],
+"text": "^[A-Z]{2,4}(cat|dog)[a-z]+$"
+},
+{
+"kind": "regex",
+"ask": "Write a regular expression (Python) that matches a whole string made of: either 'cat' or 'dog', then an optional plus sign, then one or more small letters, then a hash sign.",
+"share": 1,
+"good": [
+[
+13571,
+4719,
+91,
+18964,
+10929,
+10,
+61864,
+64,
+9319,
+7727,
+49177
+]
+],
+"text": "^(cat|dog)\\+?[a-z]+#$"
+},
+{
+"kind": "cron",
+"ask": "What are the five cron fields for every 2 minutes?",
+"share": 1,
+"good": [
+[
+1850,
+17,
+353,
+353,
+353,
+353
+]
+],
+"text": "*/2 * * * *"
+},
+{
+"kind": "cron",
+"ask": "Cron: every hour at minute 20.",
+"share": 1,
+"good": [
+[
+508,
+353,
+353,
+353,
+353
+]
+],
+"text": "20 * * * *"
+},
+{
+"kind": "cron",
+"ask": "Cron: on working days at ten o'clock in the evening.",
+"share": 1,
+"good": [
+[
+15,
+220,
+1313,
+353,
+353,
+220,
+16,
+12,
+20
+]
+],
+"text": "0 22 * * 1-5"
+},
+{
+"kind": "cron",
+"ask": "How do I tell cron to start something every 20 minutes between 9 and 21 o'clock on working days?",
+"share": 1,
+"good": [
+[
+1850,
+508,
+220,
+24,
+12,
+1691,
+353,
+353,
+220,
+16,
+12,
+20
+]
+],
+"text": "*/20 9-21 * * 1-5"
+},
+{
+"kind": "cron",
+"ask": "My report has to go out at 9:20 every day in July. What do I write in the crontab?",
+"share": 1,
+"good": [
+[
+508,
+220,
+24,
+353,
+220,
+22,
+353
+]
+],
+"text": "20 9 * 7 *"
+},
+{
+"kind": "cron",
+"ask": "Cron: once an hour, 10 minutes after the full hour.",
+"share": 1,
+"good": [
+[
+605,
+353,
+353,
+353,
+353
+]
+],
+"text": "10 * * * *"
+},
+{
+"kind": "cron",
+"ask": "How do I tell cron to start something every 10 minutes?",
+"share": 1,
+"good": [
+[
+1850,
+605,
+353,
+353,
+353,
+353
+]
+],
+"text": "*/10 * * * *"
+},
+{
+"kind": "cron",
+"ask": "I want a reminder at half past one in the afternoon on the first day of each month. Which cron schedule is that?",
+"share": 1,
+"good": [
+[
+966,
+220,
+1032,
+220,
+16,
+353,
+353
+]
+],
+"text": "30 13 1 * *"
+},
+{
+"kind": "cron",
+"ask": "Run it every hour at minute 10: what is the cron line?",
+"share": 1,
+"good": [
+[
+605,
+353,
+353,
+353,
+353
+]
+],
+"text": "10 * * * *"
+},
+{
+"kind": "cron",
+"ask": "I want a reminder every 2 minutes, day and night. Which cron schedule is that?",
+"share": 1,
+"good": [
+[
+1850,
+17,
+353,
+353,
+353,
+353
+]
+],
+"text": "*/2 * * * *"
+},
+{
+"kind": "cron",
+"ask": "Cron: every 10 minutes between 8 and 17 o'clock on working days.",
+"share": 1,
+"good": [
+[
+1850,
+605,
+220,
+23,
+12,
+1114,
+353,
+353,
+220,
+16,
+12,
+20
+]
+],
+"text": "*/10 8-17 * * 1-5"
+},
+{
+"kind": "cron",
+"ask": "How do I tell cron to start something every half hour?",
+"share": 1,
+"good": [
+[
+1850,
+966,
+353,
+353,
+353,
+353
+]
+],
+"text": "*/30 * * * *"
+},
+{
+"kind": "cron",
+"ask": "Cron: four times an hour, every fifteen minutes.",
+"share": 1,
+"good": [
+[
+1850,
+868,
+353,
+353,
+353,
+353
+]
+],
+"text": "*/15 * * * *"
+},
+{
+"kind": "cron",
+"ask": "What are the five cron fields for every Sunday, Tuesday and Saturday at 11:50?",
+"share": 1,
+"good": [
+[
+1135,
+220,
+806,
+353,
+353,
+220,
+15,
+11,
+17,
+11,
+21
+]
+],
+"text": "50 11 * * 0,2,6"
+},
+{
+"kind": "cron",
+"ask": "Crontab entry for a job twice an hour, on the full and the half hour, please.",
+"share": 1,
+"good": [
+[
+1850,
+966,
+353,
+353,
+353,
+353
+]
+],
+"text": "*/30 * * * *"
+},
+{
+"kind": "cron",
+"ask": "Run it every 2 minutes: what is the cron line?",
+"share": 1,
+"good": [
+[
+1850,
+17,
+353,
+353,
+353,
+353
+]
+],
+"text": "*/2 * * * *"
+},
+{
+"kind": "cron",
+"ask": "How do I tell cron to start something every hour at minute 5?",
+"share": 1,
+"good": [
+[
+20,
+353,
+353,
+353,
+353
+]
+],
+"text": "5 * * * *"
+},
+{
+"kind": "cron",
+"ask": "Crontab entry for a job every half hour, please.",
+"share": 1,
+"good": [
+[
+1850,
+966,
+353,
+353,
+353,
+353
+]
+],
+"text": "*/30 * * * *"
+},
+{
+"kind": "cron",
+"ask": "What are the five cron fields for from Monday to Saturday at 0:55?",
+"share": 1,
+"good": [
+[
+2131,
+220,
+15,
+353,
+353,
+220,
+16,
+12,
+21
+]
+],
+"text": "55 0 * * 1-6"
+},
+{
+"kind": "cron",
+"ask": "What are the five cron fields for at four o'clock at night every day in February?",
+"share": 1,
+"good": [
+[
+15,
+220,
+19,
+353,
+220,
+17,
+353
+]
+],
+"text": "0 4 * 2 *"
+},
+{
+"kind": "cron",
+"ask": "How do I tell cron to start something once an hour, 20 minutes after the full hour?",
+"share": 1,
+"good": [
+[
+508,
+353,
+353,
+353,
+353
+]
+],
+"text": "20 * * * *"
+},
+{
+"kind": "cron",
+"ask": "How do I tell cron to start something every 10 minutes between 6 and 14 o'clock on working days?",
+"share": 1,
+"good": [
+[
+1850,
+605,
+220,
+21,
+12,
+975,
+353,
+353,
+220,
+16,
+12,
+20
+]
+],
+"text": "*/10 6-14 * * 1-5"
+},
+{
+"kind": "cron",
+"ask": "Cron: once a year, on 25 November at half past seven in the evening.",
+"share": 1,
+"good": [
+[
+966,
+220,
+777,
+220,
+914,
+220,
+806,
+353
+]
+],
+"text": "30 19 25 11 *"
+},
+{
+"kind": "cron",
+"ask": "Crontab entry for a job at five past eight in the morning on the first day of each month, please.",
+"share": 1,
+"good": [
+[
+20,
+220,
+23,
+220,
+16,
+353,
+353
+]
+],
+"text": "5 8 1 * *"
+},
+{
+"kind": "cron",
+"ask": "Crontab entry for a job every 6 hours, always on the full hour, please.",
+"share": 1,
+"good": [
+[
+15,
+642,
+21,
+353,
+353,
+353
+]
+],
+"text": "0 */6 * * *"
+},
+{
+"kind": "cron",
+"ask": "Cron: once an hour, 40 minutes after the full hour.",
+"share": 1,
+"good": [
+[
+1272,
+353,
+353,
+353,
+353
+]
+],
+"text": "40 * * * *"
+},
+{
+"kind": "cron",
+"ask": "Cron: once a year, on 24 January at twenty past eight in the morning.",
+"share": 1,
+"good": [
+[
+508,
+220,
+23,
+220,
+1187,
+220,
+16,
+353
+]
+],
+"text": "20 8 24 1 *"
+},
+{
+"kind": "cron",
+"ask": "Run it once a month, on day 16, at 9:10: what is the cron line?",
+"share": 1,
+"good": [
+[
+605,
+220,
+24,
+220,
+845,
+353,
+353
+]
+],
+"text": "10 9 16 * *"
+},
+{
+"kind": "cron",
+"ask": "How do I tell cron to start something every hour at minute 55?",
+"share": 1,
+"good": [
+[
+2131,
+353,
+353,
+353,
+353
+]
+],
+"text": "55 * * * *"
+},
+{
+"kind": "cron",
+"ask": "Cron: every 2 hours, always on the full hour.",
+"share": 1,
+"good": [
+[
+15,
+642,
+17,
+353,
+353,
+353
+]
+],
+"text": "0 */2 * * *"
+},
+{
+"kind": "cron",
+"ask": "Cron: every 5 minutes between 8 and 18 o'clock on working days.",
+"share": 1,
+"good": [
+[
+1850,
+20,
+220,
+23,
+12,
+972,
+353,
+353,
+220,
+16,
+12,
+20
+]
+],
+"text": "*/5 8-18 * * 1-5"
+},
+{
+"kind": "cron",
+"ask": "How do I tell cron to start something at 12:50, but not on Saturday or Sunday?",
+"share": 1,
+"good": [
+[
+1135,
+220,
+717,
+353,
+353,
+220,
+16,
+12,
+20
+]
+],
+"text": "50 12 * * 1-5"
+},
+{
+"kind": "cron",
+"ask": "Crontab entry for a job every half hour from 6 to 15 o'clock, Monday to Friday, please.",
+"share": 1,
+"good": [
+[
+1850,
+966,
+220,
+21,
+12,
+868,
+353,
+353,
+220,
+16,
+12,
+20
+]
+],
+"text": "*/30 6-15 * * 1-5"
+},
+{
+"kind": "cron",
+"ask": "Run it 40 minutes past every full hour: what is the cron line?",
+"share": 1,
+"good": [
+[
+1272,
+353,
+353,
+353,
+353
+]
+],
+"text": "40 * * * *"
+},
+{
+"kind": "cron",
+"ask": "Write a cron schedule (five fields) for a job that runs at minute 15 of every 2nd hour, starting at midnight.",
+"share": 1,
+"good": [
+[
+868,
+220,
+15,
+14,
+17,
+353,
+353,
+353
+]
+],
+"text": "15 0/2 * * *"
+},
+{
+"kind": "cron",
+"ask": "Write a cron schedule (five fields) for a job that runs at minute 30 of every 6th hour, starting at midnight.",
+"share": 1,
+"good": [
+[
+966,
+220,
+15,
+14,
+21,
+353,
+353,
+353
+]
+],
+"text": "30 0/6 * * *"
+},
+{
+"kind": "cron",
+"ask": "Give the cron expression with five fields for: at minute 45 of every 3rd hour, starting at midnight.",
+"share": 1,
+"good": [
+[
+1774,
+220,
+15,
+14,
+18,
+353,
+353,
+353
+]
+],
+"text": "45 0/3 * * *"
+},
+{
+"kind": "cron",
+"ask": "Give the cron expression with five fields for: every 20 minutes during the hours from 9 to 15 on weekdays (Monday to Friday).",
+"share": 1,
+"good": [
+[
+1850,
+508,
+220,
+24,
+12,
+868,
+353,
+353,
+220,
+16,
+12,
+20
+]
+],
+"text": "*/20 9-15 * * 1-5"
+},
+{
+"kind": "cron",
+"ask": "Give the cron expression with five fields for: at minute 20 of every 3rd hour, starting at midnight.",
+"share": 1,
+"good": [
+[
+508,
+220,
+15,
+14,
+18,
+353,
+353,
+353
+]
+],
+"text": "20 0/3 * * *"
+},
+{
+"kind": "cron",
+"ask": "Give the cron expression with five fields for: at 8:45 on weekends (Saturday and Sunday).",
+"share": 1,
+"good": [
+[
+1774,
+220,
+23,
+353,
+353,
+220,
+15,
+11,
+21
+]
+],
+"text": "45 8 * * 0,6"
+},
+{
+"kind": "cron",
+"ask": "Write a cron schedule (five fields) for a job that runs every 10 minutes during the hours from 6 to 14 on weekdays (Monday to Friday).",
+"share": 1,
+"good": [
+[
+1850,
+605,
+220,
+21,
+12,
+975,
+353,
+353,
+220,
+16,
+12,
+20
+]
+],
+"text": "*/10 6-14 * * 1-5"
+},
+{
+"kind": "cron",
+"ask": "Write a cron schedule (five fields) for a job that runs at 22:10 on weekends (Saturday and Sunday).",
+"share": 1,
+"good": [
+[
+605,
+220,
+1313,
+353,
+353,
+220,
+15,
+11,
+21
+]
+],
+"text": "10 22 * * 0,6"
+},
+{
+"kind": "cron",
+"ask": "Give the cron expression with five fields for: every 5 minutes during the hours from 8 to 14 on weekdays (Monday to Friday).",
+"share": 1,
+"good": [
+[
+1850,
+20,
+220,
+23,
+12,
+975,
+353,
+353,
+220,
+16,
+12,
+20
+]
+],
+"text": "*/5 8-14 * * 1-5"
+},
+{
+"kind": "cron",
+"ask": "Write a cron schedule (five fields) for a job that runs at 13:10 on the first day of every 6th month, starting in January.",
+"share": 1,
+"good": [
+[
+605,
+220,
+1032,
+220,
+16,
+220,
+16,
+11,
+22,
+353
+]
+],
+"text": "10 13 1 1,7 *"
+},
+{
+"kind": "cron",
+"ask": "Give the cron expression with five fields for: at 6:00 on day 8 of every month.",
+"share": 1,
+"good": [
+[
+15,
+220,
+21,
+220,
+23,
+353,
+353
+]
+],
+"text": "0 6 8 * *"
+},
+{
+"kind": "cron",
+"ask": "Write a cron schedule (five fields) for a job that runs at 10:20 on weekends (Saturday and Sunday).",
+"share": 1,
+"good": [
+[
+508,
+220,
+605,
+353,
+353,
+220,
+15,
+11,
+21
+]
+],
+"text": "20 10 * * 0,6"
+},
+{
+"kind": "strftime",
+"ask": "Which format string belongs to the output 10/22/2006 in Python's strftime?",
+"share": 1,
+"good": [
+[
+55235,
+12915,
+67,
+12915,
+56
+]
+],
+"text": "%m/%d/%Y"
+},
+{
+"kind": "strftime",
+"ask": "strftime pattern for '1154', please.",
+"share": 1,
+"good": [
+[
+77931,
+79417
+]
+],
+"text": "%H%M"
+},
+{
+"kind": "strftime",
+"ask": "Which format string do I give to strftime so that 1 February 2021 at 20:35:55 looks like this: February 2021",
+"share": 1,
+"good": [
+[
+50257,
+1034,
+56
+]
+],
+"text": "%B %Y"
+},
+{
+"kind": "strftime",
+"ask": "It is 18 December 2004, 20:01:19. How do I get the text '20.01' with strftime?",
+"share": 1,
+"good": [
+[
+77931,
+23253,
+44
+]
+],
+"text": "%H.%M"
+},
+{
+"kind": "strftime",
+"ask": "I want Python to print '03/02/2009' for 2 March 2009, 16:39:40. Which strftime format is that?",
+"share": 1,
+"good": [
+[
+55235,
+12915,
+67,
+12915,
+56
+]
+],
+"text": "%m/%d/%Y"
+},
+{
+"kind": "strftime",
+"ask": "strftime pattern for '2025/09 at 0806', please.",
+"share": 1,
+"good": [
+[
+4,
+56,
+12915,
+76,
+520,
+1034,
+39,
+79417
+]
+],
+"text": "%Y/%m at %H%M"
+},
+{
+"kind": "strftime",
+"ask": "How do I make strftime write something like Sep 23?",
+"share": 1,
+"good": [
+[
+4,
+65,
+1034,
+67
+]
+],
+"text": "%b %d"
+},
+{
+"kind": "strftime",
+"ask": "Which format string do I give to strftime so that 13 September 2015 at 02:24:41 looks like this: 13.09.15",
+"share": 1,
+"good": [
+[
+15185,
+23253,
+76,
+23253,
+88
+]
+],
+"text": "%d.%m.%y"
+},
+{
+"kind": "strftime",
+"ask": "I want Python to print '13 Apr 2008 02:49 PM' for 13 April 2008, 14:49:33. Which strftime format is that?",
+"share": 1,
+"good": [
+[
+15185,
+1034,
+65,
+1034,
+56,
+1034,
+40,
+7685,
+44,
+1034,
+79
+]
+],
+"text": "%d %b %Y %I:%M %p"
+},
+{
+"kind": "strftime",
+"ask": "Which format string belongs to the output 16 April 2009 15:36 in Python's strftime?",
+"share": 1,
+"good": [
+[
+15185,
+1034,
+33,
+1034,
+56,
+1034,
+39,
+7685,
+44
+]
+],
+"text": "%d %B %Y %H:%M"
+},
+{
+"kind": "strftime",
+"ask": "Which format string belongs to the output 13:51 in Python's strftime?",
+"share": 1,
+"good": [
+[
+77931,
+7685,
+44
+]
+],
+"text": "%H:%M"
+},
+{
+"kind": "strftime",
+"ask": "It is 28 February 2001, 22:11:06. How do I get the text '2211 on Feb 28' with strftime?",
+"share": 1,
+"good": [
+[
+77931,
+79417,
+389,
+1034,
+65,
+1034,
+67
+]
+],
+"text": "%H%M on %b %d"
+},
+{
+"kind": "strftime",
+"ask": "I want Python to print '06/02/2018 05:16 PM' for 2 June 2018, 17:16:54. Which strftime format is that?",
+"share": 1,
+"good": [
+[
+55235,
+12915,
+67,
+12915,
+56,
+1034,
+40,
+7685,
+44,
+1034,
+79
+]
+],
+"text": "%m/%d/%Y %I:%M %p"
+},
+{
+"kind": "strftime",
+"ask": "Which format string do I give to strftime so that 28 November 2001 at 17:23:12 looks like this: 2001/11 at 17:23:12",
+"share": 1,
+"good": [
+[
+4,
+56,
+12915,
+76,
+520,
+1034,
+39,
+7685,
+44,
+7685,
+50
+]
+],
+"text": "%Y/%m at %H:%M:%S"
+},
+{
+"kind": "strftime",
+"ask": "Which format string do I give to strftime so that 4 July 2016 at 21:25:28 looks like this: 21:25:28",
+"share": 1,
+"good": [
+[
+77931,
+7685,
+44,
+7685,
+50
+]
+],
+"text": "%H:%M:%S"
+},
+{
+"kind": "strftime",
+"ask": "It is 1 October 2026, 20:44:13. How do I get the text '20261001' with strftime?",
+"share": 1,
+"good": [
+[
+4,
+56,
+55235,
+15185
+]
+],
+"text": "%Y%m%d"
+},
+{
+"kind": "strftime",
+"ask": "Which format string belongs to the output 16:19 in Python's strftime?",
+"share": 1,
+"good": [
+[
+77931,
+7685,
+44
+]
+],
+"text": "%H:%M"
+},
+{
+"kind": "strftime",
+"ask": "How do I make strftime write something like 03h52?",
+"share": 1,
+"good": [
+[
+77931,
+71,
+79417
+]
+],
+"text": "%Hh%M"
+},
+{
+"kind": "strftime",
+"ask": "Python: d is datetime(2004, 7, 14, 18, 39, 58). Write the strftime format string that turns d into 'Wednesday, July.2004, 18:39:58'.",
+"share": 1,
+"good": [
+[
+53685,
+11,
+1034,
+33,
+23253,
+56,
+11,
+1034,
+39,
+7685,
+44,
+7685,
+50
+]
+],
+"text": "%A, %B.%Y, %H:%M:%S"
+},
+{
+"kind": "strftime",
+"ask": "In Python, d = datetime(2025, 3, 13, 15, 56, 44). Which format string for d.strftime gives 'Mar 2025, 03 PM'?",
+"share": 1,
+"good": [
+[
+4,
+65,
+1034,
+56,
+11,
+1034,
+40,
+1034,
+79
+]
+],
+"text": "%b %Y, %I %p"
+},
+{
+"kind": "strftime",
+"ask": "In Python, d = datetime(2006, 10, 13, 19, 33, 38). Which format string for d.strftime gives '06/286 07 PM'?",
+"share": 1,
+"good": [
+[
+4,
+88,
+12915,
+73,
+1034,
+40,
+1034,
+79
+]
+],
+"text": "%y/%j %I %p"
+},
+{
+"kind": "strftime",
+"ask": "Python: d is datetime(2026, 2, 28, 23, 39, 55). Write the strftime format string that turns d into 'February/2026 (Saturday)_2339'.",
+"share": 1,
+"good": [
+[
+50257,
+12915,
+56,
+13764,
+32,
+8,
+19213,
+39,
+79417
+]
+],
+"text": "%B/%Y (%A)_%H%M"
+},
+{
+"kind": "strftime",
+"ask": "In Python, d = datetime(2007, 4, 23, 18, 46, 31). Which format string for d.strftime gives 'April.07, 06:46 PM'?",
+"share": 1,
+"good": [
+[
+50257,
+23253,
+88,
+11,
+1034,
+40,
+7685,
+44,
+1034,
+79
+]
+],
+"text": "%B.%y, %I:%M %p"
+},
+{
+"kind": "strftime",
+"ask": "Python: d is datetime(2005, 11, 22, 23, 52, 56). Write the strftime format string that turns d into '11.22.05, 11:52 PM'.",
+"share": 1,
+"good": [
+[
+55235,
+23253,
+67,
+23253,
+88,
+11,
+1034,
+40,
+7685,
+44,
+1034,
+79
+]
+],
+"text": "%m.%d.%y, %I:%M %p"
+},
+{
+"kind": "strftime",
+"ask": "In Python, d = datetime(2027, 2, 20, 16, 50, 36). Which format string for d.strftime gives '27/051 (Saturday)'?",
+"share": 1,
+"good": [
+[
+4,
+88,
+12915,
+73,
+13764,
+32,
+8
+]
+],
+"text": "%y/%j (%A)"
+},
+{
+"kind": "strftime",
+"ask": "In Python, d = datetime(2017, 6, 27, 14, 55, 45). Which format string for d.strftime gives '06 27 2017_02:55 PM'?",
+"share": 1,
+"good": [
+[
+55235,
+1034,
+67,
+1034,
+56,
+19213,
+40,
+7685,
+44,
+1034,
+79
+]
+],
+"text": "%m %d %Y_%I:%M %p"
+},
+{
+"kind": "expression",
+"ask": "One Python expression for how many numbers can be divided by 3. Given: nums (a list of whole numbers).",
+"share": 1,
+"good": [
+[
+2963,
+2625,
+2470,
+369,
+1661,
+304,
+10520,
+422,
+1661,
+1034,
+220,
+18,
+624,
+220,
+15,
+2526
+]
+],
+"text": "len([num for num in nums if num % 3 == 0])"
+},
+{
+"kind": "expression",
+"ask": "One Python expression for the name with the smallest number. Given: d (a dictionary from names to numbers).",
+"share": 1,
+"good": [
+[
+1083,
+1528,
+11,
+1401,
+26477,
+673,
+8
+]
+],
+"text": "min(d, key=d.get)"
+},
+{
+"kind": "expression",
+"ask": "I've got words (a list of strings) in Python. I'd like all words in capital letters, as a list, in a single expression.",
+"share": 1,
+"good": [
+[
+50836,
+34764,
+368,
+369,
+3492,
+304,
+4339,
+60
+]
+],
+"text": "[word.upper() for word in words]"
+},
+{
+"kind": "expression",
+"ask": "In Python I have d (a dictionary from names to numbers). How do I get how many names have less than 9 in one expression?",
+"share": 1,
+"good": [
+[
+2963,
+2625,
+609,
+369,
+836,
+304,
+294,
+422,
+294,
+11174,
+60,
+366,
+220,
+24,
+2526
+]
+],
+"text": "len([name for name in d if d[name] < 9])"
+},
+{
+"kind": "expression",
+"ask": "I've got words (a list of strings) in Python. I'd like how many words start with 'i', in a single expression.",
+"share": 1,
+"good": [
+[
+2963,
+2625,
+1178,
+369,
+3492,
+304,
+4339,
+422,
+3492,
+27249,
+493,
+72,
+873,
+2526
+]
+],
+"text": "len([word for word in words if word.startswith('i')])"
+},
+{
+"kind": "expression",
+"ask": "Python one-liner, please: the length of the longest word. I have words (a list of strings).",
+"share": 1,
+"good": [
+[
+2880,
+7046,
+17441,
+8,
+369,
+3492,
+304,
+4339,
+8
+]
+],
+"text": "max(len(word) for word in words)"
+},
+{
+"kind": "expression",
+"ask": "Given nums (a list of whole numbers), which single Python expression gives me the numbers from big to small?",
+"share": 1,
+"good": [
+[
+29398,
+21777,
+11,
+10134,
+3702,
+8
+]
+],
+"text": "sorted(nums, reverse=True)"
+},
+{
+"kind": "expression",
+"ask": "One Python expression for the numbers from big to small. Given: nums (a list of whole numbers).",
+"share": 1,
+"good": [
+[
+29398,
+21777,
+11,
+10134,
+3702,
+8
+]
+],
+"text": "sorted(nums, reverse=True)"
+},
+{
+"kind": "expression",
+"ask": "Given d (a dictionary from names to numbers), which single Python expression gives me a new dictionary in which every number is one higher?",
+"share": 1,
+"good": [
+[
+90,
+798,
+25,
+907,
+489,
+220,
+16,
+369,
+1401,
+11,
+907,
+304,
+294,
+9812,
+22533
+]
+],
+"text": "{key: value + 1 for key, value in d.items()}"
+},
+{
+"kind": "expression",
+"ask": "In Python I have words (a list of strings). How do I get the length of the longest word in one expression?",
+"share": 1,
+"good": [
+[
+2880,
+7046,
+17441,
+8,
+369,
+3492,
+304,
+4339,
+8
+]
+],
+"text": "max(len(word) for word in words)"
+},
+{
+"kind": "expression",
+"ask": "Python one-liner, please: half of every even number, as whole numbers in a list. I have nums (a list of whole numbers).",
+"share": 1,
+"good": [
+[
+24146,
+443,
+220,
+17,
+369,
+1661,
+304,
+10520,
+422,
+1661,
+1034,
+220,
+17,
+624,
+220,
+15,
+60
+]
+],
+"text": "[num // 2 for num in nums if num % 2 == 0]"
+},
+{
+"kind": "expression",
+"ask": "I've got d (a dictionary from names to numbers) in Python. I'd like the pairs (name, number) sorted by number, smallest first, in a single expression.",
+"share": 1,
+"good": [
+[
+29398,
+1528,
+9812,
+1535,
+1401,
+28604,
+865,
+25,
+865,
+58,
+16,
+2526
+]
+],
+"text": "sorted(d.items(), key=lambda x: x[1])"
+},
+{
+"kind": "expression",
+"ask": "I've got words (a list of strings) in Python. I'd like True if every word has more than 2 letters, otherwise False, in a single expression.",
+"share": 1,
+"good": [
+[
+543,
+7046,
+17441,
+8,
+871,
+220,
+17,
+369,
+3492,
+304,
+4339,
+8
+]
+],
+"text": "all(len(word) > 2 for word in words)"
+},
+{
+"kind": "expression",
+"ask": "One Python expression for the average of the numbers. Given: nums (a list of whole numbers).",
+"share": 1,
+"good": [
+[
+1264,
+21777,
+8,
+611,
+2479,
+21777,
+8
+]
+],
+"text": "sum(nums) / len(nums)"
+},
+{
+"kind": "expression",
+"ask": "I've got nums (a list of whole numbers) in Python. I'd like how many numbers can be divided by 4, in a single expression.",
+"share": 1,
+"good": [
+[
+2963,
+2625,
+2470,
+369,
+1661,
+304,
+10520,
+422,
+1661,
+1034,
+220,
+19,
+624,
+220,
+15,
+2526
+]
+],
+"text": "len([num for num in nums if num % 4 == 0])"
+},
+{
+"kind": "expression",
+"ask": "In Python I have words (a list of strings). How do I get how many words start with 'i' in one expression?",
+"share": 1,
+"good": [
+[
+2963,
+2625,
+1178,
+369,
+3492,
+304,
+4339,
+422,
+3492,
+27249,
+493,
+72,
+873,
+2526
+]
+],
+"text": "len([word for word in words if word.startswith('i')])"
+},
+{
+"kind": "expression",
+"ask": "In Python I have words (a list of strings). How do I get a list of the words that contain the letter 'a' in one expression?",
+"share": 1,
+"good": [
+[
+50836,
+369,
+3492,
+304,
+4339,
+422,
+364,
+64,
+6,
+304,
+3492,
+60
+]
+],
+"text": "[word for word in words if 'a' in word]"
+},
+{
+"kind": "expression",
+"ask": "I've got nums (a list of whole numbers) in Python. I'd like the average of the numbers, in a single expression.",
+"share": 1,
+"good": [
+[
+1264,
+21777,
+8,
+611,
+2479,
+21777,
+8
+]
+],
+"text": "sum(nums) / len(nums)"
+},
+{
+"kind": "expression",
+"ask": "Python one-liner, please: the difference between the largest and the smallest number. I have nums (a list of whole numbers).",
+"share": 1,
+"good": [
+[
+2880,
+21777,
+8,
+482,
+1332,
+21777,
+8
+]
+],
+"text": "max(nums) - min(nums)"
+},
+{
+"kind": "expression",
+"ask": "Python one-liner, please: the average of all numbers. I have d (a dictionary from names to numbers).",
+"share": 1,
+"good": [
+[
+1264,
+1528,
+10883,
+2189,
+611,
+2479,
+1528,
+8
+]
+],
+"text": "sum(d.values()) / len(d)"
+},
+{
+"kind": "expression",
+"ask": "Given nums (a list of whole numbers), which single Python expression gives me the average of the numbers?",
+"share": 1,
+"good": [
+[
+1264,
+21777,
+8,
+611,
+2479,
+21777,
+8
+]
+],
+"text": "sum(nums) / len(nums)"
+},
+{
+"kind": "expression",
+"ask": "In Python I have nums (a list of whole numbers). How do I get how many numbers can be divided by 3 in one expression?",
+"share": 1,
+"good": [
+[
+2963,
+2625,
+2470,
+369,
+1661,
+304,
+10520,
+422,
+1661,
+1034,
+220,
+18,
+624,
+220,
+15,
+2526
+]
+],
+"text": "len([num for num in nums if num % 3 == 0])"
+},
+{
+"kind": "expression",
+"ask": "Python one-liner, please: a list of the words that contain the letter 'i'. I have words (a list of strings).",
+"share": 1,
+"good": [
+[
+50836,
+369,
+3492,
+304,
+4339,
+422,
+364,
+72,
+6,
+304,
+3492,
+60
+]
+],
+"text": "[word for word in words if 'i' in word]"
+},
+{
+"kind": "expression",
+"ask": "I've got words (a list of strings) in Python. I'd like the words in alphabetical order, in a single expression.",
+"share": 1,
+"good": [
+[
+29398,
+37389,
+11,
+1401,
+16311,
+18564,
+8
+]
+],
+"text": "sorted(words, key=str.lower)"
+},
+{
+"kind": "expression",
+"ask": "In Python I have d (a dictionary from names to numbers). How do I get how many names have less than 12 in one expression?",
+"share": 1,
+"good": [
+[
+2963,
+2625,
+609,
+369,
+836,
+11,
+1661,
+304,
+294,
+9812,
+368,
+422,
+1661,
+366,
+220,
+717,
+2526
+]
+],
+"text": "len([name for name, num in d.items() if num < 12])"
+},
+{
+"kind": "expression",
+"ask": "Given words (a list of strings), which single Python expression gives me a dictionary that gives the first letter for each word?",
+"share": 1,
+"good": [
+[
+90,
+1178,
+25,
+3492,
+58,
+15,
+60,
+369,
+3492,
+304,
+4339,
+92
+]
+],
+"text": "{word: word[0] for word in words}"
+},
+{
+"kind": "expression",
+"ask": "I've got nums (a list of whole numbers) in Python. I'd like half of every even number, as whole numbers in a list, in a single expression.",
+"share": 1,
+"good": [
+[
+24146,
+443,
+220,
+17,
+369,
+1661,
+304,
+10520,
+422,
+1661,
+1034,
+220,
+17,
+624,
+220,
+15,
+60
+]
+],
+"text": "[num // 2 for num in nums if num % 2 == 0]"
+},
+{
+"kind": "expression",
+"ask": "Python one-liner, please: how many words start with 'e'. I have words (a list of strings).",
+"share": 1,
+"good": [
+[
+1264,
+7,
+16,
+369,
+3492,
+304,
+4339,
+422,
+3492,
+27249,
+493,
+68,
+3874
+]
+],
+"text": "sum(1 for word in words if word.startswith('e'))"
+},
+{
+"kind": "expression",
+"ask": "I've got d (a dictionary from names to numbers) in Python. I'd like the names in alphabetical order, in a single expression.",
+"share": 1,
+"good": [
+[
+29398,
+1528,
+9301,
+2189
+]
+],
+"text": "sorted(d.keys())"
+},
+{
+"kind": "expression",
+"ask": "Python one-liner, please: how many names have less than 9. I have d (a dictionary from names to numbers).",
+"share": 1,
+"good": [
+[
+1264,
+7,
+16,
+369,
+836,
+11,
+1797,
+304,
+294,
+9812,
+368,
+422,
+1797,
+366,
+220,
+24,
+8
+]
+],
+"text": "sum(1 for name, count in d.items() if count < 9)"
+},
+{
+"kind": "expression",
+"ask": "Given words (a list of strings), which single Python expression gives me the words in alphabetical order?",
+"share": 1,
+"good": [
+[
+29398,
+37389,
+11,
+1401,
+16311,
+18564,
+8
+]
+],
+"text": "sorted(words, key=str.lower)"
+},
+{
+"kind": "expression",
+"ask": "In Python I have d (a dictionary from names to numbers). How do I get a dictionary with only those names whose number is at least 9 in one expression?",
+"share": 1,
+"good": [
+[
+90,
+798,
+25,
+907,
+369,
+1401,
+11,
+907,
+304,
+294,
+9812,
+368,
+422,
+907,
+2669,
+220,
+24,
+92
+]
+],
+"text": "{key: value for key, value in d.items() if value >= 9}"
+},
+{
+"kind": "expression",
+"ask": "One Python expression for the sum of the numbers that are at least 9. Given: nums (a list of whole numbers).",
+"share": 1,
+"good": [
+[
+1264,
+8228,
+369,
+1661,
+304,
+10520,
+422,
+1661,
+2669,
+220,
+24,
+8
+]
+],
+"text": "sum(num for num in nums if num >= 9)"
+},
+{
+"kind": "expression",
+"ask": "One Python expression for the number of letters in all words together. Given: words (a list of strings).",
+"share": 1,
+"good": [
+[
+1264,
+7046,
+17441,
+8,
+369,
+3492,
+304,
+4339,
+8
+]
+],
+"text": "sum(len(word) for word in words)"
+},
+{
+"kind": "expression",
+"ask": "One Python expression for the words with exactly 3 letters, as a list. Given: words (a list of strings).",
+"share": 1,
+"good": [
+[
+50836,
+369,
+3492,
+304,
+4339,
+422,
+2479,
+17441,
+8,
+624,
+220,
+18,
+60
+]
+],
+"text": "[word for word in words if len(word) == 3]"
+},
+{
+"kind": "expression",
+"ask": "In Python I have words (a list of strings). How do I get the number of letters in all words together in one expression?",
+"share": 1,
+"good": [
+[
+1264,
+7046,
+17441,
+8,
+369,
+3492,
+304,
+4339,
+8
+]
+],
+"text": "sum(len(word) for word in words)"
+},
+{
+"kind": "expression",
+"ask": "I've got nums (a list of whole numbers) in Python. I'd like the list without its first and last number, in a single expression.",
+"share": 1,
+"good": [
+[
+27447,
+58,
+16,
+11184,
+16,
+60
+]
+],
+"text": "nums[1:-1]"
+},
+{
+"kind": "expression",
+"ask": "Python one-liner, please: the names in alphabetical order. I have d (a dictionary from names to numbers).",
+"share": 1,
+"good": [
+[
+29398,
+1528,
+9301,
+2189
+]
+],
+"text": "sorted(d.keys())"
+},
+{
+"kind": "expression",
+"ask": "One Python expression for the names with more than 6. Given: d (a dictionary from names to numbers).",
+"share": 1,
+"good": [
+[
+11174,
+369,
+836,
+11,
+1797,
+304,
+294,
+9812,
+368,
+422,
+1797,
+871,
+220,
+21,
+60
+]
+],
+"text": "[name for name, count in d.items() if count > 6]"
+},
+{
+"kind": "expression",
+"ask": "I've got nums (a list of whole numbers) in Python. I'd like the sum of the numbers that are at least 7, in a single expression.",
+"share": 1,
+"good": [
+[
+1264,
+8228,
+369,
+1661,
+304,
+10520,
+422,
+1661,
+2669,
+220,
+22,
+8
+]
+],
+"text": "sum(num for num in nums if num >= 7)"
+},
+{
+"kind": "expression",
+"ask": "Given nums (a list of whole numbers), which single Python expression gives me every number doubled?",
+"share": 1,
+"good": [
+[
+24146,
+353,
+220,
+17,
+369,
+1661,
+304,
+10520,
+60
+]
+],
+"text": "[num * 2 for num in nums]"
+},
+{
+"kind": "expression",
+"ask": "One Python expression for the names in alphabetical order. Given: d (a dictionary from names to numbers).",
+"share": 1,
+"good": [
+[
+29398,
+1528,
+9301,
+2189
+]
+],
+"text": "sorted(d.keys())"
+},
+{
+"kind": "expression",
+"ask": "I've got nums (a list of whole numbers) in Python. I'd like the numbers from big to small, in a single expression.",
+"share": 1,
+"good": [
+[
+29398,
+21777,
+11,
+10134,
+3702,
+8
+]
+],
+"text": "sorted(nums, reverse=True)"
+},
+{
+"kind": "expression",
+"ask": "One Python expression for half of every even number, as whole numbers in a list. Given: nums (a list of whole numbers).",
+"share": 1,
+"good": [
+[
+24146,
+443,
+220,
+17,
+369,
+1661,
+304,
+10520,
+422,
+1661,
+1034,
+220,
+17,
+624,
+220,
+15,
+60
+]
+],
+"text": "[num // 2 for num in nums if num % 2 == 0]"
+},
+{
+"kind": "expression",
+"ask": "Python one-liner, please: a dictionary that gives the first letter for each word. I have words (a list of strings).",
+"share": 1,
+"good": [
+[
+90,
+1178,
+25,
+3492,
+58,
+15,
+60,
+369,
+3492,
+304,
+4339,
+92
+]
+],
+"text": "{word: word[0] for word in words}"
+},
+{
+"kind": "expression",
+"ask": "Python one-liner, please: every number doubled. I have nums (a list of whole numbers).",
+"share": 1,
+"good": [
+[
+24146,
+353,
+220,
+17,
+369,
+1661,
+304,
+10520,
+60
+]
+],
+"text": "[num * 2 for num in nums]"
+},
+{
+"kind": "expression",
+"ask": "Given words (a list of strings), which single Python expression gives me a list of the words that contain the letter 'e'?",
+"share": 1,
+"good": [
+[
+50836,
+369,
+3492,
+304,
+4339,
+422,
+364,
+68,
+6,
+304,
+3492,
+60
+]
+],
+"text": "[word for word in words if 'e' in word]"
+},
+{
+"kind": "expression",
+"ask": "In Python I have nums (a list of whole numbers). How do I get the numbers from big to small in one expression?",
+"share": 1,
+"good": [
+[
+29398,
+21777,
+11,
+10134,
+3702,
+8
+]
+],
+"text": "sorted(nums, reverse=True)"
+},
+{
+"kind": "expression",
+"ask": "Given words (a list of strings), which single Python expression gives me how many words start with 'l'?",
+"share": 1,
+"good": [
+[
+2963,
+2625,
+1178,
+369,
+3492,
+304,
+4339,
+422,
+3492,
+27249,
+493,
+75,
+873,
+2526
+]
+],
+"text": "len([word for word in words if word.startswith('l')])"
+},
+{
+"kind": "expression",
+"ask": "Given nums (a list of whole numbers), which single Python expression gives me the sum of the numbers that are at least 8?",
+"share": 1,
+"good": [
+[
+1264,
+8228,
+369,
+1661,
+304,
+10520,
+422,
+1661,
+2669,
+220,
+23,
+8
+]
+],
+"text": "sum(num for num in nums if num >= 8)"
+},
+{
+"kind": "expression",
+"ask": "Python: words is a list of words, nums a list of integers, d a dictionary from strings to integers. Write one expression that gives the longest word, or the first of them if there are several.",
+"share": 1,
+"good": [
+[
+2880,
+37389,
+11,
+1401,
+46919,
+8
+]
+],
+"text": "max(words, key=len)"
+},
+{
+"kind": "expression",
+"ask": "Given words (list of strings), nums (list of integers) and d (dictionary from string to integer), write a single Python expression for nums cut into lists of 3 neighbouring numbers each (the last one may be shorter).",
+"share": 1,
+"good": [
+[
+24146,
+82,
+1004,
+15007,
+10,
+18,
+60,
+369,
+602,
+304,
+2134,
+7,
+15,
+11,
+2479,
+21777,
+705,
+220,
+18,
+7400
+]
+],
+"text": "[nums[i:i+3] for i in range(0, len(nums), 3)]"
+},
+{
+"kind": "expression",
+"ask": "Given words (list of strings), nums (list of integers) and d (dictionary from string to integer), write a single Python expression for the words that are longer than 6 letters, sorted from Z to A.",
+"share": 1,
+"good": [
+[
+29398,
+2625,
+1178,
+369,
+3492,
+304,
+4339,
+422,
+2479,
+17441,
+8,
+871,
+220,
+21,
+1145,
+10134,
+3702,
+8
+]
+],
+"text": "sorted([word for word in words if len(word) > 6], reverse=True)"
+},
+{
+"kind": "expression",
+"ask": "Python: words is a list of words, nums a list of integers, d a dictionary from strings to integers. Write one expression that gives a dictionary with the keys and values of d swapped.",
+"share": 1,
+"good": [
+[
+90,
+85,
+25,
+597,
+369,
+597,
+11,
+348,
+304,
+294,
+9812,
+22533
+]
+],
+"text": "{v: k for k, v in d.items()}"
+},
+{
+"kind": "expression",
+"ask": "Python: words is a list of words, nums a list of integers, d a dictionary from strings to integers. Write one expression that gives a list of pairs (position, number) for the numbers in nums that are smaller than 11.",
+"share": 1,
+"good": [
+[
+9896,
+72,
+11,
+1661,
+8,
+369,
+602,
+11,
+1661,
+304,
+13555,
+21777,
+8,
+422,
+1661,
+366,
+220,
+806,
+60
+]
+],
+"text": "[(i, num) for i, num in enumerate(nums) if num < 11]"
+},
+{
+"kind": "expression",
+"ask": "Given words (list of strings), nums (list of integers) and d (dictionary from string to integer), write a single Python expression for True if any number in nums can be divided by 8, otherwise False.",
+"share": 1,
+"good": [
+[
+3852,
+8228,
+1034,
+220,
+23,
+624,
+220,
+15,
+369,
+1661,
+304,
+10520,
+8
+]
+],
+"text": "any(num % 8 == 0 for num in nums)"
+},
+{
+"kind": "expression",
+"ask": "Given words (list of strings), nums (list of integers) and d (dictionary from string to integer), write a single Python expression for the 4 words with the most vowels, most vowels first, ties in their original order.",
+"share": 1,
+"good": [
+[
+29398,
+37389,
+11,
+1401,
+28604,
+3492,
+25,
+2694,
+7,
+16,
+369,
+1181,
+304,
+3492,
+422,
+1181,
+18564,
+368,
+304,
+364,
+6043,
+99355,
+4670,
+10134,
+3702,
+85662,
+19,
+60
+]
+],
+"text": "sorted(words, key=lambda word: sum(1 for char in word if char.lower() in 'aeiou'), reverse=True)[:4]"
+},
+{
+"kind": "expression",
+"ask": "Given words (list of strings), nums (list of integers) and d (dictionary from string to integer), write a single Python expression for the longest word, or the first of them if there are several.",
+"share": 1,
+"good": [
+[
+2880,
+37389,
+11,
+1401,
+46919,
+8
+]
+],
+"text": "max(words, key=len)"
+},
+{
+"kind": "expression",
+"ask": "Given words (list of strings), nums (list of integers) and d (dictionary from string to integer), write a single Python expression for a dictionary with the keys and values of d swapped.",
+"share": 1,
+"good": [
+[
+90,
+85,
+25,
+597,
+369,
+597,
+11,
+348,
+304,
+294,
+9812,
+22533
+]
+],
+"text": "{v: k for k, v in d.items()}"
+},
+{
+"kind": "expression",
+"ask": "Given words (list of strings), nums (list of integers) and d (dictionary from string to integer), write a single Python expression for a string with the first letter of every word that ends with 'r'.",
+"share": 1,
+"good": [
+[
+98722,
+6115,
+17441,
+58,
+15,
+60,
+369,
+3492,
+304,
+4339,
+422,
+3492,
+41215,
+493,
+81,
+3874
+]
+],
+"text": "''.join(word[0] for word in words if word.endswith('r'))"
+},
+{
+"kind": "expression",
+"ask": "Given words (list of strings), nums (list of integers) and d (dictionary from string to integer), write a single Python expression for the keys of d whose value is above 9, in alphabetical order.",
+"share": 1,
+"good": [
+[
+29398,
+2625,
+74,
+369,
+597,
+11,
+348,
+304,
+294,
+9812,
+368,
+422,
+348,
+871,
+220,
+24,
+2526
+]
+],
+"text": "sorted([k for k, v in d.items() if v > 9])"
+},
+{
+"kind": "expression",
+"ask": "Python: words is a list of words, nums a list of integers, d a dictionary from strings to integers. Write one expression that gives the key of d with the largest value.",
+"share": 1,
+"good": [
+[
+2880,
+1528,
+11,
+1401,
+26477,
+673,
+8
+]
+],
+"text": "max(d, key=d.get)"
+},
+{
+"kind": "expression",
+"ask": "Given words (list of strings), nums (list of integers) and d (dictionary from string to integer), write a single Python expression for the 3 words with the most vowels, most vowels first, ties in their original order.",
+"share": 1,
+"good": [
+[
+29398,
+37389,
+11,
+1401,
+28604,
+3492,
+25,
+2694,
+7,
+16,
+369,
+1181,
+304,
+3492,
+422,
+1181,
+18564,
+368,
+304,
+364,
+6043,
+99355,
+4670,
+10134,
+3702,
+85662,
+18,
+60
+]
+],
+"text": "sorted(words, key=lambda word: sum(1 for char in word if char.lower() in 'aeiou'), reverse=True)[:3]"
+},
+{
+"kind": "pandas",
+"ask": "I have a DataFrame df with id, mechanic, garage, part, hours and cost. I want the highest cost of each garage. What do I write?",
+"share": 1,
+"good": [
+[
+3013,
+54782,
+493,
+12440,
+425,
+67114,
+16845,
+7352,
+2880,
+368
+]
+],
+"text": "df.groupby('garage')['cost'].max()"
+},
+{
+"kind": "pandas",
+"ask": "df has the columns id, vehicle, driver and distance. How do I get the mean distance per vehicle with pandas?",
+"share": 1,
+"good": [
+[
+3013,
+54782,
+493,
+20347,
+67114,
+19909,
+7352,
+14622,
+368
+]
+],
+"text": "df.groupby('vehicle')['distance'].mean()"
+},
+{
+"kind": "pandas",
+"ask": "Which pandas expression gives me the share of each town in all fuel (adding up to 1)? df has id, driver, town, vehicle, distance and fuel.",
+"share": 1,
+"good": [
+[
+3013,
+54782,
+493,
+28931,
+67114,
+64475,
+7352,
+1264,
+368,
+611,
+6907,
+681,
+64475,
+7352,
+1264,
+368
+]
+],
+"text": "df.groupby('town')['fuel'].sum() / df['fuel'].sum()"
+},
+{
+"kind": "pandas",
+"ask": "The rows whose seats is below the average seats of their own origin, please, as one pandas expression. Columns: id, airline, origin, aircraft, seats, delay.",
+"share": 1,
+"good": [
+[
+3013,
+54305,
+681,
+325,
+1900,
+663,
+366,
+6907,
+54782,
+493,
+8781,
+67114,
+325,
+1900,
+7352,
+4806,
+493,
+14622,
+52128
+]
+],
+"text": "df[df['seats'] < df.groupby('origin')['seats'].transform('mean')]"
+},
+{
+"kind": "pandas",
+"ask": "df has the columns id, airline, aircraft and delay. How do I get how many rows each airline has with pandas?",
+"share": 1,
+"good": [
+[
+3013,
+54782,
+493,
+1334,
+1074,
+1861,
+2190,
+368
+]
+],
+"text": "df.groupby('airline').size()"
+},
+{
+"kind": "pandas",
+"ask": "I have a DataFrame df with id, town, driver and distance. I want the one town with the lowest average distance. What do I write?",
+"share": 1,
+"good": [
+[
+3013,
+54782,
+493,
+28931,
+67114,
+19909,
+7352,
+14622,
+1020,
+6495,
+1083,
+368
+]
+],
+"text": "df.groupby('town')['distance'].mean().idxmin()"
+},
+{
+"kind": "pandas",
+"ask": "How many rows each town has, please, as one pandas expression. Columns: id, town, driver, distance.",
+"share": 1,
+"good": [
+[
+3013,
+54782,
+493,
+28931,
+67114,
+307,
+7352,
+1868,
+368
+]
+],
+"text": "df.groupby('town')['id'].count()"
+},
+{
+"kind": "pandas",
+"ask": "The one genre with the highest total minutes, please, as one pandas expression. Columns: id, band, hall, genre, tickets, minutes.",
+"share": 1,
+"good": [
+[
+3013,
+54782,
+493,
+34713,
+67114,
+38137,
+7352,
+1264,
+1020,
+6495,
+2880,
+368
+]
+],
+"text": "df.groupby('genre')['minutes'].sum().idxmax()"
+},
+{
+"kind": "pandas",
+"ask": "pandas: I need units added up for each seller. The columns of df are id, seller, region, item, units, revenue.",
+"share": 1,
+"good": [
+[
+3013,
+54782,
+493,
+35199,
+67114,
+26726,
+7352,
+1264,
+368
+]
+],
+"text": "df.groupby('seller')['units'].sum()"
+},
+{
+"kind": "pandas",
+"ask": "I have a DataFrame df with id, club, name and age. I want every row that lies under the mean age of its club. What do I write?",
+"share": 1,
+"good": [
+[
+3013,
+54305,
+681,
+425,
+663,
+366,
+6907,
+54782,
+493,
+20453,
+67114,
+425,
+7352,
+4806,
+493,
+14622,
+52128
+]
+],
+"text": "df[df['age'] < df.groupby('club')['age'].transform('mean')]"
+},
+{
+"kind": "pandas",
+"ask": "pandas: I need how many rows each origin has. The columns of df are id, origin, airline, delay.",
+"share": 1,
+"good": [
+[
+3013,
+54782,
+493,
+8781,
+67114,
+307,
+7352,
+1868,
+368
+]
+],
+"text": "df.groupby('origin')['id'].count()"
+},
+{
+"kind": "pandas",
+"ask": "df has the columns id, vehicle, town and fuel. How do I get the average fuel of each vehicle with pandas?",
+"share": 1,
+"good": [
+[
+3013,
+54782,
+493,
+20347,
+67114,
+64475,
+7352,
+14622,
+368
+]
+],
+"text": "df.groupby('vehicle')['fuel'].mean()"
+},
+{
+"kind": "pandas",
+"ask": "df has the columns id, town, driver and fuel. How do I get the rows where the fuel is over 29 with pandas?",
+"share": 1,
+"good": [
+[
+3013,
+54305,
+681,
+64475,
+663,
+871,
+220,
+1682,
+60
+]
+],
+"text": "df[df['fuel'] > 29]"
+},
+{
+"kind": "pandas",
+"ask": "Which pandas expression gives me the gap between the highest and the lowest distance of each town? df has id, town, vehicle and distance.",
+"share": 1,
+"good": [
+[
+3013,
+54782,
+493,
+28931,
+67114,
+19909,
+7352,
+2880,
+368,
+482,
+6907,
+54782,
+493,
+28931,
+67114,
+19909,
+7352,
+1083,
+368
+]
+],
+"text": "df.groupby('town')['distance'].max() - df.groupby('town')['distance'].min()"
+},
+{
+"kind": "pandas",
+"ask": "Which pandas expression gives me the rows whose fee is below the average fee of their own name? df has id, name, club and fee.",
+"share": 1,
+"good": [
+[
+3013,
+54305,
+681,
+31117,
+663,
+366,
+6907,
+54782,
+493,
+609,
+67114,
+31117,
+7352,
+4806,
+493,
+14622,
+52128
+]
+],
+"text": "df[df['fee'] < df.groupby('name')['fee'].transform('mean')]"
+},
+{
+"kind": "pandas",
+"ask": "Which pandas expression gives me the number of rows per item? df has id, item, seller and revenue.",
+"share": 1,
+"good": [
+[
+3013,
+54782,
+493,
+1224,
+67114,
+307,
+7352,
+77,
+9782,
+368
+]
+],
+"text": "df.groupby('item')['id'].nunique()"
+},
+{
+"kind": "pandas",
+"ask": "pandas: I need the share of each aircraft in all seats (adding up to 1). The columns of df are id, aircraft, origin, seats.",
+"share": 1,
+"good": [
+[
+3013,
+54782,
+493,
+1334,
+7868,
+67114,
+325,
+1900,
+7352,
+1264,
+368,
+611,
+6907,
+681,
+325,
+1900,
+7352,
+1264,
+368
+]
+],
+"text": "df.groupby('aircraft')['seats'].sum() / df['seats'].sum()"
+},
+{
+"kind": "pandas",
+"ask": "df has the columns id, hall, genre and minutes. How do I get for every hall the row with the smallest minutes with pandas?",
+"share": 1,
+"good": [
+[
+3013,
+15006,
+54305,
+54782,
+493,
+43341,
+67114,
+38137,
+7352,
+6495,
+1083,
+27654
+]
+],
+"text": "df.loc[df.groupby('hall')['minutes'].idxmin()]"
+},
+{
+"kind": "pandas",
+"ask": "I have a DataFrame df with id, vehicle, driver and distance. I want the highest distance of each vehicle. What do I write?",
+"share": 1,
+"good": [
+[
+3013,
+54782,
+493,
+20347,
+67114,
+19909,
+7352,
+2880,
+368
+]
+],
+"text": "df.groupby('vehicle')['distance'].max()"
+},
+{
+"kind": "pandas",
+"ask": "df has the columns id, driver, town, vehicle, distance and fuel. How do I get every row that lies under the mean fuel of its driver with pandas?",
+"share": 1,
+"good": [
+[
+3013,
+54305,
+681,
+64475,
+663,
+366,
+6907,
+54782,
+493,
+12804,
+67114,
+64475,
+7352,
+4806,
+493,
+14622,
+52128
+]
+],
+"text": "df[df['fuel'] < df.groupby('driver')['fuel'].transform('mean')]"
+},
+{
+"kind": "pandas",
+"ask": "Which pandas expression gives me the average delay of each airline? df has id, airline, origin and delay.",
+"share": 1,
+"good": [
+[
+3013,
+54782,
+493,
+1334,
+1074,
+67114,
+23059,
+7352,
+14622,
+368
+]
+],
+"text": "df.groupby('airline')['delay'].mean()"
+},
+{
+"kind": "pandas",
+"ask": "df has the columns id, aircraft, origin and seats. How do I get the rows where the seats is over 21 with pandas?",
+"share": 1,
+"good": [
+[
+3013,
+54305,
+681,
+325,
+1900,
+663,
+871,
+220,
+1691,
+60
+]
+],
+"text": "df[df['seats'] > 21]"
+},
+{
+"kind": "pandas",
+"ask": "The number of different parts per garage, please, as one pandas expression. Columns: id, mechanic, garage, part, hours, cost.",
+"share": 1,
+"good": [
+[
+3013,
+54782,
+493,
+12440,
+425,
+67114,
+4581,
+7352,
+77,
+9782,
+368
+]
+],
+"text": "df.groupby('garage')['part'].nunique()"
+},
+{
+"kind": "pandas",
+"ask": "Which pandas expression gives me the rows where the seats is over 25? df has id, airline, origin and seats.",
+"share": 1,
+"good": [
+[
+3013,
+54305,
+681,
+325,
+1900,
+663,
+871,
+220,
+914,
+60
+]
+],
+"text": "df[df['seats'] > 25]"
+},
+{
+"kind": "pandas",
+"ask": "How many different parts each garage has, please, as one pandas expression. Columns: id, garage, part, hours.",
+"share": 1,
+"good": [
+[
+3013,
+54782,
+493,
+12440,
+425,
+67114,
+4581,
+7352,
+77,
+9782,
+368
+]
+],
+"text": "df.groupby('garage')['part'].nunique()"
+},
+{
+"kind": "pandas",
+"ask": "df has the columns id, region, seller and units. How do I get units added up for each region with pandas?",
+"share": 1,
+"good": [
+[
+3013,
+54782,
+493,
+4030,
+67114,
+26726,
+7352,
+1264,
+368
+]
+],
+"text": "df.groupby('region')['units'].sum()"
+},
+{
+"kind": "pandas",
+"ask": "pandas: I need the whole row with the lowest revenue in each region. The columns of df are id, region, seller, revenue.",
+"share": 1,
+"good": [
+[
+3013,
+15006,
+54305,
+54782,
+493,
+4030,
+67114,
+265,
+7287,
+7352,
+6495,
+1083,
+27654
+]
+],
+"text": "df.loc[df.groupby('region')['revenue'].idxmin()]"
+},
+{
+"kind": "pandas",
+"ask": "The number of rows per origin, please, as one pandas expression. Columns: id, airline, origin, aircraft, seats, delay.",
+"share": 1,
+"good": [
+[
+3013,
+54782,
+493,
+8781,
+67114,
+307,
+7352,
+1868,
+368
+]
+],
+"text": "df.groupby('origin')['id'].count()"
+},
+{
+"kind": "pandas",
+"ask": "Which pandas expression gives me the whole row with the lowest hours in each part? df has id, mechanic, garage, part, hours and cost.",
+"share": 1,
+"good": [
+[
+3013,
+15006,
+54305,
+54782,
+493,
+4581,
+67114,
+31482,
+7352,
+6495,
+1083,
+27654
+]
+],
+"text": "df.loc[df.groupby('part')['hours'].idxmin()]"
+},
+{
+"kind": "pandas",
+"ask": "df has the columns id, seller, region, item, units and revenue. How do I get the gap between the highest and the lowest revenue of each item with pandas?",
+"share": 1,
+"good": [
+[
+3013,
+54782,
+493,
+1224,
+67114,
+265,
+7287,
+7352,
+2880,
+368,
+482,
+6907,
+54782,
+493,
+1224,
+67114,
+265,
+7287,
+7352,
+1083,
+368
+]
+],
+"text": "df.groupby('item')['revenue'].max() - df.groupby('item')['revenue'].min()"
+},
+{
+"kind": "pandas",
+"ask": "I have a DataFrame df with id, origin, airline and seats. I want the one origin with the highest total seats. What do I write?",
+"share": 1,
+"good": [
+[
+3013,
+54782,
+493,
+8781,
+67114,
+325,
+1900,
+7352,
+1264,
+1020,
+6495,
+2880,
+368
+]
+],
+"text": "df.groupby('origin')['seats'].sum().idxmax()"
+},
+{
+"kind": "pandas",
+"ask": "df has the columns id, garage, part and hours. How do I get the maximum hours per garage with pandas?",
+"share": 1,
+"good": [
+[
+3013,
+54782,
+493,
+12440,
+425,
+67114,
+31482,
+7352,
+2880,
+368
+]
+],
+"text": "df.groupby('garage')['hours'].max()"
+},
+{
+"kind": "pandas",
+"ask": "The rows whose distance is above the overall average, please, as one pandas expression. Columns: id, town, vehicle, distance.",
+"share": 1,
+"good": [
+[
+3013,
+54305,
+681,
+19909,
+663,
+871,
+6907,
+681,
+19909,
+7352,
+14622,
+27654
+]
+],
+"text": "df[df['distance'] > df['distance'].mean()]"
+},
+{
+"kind": "pandas",
+"ask": "df has the columns id, hall, genre and minutes. How do I get the number of different genres per hall with pandas?",
+"share": 1,
+"good": [
+[
+3013,
+54782,
+493,
+43341,
+67114,
+34713,
+7352,
+77,
+9782,
+368
+]
+],
+"text": "df.groupby('hall')['genre'].nunique()"
+},
+{
+"kind": "pandas",
+"ask": "df has the columns id, club, name and fee. How do I get the whole row with the lowest fee in each club with pandas?",
+"share": 1,
+"good": [
+[
+3013,
+15006,
+54305,
+54782,
+493,
+20453,
+67114,
+31117,
+7352,
+6495,
+1083,
+27654
+]
+],
+"text": "df.loc[df.groupby('club')['fee'].idxmin()]"
+},
+{
+"kind": "pandas",
+"ask": "df has the columns id, airline, origin, aircraft, seats and delay. How do I get the rows whose seats is below the average seats of their own origin with pandas?",
+"share": 1,
+"good": [
+[
+3013,
+54305,
+681,
+325,
+1900,
+663,
+366,
+6907,
+54782,
+493,
+8781,
+67114,
+325,
+1900,
+7352,
+4806,
+493,
+14622,
+52128
+]
+],
+"text": "df[df['seats'] < df.groupby('origin')['seats'].transform('mean')]"
+},
+{
+"kind": "pandas",
+"ask": "Fuel added up for each town, please, as one pandas expression. Columns: id, driver, town, vehicle, distance, fuel.",
+"share": 1,
+"good": [
+[
+3013,
+54782,
+493,
+28931,
+67114,
+64475,
+7352,
+1264,
+368
+]
+],
+"text": "df.groupby('town')['fuel'].sum()"
+},
+{
+"kind": "pandas",
+"ask": "df has the columns id, town, name and fee. How do I get the one town with the lowest average fee with pandas?",
+"share": 1,
+"good": [
+[
+3013,
+54782,
+493,
+28931,
+67114,
+31117,
+7352,
+14622,
+1020,
+6495,
+1083,
+368
+]
+],
+"text": "df.groupby('town')['fee'].mean().idxmin()"
+},
+{
+"kind": "pandas",
+"ask": "df has the columns id, garage, part and cost. How do I get the rows whose cost is above the overall average with pandas?",
+"share": 1,
+"good": [
+[
+3013,
+54305,
+681,
+16845,
+663,
+871,
+6907,
+681,
+16845,
+7352,
+14622,
+27654
+]
+],
+"text": "df[df['cost'] > df['cost'].mean()]"
+},
+{
+"kind": "pandas",
+"ask": "pandas: I need for every town the row with the smallest fuel. The columns of df are id, town, vehicle, fuel.",
+"share": 1,
+"good": [
+[
+3013,
+15006,
+54305,
+54782,
+493,
+28931,
+67114,
+64475,
+7352,
+6495,
+1083,
+27654
+]
+],
+"text": "df.loc[df.groupby('town')['fuel'].idxmin()]"
+},
+{
+"kind": "pandas",
+"ask": "df has the columns id, airline, origin, aircraft, seats and delay. How do I get the whole row with the lowest delay in each origin with pandas?",
+"share": 1,
+"good": [
+[
+3013,
+15006,
+54305,
+54782,
+493,
+8781,
+67114,
+23059,
+7352,
+6495,
+1083,
+27654
+]
+],
+"text": "df.loc[df.groupby('origin')['delay'].idxmin()]"
+},
+{
+"kind": "pandas",
+"ask": "df has the columns id, name, club, town, age and fee. How do I get the name of the town whose average age is the smallest with pandas?",
+"share": 1,
+"good": [
+[
+3013,
+54782,
+493,
+28931,
+67114,
+425,
+7352,
+14622,
+1020,
+6495,
+1083,
+368
+]
+],
+"text": "df.groupby('town')['age'].mean().idxmin()"
+},
+{
+"kind": "pandas",
+"ask": "pandas: I need the maximum tickets per genre. The columns of df are id, band, hall, genre, tickets, minutes.",
+"share": 1,
+"good": [
+[
+3013,
+54782,
+493,
+34713,
+67114,
+69827,
+7352,
+2880,
+368
+]
+],
+"text": "df.groupby('genre')['tickets'].max()"
+},
+{
+"kind": "pandas",
+"ask": "I have a DataFrame df with id, hall, genre and minutes. I want for every hall the row with the smallest minutes. What do I write?",
+"share": 1,
+"good": [
+[
+3013,
+15006,
+54305,
+54782,
+493,
+43341,
+67114,
+38137,
+7352,
+6495,
+1083,
+27654
+]
+],
+"text": "df.loc[df.groupby('hall')['minutes'].idxmin()]"
+},
+{
+"kind": "pandas",
+"ask": "I have a DataFrame df with id, seller, region, item, units and revenue. I want how many rows each region has. What do I write?",
+"share": 1,
+"good": [
+[
+3013,
+681,
+4030,
+7352,
+970,
+27067,
+368
+]
+],
+"text": "df['region'].value_counts()"
+},
+{
+"kind": "pandas",
+"ask": "The rows where the tickets is over 32, please, as one pandas expression. Columns: id, genre, hall, tickets.",
+"share": 1,
+"good": [
+[
+3013,
+54305,
+681,
+69827,
+663,
+871,
+220,
+843,
+60
+]
+],
+"text": "df[df['tickets'] > 32]"
+},
+{
+"kind": "pandas",
+"ask": "I have a DataFrame df with id, name, club, town, age and fee. I want the whole row with the lowest fee in each town. What do I write?",
+"share": 1,
+"good": [
+[
+3013,
+15006,
+54305,
+54782,
+493,
+28931,
+67114,
+31117,
+7352,
+6495,
+1083,
+27654
+]
+],
+"text": "df.loc[df.groupby('town')['fee'].idxmin()]"
+},
+{
+"kind": "pandas",
+"ask": "pandas: I need the number of different airlines per aircraft. The columns of df are id, aircraft, airline, seats.",
+"share": 1,
+"good": [
+[
+3013,
+54782,
+493,
+1334,
+7868,
+67114,
+1334,
+1074,
+7352,
+77,
+9782,
+368
+]
+],
+"text": "df.groupby('aircraft')['airline'].nunique()"
+},
+{
+"kind": "pandas",
+"ask": "df has the columns id, band, hall, genre, tickets and minutes. How do I get the largest minus the smallest tickets per band with pandas?",
+"share": 1,
+"good": [
+[
+3013,
+54782,
+493,
+7198,
+67114,
+69827,
+7352,
+2880,
+368,
+482,
+6907,
+54782,
+493,
+7198,
+67114,
+69827,
+7352,
+1083,
+368
+]
+],
+"text": "df.groupby('band')['tickets'].max() - df.groupby('band')['tickets'].min()"
+},
+{
+"kind": "pandas",
+"ask": "pandas: df has the columns id, customer, city, product, amount, price. One expression for the row with the largest amount of every city.",
+"share": 1,
+"good": [
+[
+3013,
+15006,
+54305,
+54782,
+493,
+9103,
+67114,
+6173,
+7352,
+6495,
+2880,
+27654
+]
+],
+"text": "df.loc[df.groupby('city')['amount'].idxmax()]"
+},
+{
+"kind": "pandas",
+"ask": "df is a pandas DataFrame with the columns id, driver, town, vehicle, distance, fuel. Write one expression that gives the 4 most frequent values of driver as a list.",
+"share": 1,
+"good": [
+[
+3013,
+681,
+12804,
+7352,
+970,
+27067,
+1020,
+16017,
+33481,
+7,
+19,
+570,
+1275,
+56112,
+368
+]
+],
+"text": "df['driver'].value_counts().nlargest(4).index.tolist()"
+},
+{
+"kind": "pandas",
+"ask": "df is a pandas DataFrame with the columns id, driver, town, vehicle, distance, fuel. Write one expression that gives a Series with the number of different values of vehicle for every town.",
+"share": 1,
+"good": [
+[
+3013,
+54782,
+493,
+28931,
+67114,
+20347,
+7352,
+77,
+9782,
+368
+]
+],
+"text": "df.groupby('town')['vehicle'].nunique()"
+},
+{
+"kind": "pandas",
+"ask": "pandas: df has the columns id, seller, region, item, units, revenue. One expression for a Series with the rank of every row by revenue (largest is 1, ties get the smallest rank).",
+"share": 1,
+"good": [
+[
+3013,
+681,
+265,
+7287,
+7352,
+13430,
+17709,
+1151,
+1083,
+518,
+36488,
+5725,
+8
+]
+],
+"text": "df['revenue'].rank(method='min', ascending=False)"
+},
+{
+"kind": "pandas",
+"ask": "pandas: df has the columns id, driver, town, vehicle, distance, fuel. One expression for a Series with the number of different values of town for every vehicle.",
+"share": 1,
+"good": [
+[
+3013,
+54782,
+493,
+20347,
+67114,
+28931,
+7352,
+77,
+9782,
+368
+]
+],
+"text": "df.groupby('vehicle')['town'].nunique()"
+},
+{
+"kind": "pandas",
+"ask": "pandas: df has the columns id, driver, town, vehicle, distance, fuel. One expression for a Series with the running total of distance inside each driver, in the order of the rows.",
+"share": 1,
+"good": [
+[
+3013,
+54782,
+493,
+12804,
+67114,
+19909,
+7352,
+60353,
+1264,
+368
+]
+],
+"text": "df.groupby('driver')['distance'].cumsum()"
+},
+{
+"kind": "pandas",
+"ask": "df is a pandas DataFrame with the columns id, customer, city, product, amount, price. Write one expression that gives the row with the largest price of every product.",
+"share": 1,
+"good": [
+[
+3013,
+15006,
+54305,
+54782,
+493,
+3107,
+67114,
+6692,
+7352,
+6495,
+2880,
+27654
+]
+],
+"text": "df.loc[df.groupby('product')['price'].idxmax()]"
+},
+{
+"kind": "pandas",
+"ask": "pandas: df has the columns id, driver, town, vehicle, distance, fuel. One expression for the rows whose distance is above the average distance of their own driver.",
+"share": 1,
+"good": [
+[
+3013,
+54305,
+681,
+19909,
+663,
+871,
+6907,
+54782,
+493,
+12804,
+67114,
+19909,
+7352,
+4806,
+493,
+14622,
+52128
+]
+],
+"text": "df[df['distance'] > df.groupby('driver')['distance'].transform('mean')]"
+},
+{
+"kind": "pandas",
+"ask": "pandas: df has the columns id, driver, town, vehicle, distance, fuel. One expression for the town with the highest average distance.",
+"share": 1,
+"good": [
+[
+3013,
+54782,
+493,
+28931,
+67114,
+19909,
+7352,
+14622,
+1020,
+6495,
+2880,
+368
+]
+],
+"text": "df.groupby('town')['distance'].mean().idxmax()"
+},
+{
+"kind": "pandas",
+"ask": "df is a pandas DataFrame with the columns id, customer, city, product, amount, price. Write one expression that gives the product with the highest average amount.",
+"share": 1,
+"good": [
+[
+3013,
+54782,
+493,
+3107,
+67114,
+6173,
+7352,
+14622,
+1020,
+6495,
+2880,
+368
+]
+],
+"text": "df.groupby('product')['amount'].mean().idxmax()"
+},
+{
+"kind": "pandas",
+"ask": "pandas: df has the columns id, driver, town, vehicle, distance, fuel. One expression for the row with the largest fuel of every vehicle.",
+"share": 1,
+"good": [
+[
+3013,
+15006,
+54305,
+54782,
+493,
+20347,
+67114,
+64475,
+7352,
+6495,
+2880,
+27654
+]
+],
+"text": "df.loc[df.groupby('vehicle')['fuel'].idxmax()]"
+},
+{
+"kind": "pandas",
+"ask": "pandas: df has the columns id, driver, town, vehicle, distance, fuel. One expression for the 4 most frequent values of vehicle as a list.",
+"share": 1,
+"good": [
+[
+3013,
+681,
+20347,
+7352,
+970,
+27067,
+1020,
+16017,
+33481,
+7,
+19,
+570,
+1275,
+56112,
+368
+]
+],
+"text": "df['vehicle'].value_counts().nlargest(4).index.tolist()"
+},
+{
+"kind": "pandas",
+"ask": "df is a pandas DataFrame with the columns id, customer, city, product, amount, price. Write one expression that gives a Series with the total amount of every city.",
+"share": 1,
+"good": [
+[
+3013,
+54782,
+493,
+9103,
+67114,
+6173,
+7352,
+1264,
+368
+]
+],
+"text": "df.groupby('city')['amount'].sum()"
+},
+{
+"kind": "sql",
+"ask": "For every origin, which row has the biggest seats? I need the origin and the id. (SQLite, table flights(id, airline, origin, aircraft, seats, delay))",
+"share": 1,
+"good": [
+[
+4963,
+6371,
+11,
+887,
+198,
+31193,
+25952,
+198,
+42580,
+7866,
+6371,
+198,
+13715,
+7866,
+8498,
+10698,
+1900,
+8,
+16477,
+26
+]
+],
+"text": "SELECT origin, id\nFROM flights\nGROUP BY origin\nORDER BY MAX(seats) DESC;"
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like 9.BU: one or more digits, followed by a dot, followed by two capital letters.",
+"share": 1,
+"good": [
+[
+28836,
+15,
+12,
+24,
+7727,
+19362,
+2625,
+32,
+11419,
+15731,
+17,
+5525,
+3
+]
+],
+"text": "^[0-9]+\\.([A-Z]{2})$"
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like no 53: the word left or the word no, a space and one to three digits.",
+"share": 1,
+"good": [
+[
+13571,
+2201,
+33507,
+23813,
+901,
+728,
+33507,
+12106,
+59,
+67,
+90,
+16,
+11,
+18,
+32816
+]
+],
+"text": "^(no\\s|\\bleft\\s)?\\d{1,3}$"
+},
+{
+"kind": "regex",
+"ask": "Write a regular expression (Python) that matches a whole string made of: one capital letter, then two to four capital letters, then an optional plus sign, then a hash sign.",
+"share": 1,
+"good": [
+[
+28836,
+32,
+11419,
+1483,
+32,
+11419,
+15731,
+17,
+11,
+19,
+11281,
+10,
+111838
+]
+],
+"text": "^[A-Z][A-Z]{2,4}\\+?#"
+},
+{
+"kind": "cron",
+"ask": "Run it every half hour from 11 to 19 o'clock, Monday to Friday: what is the cron line?",
+"share": 1,
+"good": [
+[
+1850,
+966,
+220,
+806,
+12,
+777,
+353,
+353,
+220,
+16,
+12,
+20
+]
+],
+"text": "*/30 11-19 * * 1-5"
+},
+{
+"kind": "cron",
+"ask": "Run it every half hour from 8 to 19 o'clock, Monday to Friday: what is the cron line?",
+"share": 1,
+"good": [
+[
+1850,
+966,
+220,
+23,
+12,
+777,
+353,
+353,
+220,
+16,
+12,
+20
+]
+],
+"text": "*/30 8-19 * * 1-5"
+},
+{
+"kind": "cron",
+"ask": "What are the five cron fields for from Monday to Saturday at 5:20?",
+"share": 1,
+"good": [
+[
+508,
+220,
+20,
+353,
+353,
+220,
+16,
+12,
+21
+]
+],
+"text": "20 5 * * 1-6"
+},
+{
+"kind": "strftime",
+"ask": "My file should carry the stamp 170907, made from the datetime 2017-09-07 12:39:20. What goes into strftime?",
+"share": 1,
+"good": [
+[
+4,
+88,
+55235,
+15185
+]
+],
+"text": "%y%m%d"
+},
+{
+"kind": "strftime",
+"ask": "My file should carry the stamp 06/27/2010, made from the datetime 2010-06-27 03:23:38. What goes into strftime?",
+"share": 1,
+"good": [
+[
+55235,
+12915,
+67,
+12915,
+56
+]
+],
+"text": "%m/%d/%Y"
+},
+{
+"kind": "strftime",
+"ask": "Which format string do I give to strftime so that 9 May 2022 at 20:39:23 looks like this: 09/05/2022",
+"share": 1,
+"good": [
+[
+15185,
+12915,
+76,
+12915,
+56
+]
+],
+"text": "%d/%m/%Y"
+},
+{
+"kind": "strftime",
+"ask": "Which format string belongs to the output [07:32 PM on 2020-06-13] in Python's strftime?",
+"share": 1,
+"good": [
+[
+26170,
+40,
+7685,
+44,
+1034,
+79,
+389,
+1034,
+56,
+11316,
+76,
+11316,
+67,
+60
+]
+],
+"text": "[%I:%M %p on %Y-%m-%d]"
+},
+{
+"kind": "expression",
+"ask": "One Python expression for a dictionary that gives the first letter for each word. Given: words (a list of strings).",
+"share": 1,
+"good": [
+[
+90,
+1178,
+25,
+3492,
+58,
+15,
+60,
+369,
+3492,
+304,
+4339,
+92
+]
+],
+"text": "{word: word[0] for word in words}"
+},
+{
+"kind": "expression",
+"ask": "I've got nums (a list of whole numbers) in Python. I'd like the first 4 numbers turned around, in a single expression.",
+"share": 1,
+"good": [
+[
+27447,
+3530,
+19,
+1483,
+41735,
+16,
+60
+]
+],
+"text": "nums[:4][::-1]"
+},
+{
+"kind": "pandas",
+"ask": "df has the columns id, mechanic, garage, part, hours and cost. How do I get only the rows of those garages that have at least 5 rows with pandas?",
+"share": 1,
+"good": [
+[
+3013,
+54305,
+681,
+12440,
+425,
+7352,
+2235,
+16446,
+681,
+12440,
+425,
+7352,
+970,
+27067,
+2189,
+2669,
+220,
+20,
+60
+]
+],
+"text": "df[df['garage'].map(df['garage'].value_counts()) >= 5]"
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like VOQ 16365: the letters VOQ, a space and five digits.",
+"share": 1,
+"good": [
+[
+28836,
+32,
+11419,
+15731,
+18,
+92,
+1144,
+67,
+90,
+20,
+32816
+]
+],
+"text": "^[A-Z]{3} \\d{5}$"
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like 0514.ljt:south: one or more digits, followed by a dot, followed by at least one small letter, followed by a colon, followed by the word south or the word right.",
+"share": 1,
+"good": [
+[
+28836,
+15,
+12,
+24,
+7727,
+19362,
+2625,
+64,
+9319,
+7727,
+1680,
+67584,
+3,
+91,
+22634,
+58,
+15,
+12,
+24,
+7727,
+19362,
+2625,
+64,
+9319,
+7727,
+1680,
+1315,
+3
+]
+],
+"text": "^[0-9]+\\.([a-z]+):south$|^^[0-9]+\\.([a-z]+):right$"
+},
+{
+"kind": "cron",
+"ask": "My report has to go out every half hour. What do I write in the crontab?",
+"share": 1,
+"good": [
+[
+1850,
+966,
+353,
+353,
+353,
+353
+]
+],
+"text": "*/30 * * * *"
+},
+{
+"kind": "cron",
+"ask": "Give the cron expression with five fields for: at 1:45 on weekends (Saturday and Sunday).",
+"share": 1,
+"good": [
+[
+1774,
+220,
+16,
+353,
+353,
+220,
+15,
+11,
+21
+]
+],
+"text": "45 1 * * 0,6"
+},
+{
+"kind": "strftime",
+"ask": "Which format string do I give to strftime so that 17 July 2020 at 21:27:52 looks like this: 2020/07 at 21:27",
+"share": 1,
+"good": [
+[
+4,
+56,
+12915,
+76,
+520,
+1034,
+39,
+7685,
+44
+]
+],
+"text": "%Y/%m at %H:%M"
+},
+{
+"kind": "pandas",
+"ask": "pandas: I need which part of the whole tickets each band has, from 0 to 1. The columns of df are id, band, hall, tickets.",
+"share": 1,
+"good": [
+[
+3013,
+54782,
+493,
+7198,
+67114,
+69827,
+7352,
+1264,
+368,
+611,
+6907,
+681,
+69827,
+7352,
+1264,
+368
+]
+],
+"text": "df.groupby('band')['tickets'].sum() / df['tickets'].sum()"
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like 5 eetfb.csv: one digit, a space, at least one small letter and at the end the ending .csv or .gif.",
+"share": 1,
+"good": [
+[
+25928,
+67,
+510,
+64,
+9319,
+7727,
+19362,
+18596,
+3,
+91,
+25928,
+67,
+510,
+64,
+9319,
+7727,
+19362,
+34286,
+3
+]
+],
+"text": "^\\d [a-z]+\\.csv$|^\\d [a-z]+\\.gif$"
+},
+{
+"kind": "regex",
+"ask": "Write a regular expression (Python) that matches a whole string made of: a hyphen, then one capital letter, then exactly 2 digits, then a dot, then two to four capital letters.",
+"share": 1,
+"good": [
+[
+28836,
+22192,
+1483,
+32,
+11419,
+18444,
+67,
+42815,
+8032,
+32,
+11419,
+15731,
+17,
+11,
+19,
+32816
+]
+],
+"text": "^[+-][A-Z]\\d+\\.[A-Z]{2,4}$"
+},
+{
+"kind": "cron",
+"ask": "I want a reminder every half hour. Which cron schedule is that?",
+"share": 1,
+"good": [
+[
+1850,
+966,
+353,
+353,
+353,
+353
+]
+],
+"text": "*/30 * * * *"
+},
+{
+"kind": "strftime",
+"ask": "strftime format for dates like [May 2021] (that is 19 May 2021, 04:27:49)?",
+"share": 1,
+"good": [
+[
+26170,
+33,
+1034,
+56,
+60
+]
+],
+"text": "[%B %Y]"
+},
+{
+"kind": "strftime",
+"ask": "I want Python to print '16/11/08_06:13:18' for 16 November 2008, 06:13:18. Which strftime format is that?",
+"share": 1,
+"good": [
+[
+15185,
+12915,
+76,
+12915,
+88,
+19213,
+39,
+7685,
+44,
+7685,
+50
+]
+],
+"text": "%d/%m/%y_%H:%M:%S"
+},
+{
+"kind": "sql",
+"ask": "How many different airlines does each aircraft have? (SQLite, table flights(id, airline, origin, aircraft, seats, delay))",
+"share": 1,
+"good": [
+[
+4963,
+14467,
+11,
+24945,
+5549,
+3931,
+46419,
+33575,
+8,
+5871,
+1661,
+51927,
+8128,
+198,
+31193,
+25952,
+198,
+42580,
+7866,
+14467,
+26
+]
+],
+"text": "SELECT aircraft, COUNT(DISTINCT airline) AS num_airlines\nFROM flights\nGROUP BY aircraft;",
+"by": "giant"
+},
+{
+"kind": "sql",
+"ask": "Table members(id, name, club, town, age, fee). I need every club with its average fee, sorted so that the best one is on top. SQL please.",
+"share": 1,
+"good": [
+[
+4963,
+6469,
+11,
+71514,
+968,
+2176,
+8,
+5871,
+5578,
+35405,
+198,
+31193,
+3697,
+198,
+42580,
+7866,
+6469,
+198,
+13715,
+7866,
+5578,
+35405,
+16477,
+26
+]
+],
+"text": "SELECT club, AVG(fee) AS average_fee\nFROM members\nGROUP BY club\nORDER BY average_fee DESC;",
+"by": "giant"
+},
+{
+"kind": "sql",
+"ask": "SQL: Show each aircraft with the gap between its highest and its lowest delay. The table is flights(id, airline, origin, aircraft, seats, delay).",
+"share": 1,
+"good": [
+[
+4963,
+14467,
+11,
+8498,
+61444,
+8,
+482,
+17116,
+61444,
+8,
+5871,
+7781,
+52890,
+198,
+31193,
+25952,
+198,
+42580,
+7866,
+14467,
+26
+]
+],
+"text": "SELECT aircraft, MAX(delay) - MIN(delay) AS delay_gap\nFROM flights\nGROUP BY aircraft;",
+"by": "giant"
+},
+{
+"kind": "sql",
+"ask": "Table concerts(id, band, hall, genre, tickets, minutes). Only the halls whose minutes adds up to more than 100, please, nothing else. SQL please.",
+"share": 1,
+"good": [
+[
+4963,
+14321,
+198,
+31193,
+47679,
+198,
+42580,
+7866,
+14321,
+198,
+73339,
+1753,
+31835,
+77759,
+8,
+871,
+220,
+1041,
+26
+]
+],
+"text": "SELECT hall\nFROM concerts\nGROUP BY hall\nHAVING SUM(minutes) > 100;",
+"by": "giant"
+},
+{
+"kind": "sql",
+"ask": "How do I write this in SQL? Who or what is number one in total tickets: I want just the one hall. My table: concerts(id, band, hall, genre, tickets, minutes).",
+"share": 1,
+"good": [
+[
+4963,
+14321,
+198,
+31193,
+47679,
+198,
+42580,
+7866,
+14321,
+198,
+13715,
+7866,
+31835,
+1175,
+17938,
+8,
+16477,
+198,
+58200,
+220,
+16,
+26
+]
+],
+"text": "SELECT hall\nFROM concerts\nGROUP BY hall\nORDER BY SUM(tickets) DESC\nLIMIT 1;",
+"by": "giant"
+},
+{
+"kind": "sql",
+"ask": "SQL: Which parts have a total hours of more than 93? Only the part. The table is repairs(id, mechanic, garage, part, hours, cost).",
+"share": 1,
+"good": [
+[
+4963,
+961,
+198,
+31193,
+31286,
+198,
+42580,
+7866,
+961,
+198,
+73339,
+1753,
+31835,
+70697,
+8,
+871,
+220,
+6365,
+26
+]
+],
+"text": "SELECT part\nFROM repairs\nGROUP BY part\nHAVING SUM(hours) > 93;",
+"by": "giant"
+},
+{
+"kind": "sql",
+"ask": "How do I write this in SQL? Who or what is number one in total distance: I want just the one town. My table: trips(id, driver, town, vehicle, distance, fuel).",
+"share": 1,
+"good": [
+[
+4963,
+6424,
+198,
+31193,
+23277,
+198,
+42580,
+7866,
+6424,
+198,
+13715,
+7866,
+31835,
+51649,
+8,
+16477,
+198,
+58200,
+220,
+16,
+26
+]
+],
+"text": "SELECT town\nFROM trips\nGROUP BY town\nORDER BY SUM(distance) DESC\nLIMIT 1;",
+"by": "giant"
+},
+{
+"kind": "sql",
+"ask": "Table trips(id, driver, town, vehicle, distance, fuel). I need every town with its average distance, sorted so that the best one is on top. SQL please.",
+"share": 1,
+"good": [
+[
+4963,
+6424,
+11,
+71514,
+51649,
+8,
+5871,
+20291,
+20029,
+198,
+31193,
+23277,
+198,
+42580,
+7866,
+6424,
+198,
+13715,
+7866,
+20291,
+20029,
+16477,
+26
+]
+],
+"text": "SELECT town, AVG(distance) AS avg_distance\nFROM trips\nGROUP BY town\nORDER BY avg_distance DESC;",
+"by": "giant"
+},
+{
+"kind": "sql",
+"ask": "How do I write this in SQL? Which items never had a units above 37? Only the item. My table: sales(id, seller, region, item, units, revenue).",
+"share": 1,
+"good": [
+[
+4963,
+1537,
+198,
+31193,
+6763,
+198,
+42580,
+7866,
+1537,
+198,
+73339,
+1753,
+8498,
+84165,
+8,
+2717,
+220,
+1806,
+26
+]
+],
+"text": "SELECT item\nFROM sales\nGROUP BY item\nHAVING MAX(units) <= 37;",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: towc_IQLDR. So at least one small letter, then an underscore, then five capital letters. What is the regular expression?",
+"share": 1,
+"good": [
+[
+28836,
+64,
+9319,
+7727,
+12147,
+32,
+11419,
+15731,
+20,
+32816
+]
+],
+"text": "^[a-z]+_[A-Z]{5}$",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "How do I check with a regex that a text consists of a capital letter, a colon and a capital letter? An example is M:C.",
+"share": 1,
+"good": [
+[
+28836,
+32,
+11419,
+5787,
+58,
+32,
+11419,
+95380
+]
+],
+"text": "^[A-Z]:[A-Z]$",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like 196-33: one or more digits, a hyphen and one or more digits.",
+"share": 1,
+"good": [
+[
+25928,
+67,
+22192,
+59,
+67,
+32819
+]
+],
+"text": "^\\d+-\\d+$",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like ehjx:goux: four small letters, followed by a colon, followed by four small letters.",
+"share": 1,
+"good": [
+[
+28836,
+64,
+9319,
+15731,
+19,
+92,
+7407,
+64,
+9319,
+15731,
+19,
+32816
+]
+],
+"text": "^[a-z]{4}:[a-z]{4}$",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: cnik:4. So four small letters, a colon and at the end one to three digits. What is the regular expression?",
+"share": 1,
+"good": [
+[
+28836,
+64,
+9319,
+15731,
+19,
+92,
+7407,
+15,
+12,
+24,
+15731,
+16,
+11,
+18,
+32816
+]
+],
+"text": "^[a-z]{4}:[0-9]{1,3}$",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: aa 92. So two small letters, a space and two digits. What is the regular expression?",
+"share": 1,
+"good": [
+[
+28836,
+64,
+9319,
+15731,
+17,
+92,
+1144,
+67,
+90,
+17,
+32816
+]
+],
+"text": "^[a-z]{2} \\d{2}$",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "How do I check with a regex that a text consists of one to three digits, a hyphen and the word yes or the word right? An example is 321-yes.",
+"share": 1,
+"good": [
+[
+25928,
+67,
+90,
+16,
+11,
+18,
+92,
+8172,
+9891,
+91,
+1315,
+15437
+]
+],
+"text": "^\\d{1,3}-(yes|right)$",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: 48811 dgzxz. So five digits, then a space, then five small letters. What is the regular expression?",
+"share": 1,
+"good": [
+[
+25928,
+67,
+90,
+20,
+92,
+510,
+64,
+9319,
+15731,
+20,
+32816
+]
+],
+"text": "^\\d{5} [a-z]{5}$",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: oxo_292. So three small letters, an underscore and three digits. What is the regular expression?",
+"share": 1,
+"good": [
+[
+28836,
+64,
+9319,
+15731,
+18,
+20009,
+59,
+67,
+90,
+18,
+32816
+]
+],
+"text": "^[a-z]{3}_\\d{3}$",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "How do I check with a regex that a text consists of three small letters, a hyphen and the word left or the word yes? An example is hnw-yes.",
+"share": 1,
+"good": [
+[
+28836,
+64,
+9319,
+15731,
+18,
+92,
+8172,
+2414,
+91,
+9891,
+15437
+]
+],
+"text": "^[a-z]{3}-(left|yes)$",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "How do I check with a regex that a text consists of one or more digits, then a hyphen, then four small letters? An example is 407-xpuc.",
+"share": 1,
+"good": [
+[
+25928,
+67,
+22192,
+58,
+64,
+9319,
+15731,
+19,
+32816
+]
+],
+"text": "^\\d+-[a-z]{4}$",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: south_I. So the word south or the word no, then an underscore, then a capital letter. What is the regular expression?",
+"share": 1,
+"good": [
+[
+13571,
+67584,
+91,
+2201,
+27020,
+2625,
+32,
+11419,
+2526,
+3
+]
+],
+"text": "^(south|no)_([A-Z])$",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like tkzu/6: four small letters, a slash and at the end one to three digits.",
+"share": 1,
+"good": [
+[
+28836,
+64,
+9319,
+15731,
+19,
+4572,
+59,
+67,
+90,
+16,
+11,
+18,
+32816
+]
+],
+"text": "^[a-z]{4}/\\d{1,3}$",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "Regex for at least one small letter, then a slash, then a capital letter, nothing before and nothing after. For example cldwt/Q.",
+"share": 1,
+"good": [
+[
+28836,
+64,
+9319,
+7727,
+45610,
+32,
+11419,
+95380
+]
+],
+"text": "^[a-z]+/[A-Z]$",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like h:144: at least one small letter, a colon and at the end one or more digits.",
+"share": 1,
+"good": [
+[
+28836,
+64,
+9319,
+7727,
+7407,
+15,
+12,
+24,
+66878
+]
+],
+"text": "^[a-z]+:[0-9]+$",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: ac/yes. So at least one small letter, followed by a slash, followed by the word yes or the word left. What is the regular expression?",
+"share": 1,
+"good": [
+[
+28836,
+64,
+9319,
+7727,
+12148,
+9891,
+91,
+2414,
+15437
+]
+],
+"text": "^[a-z]+/(yes|left)$",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: right.4. So the word south or the word right, then a dot, then one digit. What is the regular expression?",
+"share": 1,
+"good": [
+[
+13571,
+67584,
+91,
+1315,
+10929,
+7255,
+67,
+3
+]
+],
+"text": "^(south|right)\\.\\d$",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: no.no. So the word right or the word no, then a dot, then the word right or the word no. What is the regular expression?",
+"share": 1,
+"good": [
+[
+13571,
+2201,
+91,
+1315,
+10929,
+13127,
+2201,
+91,
+1315,
+15437
+]
+],
+"text": "^(no|right)\\.(no|right)$",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like IY fj: two capital letters, a space and at the end at least one small letter.",
+"share": 1,
+"good": [
+[
+28836,
+32,
+11419,
+15731,
+17,
+92,
+510,
+64,
+9319,
+66878
+]
+],
+"text": "^[A-Z]{2} [a-z]+$",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like M 0: a capital letter, followed by a space, followed by one digit.",
+"share": 1,
+"good": [
+[
+28836,
+32,
+11419,
+60,
+1144,
+67,
+3
+]
+],
+"text": "^[A-Z] \\d$",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like jz-5: two small letters, a hyphen and one digit.",
+"share": 1,
+"good": [
+[
+28836,
+64,
+9319,
+15731,
+17,
+20312,
+59,
+67,
+3
+]
+],
+"text": "^[a-z]{2}-\\d$",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like TM pb: two capital letters, a space and at the end two small letters.",
+"share": 1,
+"good": [
+[
+28836,
+32,
+11419,
+15731,
+17,
+92,
+510,
+64,
+9319,
+15731,
+17,
+32816
+]
+],
+"text": "^[A-Z]{2} [a-z]{2}$",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "Give a Python regex for strings that consist of a hyphen, then one or more small letters, then an optional plus sign.",
+"share": 1,
+"good": [
+[
+61,
+42095,
+64,
+9319,
+7727,
+11781,
+10,
+89791
+]
+],
+"text": "^-[a-z]+(\\+)?$",
+"by": "giant"
+},
+{
+"kind": "cron",
+"ask": "I want a reminder from Monday to Saturday at quarter to twelve at night. Which cron schedule is that?",
+"share": 1,
+"good": [
+[
+1774,
+220,
+1419,
+353,
+353,
+220,
+16,
+12,
+21
+]
+],
+"text": "45 23 * * 1-6",
+"by": "giant"
+},
+{
+"kind": "cron",
+"ask": "How do I tell cron to start something from Monday to Saturday at half past ten in the evening?",
+"share": 1,
+"good": [
+[
+966,
+220,
+1313,
+353,
+353,
+220,
+16,
+12,
+21
+]
+],
+"text": "30 22 * * 1-6",
+"by": "giant"
+},
+{
+"kind": "cron",
+"ask": "Crontab entry for a job once a year, on 15 August at 19:45, please.",
+"share": 1,
+"good": [
+[
+1774,
+220,
+777,
+220,
+868,
+220,
+23,
+353
+]
+],
+"text": "45 19 15 8 *",
+"by": "giant"
+},
+{
+"kind": "cron",
+"ask": "Run it at five to seven in the evening every day in May: what is the cron line?",
+"share": 1,
+"good": [
+[
+2131,
+220,
+972,
+353,
+220,
+20,
+353
+]
+],
+"text": "55 18 * 5 *",
+"by": "giant"
+},
+{
+"kind": "cron",
+"ask": "How do I tell cron to start something at half past one at night on the first day of each month?",
+"share": 1,
+"good": [
+[
+966,
+220,
+16,
+220,
+16,
+353,
+353
+]
+],
+"text": "30 1 1 * *",
+"by": "giant"
+},
+{
+"kind": "cron",
+"ask": "Cron: once an hour, 20 minutes after the full hour.",
+"share": 1,
+"good": [
+[
+508,
+353,
+353,
+353,
+353
+]
+],
+"text": "20 * * * *",
+"by": "giant"
+},
+{
+"kind": "cron",
+"ask": "Crontab entry for a job every hour at minute 55, please.",
+"share": 1,
+"good": [
+[
+2131,
+353,
+353,
+353,
+353
+]
+],
+"text": "55 * * * *",
+"by": "giant"
+},
+{
+"kind": "cron",
+"ask": "My report has to go out at quarter past nine in the morning every day in December. What do I write in the crontab?",
+"share": 1,
+"good": [
+[
+868,
+220,
+24,
+353,
+220,
+717,
+353
+]
+],
+"text": "15 9 * 12 *",
+"by": "giant"
+},
+{
+"kind": "cron",
+"ask": "Run it every hour at minute 5: what is the cron line?",
+"share": 1,
+"good": [
+[
+20,
+353,
+353,
+353,
+353
+]
+],
+"text": "5 * * * *",
+"by": "giant"
+},
+{
+"kind": "cron",
+"ask": "Cron: from Monday to Saturday at five to six in the afternoon.",
+"share": 1,
+"good": [
+[
+2131,
+220,
+1114,
+353,
+353,
+220,
+16,
+12,
+21
+]
+],
+"text": "55 17 * * 1-6",
+"by": "giant"
+},
+{
+"kind": "cron",
+"ask": "I want a reminder once an hour, 30 minutes after the full hour. Which cron schedule is that?",
+"share": 1,
+"good": [
+[
+966,
+353,
+353,
+353,
+353
+]
+],
+"text": "30 * * * *",
+"by": "giant"
+},
+{
+"kind": "cron",
+"ask": "Crontab entry for a job every 4 hours, always on the full hour, please.",
+"share": 1,
+"good": [
+[
+15,
+642,
+19,
+353,
+353,
+353
+]
+],
+"text": "0 */4 * * *",
+"by": "giant"
+},
+{
+"kind": "cron",
+"ask": "How do I tell cron to start something at 17:55 on the first day of each month?",
+"share": 1,
+"good": [
+[
+2131,
+220,
+1114,
+220,
+16,
+353,
+353
+]
+],
+"text": "55 17 1 * *",
+"by": "giant"
+},
+{
+"kind": "cron",
+"ask": "Cron: once a year, on 14 February at quarter to six in the morning.",
+"share": 1,
+"good": [
+[
+1774,
+220,
+20,
+220,
+975,
+220,
+17,
+353
+]
+],
+"text": "45 5 14 2 *",
+"by": "giant"
+},
+{
+"kind": "cron",
+"ask": "Run it every hour at minute 15: what is the cron line?",
+"share": 1,
+"good": [
+[
+868,
+353,
+353,
+353,
+353
+]
+],
+"text": "15 * * * *",
+"by": "giant"
+},
+{
+"kind": "cron",
+"ask": "What are the five cron fields for every 6 hours, starting at midnight?",
+"share": 1,
+"good": [
+[
+15,
+220,
+15,
+14,
+21,
+353,
+353,
+353
+]
+],
+"text": "0 0/6 * * *",
+"by": "giant"
+},
+{
+"kind": "cron",
+"ask": "Cron: every 8 hours, starting at midnight.",
+"share": 1,
+"good": [
+[
+15,
+220,
+15,
+14,
+23,
+353,
+353,
+353
+]
+],
+"text": "0 0/8 * * *",
+"by": "giant"
+},
+{
+"kind": "cron",
+"ask": "Cron: at 12:05 every day in November.",
+"share": 1,
+"good": [
+[
+20,
+220,
+717,
+353,
+220,
+806,
+353
+]
+],
+"text": "5 12 * 11 *",
+"by": "giant"
+},
+{
+"kind": "cron",
+"ask": "Cron: at 21:20 every day in October.",
+"share": 1,
+"good": [
+[
+508,
+220,
+1691,
+353,
+220,
+605,
+353
+]
+],
+"text": "20 21 * 10 *",
+"by": "giant"
+},
+{
+"kind": "cron",
+"ask": "My report has to go out once a year, on 12 April at quarter past six in the morning. What do I write in the crontab?",
+"share": 1,
+"good": [
+[
+868,
+220,
+21,
+220,
+717,
+220,
+19,
+353
+]
+],
+"text": "15 6 12 4 *",
+"by": "giant"
+},
+{
+"kind": "cron",
+"ask": "How do I tell cron to start something daily at ten to two in the afternoon?",
+"share": 1,
+"good": [
+[
+1135,
+220,
+1032,
+353,
+353,
+353
+]
+],
+"text": "50 13 * * *",
+"by": "giant"
+},
+{
+"kind": "cron",
+"ask": "Run it at 11:30 on the first day of each month: what is the cron line?",
+"share": 1,
+"good": [
+[
+966,
+220,
+806,
+220,
+16,
+353,
+353
+]
+],
+"text": "30 11 1 * *",
+"by": "giant"
+},
+{
+"kind": "cron",
+"ask": "Run it once a month, on day 2, at 17:00: what is the cron line?",
+"share": 1,
+"good": [
+[
+15,
+220,
+1114,
+220,
+17,
+353,
+353
+]
+],
+"text": "0 17 2 * *",
+"by": "giant"
+},
+{
+"kind": "cron",
+"ask": "Cron: Monday to Friday at ten to seven in the morning.",
+"share": 1,
+"good": [
+[
+1135,
+220,
+21,
+353,
+353,
+220,
+16,
+12,
+20
+]
+],
+"text": "50 6 * * 1-5",
+"by": "giant"
+},
+{
+"kind": "cron",
+"ask": "Run it every weekend day at five to eight in the morning: what is the cron line?",
+"share": 1,
+"good": [
+[
+2131,
+220,
+22,
+353,
+353,
+220,
+15,
+11,
+21
+]
+],
+"text": "55 7 * * 0,6",
+"by": "giant"
+},
+{
+"kind": "cron",
+"ask": "Write a cron schedule (five fields) for a job that runs at 16:05 on the first day of every 2nd month, starting in January.",
+"share": 1,
+"good": [
+[
+20,
+220,
+845,
+220,
+16,
+220,
+16,
+11,
+18,
+11,
+20,
+11,
+22,
+11,
+24,
+11,
+806,
+353
+]
+],
+"text": "5 16 1 1,3,5,7,9,11 *",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "Which format string do I give to strftime so that 13 February 2013 at 16:52:46 looks like this: (02-2013 16:52)",
+"share": 1,
+"good": [
+[
+15595,
+76,
+11316,
+56,
+1034,
+39,
+7685,
+44,
+8
+]
+],
+"text": "(%m-%Y %H:%M)",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "I want Python to print '18h55' for 23 March 2002, 18:55:59. Which strftime format is that?",
+"share": 1,
+"good": [
+[
+77931,
+71,
+79417
+]
+],
+"text": "%Hh%M",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "It is 25 January 2003, 18:48:55. How do I get the text '18.48 on 01-2003' with strftime?",
+"share": 1,
+"good": [
+[
+77931,
+23253,
+44,
+389,
+1034,
+76,
+11316,
+56
+]
+],
+"text": "%H.%M on %m-%Y",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "It is 26 March 2011, 13:57:47. How do I get the text 'Saturday, 26 March' with strftime?",
+"share": 1,
+"good": [
+[
+53685,
+11,
+1034,
+67,
+1034,
+33
+]
+],
+"text": "%A, %d %B",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "I want Python to print '23.42' for 24 October 2007, 23:42:47. Which strftime format is that?",
+"share": 1,
+"good": [
+[
+77931,
+23253,
+44
+]
+],
+"text": "%H.%M",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "It is 24 February 2017, 15:41:37. How do I get the text 'February 2017' with strftime?",
+"share": 1,
+"good": [
+[
+50257,
+1034,
+56
+]
+],
+"text": "%B %Y",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "Which format string do I give to strftime so that 22 June 2010 at 19:55:39 looks like this: [22/06/10]",
+"share": 1,
+"good": [
+[
+26170,
+67,
+12915,
+76,
+12915,
+88,
+60
+]
+],
+"text": "[%d/%m/%y]",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "I want Python to print '(2352)' for 21 November 2004, 23:52:39. Which strftime format is that?",
+"share": 1,
+"good": [
+[
+15595,
+39,
+79417,
+8
+]
+],
+"text": "(%H%M)",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "strftime format for dates like 170324 (that is 24 March 2017, 23:43:59)?",
+"share": 1,
+"good": [
+[
+4,
+88,
+55235,
+15185
+]
+],
+"text": "%y%m%d",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "I want Python to print '(13/02/13)' for 13 February 2013, 23:38:45. Which strftime format is that?",
+"share": 1,
+"good": [
+[
+15595,
+67,
+12915,
+76,
+12915,
+88,
+8
+]
+],
+"text": "(%d/%m/%y)",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "It is 28 August 2005, 20:42:36. How do I get the text '(Aug 28_20h42)' with strftime?",
+"share": 1,
+"good": [
+[
+15595,
+65,
+1034,
+67,
+19213,
+39,
+71,
+79417,
+8
+]
+],
+"text": "(%b %d_%Hh%M)",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "Which format string do I give to strftime so that 18 September 2028 at 13:43:51 looks like this: 13h43",
+"share": 1,
+"good": [
+[
+77931,
+71,
+79417
+]
+],
+"text": "%Hh%M",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "It is 19 July 2005, 15:56:42. How do I get the text '[19.07.05]' with strftime?",
+"share": 1,
+"good": [
+[
+26170,
+67,
+23253,
+76,
+23253,
+88,
+60
+]
+],
+"text": "[%d.%m.%y]",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "It is 19 March 2018, 21:31:47. How do I get the text '09:31 PM, 03-2018' with strftime?",
+"share": 1,
+"good": [
+[
+4,
+40,
+7685,
+44,
+1034,
+79,
+11,
+1034,
+76,
+11316,
+56
+]
+],
+"text": "%I:%M %p, %m-%Y",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "strftime format for dates like 13:34:49 (that is 22 January 2020, 13:34:49)?",
+"share": 1,
+"good": [
+[
+77931,
+7685,
+44,
+7685,
+50
+]
+],
+"text": "%H:%M:%S",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "Which format string do I give to strftime so that 17 November 2029 at 23:33:55 looks like this: [23h33]",
+"share": 1,
+"good": [
+[
+26170,
+39,
+71,
+79417,
+60
+]
+],
+"text": "[%Hh%M]",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "My file should carry the stamp 07:44 PM, made from the datetime 2025-02-23 19:44:42. What goes into strftime?",
+"share": 1,
+"good": [
+[
+4,
+40,
+7685,
+44,
+1034,
+79
+]
+],
+"text": "%I:%M %p",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "It is 16 October 2016, 21:55:38. How do I get the text '10-2016, 09:55 PM' with strftime?",
+"share": 1,
+"good": [
+[
+55235,
+11316,
+56,
+11,
+1034,
+40,
+7685,
+44,
+1034,
+79
+]
+],
+"text": "%m-%Y, %I:%M %p",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "Which format string do I give to strftime so that 14 April 2021 at 22:40:43 looks like this: 10:40 PM | Wednesday",
+"share": 1,
+"good": [
+[
+4,
+40,
+7685,
+44,
+1034,
+79,
+765,
+1034,
+32
+]
+],
+"text": "%I:%M %p | %A",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "It is 21 November 2008, 18:38:55. How do I get the text '(18h38)' with strftime?",
+"share": 1,
+"good": [
+[
+15595,
+39,
+71,
+79417,
+8
+]
+],
+"text": "(%Hh%M)",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "Which format string do I give to strftime so that 22 July 2020 at 17:54:32 looks like this: 2020-07-22 17.54",
+"share": 1,
+"good": [
+[
+4,
+56,
+11316,
+76,
+11316,
+67,
+1034,
+39,
+23253,
+44
+]
+],
+"text": "%Y-%m-%d %H.%M",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "I want Python to print '[18:32 on 19_05_2020]' for 19 May 2020, 18:32:55. Which strftime format is that?",
+"share": 1,
+"good": [
+[
+26170,
+39,
+7685,
+44,
+389,
+1034,
+67,
+19213,
+76,
+19213,
+56,
+60
+]
+],
+"text": "[%H:%M on %d_%m_%Y]",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "I want Python to print '(13:31:58)' for 22 May 2029, 13:31:58. Which strftime format is that?",
+"share": 1,
+"good": [
+[
+15595,
+39,
+7685,
+44,
+7685,
+50,
+8
+]
+],
+"text": "(%H:%M:%S)",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "Which format string do I give to strftime so that 20 October 2010 at 18:43:37 looks like this: (20 Oct 2010)",
+"share": 1,
+"good": [
+[
+15595,
+67,
+1034,
+65,
+1034,
+56,
+8
+]
+],
+"text": "(%d %b %Y)",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "It is 28 May 2003, 17:51:42. How do I get the text '[28.05.2003]' with strftime?",
+"share": 1,
+"good": [
+[
+26170,
+67,
+23253,
+76,
+23253,
+56,
+60
+]
+],
+"text": "[%d.%m.%Y]",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "In Python, d = datetime(2021, 7, 14, 20, 46, 54). Which format string for d.strftime gives '21.14.07 (Wednesday)'?",
+"share": 1,
+"good": [
+[
+4,
+88,
+23253,
+67,
+23253,
+76,
+13764,
+32,
+8
+]
+],
+"text": "%y.%d.%m (%A)",
+"by": "giant"
+},
+{
+"kind": "expression",
+"ask": "One Python expression for all words in one text, with commas between them and no spaces. Given: words (a list of strings).",
+"share": 1,
+"good": [
+[
+2247,
+13,
+6115,
+37389,
+8
+]
+],
+"text": "\",\".join(words)",
+"by": "giant"
+},
+{
+"kind": "expression",
+"ask": "In Python I have words (a list of strings). How do I get a dictionary that gives the first letter for each word in one expression?",
+"share": 1,
+"good": [
+[
+90,
+1178,
+25,
+3492,
+58,
+15,
+60,
+369,
+3492,
+304,
+4339,
+92
+]
+],
+"text": "{word: word[0] for word in words}",
+"by": "giant"
+},
+{
+"kind": "expression",
+"ask": "I've got words (a list of strings) in Python. I'd like a list of the words that contain the letter 'a', in a single expression.",
+"share": 1,
+"good": [
+[
+50836,
+369,
+3492,
+304,
+4339,
+422,
+364,
+64,
+6,
+304,
+3492,
+60
+]
+],
+"text": "[word for word in words if 'a' in word]",
+"by": "giant"
+},
+{
+"kind": "expression",
+"ask": "I've got d (a dictionary from names to numbers) in Python. I'd like a new dictionary in which every number is one higher, in a single expression.",
+"share": 1,
+"good": [
+[
+90,
+798,
+25,
+907,
+489,
+220,
+16,
+369,
+1401,
+11,
+907,
+304,
+294,
+9812,
+22533
+]
+],
+"text": "{key: value + 1 for key, value in d.items()}",
+"by": "giant"
+},
+{
+"kind": "expression",
+"ask": "I've got words (a list of strings) in Python. I'd like a dictionary that gives the first letter for each word, in a single expression.",
+"share": 1,
+"good": [
+[
+90,
+1178,
+25,
+3492,
+58,
+15,
+60,
+369,
+3492,
+304,
+4339,
+92
+]
+],
+"text": "{word: word[0] for word in words}",
+"by": "giant"
+},
+{
+"kind": "expression",
+"ask": "Python one-liner, please: the name with the smallest number. I have d (a dictionary from names to numbers).",
+"share": 1,
+"good": [
+[
+1083,
+1528,
+11,
+1401,
+26477,
+673,
+8
+]
+],
+"text": "min(d, key=d.get)",
+"by": "giant"
+},
+{
+"kind": "expression",
+"ask": "Python one-liner, please: a new dictionary in which every number is one higher. I have d (a dictionary from names to numbers).",
+"share": 1,
+"good": [
+[
+90,
+798,
+25,
+907,
+489,
+220,
+16,
+369,
+1401,
+11,
+907,
+304,
+294,
+9812,
+22533
+]
+],
+"text": "{key: value + 1 for key, value in d.items()}",
+"by": "giant"
+},
+{
+"kind": "pandas",
+"ask": "Only the rows of those bands that have at least 2 rows, please, as one pandas expression. Columns: id, band, hall, tickets.",
+"share": 1,
+"good": [
+[
+3013,
+54305,
+681,
+7198,
+7352,
+58504,
+16446,
+681,
+7198,
+7352,
+970,
+27067,
+10324,
+3013,
+681,
+7198,
+7352,
+970,
+27067,
+368,
+2669,
+220,
+17,
+948,
+1275,
+7400
+]
+],
+"text": "df[df['band'].isin(df['band'].value_counts()[df['band'].value_counts() >= 2].index)]",
+"by": "giant"
+},
+{
+"kind": "pandas",
+"ask": "I have a DataFrame df with id, mechanic, garage, part, hours and cost. I want the number of rows per garage. What do I write?",
+"share": 1,
+"good": [
+[
+3013,
+681,
+12440,
+425,
+7352,
+970,
+27067,
+368
+]
+],
+"text": "df['garage'].value_counts()",
+"by": "giant"
+},
+{
+"kind": "pandas",
+"ask": "The number of rows per vehicle, please, as one pandas expression. Columns: id, driver, town, vehicle, distance, fuel.",
+"share": 1,
+"good": [
+[
+3013,
+681,
+20347,
+7352,
+970,
+27067,
+368
+]
+],
+"text": "df['vehicle'].value_counts()",
+"by": "giant"
+},
+{
+"kind": "pandas",
+"ask": "I have a DataFrame df with id, airline, origin, aircraft, seats and delay. I want all rows, but without the airlines that occur fewer than 3 times. What do I write?",
+"share": 1,
+"good": [
+[
+3013,
+54305,
+681,
+1334,
+1074,
+7352,
+58504,
+16446,
+681,
+1334,
+1074,
+7352,
+970,
+27067,
+10324,
+3013,
+681,
+1334,
+1074,
+7352,
+970,
+27067,
+368,
+2669,
+220,
+18,
+948,
+1275,
+7400
+]
+],
+"text": "df[df['airline'].isin(df['airline'].value_counts()[df['airline'].value_counts() >= 3].index)]",
+"by": "giant"
+},
+{
+"kind": "pandas",
+"ask": "The gap between the highest and the lowest distance of each vehicle, please, as one pandas expression. Columns: id, driver, town, vehicle, distance, fuel.",
+"share": 1,
+"good": [
+[
+3013,
+54782,
+493,
+20347,
+67114,
+19909,
+7352,
+10492,
+18705,
+865,
+25,
+865,
+6817,
+368,
+482,
+865,
+4456,
+2189
+]
+],
+"text": "df.groupby('vehicle')['distance'].apply(lambda x: x.max() - x.min())",
+"by": "giant"
+}
+]

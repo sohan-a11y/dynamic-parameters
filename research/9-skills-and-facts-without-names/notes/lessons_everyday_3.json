@@ -1,0 +1,4646 @@
+[
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like htefg/nk: at least one small letter, then a slash, then at least one small letter.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+64,
+9319,
+7727,
+45610,
+64,
+9319,
+66878,
+1
+]
+],
+"text": "r\"^[a-z]+/[a-z]+$\""
+},
+{
+"kind": "regex",
+"ask": "Regex for one digit, a space and at least one small letter, nothing before and nothing after. For example 7 lr.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+15,
+12,
+24,
+18444,
+82,
+70835,
+64,
+9319,
+66878,
+1
+]
+],
+"text": "r\"^[0-9]\\s+[a-z]+$\""
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like C.ymobl/zhufq: a capital letter, a dot, five small letters, a slash and at the end at least one small letter.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+32,
+11419,
+18444,
+60252,
+58,
+64,
+9319,
+7727,
+4844,
+58,
+64,
+9319,
+66878,
+1
+]
+],
+"text": "r\"^[A-Z]\\.+[a-z]+\\/[a-z]+$\""
+},
+{
+"kind": "regex",
+"ask": "How do I check with a regex that a text consists of one digit, an underscore and at the end a capital letter? An example is 8_G.",
+"share": 1,
+"good": [
+[
+81,
+1,
+25928,
+67,
+12147,
+32,
+11419,
+60,
+93097
+]
+],
+"text": "r\"^\\d_[A-Z]$\""
+},
+{
+"kind": "regex",
+"ask": "Which pattern do I give to re.fullmatch if the text has to be three capital letters, then a hyphen, then three small letters?",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+32,
+11419,
+15731,
+18,
+20312,
+58,
+64,
+9319,
+15731,
+18,
+32816,
+1
+]
+],
+"text": "r\"^[A-Z]{3}-[a-z]{3}$\""
+},
+{
+"kind": "regex",
+"ask": "Regex for one digit, a hyphen and at the end one digit, nothing before and nothing after. For example 2-9.",
+"share": 1,
+"good": [
+[
+81,
+1,
+25928,
+67,
+42095,
+15,
+12,
+24,
+60,
+93097
+]
+],
+"text": "r\"^\\d-[0-9]$\""
+},
+{
+"kind": "regex",
+"ask": "Regex for a capital letter, then a dot, then six small letters, nothing before and nothing after. For example A.apoeel.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+32,
+11419,
+18444,
+60252,
+58,
+64,
+9319,
+15731,
+21,
+32816,
+1
+]
+],
+"text": "r\"^[A-Z]\\.+[a-z]{6}$\""
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: DVULZZ_K. So six capital letters, then an underscore, then a capital letter. What is the regular expression?",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+32,
+11419,
+15731,
+21,
+92,
+12147,
+32,
+11419,
+60,
+93097
+]
+],
+"text": "r\"^[A-Z]{6}_[A-Z]$\""
+},
+{
+"kind": "regex",
+"ask": "Regex for four digits, a hyphen, four small letters, a colon and at the end one or more digits, nothing before and nothing after. For example 9369-emez:712.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+15,
+12,
+24,
+15731,
+19,
+20312,
+58,
+64,
+9319,
+15731,
+19,
+92,
+7407,
+15,
+12,
+24,
+66878,
+1
+]
+],
+"text": "r\"^[0-9]{4}-[a-z]{4}:[0-9]+$\""
+},
+{
+"kind": "regex",
+"ask": "Which pattern do I give to re.fullmatch if the text has to be the word right or the word left, a colon and at the end one or more digits?",
+"share": 1,
+"good": [
+[
+81,
+1,
+13571,
+1315,
+91,
+2414,
+1680,
+11781,
+67,
+10,
+15437,
+1
+]
+],
+"text": "r\"^(right|left):(\\d+)$\""
+},
+{
+"kind": "regex",
+"ask": "Regex for a capital letter, an underscore and at the end one to three digits, nothing before and nothing after. For example P_83.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+32,
+11419,
+60,
+12147,
+59,
+67,
+15731,
+16,
+11,
+18,
+32816,
+1
+]
+],
+"text": "r\"^[A-Z]_[\\d]{1,3}$\""
+},
+{
+"kind": "regex",
+"ask": "Regex for three capital letters, then a space, then three digits, nothing before and nothing after. For example ZTE 883.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+32,
+11419,
+15731,
+18,
+92,
+1144,
+67,
+90,
+18,
+32816,
+1
+]
+],
+"text": "r\"^[A-Z]{3} \\d{3}$\""
+},
+{
+"kind": "regex",
+"ask": "Regex for one to three digits, a dot and at the end three capital letters, nothing before and nothing after. For example 89.IVS.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+15,
+12,
+24,
+15731,
+16,
+11,
+18,
+11281,
+60252,
+58,
+32,
+11419,
+15731,
+18,
+32816,
+1
+]
+],
+"text": "r\"^[0-9]{1,3}\\.+[A-Z]{3}$\""
+},
+{
+"kind": "regex",
+"ask": "Regex for one digit, a slash and at the end four capital letters, nothing before and nothing after. For example 9/LPQI.",
+"share": 1,
+"good": [
+[
+81,
+1,
+25928,
+67,
+45610,
+32,
+11419,
+15731,
+19,
+32816,
+1
+]
+],
+"text": "r\"^\\d/[A-Z]{4}$\""
+},
+{
+"kind": "regex",
+"ask": "Regex for six capital letters, an underscore and at the end a capital letter, nothing before and nothing after. For example NQDWDQ_U.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+32,
+11419,
+15731,
+21,
+92,
+12147,
+32,
+11419,
+60,
+93097
+]
+],
+"text": "r\"^[A-Z]{6}_[A-Z]$\""
+},
+{
+"kind": "regex",
+"ask": "How do I check with a regex that a text consists of four small letters, followed by a hyphen, followed by a capital letter, followed by a slash, followed by one to three digits? An example is yigv-Z/632.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+64,
+9319,
+15731,
+19,
+20312,
+58,
+32,
+11419,
+60,
+4844,
+59,
+67,
+90,
+16,
+11,
+18,
+32816,
+1
+]
+],
+"text": "r\"^[a-z]{4}-[A-Z]\\/\\d{1,3}$\""
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: 23659/16. So five digits, a slash and at the end one or more digits. What is the regular expression?",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+15,
+12,
+24,
+15731,
+20,
+92,
+4844,
+58,
+15,
+12,
+24,
+66878,
+1
+]
+],
+"text": "r\"^[0-9]{5}\\/[0-9]+$\""
+},
+{
+"kind": "regex",
+"ask": "Which pattern do I give to re.fullmatch if the text has to be three small letters, then a hyphen, then three capital letters?",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+64,
+9319,
+15731,
+18,
+20312,
+58,
+32,
+11419,
+15731,
+18,
+32816,
+1
+]
+],
+"text": "r\"^[a-z]{3}-[A-Z]{3}$\""
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like PNVCSO-1: six capital letters, a hyphen and at the end one digit.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+32,
+11419,
+15731,
+21,
+20312,
+59,
+67,
+93097
+]
+],
+"text": "r\"^[A-Z]{6}-\\d$\""
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like 57:3: one to three digits, a colon and at the end one digit.",
+"share": 1,
+"good": [
+[
+81,
+1,
+25928,
+67,
+90,
+16,
+11,
+18,
+92,
+7338,
+67,
+90,
+16,
+11,
+18,
+32816,
+1
+]
+],
+"text": "r\"^\\d{1,3}:\\d{1,3}$\""
+},
+{
+"kind": "regex",
+"ask": "Which pattern do I give to re.fullmatch if the text has to be the word north or the word no, then a hyphen, then one or more digits?",
+"share": 1,
+"good": [
+[
+81,
+12200,
+65,
+1471,
+2419,
+91,
+2201,
+7435,
+59,
+67,
+5283
+]
+],
+"text": "r\"\\b(north|no)-\\d+\""
+},
+{
+"kind": "regex",
+"ask": "Give a Python regex for strings that consist of either 'cat' or 'dog', then exactly 6 digits, then a dot.",
+"share": 1,
+"good": [
+[
+81,
+1,
+13571,
+4719,
+91,
+18964,
+10929,
+67,
+90,
+21,
+11281,
+2475,
+1
+]
+],
+"text": "r\"^(cat|dog)\\d{6}\\.$\""
+},
+{
+"kind": "regex",
+"ask": "Give a Python regex for strings that consist of either 'cat' or 'dog', then one vowel (a, e, i, o or u), then one capital letter, then two to four capital letters.",
+"share": 1,
+"good": [
+[
+81,
+1,
+13571,
+4719,
+91,
+18964,
+6758,
+6043,
+99355,
+1483,
+32,
+11419,
+1483,
+32,
+11419,
+15731,
+17,
+11,
+19,
+32816,
+1
+]
+],
+"text": "r\"^(cat|dog)[aeiou][A-Z][A-Z]{2,4}$\""
+},
+{
+"kind": "regex",
+"ask": "Write a regular expression (Python) that matches a whole string made of: a dot, then exactly 5 digits, then either 'cat' or 'dog', then an optional plus sign, then a hyphen.",
+"share": 1,
+"good": [
+[
+81,
+1,
+25928,
+8032,
+15,
+12,
+24,
+15731,
+20,
+26628,
+4719,
+91,
+18964,
+10929,
+10,
+30,
+22104,
+1
+]
+],
+"text": "r\"^\\.[0-9]{5}(cat|dog)\\+?-$\""
+},
+{
+"kind": "regex",
+"ask": "Give a Python regex for strings that consist of a hyphen, then one vowel (a, e, i, o or u), then a hash sign, then exactly 2 digits, then a dot.",
+"share": 1,
+"good": [
+[
+81,
+1,
+50409,
+2625,
+6043,
+99355,
+2526,
+89184,
+67,
+90,
+17,
+11281,
+2475,
+1
+]
+],
+"text": "r\"^-([aeiou])#\\d{2}\\.$\""
+},
+{
+"kind": "regex",
+"ask": "Give a Python regex for strings that consist of two to four capital letters, then one or more small letters, then a dot, then exactly 2 digits, then one vowel (a, e, i, o or u).",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+32,
+11419,
+15731,
+17,
+11,
+19,
+44489,
+64,
+9319,
+7727,
+19362,
+70835,
+15,
+12,
+24,
+15731,
+17,
+44489,
+6043,
+99355,
+60,
+93097
+]
+],
+"text": "r\"^[A-Z]{2,4}[a-z]+\\.+[0-9]{2}[aeiou]$\""
+},
+{
+"kind": "regex",
+"ask": "Write a regular expression (Python) that matches a whole string made of: a hash sign, then an optional plus sign, then a hyphen, then one or more small letters, then exactly 2 digits.",
+"share": 1,
+"good": [
+[
+81,
+87590,
+2,
+11781,
+10,
+12106,
+42095,
+64,
+9319,
+7727,
+11781,
+67,
+90,
+17,
+5525,
+93097
+]
+],
+"text": "r\"^#(\\+)?-[a-z]+(\\d{2})$\""
+},
+{
+"kind": "regex",
+"ask": "Write a regular expression (Python) that matches a whole string made of: a hyphen, then a dot, then a hyphen, then exactly 5 digits.",
+"share": 1,
+"good": [
+[
+81,
+1,
+50409,
+19362,
+22192,
+59,
+67,
+90,
+20,
+32816,
+1
+]
+],
+"text": "r\"^-\\.+-\\d{5}$\""
+},
+{
+"kind": "regex",
+"ask": "Write a regular expression (Python) that matches a whole string made of: exactly 2 digits, then a hyphen, then one capital letter, then two to four capital letters.",
+"share": 1,
+"good": [
+[
+81,
+1,
+25928,
+67,
+90,
+17,
+20312,
+58,
+32,
+11419,
+1483,
+32,
+11419,
+15731,
+17,
+11,
+19,
+32816,
+1
+]
+],
+"text": "r\"^\\d{2}-[A-Z][A-Z]{2,4}$\""
+},
+{
+"kind": "regex",
+"ask": "Give a Python regex for strings that consist of exactly 2 digits, then a hash sign, then an optional plus sign, then one vowel (a, e, i, o or u).",
+"share": 1,
+"good": [
+[
+81,
+1,
+25928,
+67,
+90,
+17,
+92,
+2,
+11781,
+10,
+12106,
+58,
+6043,
+99355,
+60,
+93097
+]
+],
+"text": "r\"^\\d{2}#(\\+)?[aeiou]$\""
+},
+{
+"kind": "regex",
+"ask": "Write a regular expression (Python) that matches a whole string made of: one capital letter, then an optional plus sign, then a dot, then either 'cat' or 'dog'.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+32,
+11419,
+18444,
+10,
+4710,
+9,
+14775,
+4719,
+91,
+18964,
+15437,
+1
+]
+],
+"text": "r\"^[A-Z]\\+?.*?(cat|dog)$\""
+},
+{
+"kind": "strftime",
+"ask": "Which format string do I give to strftime so that 18 January 2009 at 20:58:46 looks like this: 20:58:46",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+39,
+7685,
+44,
+7685,
+50,
+909
+]
+],
+"text": "d.strftime(\"%H:%M:%S\")"
+},
+{
+"kind": "strftime",
+"ask": "I want Python to print '20261114' for 14 November 2026, 14:31:49. Which strftime format is that?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+56,
+55235,
+15185,
+909
+]
+],
+"text": "d.strftime(\"%Y%m%d\")"
+},
+{
+"kind": "strftime",
+"ask": "I want Python to print '07-2029_04:47 PM' for 20 July 2029, 16:47:58. Which strftime format is that?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+76,
+11316,
+56,
+19213,
+40,
+7685,
+44,
+1034,
+79,
+909
+]
+],
+"text": "d.strftime(\"%m-%Y_%I:%M %p\")"
+},
+{
+"kind": "strftime",
+"ask": "Which format string do I give to strftime so that 16 August 2020 at 16:58:44 looks like this: Aug 16",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+65,
+1034,
+67,
+909
+]
+],
+"text": "d.strftime(\"%b %d\")"
+},
+{
+"kind": "strftime",
+"ask": "Python: d is datetime(2001, 10, 28, 15, 49, 49). Write the strftime format string that turns d into 'Oct.2001_1549'.",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+65,
+23253,
+56,
+19213,
+39,
+79417,
+909
+]
+],
+"text": "d.strftime(\"%b.%Y_%H%M\")"
+},
+{
+"kind": "strftime",
+"ask": "In Python, d = datetime(2011, 11, 14, 13, 32, 31). Which format string for d.strftime gives 'November (Monday)'?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+33,
+13764,
+32,
+69291
+]
+],
+"text": "d.strftime(\"%B (%A)\")"
+},
+{
+"kind": "strftime",
+"ask": "Python: d is datetime(2011, 5, 26, 20, 53, 37). Write the strftime format string that turns d into '2011.May at 20:53:37'.",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+56,
+23253,
+65,
+520,
+1034,
+39,
+7685,
+44,
+7685,
+50,
+909
+]
+],
+"text": "d.strftime(\"%Y.%b at %H:%M:%S\")"
+},
+{
+"kind": "strftime",
+"ask": "Python: d is datetime(2025, 10, 17, 22, 48, 59). Write the strftime format string that turns d into '25.17.Oct'.",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+88,
+23253,
+67,
+23253,
+65,
+909
+]
+],
+"text": "d.strftime(\"%y.%d.%b\")"
+},
+{
+"kind": "strftime",
+"ask": "Python: d is datetime(2020, 6, 27, 16, 50, 47). Write the strftime format string that turns d into '27 June 20'.",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+67,
+1034,
+33,
+1034,
+88,
+909
+]
+],
+"text": "d.strftime(\"%d %B %y\")"
+},
+{
+"kind": "strftime",
+"ask": "In Python, d = datetime(2005, 6, 21, 18, 52, 46). Which format string for d.strftime gives 'Jun/21/2005 (Tuesday)'?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+65,
+12915,
+67,
+12915,
+56,
+13764,
+32,
+69291
+]
+],
+"text": "d.strftime(\"%b/%d/%Y (%A)\")"
+},
+{
+"kind": "strftime",
+"ask": "In Python, d = datetime(2014, 11, 24, 20, 52, 53). Which format string for d.strftime gives '328'?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+73,
+909
+]
+],
+"text": "d.strftime(\"%j\")"
+},
+{
+"kind": "strftime",
+"ask": "In Python, d = datetime(2012, 11, 28, 19, 39, 48). Which format string for d.strftime gives '12/Nov/28'?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+88,
+12915,
+65,
+12915,
+67,
+909
+]
+],
+"text": "d.strftime(\"%y/%b/%d\")"
+},
+{
+"kind": "strftime",
+"ask": "In Python, d = datetime(2012, 4, 23, 22, 38, 33). Which format string for d.strftime gives '2012.23.April 10:38 PM'?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+56,
+23253,
+67,
+23253,
+33,
+1034,
+40,
+7685,
+44,
+1034,
+79,
+909
+]
+],
+"text": "d.strftime(\"%Y.%d.%B %I:%M %p\")"
+},
+{
+"kind": "strftime",
+"ask": "Python: d is datetime(2013, 7, 13, 17, 33, 53). Write the strftime format string that turns d into 'Sat, Jul-13-2013 17:33'.",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+64,
+11,
+1034,
+65,
+11316,
+67,
+11316,
+56,
+1034,
+39,
+7685,
+44,
+909
+]
+],
+"text": "d.strftime(\"%a, %b-%d-%Y %H:%M\")"
+},
+{
+"kind": "strftime",
+"ask": "Python: d is datetime(2022, 6, 20, 20, 53, 36). Write the strftime format string that turns d into 'Monday 20/06/2022_08:53 PM'.",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+32,
+1034,
+67,
+12915,
+76,
+12915,
+56,
+19213,
+40,
+7685,
+44,
+1034,
+79,
+909
+]
+],
+"text": "d.strftime(\"%A %d/%m/%Y_%I:%M %p\")"
+},
+{
+"kind": "regex",
+"ask": "How do I check with a regex that a text consists of one digit, followed by a slash, followed by a capital letter? An example is 6/L.",
+"share": 1,
+"good": [
+[
+81,
+1,
+25928,
+67,
+45610,
+32,
+11419,
+60,
+93097
+]
+],
+"text": "r\"^\\d/[A-Z]$\""
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: wuxljk_qesead. So six small letters, followed by an underscore, followed by six small letters. What is the regular expression?",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+64,
+9319,
+15731,
+21,
+92,
+12147,
+64,
+9319,
+15731,
+21,
+32816,
+1
+]
+],
+"text": "r\"^[a-z]{6}_[a-z]{6}$\""
+},
+{
+"kind": "regex",
+"ask": "How do I check with a regex that a text consists of five small letters, then a dot, then one to three digits? An example is zbzgn.814.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+64,
+9319,
+15731,
+20,
+89095,
+15,
+12,
+24,
+15731,
+16,
+11,
+18,
+32816,
+1
+]
+],
+"text": "r\"^[a-z]{5}\\.[0-9]{1,3}$\""
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like 75_u: one or more digits, followed by an underscore, followed by at least one small letter.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+15,
+12,
+24,
+7727,
+8526,
+27074,
+28836,
+15,
+12,
+24,
+66878,
+6758,
+64,
+9319,
+66878,
+1
+]
+],
+"text": "r\"^[0-9]+_(?!^[0-9]+$)[a-z]+$\""
+},
+{
+"kind": "regex",
+"ask": "How do I check with a regex that a text consists of one to three digits, followed by a space, followed by at least one small letter, followed by a slash, followed by one or more digits? An example is 446 yf/35.",
+"share": 1,
+"good": [
+[
+81,
+1,
+25928,
+67,
+90,
+16,
+11,
+18,
+11281,
+82,
+70835,
+64,
+9319,
+7727,
+35419,
+67,
+32819,
+1
+]
+],
+"text": "r\"^\\d{1,3}\\s+[a-z]+/\\d+$\""
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like 9 20: one or more digits, followed by a space, followed by one to three digits.",
+"share": 1,
+"good": [
+[
+81,
+1,
+25928,
+67,
+90,
+16,
+11,
+24,
+92,
+1144,
+67,
+90,
+16,
+11,
+18,
+32816,
+1
+]
+],
+"text": "r\"^\\d{1,9} \\d{1,3}$\""
+},
+{
+"kind": "regex",
+"ask": "Write a regular expression (Python) that matches a whole string made of: one vowel (a, e, i, o or u), then a hash sign, then one or more small letters, then two to four capital letters, then a hyphen.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+6043,
+99355,
+60,
+89184,
+86,
+90,
+16,
+11,
+44489,
+32,
+11419,
+15731,
+17,
+11,
+19,
+20312,
+1
+]
+],
+"text": "r\"^[aeiou]#\\w{1,}[A-Z]{2,4}-\""
+},
+{
+"kind": "strftime",
+"ask": "Which format string do I give to strftime so that 20 November 2010 at 15:35:34 looks like this: Nov 20",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+65,
+1034,
+67,
+909
+]
+],
+"text": "d.strftime(\"%b %d\")"
+},
+{
+"kind": "strftime",
+"ask": "It is 17 February 2013, 15:44:43. How do I get the text '02/17/2013' with strftime?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+76,
+12915,
+67,
+12915,
+56,
+909
+]
+],
+"text": "d.strftime(\"%m/%d/%Y\")"
+},
+{
+"kind": "strftime",
+"ask": "Which format string do I give to strftime so that 22 November 2009 at 22:53:39 looks like this: 11/22/2009",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+76,
+12915,
+67,
+12915,
+56,
+909
+]
+],
+"text": "d.strftime(\"%m/%d/%Y\")"
+},
+{
+"kind": "regex",
+"ask": "Regex for two digits, then a slash, then at least one small letter, nothing before and nothing after. For example 80/c.",
+"share": 1,
+"good": [
+[
+81,
+1,
+25928,
+67,
+90,
+17,
+4572,
+58,
+64,
+9319,
+66878,
+1
+]
+],
+"text": "r\"^\\d{2}/[a-z]+$\""
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like 187 north: one to three digits, followed by a space, followed by the word north or the word right.",
+"share": 1,
+"good": [
+[
+81,
+87590,
+11781,
+67,
+90,
+16,
+11,
+18,
+5525,
+10411,
+91,
+11781,
+67,
+90,
+16,
+11,
+18,
+5525,
+1314,
+93097
+]
+],
+"text": "r\"^(\\d{1,3}) north|(\\d{1,3}) right$\""
+},
+{
+"kind": "regex",
+"ask": "Regex for six capital letters, then a dot, then one to three digits, nothing before and nothing after. For example BEENZO.693.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+32,
+11419,
+15731,
+21,
+89095,
+15,
+12,
+24,
+15731,
+16,
+11,
+18,
+32816,
+1
+]
+],
+"text": "r\"^[A-Z]{6}\\.[0-9]{1,3}$\""
+},
+{
+"kind": "regex",
+"ask": "How do I check with a regex that a text consists of six small letters, an underscore and at the end a question mark that may be missing? An example is djcpoy_.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+64,
+9319,
+15731,
+21,
+20009,
+59,
+30,
+40118,
+1
+]
+],
+"text": "r\"^[a-z]{6}_\\?*$\""
+},
+{
+"kind": "regex",
+"ask": "Write a regular expression (Python) that matches a whole string made of: a hash sign, then a hyphen, then two to four capital letters, then either 'cat' or 'dog'.",
+"share": 1,
+"good": [
+[
+81,
+87590,
+89184,
+42095,
+32,
+11419,
+15731,
+17,
+11,
+19,
+26628,
+4719,
+91,
+18964,
+15437,
+1
+]
+],
+"text": "r\"^#\\-[A-Z]{2,4}(cat|dog)$\""
+},
+{
+"kind": "strftime",
+"ask": "My file should carry the stamp 23.04.26, made from the datetime 2026-04-23 18:40:50. What goes into strftime?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+67,
+23253,
+76,
+23253,
+88,
+909
+]
+],
+"text": "d.strftime(\"%d.%m.%y\")"
+},
+{
+"kind": "strftime",
+"ask": "In Python, d = datetime(2016, 10, 21, 16, 42, 56). Which format string for d.strftime gives '21/October, Fri'?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+67,
+12915,
+33,
+11,
+1034,
+64,
+909
+]
+],
+"text": "d.strftime(\"%d/%B, %a\")"
+},
+{
+"kind": "regex",
+"ask": "How do I check with a regex that a text consists of one digit, then a colon, then three capital letters? An example is 7:PFU.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+15,
+12,
+24,
+5787,
+58,
+32,
+11419,
+15731,
+18,
+32816,
+1
+]
+],
+"text": "r\"^[0-9]:[A-Z]{3}$\""
+},
+{
+"kind": "strftime",
+"ask": "Which format string do I give to strftime so that 23 December 2011 at 13:38:36 looks like this: 13:38",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+39,
+7685,
+44,
+909
+]
+],
+"text": "d.strftime(\"%H:%M\")"
+},
+{
+"kind": "strftime",
+"ask": "It is 26 April 2013, 16:50:47. How do I get the text '26_04_2013' with strftime?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+67,
+19213,
+76,
+19213,
+56,
+909
+]
+],
+"text": "d.strftime(\"%d_%m_%Y\")"
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: towc_IQLDR. So at least one small letter, then an underscore, then five capital letters. What is the regular expression?",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+64,
+9319,
+7727,
+12147,
+32,
+11419,
+15731,
+20,
+32816,
+1
+]
+],
+"text": "r\"^[a-z]+_[A-Z]{5}$\"",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "How do I check with a regex that a text consists of a capital letter, a colon and a capital letter? An example is M:C.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+32,
+11419,
+5787,
+58,
+32,
+11419,
+60,
+93097
+]
+],
+"text": "r\"^[A-Z]:[A-Z]$\"",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like 196-33: one or more digits, a hyphen and one or more digits.",
+"share": 1,
+"good": [
+[
+81,
+1,
+25928,
+67,
+22192,
+59,
+67,
+32819,
+1
+]
+],
+"text": "r\"^\\d+-\\d+$\"",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like ehjx:goux: four small letters, followed by a colon, followed by four small letters.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+64,
+9319,
+15731,
+19,
+92,
+7407,
+64,
+9319,
+15731,
+19,
+32816,
+1
+]
+],
+"text": "r\"^[a-z]{4}:[a-z]{4}$\"",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: cnik:4. So four small letters, a colon and at the end one to three digits. What is the regular expression?",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+64,
+9319,
+15731,
+19,
+92,
+7407,
+15,
+12,
+24,
+15731,
+16,
+11,
+18,
+32816,
+1
+]
+],
+"text": "r\"^[a-z]{4}:[0-9]{1,3}$\"",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: aa 92. So two small letters, a space and two digits. What is the regular expression?",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+64,
+9319,
+15731,
+17,
+92,
+1144,
+67,
+90,
+17,
+32816,
+1
+]
+],
+"text": "r\"^[a-z]{2} \\d{2}$\"",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "How do I check with a regex that a text consists of one to three digits, a hyphen and the word yes or the word right? An example is 321-yes.",
+"share": 1,
+"good": [
+[
+81,
+1,
+25928,
+67,
+90,
+16,
+11,
+18,
+92,
+8172,
+9891,
+91,
+1315,
+15437,
+1
+]
+],
+"text": "r\"^\\d{1,3}-(yes|right)$\"",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: 48811 dgzxz. So five digits, then a space, then five small letters. What is the regular expression?",
+"share": 1,
+"good": [
+[
+81,
+1,
+25928,
+67,
+90,
+20,
+92,
+510,
+64,
+9319,
+15731,
+20,
+32816,
+1
+]
+],
+"text": "r\"^\\d{5} [a-z]{5}$\"",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: oxo_292. So three small letters, an underscore and three digits. What is the regular expression?",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+64,
+9319,
+15731,
+18,
+20009,
+59,
+67,
+90,
+18,
+32816,
+1
+]
+],
+"text": "r\"^[a-z]{3}_\\d{3}$\"",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "How do I check with a regex that a text consists of three small letters, a hyphen and the word left or the word yes? An example is hnw-yes.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+64,
+9319,
+15731,
+18,
+92,
+8172,
+2414,
+91,
+9891,
+15437,
+1
+]
+],
+"text": "r\"^[a-z]{3}-(left|yes)$\"",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "How do I check with a regex that a text consists of one or more digits, then a hyphen, then four small letters? An example is 407-xpuc.",
+"share": 1,
+"good": [
+[
+81,
+1,
+25928,
+67,
+22192,
+58,
+64,
+9319,
+15731,
+19,
+32816,
+1
+]
+],
+"text": "r\"^\\d+-[a-z]{4}$\"",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: south_I. So the word south or the word no, then an underscore, then a capital letter. What is the regular expression?",
+"share": 1,
+"good": [
+[
+81,
+1,
+13571,
+67584,
+91,
+2201,
+27020,
+2625,
+32,
+11419,
+2526,
+93097
+]
+],
+"text": "r\"^(south|no)_([A-Z])$\"",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like tkzu/6: four small letters, a slash and at the end one to three digits.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+64,
+9319,
+15731,
+19,
+4572,
+59,
+67,
+90,
+16,
+11,
+18,
+32816,
+1
+]
+],
+"text": "r\"^[a-z]{4}/\\d{1,3}$\"",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "Regex for at least one small letter, then a slash, then a capital letter, nothing before and nothing after. For example cldwt/Q.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+64,
+9319,
+7727,
+45610,
+32,
+11419,
+60,
+93097
+]
+],
+"text": "r\"^[a-z]+/[A-Z]$\"",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like h:144: at least one small letter, a colon and at the end one or more digits.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+64,
+9319,
+7727,
+7407,
+15,
+12,
+24,
+66878,
+1
+]
+],
+"text": "r\"^[a-z]+:[0-9]+$\"",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: ac/yes. So at least one small letter, followed by a slash, followed by the word yes or the word left. What is the regular expression?",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+64,
+9319,
+7727,
+12148,
+9891,
+91,
+2414,
+15437,
+1
+]
+],
+"text": "r\"^[a-z]+/(yes|left)$\"",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: right.4. So the word south or the word right, then a dot, then one digit. What is the regular expression?",
+"share": 1,
+"good": [
+[
+81,
+1,
+13571,
+67584,
+91,
+1315,
+10929,
+7255,
+67,
+93097
+]
+],
+"text": "r\"^(south|right)\\.\\d$\"",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: no.no. So the word right or the word no, then a dot, then the word right or the word no. What is the regular expression?",
+"share": 1,
+"good": [
+[
+81,
+1,
+13571,
+2201,
+91,
+1315,
+10929,
+13127,
+2201,
+91,
+1315,
+15437,
+1
+]
+],
+"text": "r\"^(no|right)\\.(no|right)$\"",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like IY fj: two capital letters, a space and at the end at least one small letter.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+32,
+11419,
+15731,
+17,
+92,
+510,
+64,
+9319,
+66878,
+1
+]
+],
+"text": "r\"^[A-Z]{2} [a-z]+$\"",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like M 0: a capital letter, followed by a space, followed by one digit.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+32,
+11419,
+60,
+1144,
+67,
+93097
+]
+],
+"text": "r\"^[A-Z] \\d$\"",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like jz-5: two small letters, a hyphen and one digit.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+64,
+9319,
+15731,
+17,
+20312,
+59,
+67,
+93097
+]
+],
+"text": "r\"^[a-z]{2}-\\d$\"",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like TM pb: two capital letters, a space and at the end two small letters.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+32,
+11419,
+15731,
+17,
+92,
+510,
+64,
+9319,
+15731,
+17,
+32816,
+1
+]
+],
+"text": "r\"^[A-Z]{2} [a-z]{2}$\"",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "Give a Python regex for strings that consist of a hyphen, then one or more small letters, then an optional plus sign.",
+"share": 1,
+"good": [
+[
+81,
+87590,
+42095,
+64,
+9319,
+7727,
+11781,
+10,
+89791,
+1
+]
+],
+"text": "r\"^-[a-z]+(\\+)?$\"",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "Which format string do I give to strftime so that 13 February 2013 at 16:52:46 looks like this: (02-2013 16:52)",
+"share": 1,
+"good": [
+[
+67,
+31314,
+98594,
+76,
+11316,
+56,
+1034,
+39,
+7685,
+44,
+69291
+]
+],
+"text": "d.strftime(\"(%m-%Y %H:%M)\")",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "I want Python to print '18h55' for 23 March 2002, 18:55:59. Which strftime format is that?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+39,
+71,
+79417,
+909
+]
+],
+"text": "d.strftime(\"%Hh%M\")",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "It is 25 January 2003, 18:48:55. How do I get the text '18.48 on 01-2003' with strftime?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+39,
+23253,
+44,
+389,
+1034,
+76,
+11316,
+56,
+909
+]
+],
+"text": "d.strftime(\"%H.%M on %m-%Y\")",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "It is 26 March 2011, 13:57:47. How do I get the text 'Saturday, 26 March' with strftime?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+32,
+11,
+1034,
+67,
+1034,
+33,
+909
+]
+],
+"text": "d.strftime(\"%A, %d %B\")",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "I want Python to print '23.42' for 24 October 2007, 23:42:47. Which strftime format is that?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+39,
+23253,
+44,
+909
+]
+],
+"text": "d.strftime(\"%H.%M\")",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "It is 24 February 2017, 15:41:37. How do I get the text 'February 2017' with strftime?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+33,
+1034,
+56,
+909
+]
+],
+"text": "d.strftime(\"%B %Y\")",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "Which format string do I give to strftime so that 22 June 2010 at 19:55:39 looks like this: [22/06/10]",
+"share": 1,
+"good": [
+[
+67,
+31314,
+58352,
+67,
+12915,
+76,
+12915,
+88,
+88382
+]
+],
+"text": "d.strftime(\"[%d/%m/%y]\")",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "I want Python to print '(2352)' for 21 November 2004, 23:52:39. Which strftime format is that?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+98594,
+39,
+79417,
+69291
+]
+],
+"text": "d.strftime(\"(%H%M)\")",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "strftime format for dates like 170324 (that is 24 March 2017, 23:43:59)?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+88,
+55235,
+15185,
+909
+]
+],
+"text": "d.strftime(\"%y%m%d\")",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "I want Python to print '(13/02/13)' for 13 February 2013, 23:38:45. Which strftime format is that?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+98594,
+67,
+12915,
+76,
+12915,
+88,
+69291
+]
+],
+"text": "d.strftime(\"(%d/%m/%y)\")",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "It is 28 August 2005, 20:42:36. How do I get the text '(Aug 28_20h42)' with strftime?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+98594,
+65,
+1034,
+67,
+19213,
+39,
+71,
+79417,
+69291
+]
+],
+"text": "d.strftime(\"(%b %d_%Hh%M)\")",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "Which format string do I give to strftime so that 18 September 2028 at 13:43:51 looks like this: 13h43",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+39,
+71,
+79417,
+909
+]
+],
+"text": "d.strftime(\"%Hh%M\")",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "It is 19 July 2005, 15:56:42. How do I get the text '[19.07.05]' with strftime?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+58352,
+67,
+23253,
+76,
+23253,
+88,
+88382
+]
+],
+"text": "d.strftime(\"[%d.%m.%y]\")",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "It is 19 March 2018, 21:31:47. How do I get the text '09:31 PM, 03-2018' with strftime?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+40,
+7685,
+44,
+1034,
+79,
+11,
+1034,
+76,
+11316,
+56,
+909
+]
+],
+"text": "d.strftime(\"%I:%M %p, %m-%Y\")",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "strftime format for dates like 13:34:49 (that is 22 January 2020, 13:34:49)?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+39,
+7685,
+44,
+7685,
+50,
+909
+]
+],
+"text": "d.strftime(\"%H:%M:%S\")",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "Which format string do I give to strftime so that 17 November 2029 at 23:33:55 looks like this: [23h33]",
+"share": 1,
+"good": [
+[
+67,
+31314,
+58352,
+39,
+71,
+79417,
+88382
+]
+],
+"text": "d.strftime(\"[%Hh%M]\")",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "My file should carry the stamp 07:44 PM, made from the datetime 2025-02-23 19:44:42. What goes into strftime?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+40,
+7685,
+44,
+1034,
+79,
+909
+]
+],
+"text": "d.strftime(\"%I:%M %p\")",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "It is 16 October 2016, 21:55:38. How do I get the text '10-2016, 09:55 PM' with strftime?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+76,
+11316,
+56,
+11,
+1034,
+40,
+7685,
+44,
+1034,
+79,
+909
+]
+],
+"text": "d.strftime(\"%m-%Y, %I:%M %p\")",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "Which format string do I give to strftime so that 14 April 2021 at 22:40:43 looks like this: 10:40 PM | Wednesday",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+40,
+7685,
+44,
+1034,
+79,
+765,
+1034,
+32,
+909
+]
+],
+"text": "d.strftime(\"%I:%M %p | %A\")",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "It is 21 November 2008, 18:38:55. How do I get the text '(18h38)' with strftime?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+98594,
+39,
+71,
+79417,
+69291
+]
+],
+"text": "d.strftime(\"(%Hh%M)\")",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "Which format string do I give to strftime so that 22 July 2020 at 17:54:32 looks like this: 2020-07-22 17.54",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+56,
+11316,
+76,
+11316,
+67,
+1034,
+39,
+23253,
+44,
+909
+]
+],
+"text": "d.strftime(\"%Y-%m-%d %H.%M\")",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "I want Python to print '[18:32 on 19_05_2020]' for 19 May 2020, 18:32:55. Which strftime format is that?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+58352,
+39,
+7685,
+44,
+389,
+1034,
+67,
+19213,
+76,
+19213,
+56,
+88382
+]
+],
+"text": "d.strftime(\"[%H:%M on %d_%m_%Y]\")",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "I want Python to print '(13:31:58)' for 22 May 2029, 13:31:58. Which strftime format is that?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+98594,
+39,
+7685,
+44,
+7685,
+50,
+69291
+]
+],
+"text": "d.strftime(\"(%H:%M:%S)\")",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "Which format string do I give to strftime so that 20 October 2010 at 18:43:37 looks like this: (20 Oct 2010)",
+"share": 1,
+"good": [
+[
+67,
+31314,
+98594,
+67,
+1034,
+65,
+1034,
+56,
+69291
+]
+],
+"text": "d.strftime(\"(%d %b %Y)\")",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "It is 28 May 2003, 17:51:42. How do I get the text '[28.05.2003]' with strftime?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+58352,
+67,
+23253,
+76,
+23253,
+56,
+88382
+]
+],
+"text": "d.strftime(\"[%d.%m.%Y]\")",
+"by": "giant"
+},
+{
+"kind": "strftime",
+"ask": "In Python, d = datetime(2021, 7, 14, 20, 46, 54). Which format string for d.strftime gives '21.14.07 (Wednesday)'?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+88,
+23253,
+67,
+23253,
+76,
+13764,
+32,
+69291
+]
+],
+"text": "d.strftime(\"%y.%d.%m (%A)\")",
+"by": "giant"
+},
+{
+"kind": "regex",
+"ask": "How do I check with a regex that a text consists of one digit, then a slash, then five capital letters, then a colon, then at least one small letter? An example is 7/FFMAH:xh.",
+"share": 1,
+"good": [
+[
+81,
+1,
+25928,
+67,
+45610,
+32,
+11419,
+15731,
+20,
+92,
+7407,
+64,
+9319,
+66878,
+1
+]
+],
+"text": "r\"^\\d/[A-Z]{5}:[a-z]+$\""
+},
+{
+"kind": "regex",
+"ask": "How do I check with a regex that a text consists of one or more digits, followed by the ending .mp3 or .xml? An example is 2064.mp3.",
+"share": 1,
+"good": [
+[
+81,
+1,
+25928,
+67,
+93242,
+13,
+1331,
+18,
+91,
+19362,
+6591,
+15437,
+1
+]
+],
+"text": "r\"^\\d+(\\.mp3|\\.xml)$\""
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like 12_left.doc: one or more digits, then an underscore, then the word yes or the word left, then the ending .doc or .xml.",
+"share": 1,
+"good": [
+[
+81,
+1,
+25928,
+67,
+10,
+8526,
+9891,
+91,
+2414,
+10929,
+13127,
+5349,
+91,
+6591,
+15437,
+1
+]
+],
+"text": "r\"^\\d+_(yes|left)\\.(doc|xml)$\""
+},
+{
+"kind": "regex",
+"ask": "Regex for four digits and the ending .xml or .pdf, nothing before and nothing after. For example 5148.pdf.",
+"share": 1,
+"good": [
+[
+81,
+1,
+25928,
+67,
+90,
+19,
+11281,
+13127,
+6591,
+91,
+12091,
+15437,
+1
+]
+],
+"text": "r\"^\\d{4}\\.(xml|pdf)$\""
+},
+{
+"kind": "regex",
+"ask": "Which pattern do I give to re.fullmatch if the text has to be one or more digits, followed by the ending .csv?",
+"share": 1,
+"good": [
+[
+81,
+1,
+25928,
+67,
+10,
+19362,
+18596,
+93097
+]
+],
+"text": "r\"^\\d+\\.csv$\""
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: LBM/IYF. So three capital letters, then a slash, then three capital letters. What is the regular expression?",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+32,
+11419,
+15731,
+18,
+92,
+4844,
+58,
+32,
+11419,
+15731,
+18,
+32816,
+1
+]
+],
+"text": "r\"^[A-Z]{3}\\/[A-Z]{3}$\""
+},
+{
+"kind": "regex",
+"ask": "Regex for one digit, then a dot, then two small letters, then the ending .pdf, nothing before and nothing after. For example 7.tl.pdf.",
+"share": 1,
+"good": [
+[
+81,
+1,
+25928,
+67,
+19362,
+70835,
+64,
+9319,
+15731,
+17,
+11281,
+13,
+12091,
+93097
+]
+],
+"text": "r\"^\\d\\.+[a-z]{2}\\.pdf$\""
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: gf.mp3. So at least one small letter and at the end the ending .mp3. What is the regular expression?",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+64,
+9319,
+7727,
+19362,
+1331,
+18,
+93097
+]
+],
+"text": "r\"^[a-z]+\\.mp3$\""
+},
+{
+"kind": "regex",
+"ask": "Which pattern do I give to re.fullmatch if the text has to be six small letters, followed by a hyphen, followed by one or more digits, followed by a slash, followed by the letters FJW?",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+64,
+9319,
+15731,
+21,
+20312,
+59,
+67,
+10,
+4844,
+37,
+41,
+54,
+93097
+]
+],
+"text": "r\"^[a-z]{6}-\\d+\\/FJW$\""
+},
+{
+"kind": "regex",
+"ask": "Which pattern do I give to re.fullmatch if the text has to be three small letters, then a space, then the letters LSH?",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+64,
+9319,
+15731,
+18,
+92,
+1144,
+86,
+9,
+7416,
+39,
+93097
+]
+],
+"text": "r\"^[a-z]{3} \\w*LSH$\""
+},
+{
+"kind": "regex",
+"ask": "Which pattern do I give to re.fullmatch if the text has to be two capital letters, a hyphen, a capital letter and at the end the ending .doc or .csv?",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+32,
+11419,
+15731,
+17,
+20312,
+58,
+32,
+11419,
+18444,
+13127,
+5349,
+91,
+18596,
+15437,
+1
+]
+],
+"text": "r\"^[A-Z]{2}-[A-Z]\\.(doc|csv)$\""
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like zely.mp3: four small letters and at the end the ending .mp3.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+64,
+9319,
+15731,
+19,
+11281,
+13127,
+1331,
+18,
+15437,
+1
+]
+],
+"text": "r\"^[a-z]{4}\\.(mp3)$\""
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: KYA.pdf. So the letters KYA, followed by the ending .pdf or .gif. What is the regular expression?",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+32,
+11419,
+15731,
+18,
+11281,
+13127,
+12091,
+91,
+34286,
+15437,
+1
+]
+],
+"text": "r\"^[A-Z]{3}\\.(pdf|gif)$\""
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: 9 73.doc. So one digit, a space, one to three digits and at the end the ending .doc. What is the regular expression?",
+"share": 1,
+"good": [
+[
+81,
+1,
+25928,
+67,
+510,
+15,
+12,
+24,
+15731,
+16,
+11,
+18,
+11281,
+13,
+5349,
+93097
+]
+],
+"text": "r\"^\\d [0-9]{1,3}\\.doc$\""
+},
+{
+"kind": "regex",
+"ask": "Regex for five small letters, a colon and at the end one to three digits, nothing before and nothing after. For example jgjvt:1.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+64,
+9319,
+15731,
+20,
+92,
+7407,
+15,
+12,
+24,
+15731,
+16,
+11,
+18,
+32816,
+1
+]
+],
+"text": "r\"^[a-z]{5}:[0-9]{1,3}$\""
+},
+{
+"kind": "regex",
+"ask": "Which pattern do I give to re.fullmatch if the text has to be six capital letters and at the end the ending .xml?",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+32,
+11419,
+15731,
+21,
+11281,
+13,
+6591,
+93097
+]
+],
+"text": "r\"^[A-Z]{6}\\.xml$\""
+},
+{
+"kind": "regex",
+"ask": "Which pattern do I give to re.fullmatch if the text has to be three small letters, followed by a colon, followed by a capital letter?",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+64,
+9319,
+15731,
+18,
+92,
+7407,
+32,
+11419,
+60,
+93097
+]
+],
+"text": "r\"^[a-z]{3}:[A-Z]$\""
+},
+{
+"kind": "regex",
+"ask": "Regex for the letters ZMX, followed by a space, followed by the letters ZMX, nothing before and nothing after. For example ZMX ZMX.",
+"share": 1,
+"good": [
+[
+81,
+1,
+13571,
+57,
+30523,
+10929,
+82,
+13666,
+57,
+30523,
+15437,
+1
+]
+],
+"text": "r\"^(ZMX)\\s+(ZMX)$\""
+},
+{
+"kind": "regex",
+"ask": "How do I check with a regex that a text consists of one to three digits and the ending .mp3 or .csv? An example is 0.csv.",
+"share": 1,
+"good": [
+[
+81,
+1,
+25928,
+67,
+90,
+16,
+11,
+18,
+92,
+11781,
+13,
+1331,
+18,
+91,
+19362,
+18596,
+15437,
+1
+]
+],
+"text": "r\"^\\d{1,3}(\\.mp3|\\.csv)$\""
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like 467-966: three digits, a hyphen and at the end three digits.",
+"share": 1,
+"good": [
+[
+81,
+1,
+25928,
+67,
+90,
+18,
+20312,
+59,
+67,
+90,
+18,
+32816,
+1
+]
+],
+"text": "r\"^\\d{3}-\\d{3}$\""
+},
+{
+"kind": "regex",
+"ask": "Which pattern do I give to re.fullmatch if the text has to be the word left or the word right, followed by the ending .mp3 or .xml?",
+"share": 1,
+"good": [
+[
+81,
+1,
+13571,
+2414,
+91,
+1315,
+10929,
+13127,
+1331,
+18,
+91,
+6591,
+15437,
+1
+]
+],
+"text": "r\"^(left|right)\\.(mp3|xml)$\""
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: 52/tdoox.zip. So two digits, a slash, at least one small letter and the ending .zip or .xml. What is the regular expression?",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+15,
+12,
+24,
+15731,
+17,
+4572,
+58,
+64,
+9319,
+7727,
+11781,
+13,
+10169,
+91,
+19362,
+6591,
+15437,
+1
+]
+],
+"text": "r\"^[0-9]{2}/[a-z]+(\\.zip|\\.xml)$\""
+},
+{
+"kind": "regex",
+"ask": "How do I check with a regex that a text consists of the word left or the word south, followed by the ending .csv? An example is south.csv.",
+"share": 1,
+"good": [
+[
+81,
+1,
+13571,
+2414,
+91,
+67584,
+10929,
+13,
+18596,
+93097
+]
+],
+"text": "r\"^(left|south)\\.csv$\""
+},
+{
+"kind": "regex",
+"ask": "Regex for one or more digits, followed by a space, followed by one digit, nothing before and nothing after. For example 292 0.",
+"share": 1,
+"good": [
+[
+81,
+1,
+25928,
+67,
+10,
+1144,
+67,
+93097
+]
+],
+"text": "r\"^\\d+ \\d$\""
+},
+{
+"kind": "regex",
+"ask": "Regex for one or more digits, followed by the ending .csv, nothing before and nothing after. For example 7395.csv.",
+"share": 1,
+"good": [
+[
+81,
+1,
+25928,
+67,
+10,
+19362,
+18596,
+93097
+]
+],
+"text": "r\"^\\d+\\.csv$\""
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: 23640/Y.55589. So five digits, followed by a slash, followed by a capital letter, followed by a dot, followed by five digits. What is the regular expression?",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+15,
+12,
+24,
+15731,
+20,
+92,
+78635,
+32,
+11419,
+18444,
+8032,
+15,
+12,
+24,
+15731,
+20,
+5525,
+93097
+]
+],
+"text": "r\"^[0-9]{5}(/[A-Z]\\.[0-9]{5})$\""
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like bk.doc: at least one small letter and the ending .doc.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+64,
+9319,
+7727,
+19362,
+5349,
+93097
+]
+],
+"text": "r\"^[a-z]+\\.doc$\""
+},
+{
+"kind": "regex",
+"ask": "Regex for two capital letters, then the ending .csv, nothing before and nothing after. For example BI.csv.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+32,
+11419,
+15731,
+17,
+11281,
+13,
+18596,
+93097
+]
+],
+"text": "r\"^[A-Z]{2}\\.csv$\""
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like rmg.mp3: at least one small letter, followed by the ending .mp3.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+64,
+9319,
+7727,
+19362,
+1331,
+18,
+93097
+]
+],
+"text": "r\"^[a-z]+\\.mp3$\""
+},
+{
+"kind": "regex",
+"ask": "Which pattern do I give to re.fullmatch if the text has to be at least one small letter, then the ending .pdf or .xml?",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+64,
+9319,
+7727,
+11781,
+13,
+12091,
+91,
+19362,
+6591,
+15437,
+1
+]
+],
+"text": "r\"^[a-z]+(\\.pdf|\\.xml)$\""
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: 6/N. So one digit, followed by a slash, followed by a capital letter. What is the regular expression?",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+15,
+12,
+24,
+7727,
+45610,
+32,
+11419,
+60,
+93097
+]
+],
+"text": "r\"^[0-9]+/[A-Z]$\""
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: 727-83979. So one to three digits, then a hyphen, then five digits. What is the regular expression?",
+"share": 1,
+"good": [
+[
+81,
+1,
+25928,
+67,
+90,
+16,
+11,
+18,
+20312,
+59,
+67,
+90,
+20,
+32816,
+1
+]
+],
+"text": "r\"^\\d{1,3}-\\d{5}$\""
+},
+{
+"kind": "regex",
+"ask": "How do I check with a regex that a text consists of three capital letters, a dot and one digit? An example is FJU.6.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+32,
+11419,
+15731,
+18,
+89095,
+15,
+12,
+24,
+60,
+93097
+]
+],
+"text": "r\"^[A-Z]{3}\\.[0-9]$\""
+},
+{
+"kind": "regex",
+"ask": "Regex for one or more digits, then the ending .csv or .pdf, nothing before and nothing after. For example 06.csv.",
+"share": 1,
+"good": [
+[
+81,
+1,
+25928,
+67,
+93242,
+13,
+18596,
+91,
+19362,
+12091,
+15437,
+1
+]
+],
+"text": "r\"^\\d+(\\.csv|\\.pdf)$\""
+},
+{
+"kind": "regex",
+"ask": "How do I check with a regex that a text consists of a capital letter, followed by a hyphen, followed by one to three digits? An example is U-67.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+32,
+11419,
+11958,
+59,
+67,
+90,
+16,
+11,
+18,
+32816,
+1
+]
+],
+"text": "r\"^[A-Z]-\\d{1,3}$\""
+},
+{
+"kind": "regex",
+"ask": "How do I check with a regex that a text consists of one digit, then an underscore, then a capital letter? An example is 4_V.",
+"share": 1,
+"good": [
+[
+81,
+1,
+25928,
+67,
+12147,
+32,
+11419,
+60,
+93097
+]
+],
+"text": "r\"^\\d_[A-Z]$\""
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: P.csv. So a capital letter and the ending .csv or .gif. What is the regular expression?",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+32,
+11419,
+18444,
+13127,
+18596,
+91,
+34286,
+15437,
+1
+]
+],
+"text": "r\"^[A-Z]\\.(csv|gif)$\""
+},
+{
+"kind": "regex",
+"ask": "Our codes look like this: 218_CDU. So one or more digits, followed by an underscore, followed by the letters CDU. What is the regular expression?",
+"share": 1,
+"good": [
+[
+81,
+1,
+25928,
+67,
+10,
+8526,
+6620,
+52,
+15437,
+1
+]
+],
+"text": "r\"^\\d+_(CDU)$\""
+},
+{
+"kind": "regex",
+"ask": "How do I check with a regex that a text consists of one digit, then the ending .pdf? An example is 6.pdf.",
+"share": 1,
+"good": [
+[
+81,
+1,
+25928,
+67,
+19362,
+12091,
+93097
+]
+],
+"text": "r\"^\\d\\.pdf$\""
+},
+{
+"kind": "regex",
+"ask": "Write a regular expression (Python) that matches a whole string made of: two to four capital letters, then a dot, then exactly 4 digits.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+32,
+11419,
+15731,
+17,
+11,
+19,
+89095,
+15,
+12,
+24,
+15731,
+19,
+32816,
+1
+]
+],
+"text": "r\"^[A-Z]{2,4}\\.[0-9]{4}$\""
+},
+{
+"kind": "regex",
+"ask": "Write a regular expression (Python) that matches a whole string made of: a hash sign, then one or more small letters, then one vowel (a, e, i, o or u).",
+"share": 1,
+"good": [
+[
+81,
+87590,
+2,
+2625,
+64,
+9319,
+7727,
+6758,
+6043,
+99355,
+60,
+93097
+]
+],
+"text": "r\"^#([a-z]+)[aeiou]$\""
+},
+{
+"kind": "regex",
+"ask": "Give a Python regex for strings that consist of one capital letter, then a hyphen, then exactly 4 digits.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+32,
+11419,
+11958,
+58,
+15,
+12,
+24,
+15731,
+19,
+32816,
+1
+]
+],
+"text": "r\"^[A-Z]-[0-9]{4}$\""
+},
+{
+"kind": "regex",
+"ask": "Write a regular expression (Python) that matches a whole string made of: one capital letter, then exactly 5 digits, then one vowel (a, e, i, o or u), then either 'cat' or 'dog', then a hyphen.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+32,
+11419,
+18444,
+67,
+90,
+20,
+44489,
+6043,
+99355,
+9725,
+4719,
+91,
+18964,
+7435,
+93097
+]
+],
+"text": "r\"^[A-Z]\\d{5}[aeiou](cat|dog)-$\""
+},
+{
+"kind": "regex",
+"ask": "Write a regular expression (Python) that matches a whole string made of: one or more small letters, then exactly 6 digits, then a hash sign, then two to four capital letters.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+64,
+9319,
+7727,
+58,
+15,
+12,
+24,
+15731,
+21,
+92,
+13657,
+32,
+11419,
+15731,
+17,
+11,
+19,
+32816,
+1
+]
+],
+"text": "r\"^[a-z]+[0-9]{6}#[A-Z]{2,4}$\""
+},
+{
+"kind": "regex",
+"ask": "Write a regular expression (Python) that matches a whole string made of: a hash sign, then a dot, then an optional plus sign, then either 'cat' or 'dog'.",
+"share": 1,
+"good": [
+[
+81,
+87590,
+2,
+19362,
+93242,
+10,
+12106,
+7,
+4719,
+91,
+18964,
+15437,
+1
+]
+],
+"text": "r\"^#\\.+(\\+)?(cat|dog)$\""
+},
+{
+"kind": "regex",
+"ask": "Write a regular expression (Python) that matches a whole string made of: a hyphen, then one or more small letters, then a hyphen.",
+"share": 1,
+"good": [
+[
+81,
+1,
+50409,
+2625,
+64,
+9319,
+7727,
+7435,
+93097
+]
+],
+"text": "r\"^-([a-z]+)-$\""
+},
+{
+"kind": "regex",
+"ask": "Write a regular expression (Python) that matches a whole string made of: two to four capital letters, then either 'cat' or 'dog', then one or more small letters.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+32,
+11419,
+15731,
+17,
+11,
+19,
+26628,
+4719,
+91,
+18964,
+6758,
+64,
+9319,
+66878,
+1
+]
+],
+"text": "r\"^[A-Z]{2,4}(cat|dog)[a-z]+$\""
+},
+{
+"kind": "regex",
+"ask": "Write a regular expression (Python) that matches a whole string made of: either 'cat' or 'dog', then an optional plus sign, then one or more small letters, then a hash sign.",
+"share": 1,
+"good": [
+[
+81,
+1,
+13571,
+4719,
+91,
+18964,
+10929,
+10,
+61864,
+64,
+9319,
+7727,
+49177,
+1
+]
+],
+"text": "r\"^(cat|dog)\\+?[a-z]+#$\""
+},
+{
+"kind": "strftime",
+"ask": "Which format string belongs to the output 10/22/2006 in Python's strftime?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+76,
+12915,
+67,
+12915,
+56,
+909
+]
+],
+"text": "d.strftime(\"%m/%d/%Y\")"
+},
+{
+"kind": "strftime",
+"ask": "strftime pattern for '1154', please.",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+39,
+79417,
+909
+]
+],
+"text": "d.strftime(\"%H%M\")"
+},
+{
+"kind": "strftime",
+"ask": "Which format string do I give to strftime so that 1 February 2021 at 20:35:55 looks like this: February 2021",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+33,
+1034,
+56,
+909
+]
+],
+"text": "d.strftime(\"%B %Y\")"
+},
+{
+"kind": "strftime",
+"ask": "It is 18 December 2004, 20:01:19. How do I get the text '20.01' with strftime?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+39,
+23253,
+44,
+909
+]
+],
+"text": "d.strftime(\"%H.%M\")"
+},
+{
+"kind": "strftime",
+"ask": "I want Python to print '03/02/2009' for 2 March 2009, 16:39:40. Which strftime format is that?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+76,
+12915,
+67,
+12915,
+56,
+909
+]
+],
+"text": "d.strftime(\"%m/%d/%Y\")"
+},
+{
+"kind": "strftime",
+"ask": "strftime pattern for '2025/09 at 0806', please.",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+56,
+12915,
+76,
+520,
+1034,
+39,
+79417,
+909
+]
+],
+"text": "d.strftime(\"%Y/%m at %H%M\")"
+},
+{
+"kind": "strftime",
+"ask": "How do I make strftime write something like Sep 23?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+65,
+1034,
+67,
+909
+]
+],
+"text": "d.strftime(\"%b %d\")"
+},
+{
+"kind": "strftime",
+"ask": "Which format string do I give to strftime so that 13 September 2015 at 02:24:41 looks like this: 13.09.15",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+67,
+23253,
+76,
+23253,
+88,
+909
+]
+],
+"text": "d.strftime(\"%d.%m.%y\")"
+},
+{
+"kind": "strftime",
+"ask": "I want Python to print '13 Apr 2008 02:49 PM' for 13 April 2008, 14:49:33. Which strftime format is that?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+67,
+1034,
+65,
+1034,
+56,
+1034,
+40,
+7685,
+44,
+1034,
+79,
+909
+]
+],
+"text": "d.strftime(\"%d %b %Y %I:%M %p\")"
+},
+{
+"kind": "strftime",
+"ask": "Which format string belongs to the output 16 April 2009 15:36 in Python's strftime?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+67,
+1034,
+33,
+1034,
+56,
+1034,
+39,
+7685,
+44,
+909
+]
+],
+"text": "d.strftime(\"%d %B %Y %H:%M\")"
+},
+{
+"kind": "strftime",
+"ask": "Which format string belongs to the output 13:51 in Python's strftime?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+39,
+7685,
+44,
+909
+]
+],
+"text": "d.strftime(\"%H:%M\")"
+},
+{
+"kind": "strftime",
+"ask": "It is 28 February 2001, 22:11:06. How do I get the text '2211 on Feb 28' with strftime?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+39,
+79417,
+389,
+1034,
+65,
+1034,
+67,
+909
+]
+],
+"text": "d.strftime(\"%H%M on %b %d\")"
+},
+{
+"kind": "strftime",
+"ask": "I want Python to print '06/02/2018 05:16 PM' for 2 June 2018, 17:16:54. Which strftime format is that?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+76,
+12915,
+67,
+12915,
+56,
+1034,
+40,
+7685,
+44,
+1034,
+79,
+909
+]
+],
+"text": "d.strftime(\"%m/%d/%Y %I:%M %p\")"
+},
+{
+"kind": "strftime",
+"ask": "Which format string do I give to strftime so that 28 November 2001 at 17:23:12 looks like this: 2001/11 at 17:23:12",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+56,
+12915,
+76,
+520,
+1034,
+39,
+7685,
+44,
+7685,
+50,
+909
+]
+],
+"text": "d.strftime(\"%Y/%m at %H:%M:%S\")"
+},
+{
+"kind": "strftime",
+"ask": "Which format string do I give to strftime so that 4 July 2016 at 21:25:28 looks like this: 21:25:28",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+39,
+7685,
+44,
+7685,
+50,
+909
+]
+],
+"text": "d.strftime(\"%H:%M:%S\")"
+},
+{
+"kind": "strftime",
+"ask": "It is 1 October 2026, 20:44:13. How do I get the text '20261001' with strftime?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+56,
+55235,
+15185,
+909
+]
+],
+"text": "d.strftime(\"%Y%m%d\")"
+},
+{
+"kind": "strftime",
+"ask": "Which format string belongs to the output 16:19 in Python's strftime?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+39,
+7685,
+44,
+909
+]
+],
+"text": "d.strftime(\"%H:%M\")"
+},
+{
+"kind": "strftime",
+"ask": "How do I make strftime write something like 03h52?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+39,
+71,
+79417,
+909
+]
+],
+"text": "d.strftime(\"%Hh%M\")"
+},
+{
+"kind": "strftime",
+"ask": "Python: d is datetime(2004, 7, 14, 18, 39, 58). Write the strftime format string that turns d into 'Wednesday, July.2004, 18:39:58'.",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+32,
+11,
+1034,
+33,
+23253,
+56,
+11,
+1034,
+39,
+7685,
+44,
+7685,
+50,
+909
+]
+],
+"text": "d.strftime(\"%A, %B.%Y, %H:%M:%S\")"
+},
+{
+"kind": "strftime",
+"ask": "In Python, d = datetime(2025, 3, 13, 15, 56, 44). Which format string for d.strftime gives 'Mar 2025, 03 PM'?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+65,
+1034,
+56,
+11,
+1034,
+40,
+1034,
+79,
+909
+]
+],
+"text": "d.strftime(\"%b %Y, %I %p\")"
+},
+{
+"kind": "strftime",
+"ask": "In Python, d = datetime(2006, 10, 13, 19, 33, 38). Which format string for d.strftime gives '06/286 07 PM'?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+88,
+12915,
+73,
+1034,
+40,
+1034,
+79,
+909
+]
+],
+"text": "d.strftime(\"%y/%j %I %p\")"
+},
+{
+"kind": "strftime",
+"ask": "Python: d is datetime(2026, 2, 28, 23, 39, 55). Write the strftime format string that turns d into 'February/2026 (Saturday)_2339'.",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+33,
+12915,
+56,
+13764,
+32,
+8,
+19213,
+39,
+79417,
+909
+]
+],
+"text": "d.strftime(\"%B/%Y (%A)_%H%M\")"
+},
+{
+"kind": "strftime",
+"ask": "In Python, d = datetime(2007, 4, 23, 18, 46, 31). Which format string for d.strftime gives 'April.07, 06:46 PM'?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+33,
+23253,
+88,
+11,
+1034,
+40,
+7685,
+44,
+1034,
+79,
+909
+]
+],
+"text": "d.strftime(\"%B.%y, %I:%M %p\")"
+},
+{
+"kind": "strftime",
+"ask": "Python: d is datetime(2005, 11, 22, 23, 52, 56). Write the strftime format string that turns d into '11.22.05, 11:52 PM'.",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+76,
+23253,
+67,
+23253,
+88,
+11,
+1034,
+40,
+7685,
+44,
+1034,
+79,
+909
+]
+],
+"text": "d.strftime(\"%m.%d.%y, %I:%M %p\")"
+},
+{
+"kind": "strftime",
+"ask": "In Python, d = datetime(2027, 2, 20, 16, 50, 36). Which format string for d.strftime gives '27/051 (Saturday)'?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+88,
+12915,
+73,
+13764,
+32,
+69291
+]
+],
+"text": "d.strftime(\"%y/%j (%A)\")"
+},
+{
+"kind": "strftime",
+"ask": "In Python, d = datetime(2017, 6, 27, 14, 55, 45). Which format string for d.strftime gives '06 27 2017_02:55 PM'?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+76,
+1034,
+67,
+1034,
+56,
+19213,
+40,
+7685,
+44,
+1034,
+79,
+909
+]
+],
+"text": "d.strftime(\"%m %d %Y_%I:%M %p\")"
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like 9.BU: one or more digits, followed by a dot, followed by two capital letters.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+15,
+12,
+24,
+7727,
+19362,
+2625,
+32,
+11419,
+15731,
+17,
+5525,
+93097
+]
+],
+"text": "r\"^[0-9]+\\.([A-Z]{2})$\""
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like no 53: the word left or the word no, a space and one to three digits.",
+"share": 1,
+"good": [
+[
+81,
+1,
+13571,
+2201,
+33507,
+23813,
+901,
+728,
+33507,
+12106,
+59,
+67,
+90,
+16,
+11,
+18,
+32816,
+1
+]
+],
+"text": "r\"^(no\\s|\\bleft\\s)?\\d{1,3}$\""
+},
+{
+"kind": "regex",
+"ask": "Write a regular expression (Python) that matches a whole string made of: one capital letter, then two to four capital letters, then an optional plus sign, then a hash sign.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+32,
+11419,
+1483,
+32,
+11419,
+15731,
+17,
+11,
+19,
+11281,
+10,
+30,
+56643
+]
+],
+"text": "r\"^[A-Z][A-Z]{2,4}\\+?#\""
+},
+{
+"kind": "strftime",
+"ask": "My file should carry the stamp 170907, made from the datetime 2017-09-07 12:39:20. What goes into strftime?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+88,
+55235,
+15185,
+909
+]
+],
+"text": "d.strftime(\"%y%m%d\")"
+},
+{
+"kind": "strftime",
+"ask": "My file should carry the stamp 06/27/2010, made from the datetime 2010-06-27 03:23:38. What goes into strftime?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+76,
+12915,
+67,
+12915,
+56,
+909
+]
+],
+"text": "d.strftime(\"%m/%d/%Y\")"
+},
+{
+"kind": "strftime",
+"ask": "Which format string do I give to strftime so that 9 May 2022 at 20:39:23 looks like this: 09/05/2022",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+67,
+12915,
+76,
+12915,
+56,
+909
+]
+],
+"text": "d.strftime(\"%d/%m/%Y\")"
+},
+{
+"kind": "strftime",
+"ask": "Which format string belongs to the output [07:32 PM on 2020-06-13] in Python's strftime?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+58352,
+40,
+7685,
+44,
+1034,
+79,
+389,
+1034,
+56,
+11316,
+76,
+11316,
+67,
+88382
+]
+],
+"text": "d.strftime(\"[%I:%M %p on %Y-%m-%d]\")"
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like VOQ 16365: the letters VOQ, a space and five digits.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+32,
+11419,
+15731,
+18,
+92,
+1144,
+67,
+90,
+20,
+32816,
+1
+]
+],
+"text": "r\"^[A-Z]{3} \\d{5}$\""
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like 0514.ljt:south: one or more digits, followed by a dot, followed by at least one small letter, followed by a colon, followed by the word south or the word right.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+15,
+12,
+24,
+7727,
+19362,
+2625,
+64,
+9319,
+7727,
+1680,
+67584,
+3,
+91,
+22634,
+58,
+15,
+12,
+24,
+7727,
+19362,
+2625,
+64,
+9319,
+7727,
+1680,
+1315,
+93097
+]
+],
+"text": "r\"^[0-9]+\\.([a-z]+):south$|^^[0-9]+\\.([a-z]+):right$\""
+},
+{
+"kind": "strftime",
+"ask": "Which format string do I give to strftime so that 17 July 2020 at 21:27:52 looks like this: 2020/07 at 21:27",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+56,
+12915,
+76,
+520,
+1034,
+39,
+7685,
+44,
+909
+]
+],
+"text": "d.strftime(\"%Y/%m at %H:%M\")"
+},
+{
+"kind": "regex",
+"ask": "I need a Python regex for texts like 5 eetfb.csv: one digit, a space, at least one small letter and at the end the ending .csv or .gif.",
+"share": 1,
+"good": [
+[
+81,
+1,
+25928,
+67,
+510,
+64,
+9319,
+7727,
+19362,
+18596,
+3,
+91,
+25928,
+67,
+510,
+64,
+9319,
+7727,
+19362,
+34286,
+93097
+]
+],
+"text": "r\"^\\d [a-z]+\\.csv$|^\\d [a-z]+\\.gif$\""
+},
+{
+"kind": "regex",
+"ask": "Write a regular expression (Python) that matches a whole string made of: a hyphen, then one capital letter, then exactly 2 digits, then a dot, then two to four capital letters.",
+"share": 1,
+"good": [
+[
+81,
+1,
+28836,
+22192,
+1483,
+32,
+11419,
+18444,
+67,
+42815,
+8032,
+32,
+11419,
+15731,
+17,
+11,
+19,
+32816,
+1
+]
+],
+"text": "r\"^[+-][A-Z]\\d+\\.[A-Z]{2,4}$\""
+},
+{
+"kind": "strftime",
+"ask": "strftime format for dates like [May 2021] (that is 19 May 2021, 04:27:49)?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+58352,
+33,
+1034,
+56,
+88382
+]
+],
+"text": "d.strftime(\"[%B %Y]\")"
+},
+{
+"kind": "strftime",
+"ask": "I want Python to print '16/11/08_06:13:18' for 16 November 2008, 06:13:18. Which strftime format is that?",
+"share": 1,
+"good": [
+[
+67,
+31314,
+4530,
+67,
+12915,
+76,
+12915,
+88,
+19213,
+39,
+7685,
+44,
+7685,
+50,
+909
+]
+],
+"text": "d.strftime(\"%d/%m/%y_%H:%M:%S\")"
+}
+]

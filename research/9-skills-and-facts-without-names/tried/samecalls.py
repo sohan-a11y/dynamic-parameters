@@ -1,0 +1,7 @@
+"""Do new keys call the same as before? For all questions of the last test and of the mixed exam. usage: samecalls.py OLD.pt NEW.pt (rows from skillkeys.py)"""
+from ask import *; from everyday2 import *; import free_exam as FE
+if __name__ == "__main__":
+    a, b = torch.load(sys.argv[1]), torch.load(sys.argv[2]); S = Small().slim(); K = Key(); th = .3; ks = a["kinds"]; assert ks == b["kinds"]; M_ = json.load(open("out/mixed.json")); sets_ = {"everyday2": [(k, q) for _, k, q, _ in FE.sets(["everyday2"])], "requests (nothing)": [("-", q) for q in NOTHING + json.load(open("data/free.json"))["nothing"]], "mixed exam": [(x.get("kind") or x["set"], x["q"]) for x in M_]}
+    for n, I in sets_.items():
+        X = K(raw(S, [q for _, q in I])); R = [(X @ z["R"].T + z["b"]).max(1) for z in (a, b)]; print(n, "new keys:", {t: (sum(float(s) >= t and ks[int(j)] == k for s, j, (k, _) in zip(*R[1], I)), sum(float(s) >= t and ks[int(j)] != k for s, j, (k, _) in zip(*R[1], I))) for t in (.25, .3, .35, .4)}, "(threshold: own skill called, something else called)"); c = [[ks[int(j)] if s >= th else None for s, j in zip(*r)] for r in R]; d = [(k, q[:80], x, y) for (k, q), x, y in zip(I, *c) if x != y]; print(f"{n}: {len(I)} questions, called before {sum(x is not None for x in c[0])}, now {sum(x is not None for x in c[1])}, own skill before {sum(x == k for (k, _), x in zip(I, c[0]))}, now {sum(x == k for (k, _), x in zip(I, c[1]))}, different {len(d)}", d[:12])
+    print("DONE")

@@ -15,25 +15,33 @@ def load(names, KS=None, only=None, hard=False):
             if k not in kinds: kinds.append(k)
             i, p = t["top"]; E.append(example(t["prompt"], t["words"], kinds.index(k), None if hard else (i, p.float()), goal=i[:, 0].tolist() if hard else None))
     return E, kinds
-def lessons(S, names, KS=None, hard=False, most=3):
+def lessons(S, names, KS=None, hard=False, most=3, ways=None, each=2):
     """all kinds of lessons joined with +: rounds (the giant read whole drafts), worked (the giant's own finished solutions), practice (solutions on which the small model's own tries agree)"""
     from kinds import FIRST, KINDS; E, kinds = [], list(KS or []); eot = S.enc("<|eot_id|>")[0]
-    def add(k, prompt, words, top=None, goal=None):
+    RW = json.load(open(f"out/{ways}.json")) if ways else {}; dice = rnd_.Random(4)
+    def add(k, prompt, words, top=None, goal=None, ask=None):
+        """ask: the task itself. With other wordings at hand, `each` of them are used, at least one of them new"""
         if KS and k not in KS: return
         if k not in kinds: kinds.append(k)
+        W = RW.get(f"{k}|{ask}", []) if ask else []
+        if W:
+            first = FIRST[KINDS[k][1]] + "\n\n"; new = dice.sample(W, min(each, len(W)))
+            if len(new) == each and dice.random() < .5: new = new[:-1] + [ask]
+            elif len(new) < each: new = new + [ask]
+            [E.append(example(S.prompt(first + q), words, kinds.index(k), top, goal=goal)) for q in new]; return
         E.append(example(prompt, words, kinds.index(k), top, goal=goal))
     for name in names.split("+"):
         R = json.load(open(f"out/{name}.json"))
         if "good" in R[0]:                                                     # practice
             for r in R:
-                if r["share"] >= .5: [add(r["kind"], S.prompt(FIRST[KINDS[r["kind"]][1]] + "\n\n" + r["ask"]), list(w) + [eot]) for w in r["good"][:most]]
+                if r["share"] >= .5: [add(r["kind"], S.prompt(FIRST[KINDS[r["kind"]][1]] + "\n\n" + r["ask"]), list(w) + [eot], ask=r["ask"]) for w in r["good"][:most]]
             continue
         for r, t in zip(R, torch.load(f"out/{name}.pt", weights_only=False)["T"]):
             k = r["kind"]
             if k in ("science", "trivia") or not t["words"] or ("over" in t and not t["over"] and (r.get("way") != "c" or len(t["words"]) < 40)): continue      # of an unfinished solution with steps the part that the giant has approved is used
             if "way" in r:
                 if r["way"] not in ("code", "c"): continue
-                n = len(t["words"]); i, p = torch.stack([z[0] for z in t["top"][:n]]), torch.stack([z[1] for z in t["top"][:n]]).float(); add(k, S.prompt(FIRST[KINDS[k][1]] + "\n\n" + r["ask"]), t["words"], None if hard else (i, p))
+                n = len(t["words"]); i, p = torch.stack([z[0] for z in t["top"][:n]]), torch.stack([z[1] for z in t["top"][:n]]).float(); add(k, S.prompt(FIRST[KINDS[k][1]] + "\n\n" + r["ask"]), t["words"], None if hard else (i, p), ask=r["ask"])
             else: i, p = t["top"]; add(k, t["prompt"], t["words"], None if hard else (i, p.float()), i[:, 0].tolist() if hard else None)
     return E, kinds
 def anchored(L, al):
@@ -47,10 +55,13 @@ def anchored(L, al):
 def getpart(S, name):
     D = torch.load(f"out/part_{name}.pt", weights_only=False); P = Part(D["form"], 1 if D["one"] else len(D["kinds"]), S, D["layers"], D["r"]); P.p = {n: v.float() for n, v in D["p"].items()}; return P, D
 def press(S, out, names, form, lay, r, ep, per, lr, lra, start="", KS=None, opt=()):
-    x, y, *z = map(int, lay.split("-")); layers = range(x, y + 1, z[0] if z else 1); o = dict(q.split("=") if "=" in q else (q, "1") for q in opt); E, KS = load(names, KS, int(o["only"]), "hard" in o) if "only" in o else lessons(S, names, KS, "hard" in o, int(o.get("most", 3))); one = "one" in o
+    x, y, *z = map(int, lay.split("-")); layers = range(x, y + 1, z[0] if z else 1); o = dict(q.split("=") if "=" in q else (q, "1") for q in opt); E, KS = load(names, KS, int(o["only"]), "hard" in o) if "only" in o else lessons(S, names, KS, "hard" in o, int(o.get("most", 3)), o.get("ways"), int(o.get("each", 2))); one = "one" in o
     if one: [e.__setitem__("which", 0) for e in E]
     K = 1 if one else len(KS); part = Part(form, K, S, layers, int(r))
-    if start: P, D = getpart(S, start); assert D["kinds"] == KS or one; part.p = P.p
+    if start:                                                                  # go on from parts that are there already
+        P, D = getpart(S, start)
+        for j, k in enumerate(KS):
+            if k in D["kinds"]: [part.p[m].__setitem__(j, P.p[m][D["kinds"].index(k)]) for m in part.p]
     steps = max(1, round(float(ep) * len(E) / K / int(per))); print(f"{out}: {form}, layers {lay}, r {r}: {part.size()/1e3:.0f} thousand numbers for a skill; {len(E)} texts, {sum(len(e['words']) for e in E)} words, {len(KS)} skills, {steps} steps", flush=True); t0 = time.time()
     if "cut" in o: E = [dict(e, w=[1.0 if j < int(o["cut"]) else 0.0 for j in range(len(e["words"]))]) for e in E]
     L = Lessons(S, E, x); "anchor" in o and anchored(L, float(o["anchor"])); H = learn(L, part, steps, int(per), float(lr), float(lra), decay=float(o.get("w", 0)), info=4); del L; gc.collect(); torch.save(dict(p={n_: v.half() for n_, v in part.p.items()}, form=form, layers=part.layers, r=int(r), kinds=KS, hist=H, one=one, whole=False, seconds=time.time() - t0, args=[names, form, lay, r, ep, per, lr, lra, start, *opt]), f"out/part_{out}.pt"); print(f"PRESSED {out} {time.time()-t0:.0f}s, left to learn {sum(H[:4])/len(H[:4]):.3f} -> {sum(H[-4:])/len(H[-4:]):.3f}", flush=True); return part, KS
@@ -62,5 +73,4 @@ if __name__ == "__main__":
     if a[1] == "test":
         name, n, mode = a[2], a[3], a[4] or "right"; lo, hi = (map(int, n.split("-")) if "-" in n else (0, int(n))); part = D = None; one = False
         if name != "alone": part, D = getpart(S, name); one = D["one"]
-        from lessons import WEAK
         KS = a[5].split(",") if a[5] else (list(KINDS) if name == "alone" and mode == "all" else D["kinds"] if D else WEAK); T = [p for k in KS for p in problems(k, hi, True)[lo:]]; X = Mock(S, T, f"exam{len(KS)}x{n}x{KS[0]}"); calc = "calc" in a; test(S, X, T, part, D["kinds"] if D else KS, mode, f"{name}_{mode}_{n}" + ("_calc" if calc else ""), one, calc)
