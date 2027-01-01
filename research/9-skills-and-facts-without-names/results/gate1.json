@@ -1,0 +1,107 @@
+{
+"score": {
+"remainder": {
+"alone": 3,
+"all": 0
+},
+"binary": {
+"alone": 1,
+"all": 3
+},
+"worktogether": {
+"alone": 5,
+"all": 12
+},
+"arrangements": {
+"alone": 7,
+"all": 4
+},
+"series": {
+"alone": 4,
+"all": 3
+},
+"clockangle": {
+"alone": 3,
+"all": 6
+},
+"sql": {
+"alone": 5,
+"all": 11
+},
+"regex": {
+"alone": 4,
+"all": 9
+},
+"cron": {
+"alone": 5,
+"all": 10
+},
+"strftime": {
+"alone": 7,
+"all": 9
+},
+"output": {
+"alone": 3,
+"all": 3
+},
+"expression": {
+"alone": 5,
+"all": 10
+},
+"pandas": {
+"alone": 6,
+"all": 10
+},
+"wordsort": {
+"alone": 11,
+"all": 9
+},
+"lastletters": {
+"alone": 0,
+"all": 2
+},
+"countletter": {
+"alone": 3,
+"all": 5
+},
+"swaps": {
+"alone": 2,
+"all": 12
+},
+"brackets": {
+"alone": 0,
+"all": 0
+},
+"roman": {
+"alone": 5,
+"all": 7
+},
+"shift": {
+"alone": 2,
+"all": 6
+}
+},
+"best": {
+"remainder": "alone",
+"binary": "all",
+"worktogether": "all",
+"arrangements": "alone",
+"series": "alone",
+"clockangle": "all",
+"sql": "all",
+"regex": "all",
+"cron": "all",
+"strftime": "all",
+"output": "alone",
+"expression": "all",
+"pandas": "all",
+"wordsort": "alone",
+"lastletters": "all",
+"countletter": "all",
+"swaps": "all",
+"brackets": "alone",
+"roman": "all",
+"shift": "all"
+},
+"n": 12
+}

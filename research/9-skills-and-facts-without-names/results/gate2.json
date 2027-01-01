@@ -1,0 +1,42 @@
+{
+"score": {
+"remainder": {
+"alone": 4,
+"all": 12
+},
+"binary": {
+"alone": 2,
+"all": 3
+},
+"worktogether": {
+"alone": 6,
+"all": 12
+},
+"arrangements": {
+"alone": 5,
+"all": 2
+},
+"series": {
+"alone": 5,
+"all": 12
+},
+"clockangle": {
+"alone": 5,
+"all": 7
+},
+"output": {
+"alone": 3,
+"all": 3
+}
+},
+"best": {
+"remainder": "all",
+"binary": "all",
+"worktogether": "all",
+"arrangements": "alone",
+"series": "all",
+"clockangle": "all",
+"output": "alone"
+},
+"n": 12
+}

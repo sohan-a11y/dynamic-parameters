@@ -1,0 +1,118 @@
+{
+"best": {
+"remainder": "all",
+"binary": "alone",
+"worktogether": "all",
+"arrangements": "alone",
+"series": "all",
+"clockangle": "all",
+"sql": "all",
+"regex": "p2",
+"cron": "p2",
+"strftime": "p2",
+"output": "alone",
+"expression": "all",
+"pandas": "all",
+"wordsort": "alone",
+"lastletters": "p2",
+"countletter": "p2",
+"swaps": "all",
+"brackets": "alone",
+"roman": "all",
+"shift": "all"
+},
+"score": {
+"remainder": {
+"alone": 4,
+"all": 12
+},
+"binary": {
+"alone": 2,
+"all": 1,
+"p2": 1
+},
+"worktogether": {
+"alone": 6,
+"all": 12
+},
+"arrangements": {
+"alone": 6,
+"all": 2,
+"p2": 5
+},
+"series": {
+"alone": 5,
+"all": 12
+},
+"clockangle": {
+"alone": 5,
+"all": 9,
+"p2": 9
+},
+"sql": {
+"alone": 5,
+"all": 11
+},
+"regex": {
+"alone": 5,
+"all": 9,
+"p2": 10
+},
+"cron": {
+"alone": 3,
+"all": 10,
+"p2": 12
+},
+"strftime": {
+"alone": 6,
+"all": 9,
+"p2": 11
+},
+"output": {
+"alone": 5,
+"all": 5,
+"p2": 5
+},
+"expression": {
+"alone": 5,
+"all": 10
+},
+"pandas": {
+"alone": 6,
+"all": 10
+},
+"wordsort": {
+"alone": 11,
+"all": 10,
+"p2": 11
+},
+"lastletters": {
+"alone": 3,
+"all": 3,
+"p2": 10
+},
+"countletter": {
+"alone": 2,
+"all": 5,
+"p2": 9
+},
+"swaps": {
+"alone": 2,
+"all": 12
+},
+"brackets": {
+"alone": 0,
+"all": 0
+},
+"roman": {
+"alone": 4,
+"all": 7,
+"p2": 7
+},
+"shift": {
+"alone": 2,
+"all": 5,
+"p2": 4
+}
+}
+}
