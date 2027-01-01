@@ -1,0 +1,8 @@
+  prepared 68 examples, 4777 words of answers, 33s
+prepared 83s 12.8 GB, general talk 0.214
+  remainder     r   4 pass 1: 1.411 -> 0.575 | general talk 0.214 -> 0.215 | [0.724, 0.599, 0.575, 0.595] 65s 12.6 GB
+  remainder     r   4 pass 2: 0.575 -> 0.164 | general talk 0.214 -> 0.214 | [0.266, 0.186, 0.164, 0.182] 113s 13.2 GB
+  remainder     r   4 pass 3: 0.164 -> 0.112 | general talk 0.214 -> 0.214 | [0.112, 0.118] 86s 12.4 GB
+  remainder     r   4 pass 4: 0.112 -> 0.083 | general talk 0.214 -> 0.215 | [0.083, 0.104] 116s 12.4 GB
+  remainder     r   4 pass 5: 0.083 -> 0.063 | general talk 0.214 -> 0.215 | [0.063, 0.086] 105s 12.7 GB
+DONE 573s

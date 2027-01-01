@@ -1,0 +1,352 @@
+[
+{
+"set": "everyday2",
+"kind": "remainder",
+"q": "We picked 847 pears and every basket takes 36. How many pears don't make it into a full basket?",
+"answer": "In short: What is the remainder when 847 is divided by 36?\n\nThe rule is to perform division and find the remainder.\n\n847 ÷ 36 = 23.\n23 * 36 = 828.\n847 - 828 = 19.\n\nAnswer: 19",
+"right": true
+},
+{
+"set": "everyday2",
+"kind": "remainder",
+"q": "hey quick one: 2345 divided by 67, what's the remainder",
+"answer": "In short: What is the remainder when 2345 is divided by 67?\n\nThe rule is to perform division and find the remainder.\n\n2345 ÷ 67 = 35.\n35 * 67 = 2345.\n2345 - 2345 = 0.\n\nAnswer: 0",
+"right": true
+},
+{
+"set": "everyday2",
+"kind": "remainder",
+"q": "A choir of 131 people stands in rows of 12. How many stand in the short row at the back?",
+"answer": "In short: Answer: 7",
+"right": false
+},
+{
+"set": "everyday2",
+"kind": "remainder",
+"q": "I've got 3000 g of flour and each cake needs 350 g. How many g of flour are left after baking as many cakes as possible?",
+"answer": "In short: What is the remainder when 3000 is divided by 350?\n\nThe rule is to perform division and find the remainder.\n\n3000 ÷ 350 = 8 with a remainder of 200.\n\nAnswer: 200",
+"right": true
+},
+{
+"set": "everyday2",
+"kind": "remainder",
+"q": "Which number stays if you remove groups of 29 from 1000 until no full group is left?",
+"answer": "In short: What is the remainder when 1000 is divided by 29?\n\nThe rule is to perform division and find the remainder.\n\n1000 ÷ 29 = 34.\n34 * 29 = 986.\n1000 - 986 = 14.\n\nAnswer: 14",
+"right": true
+},
+{
+"set": "everyday2",
+"kind": "remainder",
+"q": "A film roll has room for 36 pictures. I take 500 pictures. How many are on the last, unfinished roll?",
+"answer": "In short: What is the remainder when 500 is divided by 36?\n\nThe rule is to perform division and find the remainder.\n\n500 ÷ 36 = 13.89 (round down to 13, since you can't take a fraction of a picture)\n13 * 36 = 468\n500 - 468 = 32\n\nAnswer: 32",
+"right": true
+},
+{
+"set": "everyday2",
+"kind": "remainder",
+"q": "A pack of paper has 500 sheets. What is left over from 8765 sheets when all full packs are gone?",
+"answer": "In short: What is the remainder when 8765 is divided by 500?\n\nThe rule is to perform division and find the remainder.\n\n8765 ÷ 500 = 17.\n17 * 500 = 8500.\n8765 - 8500 = 265.\n\nAnswer: 265",
+"right": true
+},
+{
+"set": "everyday2",
+"kind": "remainder",
+"q": "10000 modulo 33, please.",
+"answer": "In short: What is the remainder when 10000 is divided by 33?\n\nThe rule is to perform division and find the remainder.\n\n10000 ÷ 33 = 303.030303...\n303 * 33 = 9999\n10000 - 9999 = 1\n\nAnswer: 1",
+"right": true
+},
+{
+"set": "everyday2",
+"kind": "remainder",
+"q": "15 people share 1017 coins and everybody gets the same number. How many coins can't be shared?",
+"answer": "In short: What is the remainder when 1017 is divided by 15?\n\nThe rule is to perform division and find the remainder.\n\n1017 ÷ 15 = 67.\n67 * 15 = 1005.\n1017 - 1005 = 12.\n\nAnswer: 12",
+"right": true
+},
+{
+"set": "everyday2",
+"kind": "remainder",
+"q": "A year has 365 days. How many days are left over beyond the full weeks?",
+"answer": "In a year, there are 52 full weeks (52 * 7 = 364 days). \n\n365 - 364 = 1\n\nAnswer: 1",
+"right": true
+},
+{
+"set": "everyday2",
+"kind": "worktogether",
+"q": "My old laptop renders the clip in 12 minutes, the new one in 4. Each gets a part of the job so that both finish at the same moment. How many minutes does it take?",
+"answer": "Let's denote the time it takes for both laptops to finish the job as t minutes.\n\nThe old laptop renders the clip in 12 minutes, so it completes 1/12 of the job per minute.\nThe new laptop renders the clip in 4 minutes, so it completes 1/4 of the job per minute.\n\nSince both laptops together complete the job in t minutes, their combined rate is 1/t of the job per minute.\n\nWe can set up the equation: 1/12 + 1/4 = 1/t\n\nTo add the fractions, we need a common denominator, which is 12. So we get: 1/12 + 3/12 = 1/t\nCombine the fractions: 4/12 = 1/t\nSimplify: 1/3 = 1/t\n\nNow, we can solve for t: t = 3\n\nAnswer: 3",
+"right": true
+},
+{
+"set": "everyday2",
+"kind": "worktogether",
+"q": "Jo can paint the fence in 10 hours, Max in 15 hours. How many hours together?",
+"answer": "In short: One pump fills a pool in 10 hours, another in 15 hours. How many pumps together?\n\nAnswer: 5 hours.",
+"right": false
+},
+{
+"set": "everyday2",
+"kind": "worktogether",
+"q": "Two cooks prepare the buffet. The first would need 3 hours alone, the second 6. In how many hours is the buffet ready if both cook?",
+"answer": "The rule is: 1/T = 1/T1 + 1/T2, where T is the total time, T1 is the time for the first cook, and T2 is the time for the second cook.\n\n1/T1 = 1/3\n1/T2 = 1/6\n\n1/T = 1/3 + 1/6\n1/T = 1/6 + 1/6\n1/T = 2/6\n1/T = 1/3\n\nT = 3\n\nAnswer: 3",
+"right": false
+},
+{
+"set": "everyday2",
+"kind": "worktogether",
+"q": "A small digger makes the hole in 12 days, the big one in 6. How many days with both diggers?",
+"answer": "One pump fills a pool in 12 hours, another in 6 hours. How many hours do both together need?\n\nAnswer: 4",
+"right": true
+},
+{
+"set": "everyday2",
+"kind": "worktogether",
+"q": "The cold tap fills the sink in 8 minutes, the hot tap in 24 minutes. I turn on both. How many minutes until it's full?",
+"answer": "The rule is: 1/T = 1/T1 + 1/T2, where T is the time to fill the sink with both taps, T1 is the time for the cold tap, and T2 is the time for the hot tap.\n\n1/T1 = 1/8\n1/T2 = 1/24\n1/T = 1/8 + 1/24\n1/T = (3+1)/24\n1/T = 4/24\n1/T = 1/6\n\nT = 6\n\nAnswer: 6",
+"right": true
+},
+{
+"set": "everyday2",
+"kind": "worktogether",
+"q": "If Ana marks all the exams in 5 hours and Tom in 7 hours, how many hours do they need when they share them?",
+"answer": "In short: One pump fills a pool in 5 hours, another in 7 hours. How many hours do both together need?\n\nAnswer: 35",
+"right": false
+},
+{
+"set": "everyday2",
+"kind": "worktogether",
+"q": "One mower cuts the field in 50 minutes, the other in 75. Both drive at the same time. How many minutes?",
+"answer": "In short: One pump fills a pool in 50 hours, another in 75 hours. How many hours do both together need?\n\nAnswer: 25",
+"right": false
+},
+{
+"set": "everyday2",
+"kind": "worktogether",
+"q": "Grandma knits the blanket in 16 days, mum in 48. Now each of them knits from one side. After how many days do they meet?",
+"answer": "In short: One pump fills a pool in 16 hours, another in 48 hours. How many hours do both together need?\n\nAnswer: 48 hours.",
+"right": false
+},
+{
+"set": "everyday2",
+"kind": "worktogether",
+"q": "Our two printers need 20 and 5 minutes for the flyers. How many minutes if both print?",
+"answer": "The rule is: 1/T = 1/T1 + 1/T2, where T is the total time, T1 is the time for the first printer, and T2 is the time for the second printer.\n\n1/T1 = 1/20\n1/T2 = 1/5\n1/T = 1/20 + 1/5\n1/T = (1+4)/20\n1/T = 5/20\n1/T = 1/4\nT = 4\n\nAnswer: 4",
+"right": true
+},
+{
+"set": "everyday2",
+"kind": "worktogether",
+"q": "A crew of builders finishes the wall in 3 days, another crew in 5. What if both crews come? Number of days please.",
+"answer": "The rule is: 1/T = 1/T1 + 1/T2, where T is the time for both crews, T1 is the time for the first crew, and T2 is the time for the second crew.\n\n1/T1 = 1/3\n1/T2 = 1/5\n1/T = 1/3 + 1/5\n1/T = (5+3)/15\n1/T = 8/15\nT = 15/8\n\nAnswer: 15/8",
+"right": true
+},
+{
+"set": "everyday2",
+"kind": "clockangle",
+"q": "The bus leaves at 10:10. What's the angle between the hands of the station clock at that time?",
+"answer": "In short: What is the smaller angle between the hands of a clock at 10:10?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 10:00 is 10*30 = 300 degrees.\nHour hand moves 10*0.5 = 5 degrees in 10 minutes.\nHour hand total position is 300 + 5 = 305 degrees.\nMinute hand position is 10*6 = 60 degrees.\nDifference between the hands is 305 - 60 = 245 degrees.\n\nAnswer: 245",
+"right": false
+},
+{
+"set": "everyday2",
+"kind": "clockangle",
+"q": "Angle of the clock hands at two o'clock?",
+"answer": "In short: What is the smaller angle between the hands of a clock at 2 o'clock?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 2 o'clock: 2 * 30 = 60 degrees\nMinute hand position at 2 o'clock: 0 degrees\nDifference: 60 degrees\n\nAnswer: 60",
+"right": true
+},
+{
+"set": "everyday2",
+"kind": "clockangle",
+"q": "At half past ten, how big is the angle between the two hands of a clock?",
+"answer": "In short: What is the smaller angle between the hands of a clock at 10:30?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 10:00 is 10*30 = 300 degrees.\nHour hand moves 30*0.5 = 15 degrees in 30 minutes.\nHour hand total position is 300 + 15 = 315 degrees.\nMinute hand position is 30*6 = 180 degrees.\nDifference between the hands is 315 - 180 = 135 degrees.\n\nAnswer: 135",
+"right": true
+},
+{
+"set": "everyday2",
+"kind": "clockangle",
+"q": "It is five to seven. Tell me the degrees between the clock hands.",
+"answer": "In short: What is the smaller angle between the hands of a clock at 5:05?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 5:00 is 5*30 = 150 degrees.\nHour hand moves 5*0.5 = 2.5 degrees in 5 minutes.\nHour hand total position is 150 + 2.5 = 152.5 degrees.\nMinute hand position is 5*6 = 30 degrees.\nDifference between the hands is 152.5 - 30 = 122.5 degrees.\n\nAnswer: 122.5",
+"right": true
+},
+{
+"set": "everyday2",
+"kind": "clockangle",
+"q": "grandfather clock, 3:40, angle between the hands in degrees?",
+"answer": "In short: What is the smaller angle between the hands of a grandfather clock at 3:40?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 3:00 is 3*30 = 90 degrees.\nHour hand moves 40*0.5 = 20 degrees in 40 minutes.\nHour hand total position is 90 + 20 = 110 degrees.\nMinute hand position is 40*6 = 240 degrees.\nDifference between the hands is |240 - 110| = 130 degrees.\n\nAnswer: 130",
+"right": true
+},
+{
+"set": "everyday2",
+"kind": "clockangle",
+"q": "When it's exactly six, what angle do the hands of the clock form?",
+"answer": "In short: What is the smaller angle between the hands of a clock at 6 o'clock?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nAt 6 o'clock, the hour hand is at 180 degrees and the minute hand is at 0 degrees.\n\nThe smaller angle between them is 180 degrees.\n\nAnswer: 180",
+"right": true
+},
+{
+"set": "everyday2",
+"kind": "clockangle",
+"q": "What's the smaller angle on a clock face at quarter to twelve?",
+"answer": "In short: What is the smaller angle between the hands of a clock at 11:45?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 11:00 is 11*30 = 330 degrees.\nHour hand moves 45*0.5 = 22.5 degrees in 45 minutes.\nHour hand total position is 330 + 22.5 = 352.5 degrees.\nMinute hand position is 45*6 = 270 degrees.\nDifference between the hands is |352.5 - 270| = 82.5 degrees.\n\nAnswer: 82.5",
+"right": true
+},
+{
+"set": "everyday2",
+"kind": "clockangle",
+"q": "The exam ends at 12:30. Which angle is between the hands of the clock then?",
+"answer": "In short: What is the smaller angle between the hands of a clock at 12:30?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 12:00 is 0 degrees.\nHour hand moves 30 * 0.5 = 15 degrees in 30 minutes.\nHour hand total position is 0 + 15 = 15 degrees.\nMinute hand position is 30 * 6 = 180 degrees.\nDifference between the hands is 180 - 15 = 165 degrees.\n\nAnswer: 165",
+"right": true
+},
+{
+"set": "everyday2",
+"kind": "clockangle",
+"q": "How many degrees are between the hour hand and the minute hand at twenty-five past eight?",
+"answer": "In short: What is the smaller angle between the hands of a clock at 8:25?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 8:00 is 8*30 = 240 degrees.\nHour hand moves 25*0.5 = 12.5 degrees in 25 minutes.\nHour hand total position is 240 + 12.5 = 252.5 degrees.\nMinute hand position is 25*6 = 150 degrees.\nDifference between the hands is |252.5 - 150| = 102.5 degrees.\n\nAnswer: 102.5",
+"right": true
+},
+{
+"set": "everyday2",
+"kind": "clockangle",
+"q": "My kitchen clock stopped at 4:50. Angle between the hands?",
+"answer": "In short: What is the smaller angle between the hands of a clock at 4:50?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 4:00 is 4*30 = 120 degrees.\nHour hand moves 50*0.5 = 25 degrees in 50 minutes.\nHour hand total position is 120 + 25 = 145 degrees.\nMinute hand position is 50*6 = 300 degrees.\nDifference between the hands is 300 - 145 = 155 degrees.\n\nAnswer: 155",
+"right": true
+},
+{
+"set": "everyday2",
+"kind": "cron",
+"q": "Wake me up at 6:05 every weekday. As a cron expression?",
+"answer": "5 6:05 * * 1-5",
+"right": false
+},
+{
+"set": "everyday2",
+"kind": "cron",
+"q": "cron for the 1st of January at midnight",
+"answer": "0 0 1 1 * *",
+"right": true
+},
+{
+"set": "everyday2",
+"kind": "cron",
+"q": "The backup should start every night at half past two. Which line goes into the crontab?",
+"answer": "30 14 * * *",
+"right": false
+},
+{
+"set": "everyday2",
+"kind": "cron",
+"q": "Every ten minutes, what's that in cron?",
+"answer": "*/10 * * * *",
+"right": true
+},
+{
+"set": "everyday2",
+"kind": "cron",
+"q": "I'd like my script to run on Tuesdays and Thursdays at noon. Cron line?",
+"answer": "30 12 * * 2",
+"right": false
+},
+{
+"set": "everyday2",
+"kind": "cron",
+"q": "Once a week, Sunday evening at 8 pm: cron?",
+"answer": "*/7 * * * * 8",
+"right": false
+},
+{
+"set": "everyday2",
+"kind": "cron",
+"q": "What do I put in cron for every six hours?",
+"answer": "*/6 * * * *",
+"right": false
+},
+{
+"set": "everyday2",
+"kind": "cron",
+"q": "Send the invoice on the 28th of each month at 17:15. Cron expression?",
+"answer": "0 17 28 * *",
+"right": false
+},
+{
+"set": "everyday2",
+"kind": "cron",
+"q": "Check the mailbox every quarter of an hour, but only between 8 and 18 o'clock. How do I write that for cron?",
+"answer": "*/15 8-18 * * *",
+"right": true
+},
+{
+"set": "everyday2",
+"kind": "cron",
+"q": "a cron job for twenty to seven in the morning, daily",
+"answer": "20 7 * * *",
+"right": false
+},
+{
+"set": "everyday2",
+"kind": "countletter",
+"q": "how many r's in the word 'referrer'?",
+"answer": "In short: How many times does the letter 'r' occur in 'referrer'?\n\nLetter by letter: r (1), e (1), f (1), e (1), r (2), e (1), r (3).\n\nAnswer: 3",
+"right": false
+},
+{
+"set": "everyday2",
+"kind": "countletter",
+"q": "Is it one b or more in 'bubblegum'? Say the number of b's.",
+"answer": "In short: How many times does the letter 'b' occur in 'bubblegum'?\n\nLetter by letter: b (1), u, b (2), b (3), l, e, g, u, m.\n\nAnswer: 3",
+"right": true
+},
+{
+"set": "everyday2",
+"kind": "countletter",
+"q": "The letter t in 'statistics': how many?",
+"answer": "In short: How many times does the letter 't' occur in 'statistics'?\n\nLetter by letter: s, t (1), a, n, a, l, i, t (2), c, s.\n\nAnswer: 2",
+"right": false
+},
+{
+"set": "everyday2",
+"kind": "countletter",
+"q": "Count every e in 'referee'.",
+"answer": "In short: How many times does the letter 'e' occur in 'referee'?\n\nLetter by letter: r, e (1), f, e (2), e (3), r, e (4), e (5), e (6), e (7), e (8), e (9), e (10), e (11), e (12), e (13), e (14), e (15), e (16), e (17), e (18), e (19), e (20), e (21), e (22), e (23), e (24), e (25), e (26), e (27), e (28), e (29), e (30), e (31), e (32), e (33), e (34), e (35), e (36), e (37), e (38), e (39), e (40), e (41), e (42), e (43), e (44), e (45), e (46), e (47), e (48",
+"right": false
+},
+{
+"set": "everyday2",
+"kind": "countletter",
+"q": "How many s's does one need for 'massachusetts'?",
+"answer": "In short: How many times does the letter 's' occur in 'massachusetts'?\n\nLetter by letter: m, a, s (1), s (2), e, t, t, h, u, s (3), s (4), e, s (5).\n\nAnswer: 5",
+"right": false
+},
+{
+"set": "everyday2",
+"kind": "countletter",
+"q": "alligator, number of l's?",
+"answer": "In short: How many times does the letter 'L' occur in 'alligator'?\n\nLetter by letter: a, l (1), l (2), i, g, a, t, o, r.\n\nAnswer: 2",
+"right": true
+},
+{
+"set": "everyday2",
+"kind": "countletter",
+"q": "In the word 'kindergarten', how many times do we find the letter n?",
+"answer": "In short: How many times does the letter 'n' occur in 'kindergarten'?\n\nLetter by letter: k, i, n (1), d, e, r, g, a, r, t, e, n (2).\n\nAnswer: 2",
+"right": true
+},
+{
+"set": "everyday2",
+"kind": "countletter",
+"q": "Spelling bee: how many t's are in 'tattoo'?",
+"answer": "In short: How many times does the letter 't' occur in 'tattoo'?\n\nLetter by letter: t, a, t, t, o, o.\n\nAnswer: 3",
+"right": true
+},
+{
+"set": "everyday2",
+"kind": "countletter",
+"q": "How many o's can you find in 'photography'?",
+"answer": "In short: How many times does the letter 'o' occur in 'photography'?\n\nLetter by letter: p, h, o (1), t, o (2), o (3), g, r, a, p, h, y.\n\nAnswer: 3",
+"right": false
+},
+{
+"set": "everyday2",
+"kind": "countletter",
+"q": "What is the count of the letter a in 'alabama'?",
+"answer": "In short: How many times does the letter 'a' occur in 'alabama'?\n\nLetter by letter: a (1), l, a (2), b, a (3), a, m, a (4).\n\nAnswer: 4",
+"right": true
+}
+]

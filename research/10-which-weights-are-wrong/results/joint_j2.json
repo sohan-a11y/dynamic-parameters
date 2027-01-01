@@ -1,0 +1,33 @@
+[
+{
+"step": 1,
+"before": 1.0265370686848958,
+"left": 0.8091355800628662,
+"keep": 0.2149613073893956,
+"tried": [
+0.899,
+0.842,
+0.815,
+0.809,
+0.84
+],
+"by": {
+"remainder": 1.101,
+"worktogether": 0.937,
+"series": 0.497,
+"clockangle": 0.823,
+"sql": 0.128,
+"regex": 0.818,
+"cron": 1.569,
+"strftime": 0.17,
+"expression": 0.262,
+"pandas": 0.925,
+"lastletters": 0.564,
+"countletter": 1.113,
+"swaps": 0.546,
+"roman": 1.609,
+"shift": 1.058
+},
+"seconds": 308.8038010597229
+}
+]

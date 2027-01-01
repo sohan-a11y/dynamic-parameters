@@ -1,0 +1,11 @@
+  prepared 135 examples, 10583 words of answers, 152s
+lessons {'worktogether': (24, 12), 'sql': (24, 12), 'keep_held': (21, 0), 'keep': (42, 0)} 153s 7.9 GB
+left to learn: alone {'worktogether': 0.925, 'sql': 0.877} pressed part {'worktogether': 0.005, 'sql': 0.005} | general talk 0.188 211s
+what the model cares about in general talk: read 276s 10.5 GB
+1.95 billion weights get a vote
+worktogether votes counted 362s 8.0 GB
+  worktogether  all weights, plain pull        0.925 -> 0.283 (own lessons 0.278) | general talk 0.188 -> 0.194 | [0.806, 0.656, 0.444, 0.283, 0.347, 0.837, 2.049] 761s
+  worktogether  all weights, general talk spared 0.925 -> 0.230 (own lessons 0.231) | general talk 0.188 -> 0.188 | [0.817, 0.66, 0.433, 0.252, 0.23, 0.433, 1.106, 2.559] 1336s
+  worktogether  all weights, by how sure       0.925 -> 0.213 (own lessons 0.216) | general talk 0.188 -> 0.192 | [0.832, 0.66, 0.403, 0.215, 0.213, 0.493, 1.344] 1919s
+  worktogether  surest 1% only                 0.925 -> 0.307 (own lessons 0.305) | general talk 0.188 -> 0.192 | [0.772, 0.621, 0.429, 0.307, 0.454, 1.131, 2.786] 2251s
+  worktogether  surest 0.1% only               0.925 -> 0.408 (own lessons 0.410) | general talk 0.188 -> 0.195 | [0.746, 0.602, 0.444, 0.408, 0.745, 1.879] 2550s

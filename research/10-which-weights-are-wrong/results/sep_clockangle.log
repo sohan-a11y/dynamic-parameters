@@ -1,0 +1,8 @@
+  prepared 68 examples, 7136 words of answers, 43s
+prepared 87s 12.5 GB, general talk 0.214
+  clockangle    r   4 pass 1: 0.868 -> 0.375 | general talk 0.214 -> 0.213 | [0.431, 0.375, 0.425] 177s 12.7 GB
+  clockangle    r   4 pass 2: 0.375 -> 0.221 | general talk 0.214 -> 0.215 | [0.252, 0.23, 0.223, 0.221, 0.239] 242s 12.4 GB
+  clockangle    r   4 pass 3: 0.221 -> 0.071 | general talk 0.214 -> 0.214 | [0.11, 0.08, 0.071, 0.082] 255s 12.5 GB
+  clockangle    r   4 pass 4: 0.071 -> 0.050 | general talk 0.214 -> 0.214 | [0.05, 0.051] 240s 12.2 GB
+  clockangle r 4 pass 5: nothing more to gain [0.073, 0.202]
+DONE 1243s

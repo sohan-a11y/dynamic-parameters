@@ -1,0 +1,1442 @@
+[
+{
+"kind": "remainder",
+"q": "A baker has 1345 rolls and puts 24 into every crate. How many rolls do not fit into a full crate?",
+"answer": "To find the number of rolls that do not fit into a full crate, we need to divide the total number of rolls by the number of rolls per crate and find the remainder.\n\n1345 ÷ 24 = 56.125\n\nSince we can't have a fraction of a crate, we take the whole number part, which is 56. \n\nNow, we multiply 56 by 24 to find the total number of rolls that fit into 56 crates: 56 × 24 = 1344.\n\nThe number of rolls that do not fit into a full crate is the difference between the total number of rolls and the number of rolls that fit into 56 crates: 1345 - 1344 = 1.\n\nAnswer: 1",
+"right": true
+},
+{
+"kind": "remainder",
+"q": "983 children walk in rows of 14. How many children are in the last, shorter row?",
+"answer": "To find the number of children in the last, shorter row, we need to find the remainder when 983 is divided by 14.\n\n983 ÷ 14 = 70 with a remainder of 3.\n\nThe remainder is the number of children in the last, shorter row.\n\nAnswer: 3",
+"right": true
+},
+{
+"kind": "remainder",
+"q": "Take as many full minutes as you can out of 5000 seconds. How many seconds are left?",
+"answer": "5000 ÷ 60 = 83.33, so 83 full minutes. 83 * 60 = 4980. 5000 - 4980 = 20.\n\nAnswer: 20",
+"right": true
+},
+{
+"kind": "remainder",
+"q": "I deal out 4112 stickers fairly to 27 kids and the rest goes into the drawer. How many go into the drawer?",
+"answer": "To find out how many stickers go into the drawer, we need to subtract the number of stickers given to the kids from the total number of stickers.\n\nTotal stickers = 4112\nNumber of kids = 27\n\nStickers given to kids = 4112 / 27 = 152\n\nStickers left in the drawer = 4112 - 152 = 3960\n\nAnswer: 3960",
+"right": false
+},
+{
+"kind": "remainder",
+"q": "Tell me 6789 mod 31.",
+"answer": "To find the remainder of 6789 divided by 31, we can perform the division.\n\n6789 ÷ 31 = 219\n219 * 31 = 6789\n\nSince 6789 is exactly divisible by 31, the remainder is 0.\n\nAnswer: 0",
+"right": true
+},
+{
+"kind": "remainder",
+"q": "A rope of 2750 cm is cut into skipping ropes of 220 cm each. How many cm of rope are left at the end?",
+"answer": "To find the number of ropes that can be made, divide the total length of the rope by the length of each rope: 2750 ÷ 220 = 12.5. Since you can't have half a rope, this means that 12 full ropes can be made, and the remaining rope is 2750 - (12 * 220) = 110 cm.\n\nAnswer: 110",
+"right": true
+},
+{
+"kind": "remainder",
+"q": "3333 marbles go into bags of 17. What stays on the table?",
+"answer": "How many marbles will be left over after filling the bags?\n\n3333 ÷ 17 = 196 with remainder 15\n\n15 marbles will be left on the table.\n\nAnswer: 15",
+"right": false
+},
+{
+"kind": "remainder",
+"q": "What is left when you divide 8642 by 45 without decimals?",
+"answer": "To find the remainder, we can use the division algorithm. \n\n8642 ÷ 45 = 192 with a remainder of 2.\n\nAnswer: 2",
+"right": true
+},
+{
+"kind": "remainder",
+"q": "A farmer packs 1999 eggs into boxes of 12. How many eggs are left without a full box?",
+"answer": "To find the number of eggs left without a full box, we need to divide 1999 by 12 and find the remainder.\n\n1999 ÷ 12 = 166 with a remainder of 7.\n\nSince 166 is a whole number, it means that 166 boxes are full. The remainder of 7 represents the eggs left without a full box.\n\nAnswer: 7",
+"right": true
+},
+{
+"kind": "remainder",
+"q": "There are 752 players and every team needs 11. How many players find no team?",
+"answer": "To find the number of players who find no team, we need to subtract the total number of players in teams from the total number of players.\n\nTotal players = 752\nPlayers in teams = 752 / 11 = 68\n\nPlayers who find no team = Total players - Players in teams\n= 752 - 68\n= 684\n\nAnswer: 684",
+"right": false
+},
+{
+"kind": "worktogether",
+"q": "Lisa needs 6 days to build the fence, her dad 3 days. How many days is it if they build it together?",
+"answer": "To find the number of days it takes for Lisa and her dad to build the fence together, we need to find the least common multiple (LCM) of the number of days each of them takes to build the fence.\n\nLisa takes 6 days, and her dad takes 3 days. The LCM of 6 and 3 is 6.\n\nSo, it will take them 6 days to build the fence together.\n\nAnswer: 6",
+"right": false
+},
+{
+"kind": "worktogether",
+"q": "The old printer does the order in 30 minutes, the new one in 20. We use both. How many minutes?",
+"answer": "Let's analyze the situation: the old printer takes 30 minutes to complete the order, and the new printer takes 20 minutes. To find the total time, we need to find the least common multiple (LCM) of 30 and 20.\n\nThe multiples of 30 are: 30, 60, 90, 120, ...\nThe multiples of 20 are: 20, 40, 60, 80, ...\n\nThe first number that appears in both lists is 60. Therefore, the LCM of 30 and 20 is 60.\n\nAnswer: 60",
+"right": false
+},
+{
+"kind": "worktogether",
+"q": "A big pump empties the pool in 8 hours and a small one in 24 hours. How many hours with both pumps running?",
+"answer": "Let's analyze the situation:\n\nThe big pump empties the pool in 8 hours, so its rate is 1/8 of the pool per hour.\nThe small pump empties the pool in 24 hours, so its rate is 1/24 of the pool per hour.\n\nWhen both pumps are running, their combined rate is the sum of their individual rates:\n(1/8 + 1/24) of the pool per hour.\n\nTo add these fractions, we need a common denominator, which is 24:\n(3/24 + 1/24) = 4/24 of the pool per hour.\n\nSince 4/24 simplifies to 1/6, the combined rate is 1/6 of the pool per hour.\n\nTo find the time it takes to empty the pool with both pumps running, we can divide 1 (the whole pool) by the combined rate:\n1 / (1/6) = 6 hours.\n\nAnswer: 6",
+"right": true
+},
+{
+"kind": "worktogether",
+"q": "Tim rakes up the leaves in 45 minutes, Eva in 36. As a team, how many minutes do they need?",
+"answer": "To find the time it takes for both Tim and Eva to rake up the leaves together, we need to find their combined rate of work.\n\nLet's first find their individual rates:\n\nTim's rate: 1 job / 45 minutes = 1/45\nEva's rate: 1 job / 36 minutes = 1/36\n\nNow, we add their rates to find their combined rate:\n\nCombined rate: 1/45 + 1/36 = (4 + 5) / 180 = 9/180\n\nTo find the time it takes for them to complete the job together, we take the reciprocal of their combined rate:\n\nTime = 180/9 = 20 minutes\n\nAnswer: 20",
+"right": true
+},
+{
+"kind": "worktogether",
+"q": "One baker decorates the cake in 14 minutes, another one in 35. How many minutes does it take the two of them?",
+"answer": "To find the time it takes for both bakers to decorate the cake, we need to find the least common multiple (LCM) of 14 and 35.\n\nThe multiples of 14 are: 14, 28, 42, 56, 70, 84, 98, 112, 126, 140, 154, 168, 182, 196, 210, 224, 238, 252, 266, 280, 294, 308, 322, 336, 350, 364, 378, 392, 406, 420, 434, 448, 462, 476, 490, 504, 518, 532, 546, 560, 574, 588, 602, 616, 630, 644, 658, 672, 686, 700, 714, 728, 742, 756, 770, 784, 798, 812, 826, 840",
+"right": false
+},
+{
+"kind": "worktogether",
+"q": "Two lorries carry away the sand. Alone, the first needs 10 days, the second 15. How many days with both?",
+"answer": "Let's denote the capacity of the first lorry as x and the capacity of the second lorry as y.\n\nWe know that the first lorry alone can carry the sand in 10 days, so its capacity per day is x/10.\n\nSimilarly, the second lorry alone can carry the sand in 15 days, so its capacity per day is y/15.\n\nSince both lorries together can carry the sand, their combined capacity per day is x/10 + y/15.\n\nWe can set up an equation based on the fact that the total capacity of both lorries is equal to the capacity of one lorry alone:\n\nx/10 + y/15 = 1\n\nTo solve for x and y, we can multiply both sides by 30 (the least common multiple of 10 and 15):\n\n3x + 2y = 30\n\nWe can try different values of x and y to find a solution. One possible solution is x = 10 and y = 15.\n\nSo, the combined capacity of both lorries per day is 10/",
+"right": false
+},
+{
+"kind": "worktogether",
+"q": "Ben sorts the post in 21 minutes and Ida in 28. Now both sort. After how many minutes is everything sorted?",
+"answer": "Ben sorts the post in 21 minutes and Ida in 28 minutes. Now both sort. \n\nThe combined rate of sorting is 1/21 + 1/28 = 7/84 + 3/84 = 10/84 = 5/42 per minute. \n\nThe time it takes to sort everything is 84/5 = 16.8 minutes.",
+"right": false
+},
+{
+"kind": "worktogether",
+"q": "Grandpa peels the potatoes in 12 minutes and I need 24. We start at the same moment. How many minutes until we are finished?",
+"answer": "We work together, so we add our times. 12 + 24 = 36 minutes.",
+"right": false
+},
+{
+"kind": "worktogether",
+"q": "With engine A the ship is dry after 7 hours, with engine B after 42 hours. How many hours with both engines on?",
+"answer": "Let's denote the time with both engines on as x hours.\n\nThe time with engine A is 7 hours, and the time with engine B is 42 hours. The total time is the sum of these two times, plus the time with both engines on.\n\n7 + 42 + x = total time\n\nSince the ship is dry after 7 hours with engine A, and 42 hours with engine B, the total time is 49 hours.\n\n7 + 42 + x = 49\n\nSimplifying the equation:\n\n49 + x = 49\n\nSubtracting 49 from both sides:\n\nx = 0\n\nAnswer: 0",
+"right": false
+},
+{
+"kind": "worktogether",
+"q": "Painter one does the house in 5 days, painter two in 20. How many days does the house take if both are there?",
+"answer": "The work done by both painters in one day is 1/5 + 1/20 = 5/20 + 1/20 = 6/20 = 3/10.\n\nSo, the house will be painted in 10/3 days.",
+"right": false
+},
+{
+"kind": "series",
+"q": "I put 10 coins in a jar today, 15 tomorrow, 20 the day after and so on. On the last day I put in 100. How many coins are in the jar then?",
+"answer": "This is an arithmetic sequence with a first term of 10, a common difference of 5, and the last term of 100.\n\nTo find the number of terms, we can use the formula: \n\nn = (last term - first term) / common difference + 1\n\nn = (100 - 10) / 5 + 1\nn = 90 / 5 + 1\nn = 18 + 1\nn = 19\n\nNow, we can use the formula for the sum of an arithmetic series:\n\nSum = (n/2) * (first term + last term)\n\nSum = (19/2) * (10 + 100)\nSum = 9.5 * 110\nSum = 1055\n\nAnswer: 1055",
+"right": false
+},
+{
+"kind": "series",
+"q": "What do you get when you sum up 3, 7, 11, 15, all the way to 83?",
+"answer": "To find the sum, we can use the formula for the sum of an arithmetic series: sum = (n/2)(a + l), where n is the number of terms, a is the first term, and l is the last term.\n\nFirst, let's find the number of terms: \nThe first term is 3, and the last term is 83. \nThe common difference is 4 (7 - 3 = 4, 11 - 7 = 4, etc.). \nWe can find the number of terms using the formula: n = (l - a)/d + 1 = (83 - 3)/4 + 1 = 21.\n\nNow, we can plug in the values into the formula: \nsum = (21/2)(3 + 83) = (21/2)(86) = 903.\n\nAnswer: 903",
+"right": true
+},
+{
+"kind": "series",
+"q": "What is the sum of all even numbers from 12 to 60?",
+"answer": "To find the sum of all even numbers from 12 to 60, we can use the formula for the sum of an arithmetic series:\n\nSum = (n/2) * (a + l)\n\nwhere n is the number of terms, a is the first term, and l is the last term.\n\nFirst, we need to find the number of terms (n). Since the numbers are even, we can find the number of terms by counting the multiples of 2 between 12 and 60.\n\nThe first even number is 12, and the last even number is 60. We can find the number of terms by counting the multiples of 2:\n\n12, 14, 16, ..., 58, 60\n\nThere are 25 terms.\n\nNow we can plug in the values into the formula:\n\nSum = (25/2) * (12 + 60)\nSum = (25/2) * 72\nSum = 12.5 * 72\nSum = 900\n\nAnswer: 900",
+"right": true
+},
+{
+"kind": "series",
+"q": "A staircase is built from blocks: 4 blocks in the first step, 8 in the second, 12 in the third, and 60 in the last one. How many blocks is that?",
+"answer": "The pattern of the blocks is obtained by adding 4, 4, 4, 4, ... to the previous term. This is an arithmetic sequence with a common difference of 4.\n\nThe first term is 4, and the last term is 60. To find the number of terms, we can use the formula for the nth term of an arithmetic sequence:\n\nan = a1 + (n-1)d\n\nwhere an is the nth term, a1 is the first term, n is the number of terms, and d is the common difference.\n\n60 = 4 + (n-1)4\n\nSimplifying the equation, we get:\n\n56 = (n-1)4\n\nDividing both sides by 4, we get:\n\n14 = n-1\n\nAdding 1 to both sides, we get:\n\nn = 15\n\nSo, there are 15 terms in the sequence.\n\nTo find the total number of blocks, we can use the formula for the sum of an arithmetic series:\n\nSn = n/2 (a1 + an)",
+"right": false
+},
+{
+"kind": "series",
+"q": "Rows of chairs: 9 in front, then 11, then 13, and 45 at the very back. What is the total number of chairs?",
+"answer": "To find the total number of chairs, we need to add the number of chairs in each row.\n\n9 + 11 = 20\n20 + 13 = 33\n33 + 45 = 78\n\nAnswer: 78",
+"right": false
+},
+{
+"kind": "series",
+"q": "Please calculate 50 + 47 + 44 and so on down to 5.",
+"answer": "Here's the step-by-step calculation:\n\n50 + 47 = 97\n97 + 44 = 141\n141 + 41 = 182\n182 + 38 = 220\n220 + 35 = 255\n255 + 32 = 287\n287 + 29 = 316\n316 + 26 = 342\n342 + 23 = 365\n365 + 20 = 385\n385 + 17 = 402\n402 + 14 = 416\n416 + 11 = 427\n427 + 8 = 435\n435 + 5 = 440\n\nAnswer: 440",
+"right": true
+},
+{
+"kind": "series",
+"q": "Add every multiple of 6 from 6 up to 120.",
+"answer": "To solve this, we can use the formula for the sum of an arithmetic series: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nFirst, we need to find the number of terms (n). The first term is 6, and the last term is 120. Since the common difference is 6, we can find n by dividing the difference between the last and first terms by the common difference and adding 1: n = (120 - 6) / 6 + 1 = 20.\n\nNow we can plug in the values into the formula: S = 20/2 * (6 + 120) = 1260.\n\nAnswer: 1260",
+"right": true
+},
+{
+"kind": "series",
+"q": "My plant grows 2 cm in week one, 5 cm in week two, 8 cm in week three and so on, until it grows 32 cm in the last week. How many cm did it grow altogether?",
+"answer": "The plant grows 2, 5, 8, 11, 14, 17, 20, 23, 26, 29, 32 cm in each week respectively.\n\nThe sequence is an arithmetic progression with first term 2 and common difference 3.\n\nThe sum of an arithmetic progression is given by the formula: Sn = n/2 * (a + l), where n is the number of terms, a is the first term, and l is the last term.\n\nHere, n = 11, a = 2, and l = 32.\n\nS11 = 11/2 * (2 + 32) = 187 cm.\n\nAnswer: 187",
+"right": true
+},
+{
+"kind": "series",
+"q": "A clock strikes once at one o'clock, twice at two o'clock and so on until twelve times at twelve. How many strokes is that?",
+"answer": "The sum of the first n natural numbers is given by the formula: n*(n+1)/2.\n\nHere, n = 12, so the number of strokes is 12*(12+1)/2 = 78.\n\nAnswer: 78",
+"right": true
+},
+{
+"kind": "series",
+"q": "How much is 100 + 110 + 120 and so on, ending with 250?",
+"answer": "This is an arithmetic series with a common difference of 10. The formula for the sum of an arithmetic series is:\n\nS = n/2 * (a1 + an)\n\nwhere S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nIn this case, a1 = 100, an = 250, and the common difference is 10. To find n, we can use the formula:\n\nan = a1 + (n-1)d\n250 = 100 + (n-1)10\n150 = (n-1)10\n15 = n-1\nn = 16\n\nNow we can plug in the values to the formula:\n\nS = 16/2 * (100 + 250)\nS = 8 * 350\nS = 2800\n\nAnswer: 2800",
+"right": true
+},
+{
+"kind": "clockangle",
+"q": "It's three o'clock exactly. What angle do the hands make?",
+"answer": "At 3 o'clock, the hour hand is at the 3 and the minute hand is at the 12. The hour hand moves 30 degrees per hour and the minute hand moves 360 degrees per hour. Since it's 3 o'clock, the hour hand has moved 3 * 30 = 90 degrees. The angle between the hour hand and the minute hand is 90 degrees.\n\nAnswer: 90",
+"right": true
+},
+{
+"kind": "clockangle",
+"q": "Which angle do you see between the hands at twenty to eleven?",
+"answer": "At 20 to 11, the hour hand is at 11 and the minute hand is at 12. The angle between the two hands is 30 degrees.",
+"right": false
+},
+{
+"kind": "clockangle",
+"q": "Hands of a clock at 5:10, angle in degrees please.",
+"answer": "The short hand (hour hand) is at 5, the long hand (minute hand) is at 10. \n\nThe short hand moves 30 degrees per hour and 0.5 degrees per minute. \nThe long hand moves 360 degrees per hour and 6 degrees per minute.\n\nAt 5:10, the short hand has moved 5*30 + 10*0.5 = 155 degrees. \nThe long hand has moved 10*6 = 60 degrees.\n\nThe angle between the two hands is 155 - 60 = 95 degrees.\n\nAnswer: 95",
+"right": true
+},
+{
+"kind": "clockangle",
+"q": "The station clock says 11:50. How far apart are the two hands, in degrees?",
+"answer": "The hour hand moves 360° in 12 hours, so it moves 30° in 1 hour. Since it's 11:50, the hour hand has moved 11 hours and 50/60 of an hour, which is 11.83 hours. So, the hour hand has moved 11.83 * 30° = 356.9°.\n\nThe minute hand moves 360° in 60 minutes, so it moves 6° in 1 minute. Since it's 11:50, the minute hand has moved 50 * 6° = 300°.\n\nThe distance between the two hands is the absolute difference between their positions, which is |356.9° - 300°| = 56.9°.\n\nAnswer: 56.9",
+"right": false
+},
+{
+"kind": "clockangle",
+"q": "What is the angle between the hour hand and the minute hand at half past six?",
+"answer": "At half past six, the hour hand is at 6 and the minute hand is at 6.\n\nThe angle between the hour hand and the minute hand is 0 degrees.\n\nAnswer: 0",
+"right": false
+},
+{
+"kind": "clockangle",
+"q": "At quarter past four the hands of my clock are close together. What angle is between them?",
+"answer": "At quarter past four, the hour hand is at 4 and the minute hand is at 6. The angle between them is 30 degrees.",
+"right": false
+},
+{
+"kind": "clockangle",
+"q": "Tea time is 4:00. Which angle do the clock hands form then?",
+"answer": "The short hand (hour hand) moves 30 degrees per hour, and the long hand (minute hand) moves 360 degrees per hour. Since it's 4:00, the hour hand has moved 4 x 30 = 120 degrees from the 12 o'clock position. The minute hand has moved 4 x 60 = 240 degrees from the 12 o'clock position. The angle between the two hands is 240 - 120 = 120 degrees.\n\nAnswer: 120",
+"right": true
+},
+{
+"kind": "clockangle",
+"q": "A clock stopped at 8:50. How many degrees are between its hands, measured the short way?",
+"answer": "The short way is measured by the difference between the two hands. \n\nThe hour hand moves 360 degrees in 12 hours, so it moves 30 degrees per hour. Since the clock stopped at 8:50, the hour hand has moved 8 hours and 50/60 of an hour. \n\n8 hours * 30 degrees/hour = 240 degrees\n50/60 hour * 30 degrees/hour = 25 degrees\nTotal degrees moved by hour hand = 240 + 25 = 265 degrees\n\nThe minute hand moves 360 degrees in 60 minutes, so it moves 6 degrees per minute. At 50 minutes, the minute hand has moved 50 * 6 = 300 degrees.\n\nThe difference between the two hands is 300 - 265 = 35 degrees.\n\nAnswer: 35",
+"right": true
+},
+{
+"kind": "clockangle",
+"q": "What's the angle of the clock hands at ten to two?",
+"answer": "At 10:00, the hour hand is at 10 and the minute hand is at 12. At 2:00, the hour hand is at 2 and the minute hand is at 12. \n\nThe minute hand moves 360 degrees in 60 minutes, so it moves 6 degrees per minute. The hour hand moves 360 degrees in 12 hours, so it moves 30 degrees per hour. \n\nFrom 10:00 to 2:00, 4 hours and 0 minutes pass. The hour hand moves 30 degrees per hour, so it moves 30 * 4 = 120 degrees. The minute hand moves 6 degrees per minute, so it moves 6 * 0 = 0 degrees. \n\nThe angle between the hour hand and the minute hand is 120 degrees.",
+"right": false
+},
+{
+"kind": "clockangle",
+"q": "When my alarm rings at 6:20, what angle do the hands show?",
+"answer": "At 6:20, the hour hand is between the 6 and 7, and the minute hand is on the 4. \n\nThe hour hand moves 30 degrees per hour, and 0.5 degrees per minute. \nThe minute hand moves 6 degrees per minute. \n\nThe angle between the hour hand and the 12 is 180 - 6 = 174 degrees. \nThe angle between the minute hand and the 12 is 4 * 30 = 120 degrees. \n\nThe angle between the hour hand and the minute hand is 174 - 120 = 54 degrees. \n\nAnswer: 54",
+"right": false
+},
+{
+"kind": "sql",
+"q": "My table is books(id, author, genre, pages). Which query shows the longest book of each genre? Give genre and id.",
+"answer": "SELECT genre, id\nFROM books\nGROUP BY genre\nORDER BY MAX(pages)\nLIMIT 1;",
+"right": false
+},
+{
+"kind": "sql",
+"q": "games(id, team, place, points). I'd like to see all teams that scored more than 1000 points in total, with SQL.",
+"answer": "SELECT team\nFROM games\nGROUP BY team\nHAVING SUM(points) > 1000;",
+"right": true
+},
+{
+"kind": "sql",
+"q": "At how many different places did each team play? The SQL table is games(id, team, place, points).",
+"answer": "SELECT COUNT(DISTINCT place) \nFROM games;",
+"right": false
+},
+{
+"kind": "sql",
+"q": "From books(id, author, genre, pages) give me the authors who wrote exactly three books. SQL please.",
+"answer": "SELECT author\nFROM books\nGROUP BY author\nHAVING COUNT(*) = 3;",
+"right": true
+},
+{
+"kind": "sql",
+"q": "SQL for the second biggest order in orders(id, customer, city, amount): I only want its id.",
+"answer": "SELECT id\nFROM orders\nORDER BY amount DESC\nLIMIT 1 OFFSET 1;",
+"right": true
+},
+{
+"kind": "sql",
+"q": "Which cities have no order above 250? Write the SQL for the table orders(id, customer, city, amount).",
+"answer": "SELECT city\nFROM orders\nWHERE amount < 250;",
+"right": false
+},
+{
+"kind": "sql",
+"q": "Give me the total units for each seller from sales(id, seller, region, units), smallest total first. Which SQL does that?",
+"answer": "SELECT seller, SUM(units) AS total_units\nFROM sales\nGROUP BY seller\nORDER BY total_units ASC;",
+"right": true
+},
+{
+"kind": "sql",
+"q": "I need the share of every region in all units sold, as a number from 0 to 1. The SQL table is sales(id, seller, region, units).",
+"answer": "SELECT \n  region, \n  SUM(CASE WHEN region = 'North' THEN units ELSE 0 END) / \n  SUM(CASE WHEN region = 'North' THEN units ELSE 0 END) + \n  SUM(CASE WHEN region = 'South' THEN units ELSE 0 END) / \n  SUM(CASE WHEN region = 'South' THEN units ELSE 0 END) + \n  SUM(CASE WHEN region = 'East' THEN units ELSE 0 END) / \n  SUM(CASE WHEN region = 'East' THEN units ELSE 0 END) + \n  SUM(CASE WHEN region = 'West' THEN units ELSE 0 END) / \n  SUM(CASE WHEN region = 'West' THEN units ELSE 0 END) AS share\nFROM sales;",
+"right": false
+},
+{
+"kind": "sql",
+"q": "Show the trips that are longer than the average trip. SQL, table trips(id, driver, town, distance).",
+"answer": "SELECT t1.id, t1.driver, t1.town, t1.distance\nFROM trips t1\nWHERE t1.distance > (SELECT AVG(distance) FROM trips);",
+"right": true
+},
+{
+"kind": "sql",
+"q": "Which driver has the most kilometres in total? I have the SQL table trips(id, driver, town, distance).",
+"answer": "SELECT driver\nFROM trips\nGROUP BY driver\nORDER BY COUNT(*) DESC\nLIMIT 1;",
+"right": true
+},
+{
+"kind": "regex",
+"q": "A postcode here is a capital letter followed by four digits, like K2041. Which regex checks that?",
+"answer": "r\"^[A-Z][0-9]{4}$\"",
+"right": true
+},
+{
+"kind": "regex",
+"q": "I want to find out if a string is a time like 09:45, so two digits, a colon, two digits. Which regex?",
+"answer": "r\"^\\d{2}:\\d{2}$\"",
+"right": true
+},
+{
+"kind": "regex",
+"q": "Python regex for file names that consist of small letters only and end in .txt?",
+"answer": "r\"^[a-z]+\\.txt$\"",
+"right": true
+},
+{
+"kind": "regex",
+"q": "Regular expression for a colour like #a3f0c9: a hash sign and six characters from 0-9 or a-f.",
+"answer": "r\"^\\#([0-9a-f]{6})$\"",
+"right": true
+},
+{
+"kind": "regex",
+"q": "The user name must have 3 to 8 small letters and nothing else. What regex do I use?",
+"answer": "r\"^[a-z]{3,8}$\"",
+"right": true
+},
+{
+"kind": "regex",
+"q": "Match a number with exactly two decimals, such as 12.50 or 3.99, with a regex.",
+"answer": "r\"^\\d{1,3}\\.\\d{2}$\"",
+"right": true
+},
+{
+"kind": "regex",
+"q": "Which regex fits 'yes' or 'no', followed by an exclamation mark that may be missing?",
+"answer": "r\"^(yes|no)!\"",
+"right": false
+},
+{
+"kind": "regex",
+"q": "Car plates look like this: two or three capital letters, a space, then one to four digits. Regex please.",
+"answer": "r\"^[A-Z]{2,3} [0-9]{1,4}$\"",
+"right": true
+},
+{
+"kind": "regex",
+"q": "Regex for words that begin with a capital letter and go on with small letters only, at least one of them.",
+"answer": "r\"^[A-Z][a-z]+[A-Z][a-z]*$\"",
+"right": false
+},
+{
+"kind": "regex",
+"q": "I need a regex check for order numbers: the letters ORD, a hyphen, then at least five digits.",
+"answer": "r\"^\\d{5,}\\s*ORD\\s*-\"",
+"right": false
+},
+{
+"kind": "cron",
+"q": "Every hour at quarter past, please, as a cron line.",
+"answer": "0 * * * *",
+"right": false
+},
+{
+"kind": "cron",
+"q": "What is the crontab entry for midnight on Sundays?",
+"answer": "0",
+"right": false
+},
+{
+"kind": "cron",
+"q": "The newsletter goes out on the 15th of each month at 9 in the morning. Cron expression?",
+"answer": "0 9 * * *",
+"right": false
+},
+{
+"kind": "cron",
+"q": "Make a cron schedule for every two hours on the hour.",
+"answer": "0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24",
+"right": false
+},
+{
+"kind": "cron",
+"q": "Water the garden at 6:30 on Monday, Wednesday and Friday. How do I write this in cron?",
+"answer": "30 6 * * *",
+"right": false
+},
+{
+"kind": "cron",
+"q": "What cron line runs my job every quarter of an hour?",
+"answer": "*/15",
+"right": false
+},
+{
+"kind": "cron",
+"q": "Close the shop system at 20:45 from Monday to Saturday. Which crontab fields are that?",
+"answer": "20 45 * * *",
+"right": false
+},
+{
+"kind": "cron",
+"q": "Run something once a year, on 24 December at 18:00. What is the cron expression?",
+"answer": "0 18 24 12 1",
+"right": false
+},
+{
+"kind": "cron",
+"q": "Between 9 and 17 o'clock, every half hour, on working days: how does cron want it?",
+"answer": "*/30",
+"right": false
+},
+{
+"kind": "cron",
+"q": "At five to midnight every day, what do I write in the crontab?",
+"answer": "5 * * * *",
+"right": false
+},
+{
+"kind": "strftime",
+"q": "I want '05. January' from a datetime in Python. Which format string?",
+"answer": "d.strftime(\"%B %d\")",
+"right": false
+},
+{
+"kind": "strftime",
+"q": "Log lines should start with [2026-01-05 14:05:00]. Which strftime format, brackets included?",
+"answer": "d.strftime(\"%Y-%m-%d %H:%M:%S\")",
+"right": false
+},
+{
+"kind": "strftime",
+"q": "Only hour and minute on a 12-hour clock with AM or PM, like 02:05 PM: what goes into strftime?",
+"answer": "d",
+"right": false
+},
+{
+"kind": "strftime",
+"q": "How can I print a date as 05-Jan-26 in Python with strftime?",
+"answer": "d.strftime(\"%d-%b-%y\")",
+"right": true
+},
+{
+"kind": "strftime",
+"q": "My invoices carry a code of year and month like 202601. Which strftime format is that?",
+"answer": "d.strftime(\"%Y%m\")",
+"right": true
+},
+{
+"kind": "strftime",
+"q": "I want to write 'Mon, 14h05' with strftime. How?",
+"answer": "d.strftime(\"%a, %H:%M\")",
+"right": false
+},
+{
+"kind": "strftime",
+"q": "American date 01/05/2026 for the fifth of January: which strftime format string?",
+"answer": "d.strftime(\"%d/%m/%Y\")",
+"right": false
+},
+{
+"kind": "strftime",
+"q": "Give me the strftime pattern for 'Monday the 05'.",
+"answer": "d.strftime(\"%A the %d\")",
+"right": true
+},
+{
+"kind": "strftime",
+"q": "Which strftime format gives the time with seconds and nothing more, such as 14:05:00?",
+"answer": "d.strftime(\"%H:%M:%S\")",
+"right": true
+},
+{
+"kind": "strftime",
+"q": "One folder per day, 2026/01/05. What do I hand to strftime?",
+"answer": "d.strftime(\"%Y/%m/%d\")",
+"right": true
+},
+{
+"kind": "expression",
+"q": "words is a list of strings. How many of them have more than five letters? One Python expression, please.",
+"answer": "len([word for word in words if len(word) > 5])",
+"right": true
+},
+{
+"kind": "expression",
+"q": "nums is a list of whole numbers. Give one Python expression for the sorted list without duplicates.",
+"answer": "sorted(set(nums))",
+"right": true
+},
+{
+"kind": "expression",
+"q": "Python one-liner: every word of the list words written backwards, as a list.",
+"answer": "[word[::-1] for word in words]",
+"right": true
+},
+{
+"kind": "expression",
+"q": "d maps names to points. In one Python expression, who has less than 5 points? I want a list of names.",
+"answer": "[name for name, points in d.items() if points < 5]",
+"right": true
+},
+{
+"kind": "expression",
+"q": "How do I add up the values of the dictionary d in one Python expression?",
+"answer": "sum(d.values())",
+"right": true
+},
+{
+"kind": "expression",
+"q": "Is there any number above 15 in the list nums? One Python expression that gives True or False.",
+"answer": "any(num for num in nums if num > 15)",
+"right": true
+},
+{
+"kind": "expression",
+"q": "Turn the dictionary d around in one Python expression, so that values become keys.",
+"answer": "d.keys(), d.values()",
+"right": false
+},
+{
+"kind": "expression",
+"q": "Join all words of the list words with a hyphen, in one Python expression.",
+"answer": "'-'.join(words)",
+"right": true
+},
+{
+"kind": "expression",
+"q": "What single Python expression gives me the three biggest numbers of nums, biggest first?",
+"answer": "sorted(nums, reverse=True)[:3]",
+"right": true
+},
+{
+"kind": "expression",
+"q": "One Python expression that counts how often the number 7 is in the list nums.",
+"answer": "sum(1 for num in nums if num == 7)",
+"right": true
+},
+{
+"kind": "pandas",
+"q": "df has team and points. Which pandas expression gives the total points per team?",
+"answer": "df.groupby('team')['points'].sum()",
+"right": true
+},
+{
+"kind": "pandas",
+"q": "I only want the rows of df where the price is over 50. How, in pandas?",
+"answer": "df[df['price'] > 50]",
+"right": true
+},
+{
+"kind": "pandas",
+"q": "How many rows does each city have in df? One pandas expression.",
+"answer": "df['City'].value_counts()",
+"right": false
+},
+{
+"kind": "pandas",
+"q": "What is the average age per department in df (pandas, columns department and age)?",
+"answer": "df.groupby('department')['age'].mean()",
+"right": true
+},
+{
+"kind": "pandas",
+"q": "Give me the name of the product with the highest total revenue in pandas. df has product and revenue.",
+"answer": "df['product'].value_counts().idxmax()",
+"right": false
+},
+{
+"kind": "pandas",
+"q": "From df, please the row with the smallest weight for every farmer (pandas, columns farmer and weight).",
+"answer": "df.loc[df['farmer'].value_counts().idxmin(), ['farmer', 'weight']]",
+"right": false
+},
+{
+"kind": "pandas",
+"q": "Which share of all sales comes from each shop? df has shop and sales; in pandas, the shares should add up to 1.",
+"answer": "df['shop'].value_counts(normalize=True)",
+"right": false
+},
+{
+"kind": "pandas",
+"q": "pandas: I need the three cheapest rows of df, judged by price.",
+"answer": "df.nsmallest(3, 'price')",
+"right": true
+},
+{
+"kind": "pandas",
+"q": "How do I keep only the customers with at least 5 rows in df, with pandas?",
+"answer": "df[df['customer_id'].str.len() >= 5]",
+"right": false
+},
+{
+"kind": "pandas",
+"q": "For each school the gap between the best and the worst score in df (pandas, columns school and score).",
+"answer": "df['school'].value_counts().sort_index().diff()",
+"right": false
+},
+{
+"kind": "lastletters",
+"q": "Say the last letter of each of these words one after another: piano, chair, window, milk.",
+"answer": "What is the last letter of each word?\n\npiano: o\nchair: r\nwindow: w\nmilk: k\n\nWhat letters do we get when we say them one after another?\n\no-r-w-k\n\nAnswer: o-r-w-k",
+"right": true
+},
+{
+"kind": "lastletters",
+"q": "I hide a code in the endings of 'blue cat piano frog'. Last letters only, what is it?",
+"answer": "What are the last letters of each word?\n\nb-l-u-e (last letter: E)\nc-a-t (last letter: T)\np-i-a-n-o (last letter: O)\nf-r-o-g (last letter: G)\n\nWhat is the code?\n\nE-T-O-G\n\nAnswer: ETOG",
+"right": true
+},
+{
+"kind": "lastletters",
+"q": "Take 'rain forest animal world', keep only the final letter of every word and write them together.",
+"answer": "Take 'rain forest animal world', keep only the final letter of every word: r, a, i, n, f, o, r, e, s, t, a, n, i, m, a, l, w, o, r, l, d.\n\nr, a, i, n, f, o, r, e, s, t, a, n, i, m, a, l, w, o, r, l, d.\n\nr, a, i, n, f, o, r, e, s, t, a, n, i, m, a, l, w, o, r, l, d.\n\nr, a, i, n, f, o, r, e, s, t, a, n, i, m, a, l, w, o, r, l, d.\n\nr, a, i, n, f, o, r, e, s, t, a, n, i, m, a, l, w, o,",
+"right": false
+},
+{
+"kind": "lastletters",
+"q": "What do you read if you look only at the last letters of Anna, Peter, Paul, Maria and Robert?",
+"answer": "What do you read if you look only at the last letters of Anna, Peter, Paul, Maria and Robert?\n\nThe last letters of the names are A, R, L, A and T. When read together, they spell \"ARLAT\". However, the question is likely asking for a word or phrase that can be formed by the last letters of each name. In this case, the answer is \"ARLAT\" is not a valid word, but \"ARL\" is not a word either. However, \"AR\" is not a word, but \"AL\" is not a word, but \"AR\" is not a word, but \"AL\" is not a word, but \"AR\" is not a word, but \"AL\" is not a word, but \"AR\" is not a word, but \"AL\" is not a word, but \"AR\" is not a word, but \"AL\" is not a word, but \"AR\" is not a word, but \"AL\" is not a word, but \"AR\" is not a",
+"right": true
+},
+{
+"kind": "lastletters",
+"q": "A game: for 'soft warm bread' you would write 'tmd'. What do you write for 'cold fresh orange juice'?",
+"answer": "What is the code for 'cold fresh orange juice'?\n\nThe code is: cfoj\n\nAnswer: cfoj",
+"right": false
+},
+{
+"kind": "lastletters",
+"q": "Put the closing letters of lamp, table, door and mirror into one word.",
+"answer": "What are the closing letters of each word?\n\nlamp: p\ntable: e\ndoor: r\nmirror: r\n\nWhat word can be formed using these letters?\n\nAnswer: perrr",
+"right": false
+},
+{
+"kind": "lastletters",
+"q": "Every word gives its last letter: 'never eat yellow snow'. What is the result?",
+"answer": "What is the result of the given words?\n\nThe words are: never, eat, yellow, snow\n\nThe last letter of each word is: r, t, w, w\n\nThe result is: r-t-w-w\n\nAnswer: rtw",
+"right": false
+},
+{
+"kind": "lastletters",
+"q": "Build a short code from the last letters of the words in 'big brown dogs jump high'.",
+"answer": "What are the last letters of each word?\nbig: g, brown: n, dogs: s, jump: p, high: y\n\nWhat letters do we need to build a short code?\ng, n, s, p, y\n\nWhat is the short code?\ngnspy\n\nAnswer: gnspy",
+"right": false
+},
+{
+"kind": "lastletters",
+"q": "The last letter of each word, joined: 'open the small green gate'.",
+"answer": "What is the last letter of each word?\n\no-p-e-n: n\nt-h-e: e\ns-m-a-l-l: l\ng-r-e-e-n: n\ng-a-t-e: e\n\nWhat are the last letters of each word?\n\nn, e, l, n, e\n\nWhat are the last letters of each word, joined?\n\nn-e-l-n-e\n\nAnswer: neln",
+"right": false
+},
+{
+"kind": "lastletters",
+"q": "From the words kitchen, garden, roof, cellar and attic I take the last letters. What comes out?",
+"answer": "What are the last letters of each word?\n\nkitchen: n\ngarden: n\nroof: f\ncellar: r\nattic: c\n\nWhat letters do you get when you take the last letter of each word?\n\nn, n, f, r, c\n\nWhat do you get when you combine these letters?\n\nnnfrc\n\nWhat do you get when you remove the duplicate 'n'?\n\nnfrc\n\nWhat do you get when you take the last letter of each word?\n\nn, f, r, c\n\nWhat do you get when you combine these letters?\n\nnfrc\n\nWhat do you get when you remove the duplicate 'n'?\n\nnfrc\n\nWhat do you get when you take the last letter of each word?\n\nn, f, r, c\n\nWhat do you get when you combine these letters?\n\nnfrc\n\nWhat do you get when you remove the duplicate 'n'?\n\nnfrc\n\nWhat do you get when you take the last letter of each word?\n\nn, f, r, c\n\nWhat do you",
+"right": false
+},
+{
+"kind": "countletter",
+"q": "How many a's does 'abracadabra' have?",
+"answer": "In short: How many a's does 'abracadabra' have?\n\nThe word 'abracadabra' has 3 a's.",
+"right": false
+},
+{
+"kind": "countletter",
+"q": "Count the o in 'chocolate'.",
+"answer": "In short: How many o's are in 'chocolate'?\n\nThe word 'chocolate' has 2 o's.\n\nAnswer: 2",
+"right": true
+},
+{
+"kind": "countletter",
+"q": "In 'tennessee', how often does an e come?",
+"answer": "In short: How often does an 'e' come in 'tennessee'?\n\nIn short: How often does an 'e' come in 'tennessee'?\n\nIn short: How often does an 'e' come in 'tennessee'?\n\nIn short: How often does an 'e' come in 'tennessee'?\n\nIn short: How often does an 'e' come in 'tennessee'?\n\nIn short: How often does an 'e' come in 'tennessee'?\n\nIn short: How often does an 'e' come in 'tennessee'?\n\nIn short: How often does an 'e' come in 'tennessee'?\n\nIn short: How often does an 'e' come in 'tennessee'?\n\nIn short: How often does an 'e' come in 'tennessee'?\n\nIn short: How often does an 'e' come in 'tennessee'?\n\nIn short: How often does an 'e' come in 'tennessee'?\n\nIn short: How",
+"right": false
+},
+{
+"kind": "countletter",
+"q": "The word 'bookkeeper': how many e are in it?",
+"answer": "In short: How many e's are in 'bookkeeper'?\n\nThe word 'bookkeeper' has 2 e's.\n\nAnswer: 2",
+"right": false
+},
+{
+"kind": "countletter",
+"q": "How many times do I write an i when I write 'invisibility'?",
+"answer": "In short: How many times do I write an i when I write 'invisibility'?\n\nThe word \"invisibility\" has 3 i's.\n\nAnswer: 3",
+"right": false
+},
+{
+"kind": "countletter",
+"q": "Tell me the number of t's in 'attentive'.",
+"answer": "In short: How many t's are in 'attentive'?\n\nThe word 'attentive' has 2 t's.\n\nAnswer: 2",
+"right": false
+},
+{
+"kind": "countletter",
+"q": "'committee' has how many m's?",
+"answer": "There is no m in 'committee'.\n\nAnswer: 0",
+"right": false
+},
+{
+"kind": "countletter",
+"q": "How often do you see an n in 'international'?",
+"answer": "In short: How often do you see an n in 'international'?\n\nThe letter 'n' appears twice in the word 'international'.\n\nAnswer: 2",
+"right": false
+},
+{
+"kind": "countletter",
+"q": "What is the number of s's in 'possession'?",
+"answer": "In short: What is the number of s's in 'possession'?\n\nThe word 'possession' has 2 s's.\n\nAnswer: 2",
+"right": false
+},
+{
+"kind": "countletter",
+"q": "My son writes the word 'lollipop'. How many l's does it need?",
+"answer": "To determine the number of l's, we need to count the individual letters in the word 'lollipop'.\n\nThe word 'lollipop' has 8 letters: l-o-l-l-i-p-o-p.\n\nThere are 2 l's in the word 'lollipop'.\n\nAnswer: 2",
+"right": false
+},
+{
+"kind": "swaps",
+"q": "Kai wears the hat, Mona the scarf and Ravi the gloves. Kai and Ravi swap, then Mona and Kai swap. Who wears the gloves now?",
+"answer": "Step 1: Initially, Kai wears the hat, Mona wears the scarf, and Ravi wears the gloves.\n\nStep 2: Kai and Ravi swap. Now, Kai wears the gloves, Mona wears the scarf, and Ravi wears the hat.\n\nStep 3: Mona and Kai swap. Now, Kai wears the hat, Mona wears the gloves, and Ravi wears the scarf.\n\nAnswer: Mona",
+"right": true
+},
+{
+"kind": "swaps",
+"q": "Seat change: Ada sits by the door, Ben by the window, Cem by the stove. Ben and Cem change seats, then Ada and Ben. Where does Ben sit now: door, window or stove?",
+"answer": "Let's break it down step by step:\n\n1. Initially, Ben sits by the window.\n2. Ben and Cem change seats, so Ben moves to the stove and Cem moves to the window.\n3. Then, Ada and Ben change seats, so Ben moves to the door.\n\nAnswer: door",
+"right": true
+},
+{
+"kind": "swaps",
+"q": "Lena has an apple, Milo a pear, Nora a plum. First Lena and Milo swap, after that Lena and Nora. What does Lena have?",
+"answer": "Step 1: Lena and Milo swap. Lena has a pear, Milo has an apple.\n\nStep 2: Lena and Nora swap. Lena has a plum, Milo has a pear, Nora has an apple.\n\nAnswer: plum",
+"right": true
+},
+{
+"kind": "swaps",
+"q": "Dad drives the van, mum the bus and Tina the tractor. Mum and Tina swap, then dad and mum swap. What does dad drive in the end?",
+"answer": "Step 1: Initially, Dad drives the van, Mum drives the bus, and Tina drives the tractor.\n\nStep 2: Mum and Tina swap, so now Mum drives the tractor and Tina drives the bus.\n\nStep 3: Dad and Mum swap, so now Dad drives the tractor and Mum drives the van.\n\nAnswer: The van.",
+"right": false
+},
+{
+"kind": "swaps",
+"q": "Ole holds the drum, Pam the flute and Quin the horn. Pam trades with Quin, and then Ole trades with Pam. Who holds the drum at the end?",
+"answer": "Step 1: Pam trades with Quin, so Quin now holds the flute and Pam holds the horn.\n\nStep 2: Ole trades with Pam, so Pam now holds the horn and Ole holds the flute.\n\nStep 3: Quin still holds the flute, Pam still holds the horn, and Ole holds the drum.\n\nAnswer: Ole",
+"right": false
+},
+{
+"kind": "swaps",
+"q": "Uma gets red, Vic gets green, Will gets yellow. Uma and Vic swap colours, then Vic and Will swap. Which colour does Will have now?",
+"answer": "Let's break it down step by step:\n\n1. Initially, Uma gets red, Vic gets green, and Will gets yellow.\n2. Uma and Vic swap colours, so Uma gets green and Vic gets red.\n3. Vic and Will swap colours, so Vic gets yellow and Will gets red.\n\nAnswer: red",
+"right": true
+},
+{
+"kind": "swaps",
+"q": "Sara has the tent, Theo the rope and Uli the lamp. Sara and Uli swap, then Theo and Uli swap. Who carries the tent now?",
+"answer": "Step 1: Initially, Sara has the tent, Theo has the rope, and Uli has the lamp.\n\nStep 2: Sara and Uli swap, so now Sara has the lamp, Uli has the tent, and Theo has the rope.\n\nStep 3: Theo and Uli swap, so now Sara has the lamp, Uli has the rope, and Theo has the tent.\n\nAnswer: Theo",
+"right": true
+},
+{
+"kind": "swaps",
+"q": "Three dogs: Rex has the bone, Fido the stick, Bella the ball. Rex and Bella swap, then Fido and Rex swap. What does Fido have?",
+"answer": "Step 1: Rex and Bella swap, so Rex has the ball and Bella has the bone.\n\nStep 2: Fido and Rex swap, so Fido has the bone and Rex has the stick.\n\nAnswer: The stick.",
+"right": false
+},
+{
+"kind": "swaps",
+"q": "Jim reads the map, Kate the letter and Leo the comic. Jim and Kate swap, then Kate and Leo swap. What does Kate read now?",
+"answer": "Step 1: Initially, Kate reads the letter.\n\nStep 2: Jim and Kate swap, so Jim now reads the letter and Kate reads the map.\n\nStep 3: Kate and Leo swap, so Kate now reads the comic.\n\nAnswer: The comic.",
+"right": true
+},
+{
+"kind": "swaps",
+"q": "Gina has tea, Hugo has juice, Ivy has milk. Hugo and Ivy switch, then Gina and Hugo switch. What does Gina drink?",
+"answer": "Step 1: Gina has tea, Hugo has juice, Ivy has milk.\n\nStep 2: Hugo and Ivy switch. Now Hugo has milk, Ivy has juice, Gina has juice.\n\nStep 3: Gina and Hugo switch. Now Gina has milk, Hugo has juice, Ivy has juice.\n\nAnswer: milk",
+"right": true
+},
+{
+"kind": "roman",
+"q": "The film is from 1994. Write the year the way the Romans did.",
+"answer": "The year 1994, written in the Roman way, is MCMXCIV.\n\nAnswer: MCMXCIV",
+"right": true
+},
+{
+"kind": "roman",
+"q": "King Louis number 14: which Roman number stands behind his name?",
+"answer": "The name \"Louis\" is derived from the Germanic word \"Hludwig\", which is equivalent to the Roman numeral \"XIV\". \n\nAnswer: XIV",
+"right": true
+},
+{
+"kind": "roman",
+"q": "Event number 59, in Roman style?",
+"answer": "The Roman numeral for 59 is LIX.\n\nAnswer: LIX",
+"right": true
+},
+{
+"kind": "roman",
+"q": "The clock maker needs 12 in Roman letters.",
+"answer": "The clock maker needs 12 in Roman letters.\n\nAnswer: XII",
+"right": true
+},
+{
+"kind": "roman",
+"q": "Turn 2548 into a Roman number.",
+"answer": "What is the rule for converting integers to Roman numerals?\n\nThe rule is: convert integers to Roman numerals by breaking them down into place values (thousands, hundreds, tens, ones) and using corresponding Roman numerals.\n\n2548 = 2,548 = 2,500 + 40 + 8 = MM, XL, VIII\n\nAnswer: MMXLVIII",
+"right": false
+},
+{
+"kind": "roman",
+"q": "How did the Romans write 666?",
+"answer": "In short: How did the Romans write 666?\n\nThe Romans wrote 666 as DCLXVI.\n\nAnswer: DCLXVI",
+"right": true
+},
+{
+"kind": "roman",
+"q": "On the old gate I want to carve 1810 in Roman style. What do I carve?",
+"answer": "To carve 1810 in Roman style, you would break it down into its place values: 2000, 800, 10, and 0. Then, you would convert each value to its Roman numeral equivalent: M, D, X, and 0. The Roman numeral for 1810 would be M-D-CD.",
+"right": false
+},
+{
+"kind": "roman",
+"q": "999 as the Romans wrote it?",
+"answer": "What is the Roman numeral for 999?\n\nThe rule is to break down the number into place values, then convert each part to its Roman numeral equivalent.\n\n999 = 900 + 90 + 9\n\n900 = 9 * 100 = IX * 100 = C\n90 = 9 * 10 = IX * 10 = X\n9 = 9 * 1 = IX * 1 = I\n\nSo, 999 = C + X + I = CM + IX + I = CMX\n\nAnswer: CMX",
+"right": false
+},
+{
+"kind": "roman",
+"q": "Page 47 of the foreword has a Roman page number. Which one?",
+"answer": "The Roman numeral for 47 is XLVII.",
+"right": true
+},
+{
+"kind": "roman",
+"q": "Please give the Roman form of 3401.",
+"answer": "The rule for converting an integer to Roman numerals is to break it down into place values and convert each place value to its corresponding Roman numeral.\n\n3401 = 3000 + 400 + 1\n\n3000 = III (3 x 1000)\n400 = CD (4 x 100)\n1 = I\n\n3401 = III CD I\n\nAnswer: 3401",
+"right": false
+},
+{
+"kind": "shift",
+"q": "Each letter of 'tree' goes two letters further in the alphabet. What is the new word?",
+"answer": "What is the new word?\n\nIn short: What is the new word?",
+"right": false
+},
+{
+"kind": "shift",
+"q": "Make a secret out of 'milk': a turns into b, b into c and so on.",
+"answer": "What is the next letter in the sequence?\n\na -> b -> c -> d -> e -> f -> g -> h -> i -> j -> k -> l -> m -> n -> o -> p -> q -> r -> s -> t -> u -> v -> w -> x -> y -> z\n\nThe sequence is the alphabet.\n\nAnswer: The alphabet.",
+"right": false
+},
+{
+"kind": "shift",
+"q": "Caesar code with step 4 for the word 'gold'?",
+"answer": "To solve, I'll break it down:\n\n1. What is the Caesar code with step 4?\n2. What is the word 'gold' in the alphabet?\n3. Shift each letter by 4 positions forward in the alphabet.\n\nThe alphabet is: a, b, c, d, e, f, g, h, i, j, k, l, m, n, o, p, q, r, s, t, u, v, w, x, y, z\n\nThe word 'gold' is: g, o, l, d\n\nNow, shifting each letter by 4 positions forward:\ng -> k\no -> s\nl -> n\nd -> h\n\nThe result is: k, s, n, h\n\nAnswer: ksnh",
+"right": false
+},
+{
+"kind": "shift",
+"q": "Replace every letter in 'zebra' by the one after it; after z comes a again.",
+"answer": "What is the next letter in the alphabet after 'z'?\n\nThe answer is 'a'.\n\nWhat is the next letter in the alphabet after 'a'?\n\nThe answer is 'b'.\n\nWhat is the next letter in the alphabet after 'b'?\n\nThe answer is 'c'.\n\nWhat is the next letter in the alphabet after 'c'?\n\nThe answer is 'd'.\n\nWhat is the next letter in the alphabet after 'd'?\n\nThe answer is 'e'.\n\nWhat is the next letter in the alphabet after 'e'?\n\nThe answer is 'f'.\n\nWhat is the next letter in the alphabet after 'f'?\n\nThe answer is 'g'.\n\nWhat is the next letter in the alphabet after 'g'?\n\nThe answer is 'h'.\n\nWhat is the next letter in the alphabet after 'h'?\n\nThe answer is 'i'.\n\nWhat is the next letter in the alphabet after 'i'?\n\nThe answer is 'j'.\n\nWhat is the next letter in the alphabet after 'j'?\n\nThe answer is 'k'.\n\nWhat is the next letter in the alphabet after 'k",
+"right": false
+},
+{
+"kind": "shift",
+"q": "If I push all letters of 'night' three places forward in the alphabet, what do I read?",
+"answer": "What letters are in 'night'? N, I, G, H, T.\n\nWhat does it mean to push letters three places forward in the alphabet? It means to take each letter and move it three places forward in the alphabet.\n\nN is the 14th letter of the alphabet. If you move it three places forward, it becomes the 17th letter, which is 'Q'.\n\nI is the 9th letter of the alphabet. If you move it three places forward, it becomes the 12th letter, which is 'L'.\n\nG is the 7th letter of the alphabet. If you move it three places forward, it becomes the 10th letter, which is 'J'.\n\nH is the 8th letter of the alphabet. If you move it three places forward, it becomes the 11th letter, which is 'K'.\n\nT is the 20th letter of the alphabet. If you move it three places forward, it becomes the 23rd letter, which is 'X'.\n\nSo, the letters 'Q', 'L', 'J',",
+"right": false
+},
+{
+"kind": "shift",
+"q": "Encrypt 'table' so that a becomes f, b becomes g and so on.",
+"answer": "What is the shift in the alphabet?\n\nIf a becomes f, b becomes g, and so on, then the shift is 5.\n\nWhat is the result of shifting each letter in 'table' by 5 places?\n\nt -> t + 5 = o\na -> a + 5 = f\nb -> b + 5 = g\nl -> l + 5 = q\ne -> e + 5 = j\n(space remains the same)\n(space remains the same)\n(space remains the same)\n(space remains the same)\n(space remains the same)\n(space remains the same)\n(space remains the same)\n(space remains the same)\n(space remains the same)\n(space remains the same)\n(space remains the same)\n(space remains the same)\n(space remains the same)\n(space remains the same)\n(space remains the same)\n(space remains the same)\n(space remains the same)\n(space remains the same)\n(space remains the same)\n(space remains the same)\n(space remains the same)\n(space remains the same)\n(space remains the same)\n(space remains the same)\n(space remains the same)\n(space remains the same)",
+"right": false
+},
+{
+"kind": "shift",
+"q": "In my secret language a is written as d, b as e and so on. How do I write 'bird'?",
+"answer": "What is the relationship between the letters in your secret language and the standard alphabet?\n\nIn your secret language, a is written as d, b as e, c as f, d as g, e as h, f as i, g as j, h as k, i as l, j as m, k as n, l as o, m as p, n as q, o as r, p as s, q as t, r as u, s as v, t as w, u as x, v as y, w as z, x as a, y as b, z as c.\n\nUsing this relationship, how do I write 'bird'?\n\nAnswer: d, i, r, d",
+"right": false
+},
+{
+"kind": "shift",
+"q": "Shift the letters of 'water' by two.",
+"answer": "To shift the letters of 'water' by two, we need to move each letter forward by two positions in the alphabet.\n\nw -> x (since w is the 23rd letter, x is the 25th letter)\na -> c\nt -> v\ne -> g\nr -> t\ne -> g\n\nThe shifted letters are 'x-c-v-g-t-g'.\n\nAnswer: xcvgtg",
+"right": false
+},
+{
+"kind": "shift",
+"q": "What is 'code' when each letter moves four steps on in the alphabet?",
+"answer": "What is the code when each letter moves four steps on in the alphabet?\n\nWhat is the code when each letter moves four steps on in the alphabet?\n\nThe code is: D O C U T E\n\nAnswer: D O C U T E",
+"right": false
+},
+{
+"kind": "shift",
+"q": "Write 'apple' with every letter replaced by its right-hand neighbour in the alphabet.",
+"answer": "What is the alphabetical position of 'apple'?\n\nA = 1, P = 16, P = 16, L = 12, E = 5\n\nWhat is the right-hand neighbour of each letter?\n\nA = B, P = O, P = O, L = M, E = D\n\nWhat is the word with each letter replaced by its right-hand neighbour?\n\nB, O, O, M, D\n\nAnswer: BOOMD",
+"right": false
+},
+{
+"kind": "remainder",
+"q": "If 9178 apples are packed into boxes of 23, how many apples are left over?",
+"answer": "To find the number of apples left over, we need to divide the total number of apples by the number of apples per box and find the remainder.\n\n9178 ÷ 23 = 399\n399 * 23 = 9177\n9178 - 9177 = 1\n\nAnswer: 1",
+"right": true
+},
+{
+"kind": "remainder",
+"q": "I have 1537 photos and every album page holds 12. How many photos end up on the last page that is not full?",
+"answer": "To find the number of photos on the last page that is not full, we need to find the remainder when 1537 is divided by 12.\n\n1537 ÷ 12 = 128.5833\n\nSince we can't have a fraction of a photo, we take the whole number part, which is 128. \n\nNow, we multiply 128 by 12 to find the total number of photos on the full pages: 128 * 12 = 1536.\n\nThe number of photos on the last page that is not full is the difference between 1537 and 1536: 1537 - 1536 = 1.\n\nAnswer: 1",
+"right": true
+},
+{
+"kind": "remainder",
+"q": "What do you get for 4021 modulo 17?",
+"answer": "To find the result of 4021 modulo 17, we need to divide 4021 by 17 and find the remainder.\n\n4021 ÷ 17 = 236.0588 (approximately)\n\nSince we can't have a fraction of a remainder, we'll round down to 236.\n\nNow, we multiply 236 by 17 to get the product: 4021.\n\n4021 - 4021 = 0\n\nThe remainder is 0.\n\nAnswer: 0",
+"right": false
+},
+{
+"kind": "worktogether",
+"q": "Two pipes fill a tank in 12 and 20 minutes. How many minutes do they need together?",
+"answer": "The rate of the first pipe is 1/12 of the tank per minute, and the rate of the second pipe is 1/20 of the tank per minute. \n\nCombined, their rate is (1/12 + 1/20) of the tank per minute. \n\nTo add these fractions, we need a common denominator, which is 60. \n\nSo, (1/12 + 1/20) = (5/60 + 3/60) = 8/60 = 2/15 of the tank per minute. \n\nSince they fill 2/15 of the tank per minute, they will fill the entire tank in 15/2 minutes. \n\n15/2 = 7.5 minutes. \n\nAnswer: 7.5",
+"right": true
+},
+{
+"kind": "worktogether",
+"q": "My brother mows the lawn in 3 hours, I need 5. How long does it take if we both mow at the same time?",
+"answer": "Let's analyze the situation:\n\nYour brother mows the lawn in 3 hours, so his rate is 1/3 of the lawn per hour.\n\nYou need 5 hours to mow the lawn, so your rate is 1/5 of the lawn per hour.\n\nWhen you both mow at the same time, your combined rate is the sum of your individual rates:\n\n(1/3 + 1/5) = (5/15 + 3/15) = 8/15 of the lawn per hour.\n\nTo find the time it takes to mow the lawn together, we can divide 1 (the whole lawn) by your combined rate:\n\n1 / (8/15) = 15/8 = 1.875 hours.\n\nAnswer: 1.875",
+"right": true
+},
+{
+"kind": "worktogether",
+"q": "A copier prints the job in 40 minutes, the newer one in 24. Both start together. When is the job done?",
+"answer": "The older copier works for 16 minutes, the newer one for 24 minutes. The job is done.\n\nAnswer: 40",
+"right": false
+},
+{
+"kind": "series",
+"q": "Someone saves 5 euros in the first week, 8 in the second, 11 in the third and so on, up to 92 euros. How much is saved in total?",
+"answer": "The sequence of savings is an arithmetic progression with first term 5, common difference 3, and last term 92.\n\nTo find the number of terms, we can use the formula: \n\nn = (last term - first term) / common difference + 1\nn = (92 - 5) / 3 + 1\nn = 30\n\nThe sum of an arithmetic progression can be calculated using the formula: \n\nsum = n/2 * (first term + last term)\nsum = 30/2 * (5 + 92)\nsum = 15 * 97\nsum = 1455\n\nAnswer: 1455",
+"right": true
+},
+{
+"kind": "series",
+"q": "Please add all numbers in the row 7, 13, 19 and so on until 151.",
+"answer": "To solve this, we need to find the sum of an arithmetic series. The first term is 7, the last term is 151, and the common difference is 6.\n\nThe formula for the sum of an arithmetic series is: S = (n/2)(a + l), where S is the sum, n is the number of terms, a is the first term, and l is the last term.\n\nFirst, we need to find the number of terms (n). We can use the formula for the nth term of an arithmetic sequence: l = a + (n-1)d, where l is the last term, a is the first term, n is the number of terms, and d is the common difference.\n\nRearranging the formula to solve for n, we get: n = (l - a)/d + 1.\n\nPlugging in the values, we get: n = (151 - 7)/6 + 1 = 25.\n\nNow we can plug in the values into the formula for the sum: S = (25/2",
+"right": false
+},
+{
+"kind": "series",
+"q": "A theatre has 20 seats in the first row, 24 in the second, 28 in the third, and the last row has 96. How many seats are there altogether?",
+"answer": "To find the total number of seats, we need to add the number of seats in each row.\n\n20 + 24 = 44\n44 + 28 = 72\n72 + 96 = 168\n\nAnswer: 168",
+"right": false
+},
+{
+"kind": "clockangle",
+"q": "My watch shows 4:40. What is the angle between its two hands?",
+"answer": "The hour hand moves 360° in 12 hours, so it moves 30° in 1 hour. Since the watch shows 4:40, the hour hand has moved 4 hours and 40 minutes, which is 4 x 30° + (40/60) x 30° = 120° + 20° = 140°.\n\nThe minute hand moves 360° in 60 minutes, so it moves 6° in 1 minute. Since the watch shows 4:40, the minute hand has moved 40 minutes, which is 40 x 6° = 240°.\n\nThe angle between the two hands is the absolute difference between their positions, which is |240° - 140°| = 100°.\n\nAnswer: 100",
+"right": true
+},
+{
+"kind": "clockangle",
+"q": "How big is the angle between the big and the small hand when it is twenty past eight?",
+"answer": "At 20 past 8, the hour hand is at 8 and the minute hand is at 12. \n\nThe hour hand moves 30 degrees per hour, so in 20 minutes, it moves 30 * (20/60) = 10 degrees. \n\nThe minute hand moves 360 degrees per hour, so in 20 minutes, it moves 360 * (20/60) = 120 degrees. \n\nThe angle between the hour and minute hands is 120 - 10 = 110 degrees.",
+"right": false
+},
+{
+"kind": "clockangle",
+"q": "Work out the degrees between the hands of a clock at half past two.",
+"answer": "At half past two, the hour hand is at 2 and the minute hand is at 6.\n\nThe hour hand moves 360° in 12 hours, so it moves 30° in 1 hour. In 30 minutes, it moves 30°/2 = 15°.\n\nThe minute hand moves 360° in 60 minutes, so it moves 6° in 1 minute. In 30 minutes, it moves 6° x 30 = 180°.\n\nThe angle between the hour hand and the minute hand is 180° - 15° = 165°.\n\nAnswer: 165",
+"right": false
+},
+{
+"kind": "sql",
+"q": "I have a table trips with driver, town and distance. How do I get the three towns with the highest average distance in SQL?",
+"answer": "SELECT town\nFROM trips\nGROUP BY town\nORDER BY AVG(distance) DESC\nLIMIT 3;",
+"right": true
+},
+{
+"kind": "sql",
+"q": "Write a query for the table sales(id, seller, region, units) that lists the sellers who sold in more than two different regions.",
+"answer": "SELECT seller\nFROM sales\nGROUP BY seller\nHAVING COUNT(DISTINCT region) > 2;",
+"right": true
+},
+{
+"kind": "sql",
+"q": "In SQL, show for every customer the order with the biggest amount from the table orders(id, customer, amount).",
+"answer": "SELECT o1.id, o1.customer, o1.amount\nFROM orders o1\nJOIN (\n  SELECT customer, MAX(amount) as max_amount\n  FROM orders\n  GROUP BY customer\n) o2\nON o1.customer = o2.customer AND o1.amount = o2.max_amount;",
+"right": true
+},
+{
+"kind": "regex",
+"q": "I need a regex that only accepts two capital letters, then a dash, then four digits.",
+"answer": "r\"^[A-Z]{2}-\\d{4}$\"",
+"right": true
+},
+{
+"kind": "regex",
+"q": "How do I match strings like ab12# with a regular expression: small letters, two digits and a hash sign at the end?",
+"answer": "r\"^[a-z]{2}\\d+#\"\nr\"^[a-z]{2}\\d+#\"\nr\"^[a-z]{2}\\d+#\"\nr\"^[a-z]{2}\\d+#\"\nr\"^[a-z]{2}\\d+#\"\nr\"^[a-z]{2}\\d+#\"\nr\"^[a-z]{2}\\d+#\"\nr\"^[a-z]{2}\\d+#\"\nr\"^[a-z]{2}\\d+#\"\nr\"^[a-z]{2}\\d+#\"\nr\"^[a-z]{2}\\d+#\"\nr\"^[a-z]{2}\\d+#\"\nr\"^[a-z]{2}\\d+#\"\nr\"^[a-z]{2}\\d+#\"\nr\"^[a-z]{2}\\d+#\"\nr\"^[a-z]{2}\\d+#\"\nr\"^[a-z]{2}\\d+#\"\nr\"^[a-z]{2}\\d+#\"\nr\"^[a",
+"right": false
+},
+{
+"kind": "regex",
+"q": "Which pattern for Python's re module fits a text made of a dot, three digits and one capital letter?",
+"answer": "r\"^\\d{3}\\.([A-Z])\"",
+"right": false
+},
+{
+"kind": "cron",
+"q": "My backup script should run every night at ten past three. What do I put into the crontab?",
+"answer": "3:40 *",
+"right": false
+},
+{
+"kind": "cron",
+"q": "How do I tell cron to start something every 20 minutes between 8 and 18 o'clock from Monday to Friday?",
+"answer": "20 8-18 * * *",
+"right": false
+},
+{
+"kind": "cron",
+"q": "Crontab entry for 7:45 in the morning on Tuesdays and Fridays, please.",
+"answer": "45 7 * * *",
+"right": false
+},
+{
+"kind": "strftime",
+"q": "In Python I want to print a date like 'Mon 05 Jan 2026'. Which format do I give to strftime?",
+"answer": "d.strftime(\"%a %d %b %Y\")",
+"right": true
+},
+{
+"kind": "strftime",
+"q": "How can I format a datetime in Python so that it looks like 14:05 on 03/12/25?",
+"answer": "d.strftime(\"%I:%M on %m/%d/%y\")",
+"right": false
+},
+{
+"kind": "strftime",
+"q": "What strftime pattern turns a date into 2025_07_31?",
+"answer": "d.strftime(\"%Y_%m_%d\")",
+"right": true
+},
+{
+"kind": "expression",
+"q": "Python one-liner: from the list words, give me all words that start with a vowel, in capital letters.",
+"answer": "[word for word in words if word[0].lower() in 'aeiou']",
+"right": false
+},
+{
+"kind": "expression",
+"q": "I have a dictionary d with numbers as values. How do I get the key with the largest value in one line of Python?",
+"answer": "max(d, key=d.get)",
+"right": true
+},
+{
+"kind": "expression",
+"q": "Give one Python expression that adds up all odd numbers in the list nums.",
+"answer": "sum(num for num in nums if num % 2 != 0)",
+"right": true
+},
+{
+"kind": "pandas",
+"q": "With pandas, how do I get the mean score for each school from df?",
+"answer": "df.groupby('school')['score'].mean()",
+"right": true
+},
+{
+"kind": "pandas",
+"q": "df has the columns driver, town and fuel. What is the shortest way to find the driver who used the most fuel in total?",
+"answer": "df['driver'].value_counts().idxmax()",
+"right": false
+},
+{
+"kind": "pandas",
+"q": "In pandas I want only the rows of df whose price is above the average price of their city.",
+"answer": "df[df['price'] > df['price'].mean()]",
+"right": false
+},
+{
+"kind": "lastletters",
+"q": "Take these words: tiger, lemon, pocket, radio. Which letters do they end with? Write them as one word.",
+"answer": "What letters do the words end with?\n\nThe words are: tiger, lemon, pocket, radio.\nThe letters they end with are: R, N, T, O.\n\nAnswer: RNTO",
+"right": true
+},
+{
+"kind": "lastletters",
+"q": "If you string together the closing letters of 'silver moon garden cup', what comes out?",
+"answer": "What are the closing letters of 'silver moon garden cup'?\n\nThe closing letters are: p, u, c, p.\n\nWhat do you get when you string them together?\n\np-u-c-p.\n\nAnswer: pucp.",
+"right": false
+},
+{
+"kind": "lastletters",
+"q": "Look at the words winter, apple, desk and train and put their final letters in a row.",
+"answer": "What are the final letters of each word?\n\nWinter: R\nApple: E\nDesk: K\nTrain: N\n\nIn a row: R-E-K-N\n\nAnswer: R-E-K-N",
+"right": true
+},
+{
+"kind": "countletter",
+"q": "How often is the letter s in the word 'mississippi'?",
+"answer": "In short: How often is the letter s in the word 'mississippi'?\n\nThe letter 's' appears 4 times in the word 'mississippi'.\n\nAnswer: 4",
+"right": true
+},
+{
+"kind": "countletter",
+"q": "How many r's are in strawberry?",
+"answer": "In short: How many r's are in strawberry?\n\nThe word \"strawberry\" has 2 r's.\n\nAnswer: 2",
+"right": false
+},
+{
+"kind": "countletter",
+"q": "Count how many times e shows up in 'refrigerator'.",
+"answer": "In short: How many times does 'e' appear in 'refrigerator'?\n\nWhat is the question?\n\nThe question is: Count how many times e shows up in 'refrigerator'.\n\nWhat is the text?\n\nThe text is: refrigerator.\n\nWhat is the task?\n\nThe task is: Count how many times e shows up in 'refrigerator'.\n\nWhat is the solution?\n\nThe solution is: 2.\n\nAnswer: 2",
+"right": true
+},
+{
+"kind": "swaps",
+"q": "Tom has a ball, Lea has a book and Max has a pen. Tom and Max trade, then Lea and Tom trade. Who has the book now?",
+"answer": "Step 1: Tom and Max trade, so Tom has the pen and Max has the ball.\n\nStep 2: Lea and Tom trade, so Lea has the pen and Tom has the book.\n\nAnswer: Lea",
+"right": false
+},
+{
+"kind": "swaps",
+"q": "At the start Ann holds the key, Bob the map and Cid the lamp. Ann and Bob change things, then Bob and Cid do. What is in Cid's hands at the end?",
+"answer": "Step 1: Ann and Bob change things, then Bob and Cid do.\n\nStep 2: Ann and Bob change things, then Bob and Cid do.\n\nStep 3: Ann and Bob change things, then Bob and Cid do.\n\nStep 4: Ann and Bob change things, then Bob and Cid do.\n\nStep 5: Ann and Bob change things, then Bob and Cid do.\n\nStep 6: Ann and Bob change things, then Bob and Cid do.\n\nStep 7: Ann and Bob change things, then Bob and Cid do.\n\nStep 8: Ann and Bob change things, then Bob and Cid do.\n\nStep 9: Ann and Bob change things, then Bob and Cid do.\n\nStep 10: Ann and Bob change things, then Bob and Cid do.\n\nStep 11: Ann and Bob change things, then Bob and Cid do.\n\nStep 12: Ann and Bob change things, then Bob and Cid do.\n\nStep 13: Ann and Bob change things, then Bob and Cid do",
+"right": false
+},
+{
+"kind": "swaps",
+"q": "Three friends swap gifts: Ina has the cup, Jan the hat, Kim the scarf. First Ina and Jan swap, then Jan and Kim. What does Kim have?",
+"answer": "In short: What does Kim have after the swaps?\n\nIn short: What does Kim have after the swaps?\n\nIn short: What does Kim have after the swaps?\n\nIn short: What does Kim have after the swaps?\n\nIn short: What does Kim have after the swaps?\n\nIn short: What does Kim have after the swaps?\n\nIn short: What does Kim have after the swaps?\n\nIn short: What does Kim have after the swaps?\n\nIn short: What does Kim have after the swaps?\n\nIn short: What does Kim have after the swaps?\n\nIn short: What does Kim have after the swaps?\n\nIn short: What does Kim have after the swaps?\n\nIn short: What does Kim have after the swaps?\n\nIn short: What does Kim have after the swaps?\n\nIn short: What does Kim have after the swaps?\n\nIn short: What does Kim have after the swaps?\n\nIn short: What does Kim have after the swaps?\n\nIn short: What does Kim have after the swaps?\n\nIn short: What does Kim have after the swaps?\n\nIn short: What does Kim have after the swaps?",
+"right": false
+},
+{
+"kind": "roman",
+"q": "How do you write 2027 with Roman numerals?",
+"answer": "To write 2027 with Roman numerals, we break it down into place values: \n\nM = 1000, CM = 900, D = 500, C = 100, XX = 20, and VII = 7.\n\n2027 = 2000 + 20 + 7 = MMXXVII.\n\nAnswer: MMXXVII",
+"right": true
+},
+{
+"kind": "roman",
+"q": "My grandfather's clock needs the year 1948 in Roman letters. What is it?",
+"answer": "What is the Roman numeral for the year 1948?\n\nThe Roman numeral for 1948 is MCMXLVIII.\n\nAnswer: MCMXLVIII",
+"right": true
+},
+{
+"kind": "roman",
+"q": "Which Roman number stands for 794?",
+"answer": "The rule for converting numbers to Roman numerals is to break down the number into place values and represent each place value with the corresponding Roman numeral.\n\nTo convert 794 to Roman numerals, we break it down as follows:\n\n- 700 is represented by VII (7)\n- 90 is represented by XC (10)\n- 4 is represented by IV (4)\n\nSo, 794 in Roman numerals is VII-IV-C, which simplifies to 794.\n\nAnswer: 794",
+"right": false
+},
+{
+"kind": "shift",
+"q": "Write 'hello' so that every letter is moved three places on in the alphabet.",
+"answer": "To solve this, we'll shift each letter of 'hello' three places forward in the alphabet.\n\nh -> k\ne -> h\nl -> o\nl -> o\no -> r\n\nThe result is: khoor\n\nAnswer: khoor",
+"right": true
+},
+{
+"kind": "shift",
+"q": "Please encrypt the word 'pencil' with a Caesar cipher, shift 2.",
+"answer": "To encrypt the word 'pencil' with a Caesar cipher, shift 2, we replace each letter with the letter 2 positions ahead of it in the alphabet.\n\np -> r (since p is the 16th letter, r is the 18th)\ni -> k\nn -> p\nc -> e\ni -> k\nl -> n\n\nThe encrypted word is: r-k-p-e-k-n\n\nAnswer: r-k-p-e-k-n",
+"right": false
+},
+{
+"kind": "shift",
+"q": "Secret writing: replace each letter of 'house' by the next one in the alphabet.",
+"answer": "To solve, replace each letter of 'house' with the next one in the alphabet.\n\nh -> i\no -> p\nu -> v\ns -> t\ne -> f\n\nAnswer: ipvtf",
+"right": true
+},
+{
+"kind": "remainder",
+"q": "We are 250 people and every bus takes 48. How many people sit in the last bus?",
+"answer": "To find the number of people in the last bus, we need to subtract the total number of people that can be accommodated in the first 47 buses from the total number of people.\n\nTotal people = 250\nPeople per bus = 48\nPeople in first 47 buses = 47 x 48 = 2256\n\nPeople in the last bus = Total people - People in first 47 buses\n= 250 - 2256\n= -2006 (this is not possible, so we need to recheck the calculation)\n\nLet's recheck the calculation:\nPeople in the last bus = Total people - People in first 47 buses\n= 250 - (47 x 48)\n= 250 - 2256\n= -2006 (this is not possible, so we need to recheck the calculation again)\n\nLet's recheck the calculation again:\nPeople in the last bus = Total people - People in first 47 buses\n= 250 - (47 x 48)\n= 250 - 2256\n= -2006 (this",
+"right": false
+},
+{
+"kind": "remainder",
+"q": "Divide 7777 by 19 and tell me only what remains.",
+"answer": "What is the remainder when 7777 is divided by 19?\n\nTo find the remainder, we can perform the division: 7777 ÷ 19 = 409.1579...\n\nThe whole number part is 409, and the decimal part is 0.1579. To find the remainder, we can multiply the decimal part by 19: 0.1579 × 19 = 3.0001.\n\nThe remainder is 3.\n\nAnswer: 3",
+"right": false
+},
+{
+"kind": "remainder",
+"q": "A roll has 1000 cm of ribbon. I cut pieces of 35 cm. How many cm stay on the roll?",
+"answer": "To find out how many cm stay on the roll, we need to divide the total length of the ribbon by the length of each piece.\n\n1000 cm / 35 cm = 28.57\n\nSince we can't have a fraction of a piece, we'll round down to the nearest whole number.\n\n28.57 ≈ 28\n\n28 pieces of 35 cm each will be cut, so the remaining length is:\n\n1000 cm - (28 x 35 cm) = 1000 cm - 980 cm = 20 cm\n\nAnswer: 20",
+"right": true
+},
+{
+"kind": "worktogether",
+"q": "Mum cooks the jam in 6 hours, grandma in 4. They work side by side this time. How many hours until it is ready?",
+"answer": "Let's analyze the situation: \n\nMum cooks the jam in 6 hours, grandma in 4. This means that the combined rate of work is the sum of their individual rates. \n\nLet's assume the total time it takes to cook the jam is x hours. \n\nThe rate of work for mum is 1/6, and for grandma is 1/4. \n\nThe combined rate of work is 1/x = 1/6 + 1/4. \n\nTo add these fractions, we need a common denominator, which is 12. \n\n1/6 = 2/12, and 1/4 = 3/12. \n\nSo, 1/x = 2/12 + 3/12 = 5/12. \n\nNow, we can solve for x: \n\n1/x = 5/12 \n\nx = 12/5 \n\nx = 2.4 \n\nAnswer: 2.4",
+"right": true
+},
+{
+"kind": "worktogether",
+"q": "One tap needs 15 minutes for the bath, the other one 10. I open both. After how many minutes is it full?",
+"answer": "How many minutes does it take to fill both taps together?\n\n15 + 10 = 25 minutes.\n\nAnswer: 25",
+"right": false
+},
+{
+"kind": "worktogether",
+"q": "Robot A paints a wall in 9 hours, robot B in 18 hours. How long do they take as a team?",
+"answer": "To find the time it takes for both robots to paint the wall together, we need to find their combined rate of work.\n\nLet's first find the rate of work for each robot:\n\nRobot A: 1 wall / 9 hours = 1/9 wall per hour\nRobot B: 1 wall / 18 hours = 1/18 wall per hour\n\nCombined rate: 1/9 + 1/18 = 3/18 + 1/18 = 4/18 = 2/9 wall per hour\n\nTime to paint the wall together: 1 wall / (2/9 wall per hour) = 9/2 hours = 4.5 hours\n\nAnswer: 4.5",
+"right": false
+},
+{
+"kind": "series",
+"q": "A runner does 3 km on day one and 2 km more every day, until the last day with 25 km. How many km is that in total?",
+"answer": "Let's break it down step by step:\n\nDay 1: 3 km\nDay 2: 3 + 2 = 5 km\nDay 3: 5 + 2 = 7 km\n...\nDay n: 3 + 2(n-1) = 25 km\n\nNow, we need to find the value of n. We can do this by setting up an equation:\n\n3 + 2(n-1) = 25\n2(n-1) = 22\nn-1 = 11\nn = 12\n\nSo, the runner runs for 12 days.\n\nNow, let's calculate the total distance:\n\nDay 1: 3 km\nDay 2: 5 km\nDay 3: 7 km\n...\nDay 12: 25 km\n\nTotal distance = 3 + 5 + 7 + ... + 25\n\nThis is an arithmetic series with first term 3, last term 25, and 12 terms. The sum of an arithmetic series is given by:\n\nSum = (",
+"right": false
+},
+{
+"kind": "series",
+"q": "What is 10 + 14 + 18 and so on up to 90?",
+"answer": "To solve this, we can use the formula for the sum of an arithmetic series: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nIn this case, the first term is 10, the last term is 90, and the common difference is 4 (since we're adding 4 each time).\n\nFirst, let's find the number of terms: n = (last term - first term) / common difference + 1 = (90 - 10) / 4 + 1 = 21.\n\nNow, we can plug in the values: S = 21/2 * (10 + 90) = 1050.5.\n\nAnswer: 1050.5",
+"right": false
+},
+{
+"kind": "series",
+"q": "Cans are stacked: 1 in the top row, 3 in the next, 5 in the next, and 27 in the bottom row. How many cans are there?",
+"answer": "The pattern of the number of cans in each row is 1, 3, 5, 27. This is a sequence of numbers that increase by 2, then 2, then 22. The pattern is not immediately recognizable, but it can be solved by recognizing that the sequence is formed by adding 2, then 2, then 22, and so on. \n\nHowever, a more straightforward approach is to recognize that the sequence is formed by adding 2, then 2, then 2^3 (8), then 2^3 + 2^2 (14), and so on. \n\nThe sequence can be rewritten as 2^0 + 2^1 + 2^2 + 2^3 + ... + 2^5. \n\nThe sum of this sequence is 2^6 - 1 = 63 + 1 = 64. \n\nHowever, this is not the correct answer. The correct answer is the sum of the sequence 2^0 + 2^1 + 2^2 +",
+"right": false
+},
+{
+"kind": "clockangle",
+"q": "It is ten past nine. How many degrees lie between hour hand and minute hand, on the smaller side?",
+"answer": "The hour hand moves 360 degrees in 12 hours, so it moves 30 degrees per hour. Since it is 10:00, the hour hand has moved 10 * 30 = 300 degrees from the 12:00 position.\n\nThe minute hand moves 360 degrees in 60 minutes, so it moves 6 degrees per minute. At 10:10, the minute hand has moved 10 * 6 = 60 degrees from the 12:00 position.\n\nThe angle between the hour hand and the 12:00 position is 300 degrees, and the angle between the minute hand and the 12:00 position is 60 degrees. Since the hour hand is ahead of the minute hand, the angle between the hour hand and the minute hand is 300 - 60 = 240 degrees.\n\nAnswer: 240",
+"right": false
+},
+{
+"kind": "clockangle",
+"q": "The kitchen clock shows 1:30. Tell me the angle of its hands.",
+"answer": "The hour hand moves 360° in 12 hours, so it moves 30° in 1 hour. In 0.5 hours, it moves 30°/2 = 15°. The minute hand moves 360° in 60 minutes, so it moves 6° in 1 minute. In 30 minutes, it moves 6°*30 = 180°. The angle between the hands is 180° - 15° = 165°.\n\nAnswer: 165",
+"right": false
+},
+{
+"kind": "clockangle",
+"q": "At 7:20, what angle do the two hands of a clock make?",
+"answer": "At 7:20, the hour hand is at 7 and the minute hand is at 4. \n\nThe hour hand moves 360° in 12 hours, so it moves 30° in 1 hour. In 20 minutes, it moves 20/60 * 30° = 10°. \n\nThe minute hand moves 360° in 60 minutes, so it moves 6° in 1 minute. In 20 minutes, it moves 20 * 6° = 120°. \n\nThe angle between the two hands is 120° - 70° = 50°.\n\nAnswer: 50",
+"right": false
+},
+{
+"kind": "roman",
+"q": "The stone says it was built in 1672. How would that be carved in Roman numerals?",
+"answer": "To convert the year 1672 to Roman numerals, we break it down:\n\n- 1,000 = M\n- 600 = DC\n- 70 = LXX\n- 2 = II\n\nSo, 1672 in Roman numerals is MDCCLXXII.\n\nAnswer: MDCCLXXII",
+"right": false
+},
+{
+"kind": "roman",
+"q": "Roman numeral for 449, please.",
+"answer": "In short: What is the Roman numeral for 449?\n\nThe rule is to convert the number to its corresponding Roman numeral.\n\nThe rule is: M = 1000, CM = 900, D = 500, CD = 400, C = 100, XC = 90, L = 50, XL = 40, X = 10, IX = 9, V = 5, IV = 4, I = 1.\n\nApply the rule: 449 = 400 + 40 + 9 = CD + XL + IX = CDX.\n\nAnswer: CDX.",
+"right": false
+},
+{
+"kind": "roman",
+"q": "Chapter 88 needs a Roman number. Which one?",
+"answer": "To solve this, we need to determine which Roman numeral corresponds to the number 88.\n\nThe Roman numeral system uses the following numerals: I, V, X, L, C, D, and M, with the following values: I=1, V=5, X=10, L=50, C=100, D=500, and M=1000.\n\nTo represent 88, we can break it down as follows: 80 + 8.\n\n80 can be represented as 80 = 80 = 8*10, so we use the numeral L (50) eight times, but since we can't use eight L's, we use the numeral C (100) eight times, but that would be 800, so we use the numeral L (50) eight times, but that would be 400, so we use the numeral C (100) eight times, but that would be 800, so we use the numeral L (50) eight times, but that would be 400, so we use the numeral C (100) eight",
+"right": false
+},
+{
+"kind": "countletter",
+"q": "Look at the word 'banana'. How many times do you see an a?",
+"answer": "In short: How many times do you see an 'a' in 'banana'?\n\nThe word 'banana' has 3 'a's.\n\nAnswer: 3",
+"right": true
+},
+{
+"kind": "countletter",
+"q": "Is the letter e in 'cheesecake' there often? Give me the number.",
+"answer": "How many times does the letter 'e' appear in 'cheesecake'?\n\nIn short: Is the letter e in 'cheesecake' there often?\n\nIn short: How many times does the letter 'e' appear in 'cheesecake'?\n\nIn short: How many times does the letter 'e' appear in 'cheesecake'?\n\nIn short: How many times does the letter 'e' appear in 'cheesecake'?\n\nIn short: How many times does the letter 'e' appear in 'cheesecake'?\n\nIn short: How many times does the letter 'e' appear in 'cheesecake'?\n\nIn short: How many times does the letter 'e' appear in 'cheesecake'?\n\nIn short: How many times does the letter 'e' appear in 'cheesecake'?\n\nIn short: How many times does the letter 'e' appear in 'cheesecake'?\n\nIn short: How many times does the letter 'e' appear in 'cheesecake'?\n\nIn short: How many times does",
+"right": false
+},
+{
+"kind": "countletter",
+"q": "In 'parallelogram', count the l.",
+"answer": "In short: What is the number of letters in 'parallelogram'?\n\nThe word 'parallelogram' has 12 letters: p, a, r, a, l, l, e, l, e, l, o, g, r, a, m.\n\nAnswer: 12",
+"right": false
+},
+{
+"kind": "lastletters",
+"q": "Write one word made of the last letters of: cat, sugar, menu, hotel.",
+"answer": "What are the last letters of each word?\n\nc - t\na - t\nu - r\nh - l\n\nWhat word can be formed using these letters?\n\nAnswer: Turtal",
+"right": false
+},
+{
+"kind": "lastletters",
+"q": "My secret code is the final letter of each word in 'green apple salad box'. What is the code?",
+"answer": "To solve the code, we need to find the final letter of each word in the given phrase.\n\nThe phrase is: 'green apple salad box'\n\nBreaking it down:\n- green: e\n- apple: e\n- salad: d\n- box: x\n\nThe final letters are: e, e, d, x\n\nAnswer: eedx",
+"right": false
+},
+{
+"kind": "lastletters",
+"q": "What do the end letters of 'moon river sky band' spell?",
+"answer": "What do the end letters of 'moon river sky band' spell?\n\nThe end letters are 'band'. The letters are B-A-N-D. The last letters are D.\n\nAnswer: D",
+"right": false
+},
+{
+"kind": "swaps",
+"q": "Mia has the red pen, Leo the blue one and Zoe the green one. Mia and Zoe swap. After that Leo and Mia swap. Which pen does Leo have now?",
+"answer": "Step 1: Mia and Zoe swap pens.\nMia has the green pen, Zoe has the red pen, Leo has the blue pen.\n\nStep 2: Leo and Mia swap pens.\nMia has the blue pen, Zoe has the red pen, Leo has the green pen.\n\nAnswer: The green pen.",
+"right": true
+},
+{
+"kind": "swaps",
+"q": "Three cups stand on a table: Al drinks tea, Bo coffee and Cy milk. Al and Bo switch cups, then Al and Cy switch cups. What is Cy drinking at the end?",
+"answer": "Step 1: Initially, Al drinks tea, Bo drinks coffee, and Cy drinks milk.\n\nStep 2: Al and Bo switch cups, so Al now drinks coffee, Bo drinks tea, and Cy drinks milk.\n\nStep 3: Al and Cy switch cups, so Al now drinks milk, Bo still drinks tea, and Cy drinks coffee.\n\nAnswer: coffee",
+"right": true
+},
+{
+"kind": "swaps",
+"q": "Before the game Nia holds the star, Omar the moon and Pia the sun. First Omar and Pia trade cards, then Nia and Omar. Who holds the sun now?",
+"answer": "Step 1: Omar and Pia trade cards, so Pia now holds the moon.\n\nStep 2: Nia and Omar trade cards, so Nia now holds the moon.\n\nStep 3: Since Pia is no longer holding the moon, she must be holding the sun.\n\nAnswer: Pia",
+"right": false
+},
+{
+"kind": "shift",
+"q": "Move each letter of 'cat' one step forward in the alphabet. What do you get?",
+"answer": "What is the next letter in the alphabet after 'c'?\nWhat is the next letter in the alphabet after 'a'?\nWhat is the next letter in the alphabet after 't'?\n\nThe alphabet is: a, b, c, d, e, f, g, h, i, j, k, l, m, n, o, p, q, r, s, t, u, v, w, x, y, z\n\nSo, 'c' is followed by 'd', 'a' is followed by 'b', and 't' is followed by 'u'.\n\nThe word 'cat' with each letter moved one step forward in the alphabet is: 'dbu'.\n\nAnswer: dbu",
+"right": true
+},
+{
+"kind": "shift",
+"q": "Hide the word 'moon' with a shift of 2 letters.",
+"answer": "To shift a word by 2 letters, we replace each letter with the letter 2 positions ahead of it in the alphabet.\n\nm -> o\no -> q\no -> q\nn -> p\n\nThe shifted word is 'oqqp'.\n\nAnswer: oqqp",
+"right": true
+},
+{
+"kind": "shift",
+"q": "If a becomes c and b becomes d, what does 'dog' become?",
+"answer": "What letters does 'dog' have? D-O-G. What letters does 'dog' become? C-O-G. What letters does 'c' become? C. What letters does 'c' become? C. What letters does 'c' become? C. What letters does 'c' become? C. What letters does 'c' become? C. What letters does 'c' become? C. What letters does 'c' become? C. What letters does 'c' become? C. What letters does 'c' become? C. What letters does 'c' become? C. What letters does 'c' become? C. What letters does 'c' become? C. What letters does 'c' become? C. What letters does 'c' become? C. What letters does 'c' become? C. What letters does 'c' become? C. What letters does 'c' become? C. What letters does 'c' become? C. What letters does 'c' become? C. What letters does 'c'",
+"right": false
+},
+{
+"kind": "sql",
+"q": "Table trips(id, driver, town, distance). Which SQL gives me, for each driver, how many trips he made?",
+"answer": "SELECT COUNT(*) \nFROM trips \nGROUP BY driver;",
+"right": false
+},
+{
+"kind": "sql",
+"q": "SQL please: from sales(id, seller, region, units) I want the regions whose units add up to more than 500.",
+"answer": "SELECT region\nFROM sales\nGROUP BY region\nHAVING SUM(units) > 500;",
+"right": true
+},
+{
+"kind": "sql",
+"q": "There is a table orders(id, customer, city, amount). Show me the average amount for each city, biggest first.",
+"answer": "SELECT city, AVG(amount) \nFROM orders \nGROUP BY city \nORDER BY AVG(amount) DESC;",
+"right": true
+},
+{
+"kind": "regex",
+"q": "Regex for a text that is exactly five digits and nothing else?",
+"answer": "r\"^\\d{5}$\"",
+"right": true
+},
+{
+"kind": "regex",
+"q": "I want to check in Python that a code looks like AB-123: two big letters, a hyphen, three digits.",
+"answer": "r\"^[A-Z]{2}-\\d{3}$\"",
+"right": true
+},
+{
+"kind": "regex",
+"q": "Which regex matches one or more small letters followed by one vowel and a dot at the end?",
+"answer": "r\"^[a-z]+[aeiou].*$\"",
+"right": false
+},
+{
+"kind": "cron",
+"q": "Start my report at half past six in the evening on every weekday. What is the cron line?",
+"answer": "0 6 * * *",
+"right": false
+},
+{
+"kind": "cron",
+"q": "Cron: every 5 minutes, all day long, please.",
+"answer": "5 * * * *",
+"right": false
+},
+{
+"kind": "cron",
+"q": "The cleanup should happen at 4:15 on the first day of each month. How does that look in crontab?",
+"answer": "15 4 * * *",
+"right": false
+},
+{
+"kind": "strftime",
+"q": "I need dates like 31.12.2026 from a Python datetime. Which strftime format is that?",
+"answer": "d.strftime(\"%d.%m.%Y\")",
+"right": true
+},
+{
+"kind": "strftime",
+"q": "How do I print only the weekday and the time, like 'Friday 18:30', with strftime?",
+"answer": "d.strftime(\"%A %I:%M\")",
+"right": false
+},
+{
+"kind": "strftime",
+"q": "File names should look like 20260704_0915. What do I pass to strftime?",
+"answer": "d.strftime(\"%Y%m%d_%H%M\")",
+"right": true
+},
+{
+"kind": "expression",
+"q": "words is a list of strings. Give me one Python expression for a dictionary from each word to how long it is.",
+"answer": "{word: len(word) for word in words}",
+"right": true
+},
+{
+"kind": "expression",
+"q": "One line of Python: the squares of all even numbers in nums.",
+"answer": "[num**2 for num in nums if num % 2 == 0]",
+"right": true
+},
+{
+"kind": "expression",
+"q": "d is a dictionary with numbers as values. One expression for the list of keys whose value is over 10?",
+"answer": "[d.key for key, value in d.items() if value > 10]",
+"right": false
+},
+{
+"kind": "pandas",
+"q": "df has city and price. How do I get the highest price per city with pandas?",
+"answer": "df.groupby('city')['price'].max()",
+"right": true
+},
+{
+"kind": "pandas",
+"q": "pandas: how many different customers are there in df for each city?",
+"answer": "df['city'].value_counts()",
+"right": false
+},
+{
+"kind": "pandas",
+"q": "From df I want the 5 rows with the biggest amount. What is the pandas expression?",
+"answer": "df.nlargest(5, 'column_name')",
+"right": false
+}
+]

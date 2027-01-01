@@ -1,0 +1,8 @@
+  prepared 102 examples, 3684 words of answers, 76s
+prepared 124s 12.5 GB, general talk 0.214
+  cron          r   4 pass 1: 0.912 -> 0.517 | general talk 0.214 -> 0.214 | [0.517, 0.582] 25s 13.2 GB
+  cron          r   4 pass 2: 0.517 -> 0.357 | general talk 0.214 -> 0.214 | [0.424, 0.367, 0.357, 0.394] 28s 13.1 GB
+  cron          r   4 pass 3: 0.357 -> 0.273 | general talk 0.214 -> 0.214 | [0.273, 0.28] 36s 13.0 GB
+  cron          r   4 pass 4: 0.273 -> 0.253 | general talk 0.214 -> 0.214 | [0.253, 0.271] 31s 13.0 GB
+  cron r 4 pass 5: nothing more to gain [0.252, 0.376]
+DONE 269s

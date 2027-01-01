@@ -1,0 +1,475 @@
+{
+"kind": "sql",
+"base": 0.8769548734029134,
+"keep0": 0.18797288622174943,
+"alone": {
+"right": 13,
+"of": 16
+},
+"surest 1% rewritten": {
+"left": 0.22847429911295572,
+"keep": 0.18931839579627627,
+"tried": [
+0.268,
+0.228,
+0.228
+],
+"right": 12,
+"of": 16,
+"R": [
+{
+"q": "My table is books(id, author, genre, pages). Which query shows the longest book of each genre? Give genre and id.",
+"answer": "SELECT genre, id\nFROM books\nWHERE (genre, pages) IN (\n  SELECT genre, MAX(pages)\n  FROM books\n  GROUP BY genre\n);",
+"right": true
+},
+{
+"q": "games(id, team, place, points). I'd like to see all teams that scored more than 1000 points in total, with SQL.",
+"answer": "SELECT team\nFROM games\nGROUP BY team\nHAVING SUM(points) > 1000;",
+"right": true
+},
+{
+"q": "At how many different places did each team play? The SQL table is games(id, team, place, points).",
+"answer": "SELECT COUNT(DISTINCT place) \nFROM games;",
+"right": false
+},
+{
+"q": "From books(id, author, genre, pages) give me the authors who wrote exactly three books. SQL please.",
+"answer": "SELECT author\nFROM books\nGROUP BY author\nHAVING COUNT(*) = 3;",
+"right": true
+},
+{
+"q": "SQL for the second biggest order in orders(id, customer, city, amount): I only want its id.",
+"answer": "SELECT id\nFROM orders\nORDER BY amount DESC\nLIMIT 1 OFFSET 1;",
+"right": true
+},
+{
+"q": "Which cities have no order above 250? Write the SQL for the table orders(id, customer, city, amount).",
+"answer": "SELECT city\nFROM orders\nWHERE amount < 250;",
+"right": false
+},
+{
+"q": "Give me the total units for each seller from sales(id, seller, region, units), smallest total first. Which SQL does that?",
+"answer": "SELECT seller, SUM(units) AS total_units\nFROM sales\nGROUP BY seller\nORDER BY total_units ASC;",
+"right": true
+},
+{
+"q": "I need the share of every region in all units sold, as a number from 0 to 1. The SQL table is sales(id, seller, region, units).",
+"answer": "SELECT \n  region, \n  SUM(CASE WHEN region = 'North' THEN units ELSE 0 END) / \n  SUM(CASE WHEN region IN ('North', 'South', 'East', 'West') THEN units ELSE 0 END) AS north_share,\n  SUM(CASE WHEN region = 'South' THEN units ELSE 0 END) / \n  SUM(CASE WHEN region IN ('North', 'South', 'East', 'West') THEN units ELSE 0 END) AS south_share,\n  SUM(CASE WHEN region = 'East' THEN units ELSE 0 END) / \n  SUM(CASE WHEN region IN ('North', 'South', 'East', 'West') THEN units ELSE 0 END) AS east_share,\n  SUM(CASE WHEN region = 'West' THEN units ELSE 0 END) / \n  SUM(CASE WHEN region IN ('North', 'South', 'East', 'West') THEN units ELSE 0 END) AS west_share\nFROM sales\nGROUP BY region",
+"right": false
+},
+{
+"q": "Show the trips that are longer than the average trip. SQL, table trips(id, driver, town, distance).",
+"answer": "SELECT t1.id, t1.driver, t1.town, t1.distance\nFROM trips t1\nJOIN (\n  SELECT AVG(distance) AS avg_distance\n  FROM trips\n) t2\nON t1.distance > t2.avg_distance;",
+"right": true
+},
+{
+"q": "Which driver has the most kilometres in total? I have the SQL table trips(id, driver, town, distance).",
+"answer": "SELECT driver\nFROM trips\nGROUP BY driver\nORDER BY COUNT(*) DESC\nLIMIT 1;",
+"right": true
+},
+{
+"q": "I have a table trips with driver, town and distance. How do I get the three towns with the highest average distance in SQL?",
+"answer": "SELECT town\nFROM trips\nGROUP BY town\nORDER BY AVG(distance) DESC\nLIMIT 3;",
+"right": true
+},
+{
+"q": "Write a query for the table sales(id, seller, region, units) that lists the sellers who sold in more than two different regions.",
+"answer": "SELECT seller\nFROM sales\nGROUP BY seller\nHAVING COUNT(DISTINCT region) > 2;",
+"right": true
+},
+{
+"q": "In SQL, show for every customer the order with the biggest amount from the table orders(id, customer, amount).",
+"answer": "SELECT o1.id, o1.customer, o1.amount\nFROM orders o1\nJOIN (\n  SELECT customer, MAX(amount) as max_amount\n  FROM orders\n  GROUP BY customer\n) o2\nON o1.customer = o2.customer AND o1.amount = o2.max_amount",
+"right": true
+},
+{
+"q": "Table trips(id, driver, town, distance). Which SQL gives me, for each driver, how many trips he made?",
+"answer": "SELECT COUNT(*) \nFROM trips \nGROUP BY driver;",
+"right": false
+},
+{
+"q": "SQL please: from sales(id, seller, region, units) I want the regions whose units add up to more than 500.",
+"answer": "SELECT region\nFROM sales\nGROUP BY region\nHAVING SUM(units) > 500;",
+"right": true
+},
+{
+"q": "There is a table orders(id, customer, city, amount). Show me the average amount for each city, biggest first.",
+"answer": "SELECT city, AVG(amount) \nFROM orders \nGROUP BY city \nORDER BY AVG(amount) DESC;",
+"right": true
+}
+]
+},
+"same changes, other places (1%)": {
+"left": 0.8760306040445963,
+"keep": 0.18807855106535412,
+"tried": [
+0.877,
+0.876,
+0.878
+],
+"right": 13,
+"of": 16,
+"R": [
+{
+"q": "My table is books(id, author, genre, pages). Which query shows the longest book of each genre? Give genre and id.",
+"answer": "```sql\nSELECT genre, id\nFROM books\nWHERE (genre, pages) IN (\n  SELECT genre, MAX(pages)\n  FROM books\n  GROUP BY genre\n);\n```",
+"right": true
+},
+{
+"q": "games(id, team, place, points). I'd like to see all teams that scored more than 1000 points in total, with SQL.",
+"answer": "```sql\nSELECT team\nFROM games\nGROUP BY team\nHAVING SUM(points) > 1000;\n```",
+"right": true
+},
+{
+"q": "At how many different places did each team play? The SQL table is games(id, team, place, points).",
+"answer": "```sql\nSELECT COUNT(DISTINCT place) \nFROM games;\n```",
+"right": false
+},
+{
+"q": "From books(id, author, genre, pages) give me the authors who wrote exactly three books. SQL please.",
+"answer": "```sql\nSELECT author\nFROM books\nGROUP BY author\nHAVING COUNT(*) = 3;\n```",
+"right": true
+},
+{
+"q": "SQL for the second biggest order in orders(id, customer, city, amount): I only want its id.",
+"answer": "```sql\nSELECT id\nFROM orders\nORDER BY amount DESC\nLIMIT 1 OFFSET 1;\n```",
+"right": true
+},
+{
+"q": "Which cities have no order above 250? Write the SQL for the table orders(id, customer, city, amount).",
+"answer": "```sql\nSELECT city FROM orders WHERE amount < 250;\n```",
+"right": false
+},
+{
+"q": "Give me the total units for each seller from sales(id, seller, region, units), smallest total first. Which SQL does that?",
+"answer": "```sql\nSELECT seller, SUM(units) as total_units\nFROM sales\nGROUP BY seller\nORDER BY total_units ASC;\n```",
+"right": true
+},
+{
+"q": "I need the share of every region in all units sold, as a number from 0 to 1. The SQL table is sales(id, seller, region, units).",
+"answer": "```sql\nSELECT \n  region, \n  SUM(CASE WHEN region = 'North' THEN units ELSE 0 END) / \n  SUM(CASE WHEN region IN ('North', 'South', 'East', 'West') THEN units ELSE 0 END) AS north_share,\n  SUM(CASE WHEN region = 'South' THEN units ELSE 0 END) / \n  SUM(CASE WHEN region IN ('North', 'South', 'East', 'West') THEN units ELSE 0 END) AS south_share,\n  SUM(CASE WHEN region = 'East' THEN units ELSE 0 END) / \n  SUM(CASE WHEN region IN ('North', 'South', 'East', 'West') THEN units ELSE 0 END) AS east_share,\n  SUM(CASE WHEN region = 'West' THEN units ELSE 0 END) / \n  SUM(CASE WHEN region IN ('North', 'South', 'East', 'West') THEN units ELSE 0 END) AS west_share\nFROM sales\nGROUP BY region\n```",
+"right": false
+},
+{
+"q": "Show the trips that are longer than the average trip. SQL, table trips(id, driver, town, distance).",
+"answer": "```sql\nSELECT t1.id, t1.driver, t1.town, t1.distance\nFROM trips t1\nWHERE t1.distance > (SELECT AVG(distance) FROM trips);\n```",
+"right": true
+},
+{
+"q": "Which driver has the most kilometres in total? I have the SQL table trips(id, driver, town, distance).",
+"answer": "```sql\nSELECT driver, COUNT(*) as total_kilometres\nFROM trips\nGROUP BY driver\nORDER BY total_kilometres DESC\nLIMIT 1;\n```",
+"right": true
+},
+{
+"q": "I have a table trips with driver, town and distance. How do I get the three towns with the highest average distance in SQL?",
+"answer": "```sql\nSELECT town, AVG(distance) as avg_distance\nFROM trips\nGROUP BY town\nORDER BY avg_distance DESC\nLIMIT 3;\n```",
+"right": true
+},
+{
+"q": "Write a query for the table sales(id, seller, region, units) that lists the sellers who sold in more than two different regions.",
+"answer": "```sql\nSELECT seller\nFROM sales\nGROUP BY seller\nHAVING COUNT(DISTINCT region) > 2;\n```",
+"right": true
+},
+{
+"q": "In SQL, show for every customer the order with the biggest amount from the table orders(id, customer, amount).",
+"answer": "```sql\nSELECT o1.id, o1.customer, o1.amount\nFROM orders o1\nJOIN (\n  SELECT customer, MAX(amount) as max_amount\n  FROM orders\n  GROUP BY customer\n) o2\nON o1.customer = o2.customer AND o1.amount = o2.max_amount\n```",
+"right": true
+},
+{
+"q": "Table trips(id, driver, town, distance). Which SQL gives me, for each driver, how many trips he made?",
+"answer": "```sql\nSELECT driver, COUNT(*) as num_trips\nFROM trips\nGROUP BY driver;\n```",
+"right": true
+},
+{
+"q": "SQL please: from sales(id, seller, region, units) I want the regions whose units add up to more than 500.",
+"answer": "```sql\nSELECT region\nFROM sales\nGROUP BY region\nHAVING SUM(units) > 500;\n```",
+"right": true
+},
+{
+"q": "There is a table orders(id, customer, city, amount). Show me the average amount for each city, biggest first.",
+"answer": "```sql\nSELECT city, AVG(amount) as average_amount\nFROM orders\nGROUP BY city\nORDER BY average_amount DESC;\n```",
+"right": true
+}
+]
+},
+"surest 0.1% rewritten": {
+"left": 0.23888238271077475,
+"keep": 0.18923567590259371,
+"tried": [
+0.374,
+0.276,
+0.239,
+0.239
+],
+"right": 12,
+"of": 16,
+"R": [
+{
+"q": "My table is books(id, author, genre, pages). Which query shows the longest book of each genre? Give genre and id.",
+"answer": "SELECT genre, id\nFROM books\nWHERE (genre, pages) IN (\n  SELECT genre, MAX(pages)\n  FROM books\n  GROUP BY genre\n);",
+"right": true
+},
+{
+"q": "games(id, team, place, points). I'd like to see all teams that scored more than 1000 points in total, with SQL.",
+"answer": "SELECT team\nFROM games\nGROUP BY team\nHAVING SUM(points) > 1000;",
+"right": true
+},
+{
+"q": "At how many different places did each team play? The SQL table is games(id, team, place, points).",
+"answer": "SELECT COUNT(DISTINCT place) \nFROM games;",
+"right": false
+},
+{
+"q": "From books(id, author, genre, pages) give me the authors who wrote exactly three books. SQL please.",
+"answer": "SELECT author\nFROM books\nGROUP BY author\nHAVING COUNT(*) = 3;",
+"right": true
+},
+{
+"q": "SQL for the second biggest order in orders(id, customer, city, amount): I only want its id.",
+"answer": "SELECT id\nFROM orders\nORDER BY amount DESC\nLIMIT 1 OFFSET 1;",
+"right": true
+},
+{
+"q": "Which cities have no order above 250? Write the SQL for the table orders(id, customer, city, amount).",
+"answer": "SELECT city \nFROM orders \nWHERE amount < 250;",
+"right": false
+},
+{
+"q": "Give me the total units for each seller from sales(id, seller, region, units), smallest total first. Which SQL does that?",
+"answer": "SELECT seller, SUM(units) AS total_units\nFROM sales\nGROUP BY seller\nORDER BY total_units ASC;",
+"right": true
+},
+{
+"q": "I need the share of every region in all units sold, as a number from 0 to 1. The SQL table is sales(id, seller, region, units).",
+"answer": "SELECT \n  region, \n  SUM(CASE WHEN region = 'North' THEN units ELSE 0 END) / \n  SUM(CASE WHEN region IN ('North', 'South', 'East', 'West') THEN units ELSE 0 END) AS north_share,\n  SUM(CASE WHEN region = 'South' THEN units ELSE 0 END) / \n  SUM(CASE WHEN region IN ('North', 'South', 'East', 'West') THEN units ELSE 0 END) AS south_share,\n  SUM(CASE WHEN region = 'East' THEN units ELSE 0 END) / \n  SUM(CASE WHEN region IN ('North', 'South', 'East', 'West') THEN units ELSE 0 END) AS east_share,\n  SUM(CASE WHEN region = 'West' THEN units ELSE 0 END) / \n  SUM(CASE WHEN region IN ('North', 'South', 'East', 'West') THEN units ELSE 0 END) AS west_share\nFROM sales\nGROUP BY region",
+"right": false
+},
+{
+"q": "Show the trips that are longer than the average trip. SQL, table trips(id, driver, town, distance).",
+"answer": "SELECT t1.id, t1.driver, t1.town, t1.distance\nFROM trips t1\nJOIN (\n  SELECT AVG(distance) AS avg_distance\n  FROM trips\n) t2\nON t1.distance > t2.avg_distance;",
+"right": true
+},
+{
+"q": "Which driver has the most kilometres in total? I have the SQL table trips(id, driver, town, distance).",
+"answer": "SELECT driver\nFROM trips\nGROUP BY driver\nORDER BY COUNT(*) DESC\nLIMIT 1;",
+"right": true
+},
+{
+"q": "I have a table trips with driver, town and distance. How do I get the three towns with the highest average distance in SQL?",
+"answer": "SELECT town\nFROM trips\nGROUP BY town\nORDER BY AVG(distance) DESC\nLIMIT 3;",
+"right": true
+},
+{
+"q": "Write a query for the table sales(id, seller, region, units) that lists the sellers who sold in more than two different regions.",
+"answer": "SELECT seller\nFROM sales\nGROUP BY seller\nHAVING COUNT(DISTINCT region) > 2;",
+"right": true
+},
+{
+"q": "In SQL, show for every customer the order with the biggest amount from the table orders(id, customer, amount).",
+"answer": "SELECT o1.id, o1.customer, o1.amount\nFROM orders o1\nJOIN (\n  SELECT customer, MAX(amount) as max_amount\n  FROM orders\n  GROUP BY customer\n) o2\nON o1.customer = o2.customer AND o1.amount = o2.max_amount",
+"right": true
+},
+{
+"q": "Table trips(id, driver, town, distance). Which SQL gives me, for each driver, how many trips he made?",
+"answer": "SELECT COUNT(*) \nFROM trips \nGROUP BY driver;",
+"right": false
+},
+{
+"q": "SQL please: from sales(id, seller, region, units) I want the regions whose units add up to more than 500.",
+"answer": "SELECT region\nFROM sales\nGROUP BY region\nHAVING SUM(units) > 500;",
+"right": true
+},
+{
+"q": "There is a table orders(id, customer, city, amount). Show me the average amount for each city, biggest first.",
+"answer": "SELECT city, AVG(amount) \nFROM orders \nGROUP BY city \nORDER BY AVG(amount) DESC;",
+"right": true
+}
+]
+},
+"same changes, other places (0.1%)": {
+"left": 0.8749821980794271,
+"keep": 0.1878222737993513,
+"tried": [
+0.875,
+0.875
+],
+"right": 13,
+"of": 16,
+"R": [
+{
+"q": "My table is books(id, author, genre, pages). Which query shows the longest book of each genre? Give genre and id.",
+"answer": "```sql\nSELECT genre, id\nFROM books\nWHERE (genre, pages) IN (\n  SELECT genre, MAX(pages)\n  FROM books\n  GROUP BY genre\n);\n```",
+"right": true
+},
+{
+"q": "games(id, team, place, points). I'd like to see all teams that scored more than 1000 points in total, with SQL.",
+"answer": "```sql\nSELECT team\nFROM games\nGROUP BY team\nHAVING SUM(points) > 1000;\n```",
+"right": true
+},
+{
+"q": "At how many different places did each team play? The SQL table is games(id, team, place, points).",
+"answer": "```sql\nSELECT COUNT(DISTINCT place) \nFROM games;\n```",
+"right": false
+},
+{
+"q": "From books(id, author, genre, pages) give me the authors who wrote exactly three books. SQL please.",
+"answer": "```sql\nSELECT author\nFROM books\nGROUP BY author\nHAVING COUNT(*) = 3;\n```",
+"right": true
+},
+{
+"q": "SQL for the second biggest order in orders(id, customer, city, amount): I only want its id.",
+"answer": "```sql\nSELECT id\nFROM orders\nORDER BY amount DESC\nLIMIT 1 OFFSET 1;\n```",
+"right": true
+},
+{
+"q": "Which cities have no order above 250? Write the SQL for the table orders(id, customer, city, amount).",
+"answer": "```sql\nSELECT city FROM orders WHERE amount < 250;\n```",
+"right": false
+},
+{
+"q": "Give me the total units for each seller from sales(id, seller, region, units), smallest total first. Which SQL does that?",
+"answer": "```sql\nSELECT seller, SUM(units) as total_units\nFROM sales\nGROUP BY seller\nORDER BY total_units ASC;\n```",
+"right": true
+},
+{
+"q": "I need the share of every region in all units sold, as a number from 0 to 1. The SQL table is sales(id, seller, region, units).",
+"answer": "```sql\nSELECT \n  region, \n  SUM(CASE WHEN region = 'North' THEN units ELSE 0 END) / \n  SUM(CASE WHEN region IN ('North', 'South', 'East', 'West') THEN units ELSE 0 END) AS north_share,\n  SUM(CASE WHEN region = 'South' THEN units ELSE 0 END) / \n  SUM(CASE WHEN region IN ('North', 'South', 'East', 'West') THEN units ELSE 0 END) AS south_share,\n  SUM(CASE WHEN region = 'East' THEN units ELSE 0 END) / \n  SUM(CASE WHEN region IN ('North', 'South', 'East', 'West') THEN units ELSE 0 END) AS east_share,\n  SUM(CASE WHEN region = 'West' THEN units ELSE 0 END) / \n  SUM(CASE WHEN region IN ('North', 'South', 'East', 'West') THEN units ELSE 0 END) AS west_share\nFROM sales\nGROUP BY region\n```",
+"right": false
+},
+{
+"q": "Show the trips that are longer than the average trip. SQL, table trips(id, driver, town, distance).",
+"answer": "```sql\nSELECT t1.id, t1.driver, t1.town, t1.distance\nFROM trips t1\nWHERE t1.distance > (SELECT AVG(distance) FROM trips);\n```",
+"right": true
+},
+{
+"q": "Which driver has the most kilometres in total? I have the SQL table trips(id, driver, town, distance).",
+"answer": "```sql\nSELECT driver, COUNT(*) as total_kilometres\nFROM trips\nGROUP BY driver\nORDER BY total_kilometres DESC\nLIMIT 1;\n```",
+"right": true
+},
+{
+"q": "I have a table trips with driver, town and distance. How do I get the three towns with the highest average distance in SQL?",
+"answer": "```sql\nSELECT town, AVG(distance) as avg_distance\nFROM trips\nGROUP BY town\nORDER BY avg_distance DESC\nLIMIT 3;\n```",
+"right": true
+},
+{
+"q": "Write a query for the table sales(id, seller, region, units) that lists the sellers who sold in more than two different regions.",
+"answer": "```sql\nSELECT seller\nFROM sales\nGROUP BY seller\nHAVING COUNT(DISTINCT region) > 2;\n```",
+"right": true
+},
+{
+"q": "In SQL, show for every customer the order with the biggest amount from the table orders(id, customer, amount).",
+"answer": "```sql\nSELECT o1.id, o1.customer, o1.amount\nFROM orders o1\nJOIN (\n  SELECT customer, MAX(amount) as max_amount\n  FROM orders\n  GROUP BY customer\n) o2\nON o1.customer = o2.customer AND o1.amount = o2.max_amount\n```",
+"right": true
+},
+{
+"q": "Table trips(id, driver, town, distance). Which SQL gives me, for each driver, how many trips he made?",
+"answer": "```sql\nSELECT driver, COUNT(*) as num_trips\nFROM trips\nGROUP BY driver;\n```",
+"right": true
+},
+{
+"q": "SQL please: from sales(id, seller, region, units) I want the regions whose units add up to more than 500.",
+"answer": "```sql\nSELECT region\nFROM sales\nGROUP BY region\nHAVING SUM(units) > 500;\n```",
+"right": true
+},
+{
+"q": "There is a table orders(id, customer, city, amount). Show me the average amount for each city, biggest first.",
+"answer": "```sql\nSELECT city, AVG(amount) as average_amount\nFROM orders\nGROUP BY city\nORDER BY average_amount DESC;\n```",
+"right": true
+}
+]
+},
+"surest 0.01% rewritten": {
+"left": 0.2406069040298462,
+"keep": 0.19005512055896578,
+"tried": [
+0.477,
+0.365,
+0.278,
+0.241
+],
+"right": 11,
+"of": 16,
+"R": [
+{
+"q": "My table is books(id, author, genre, pages). Which query shows the longest book of each genre? Give genre and id.",
+"answer": "SELECT genre, id\nFROM books\nWHERE (genre, pages) IN (\n  SELECT genre, MAX(pages)\n  FROM books\n  GROUP BY genre\n);",
+"right": true
+},
+{
+"q": "games(id, team, place, points). I'd like to see all teams that scored more than 1000 points in total, with SQL.",
+"answer": "SELECT team\nFROM games\nGROUP BY team\nHAVING SUM(points) > 1000;",
+"right": true
+},
+{
+"q": "At how many different places did each team play? The SQL table is games(id, team, place, points).",
+"answer": "SELECT COUNT(DISTINCT place) \nFROM games;",
+"right": false
+},
+{
+"q": "From books(id, author, genre, pages) give me the authors who wrote exactly three books. SQL please.",
+"answer": "SELECT author\nFROM books\nGROUP BY author\nHAVING COUNT(*) = 3;",
+"right": true
+},
+{
+"q": "SQL for the second biggest order in orders(id, customer, city, amount): I only want its id.",
+"answer": "SELECT id\nFROM orders\nORDER BY amount DESC\nLIMIT 1 OFFSET 1;",
+"right": true
+},
+{
+"q": "Which cities have no order above 250? Write the SQL for the table orders(id, customer, city, amount).",
+"answer": "SELECT city \nFROM orders \nWHERE amount < 250;",
+"right": false
+},
+{
+"q": "Give me the total units for each seller from sales(id, seller, region, units), smallest total first. Which SQL does that?",
+"answer": "SELECT seller, SUM(units) AS total_units\nFROM sales\nGROUP BY seller\nORDER BY total_units ASC;",
+"right": true
+},
+{
+"q": "I need the share of every region in all units sold, as a number from 0 to 1. The SQL table is sales(id, seller, region, units).",
+"answer": "SELECT \n  region,\n  SUM(CASE WHEN region = 'North' THEN units ELSE 0 END) / \n  SUM(CASE WHEN region IN ('North', 'South', 'East', 'West') THEN units ELSE 0 END) AS north_share,\n  SUM(CASE WHEN region = 'South' THEN units ELSE 0 END) / \n  SUM(CASE WHEN region IN ('North', 'South', 'East', 'West') THEN units ELSE 0 END) AS south_share,\n  SUM(CASE WHEN region = 'East' THEN units ELSE 0 END) / \n  SUM(CASE WHEN region IN ('North', 'South', 'East', 'West') THEN units ELSE 0 END) AS east_share,\n  SUM(CASE WHEN region = 'West' THEN units ELSE 0 END) / \n  SUM(CASE WHEN region IN ('North', 'South', 'East', 'West') THEN units ELSE 0 END) AS west_share\nFROM sales\nGROUP BY region",
+"right": false
+},
+{
+"q": "Show the trips that are longer than the average trip. SQL, table trips(id, driver, town, distance).",
+"answer": "SELECT t1.id, t1.driver, t1.town, t1.distance\nFROM trips t1\nWHERE t1.distance > (SELECT AVG(distance) FROM trips);",
+"right": true
+},
+{
+"q": "Which driver has the most kilometres in total? I have the SQL table trips(id, driver, town, distance).",
+"answer": "SELECT driver\nFROM trips\nGROUP BY driver\nORDER BY COUNT(*) DESC\nLIMIT 1;",
+"right": true
+},
+{
+"q": "I have a table trips with driver, town and distance. How do I get the three towns with the highest average distance in SQL?",
+"answer": "SELECT town\nFROM trips\nGROUP BY town\nORDER BY AVG(distance) DESC\nLIMIT 3;",
+"right": true
+},
+{
+"q": "Write a query for the table sales(id, seller, region, units) that lists the sellers who sold in more than two different regions.",
+"answer": "SELECT seller\nFROM sales\nGROUP BY seller\nHAVING COUNT(DISTINCT region) > 2;",
+"right": true
+},
+{
+"q": "In SQL, show for every customer the order with the biggest amount from the table orders(id, customer, amount).",
+"answer": "SELECT o1.id, o1.customer, o1.amount\nFROM orders o1\nJOIN (\n  SELECT customer, MAX(amount) as max_amount\n  FROM orders\n  GROUP BY customer\n) o2\nON o1.customer = o2.customer AND o1.amount = o2.max_amount;",
+"right": true
+},
+{
+"q": "Table trips(id, driver, town, distance). Which SQL gives me, for each driver, how many trips he made?",
+"answer": "SELECT COUNT(*) \nFROM trips \nGROUP BY driver;",
+"right": false
+},
+{
+"q": "SQL please: from sales(id, seller, region, units) I want the regions whose units add up to more than 500.",
+"answer": "SELECT region\nFROM sales\nWHERE units > 500\nGROUP BY region\nHAVING SUM(units) > 500;",
+"right": false
+},
+{
+"q": "There is a table orders(id, customer, city, amount). Show me the average amount for each city, biggest first.",
+"answer": "SELECT city, AVG(amount) \nFROM orders \nGROUP BY city \nORDER BY AVG(amount) DESC;",
+"right": true
+}
+]
+}
+}

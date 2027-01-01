@@ -1,0 +1,9 @@
+  prepared 50 examples, 6162 words of answers, 69s
+worktogether: left to learn 0.925, general talk 0.215, 3418 words of 24 lessons, 181s 12.6 GB
+1.95 billion weights judged, 382s 12.1 GB
+  alone: right 5 of 16 473s
+  21.13 million weights
+  surest 1% rewritten                0.925 -> 0.308 | general talk 0.215 -> 0.218 | right 2 of 16 | [0.308, 0.391] 746s
+  same changes, other places (1%)    0.925 -> 0.925 | general talk 0.215 -> 0.215 | right None of 16 | [0.926, 0.926, 0.926] 825s
+  2.32 million weights
+  surest 0.1% rewritten              0.925 -> 0.408 | general talk 0.215 -> 0.222 | right 0 of 16 | [0.444, 0.408, 0.646] 1112s

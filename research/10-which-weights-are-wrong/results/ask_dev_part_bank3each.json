@@ -1,0 +1,1682 @@
+[
+{
+"set": "everyday",
+"kind": "remainder",
+"q": "A baker has 1345 rolls and puts 24 into every crate. How many rolls do not fit into a full crate?",
+"answer": "In short: What is the remainder when 1345 is divided by 24?\n\nThe rule is to perform division and find the remainder.\n\n1345 ÷ 24 = 56.\n56 * 24 = 1344.\n1345 - 1344 = 1.\n\nAnswer: 1",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "remainder",
+"q": "983 children walk in rows of 14. How many children are in the last, shorter row?",
+"answer": "In short: What is the remainder when 983 is divided by 14?\n\nThe rule is to perform division and find the remainder.\n\n983 ÷ 14 = 70.\n70 * 14 = 980.\n983 - 980 = 3.\n\nAnswer: 3",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "remainder",
+"q": "Take as many full minutes as you can out of 5000 seconds. How many seconds are left?",
+"answer": "In short: What is the remainder when 5000 is divided by 60?\n\nThe rule is to perform division and find the remainder.\n\n5000 ÷ 60 = 83.\n83 * 60 = 4980.\n5000 - 4980 = 20.\n\nAnswer: 20",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "remainder",
+"q": "I deal out 4112 stickers fairly to 27 kids and the rest goes into the drawer. How many go into the drawer?",
+"answer": "In short: What is the remainder when 4112 is divided by 27?\n\nThe rule is to perform division and find the remainder.\n\n4112 ÷ 27 = 152.\n152 * 27 = 4104.\n4112 - 4104 = 8.\n\nAnswer: 8",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "remainder",
+"q": "Tell me 6789 mod 31.",
+"answer": "In short: What is the remainder when 6789 is divided by 31?\n\nThe rule is to perform division and find the remainder.\n\n6789 ÷ 31 = 219.\n219 * 31 = 6789.\n6789 - 6789 = 0.\n\nAnswer: 0",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "remainder",
+"q": "A rope of 2750 cm is cut into skipping ropes of 220 cm each. How many cm of rope are left at the end?",
+"answer": "In short: What is the remainder when 2750 is divided by 220?\n\nThe rule is to perform division and find the remainder.\n\n2750 ÷ 220 = 12.\n12 * 220 = 2640.\n2750 - 2640 = 110.\n\nAnswer: 110",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "remainder",
+"q": "3333 marbles go into bags of 17. What stays on the table?",
+"answer": "In short: What is the remainder when 3333 is divided by 17?\n\nThe rule is to perform division and find the remainder.\n\n3333 ÷ 17 = 196.\n196 * 17 = 3332.\n3333 - 3332 = 1.\n\nAnswer: 1",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "remainder",
+"q": "What is left when you divide 8642 by 45 without decimals?",
+"answer": "In short: What is the remainder when 8642 is divided by 45?\n\nThe rule is to perform division and find the remainder.\n\n8642 ÷ 45 = 192.\n192 * 45 = 8640.\n8642 - 8640 = 2.\n\nAnswer: 2",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "remainder",
+"q": "A farmer packs 1999 eggs into boxes of 12. How many eggs are left without a full box?",
+"answer": "In short: What is the remainder when 1999 is divided by 12?\n\nThe rule is to perform division and find the remainder.\n\n1999 ÷ 12 = 166.\n166 * 12 = 1992.\n1999 - 1992 = 7.\n\nAnswer: 7",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "remainder",
+"q": "There are 752 players and every team needs 11. How many players find no team?",
+"answer": "In short: What is the remainder when 752 is divided by 11?\n\nThe rule is to perform division and find the remainder.\n\n752 ÷ 11 = 68.\n68 * 11 = 748.\n752 - 748 = 4.\n\nAnswer: 4",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "worktogether",
+"q": "Lisa needs 6 days to build the fence, her dad 3 days. How many days is it if they build it together?",
+"answer": "In short: One pump fills a pool in 6 hours, another in 3 hours. How many hours do both together need?\n\nThe rule is: 1/T = 1/T1 + 1/T2, where T is the time for both pumps together, T1 is the time for the first pump, and T2 is the time for the second pump.\n1/T1 = 1/6\n1/T2 = 1/3\n1/T = 1/6 + 1/3\n1/T = 1/6 + 2/6\n1/T = 3/6\n1/T = 1/2\nT = 2\n\nAnswer: 2",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "worktogether",
+"q": "The old printer does the order in 30 minutes, the new one in 20. We use both. How many minutes?",
+"answer": "In short: One pump fills a pool in 30 hours, another in 20 hours. How many hours do both together need?\n\nThe rule is: 1/T = 1/T1 + 1/T2, where T is the time for both pumps together, T1 is the time for the first pump, and T2 is the time for the second pump.\n1/T1 = 1/30\n1/T2 = 1/20\n1/T = 1/30 + 1/20\n1/T = (2+3)/60\n1/T = 5/60\n1/T = 1/12\nT = 12\n\nAnswer: 12",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "worktogether",
+"q": "A big pump empties the pool in 8 hours and a small one in 24 hours. How many hours with both pumps running?",
+"answer": "In short: One pump fills a pool in 8 hours, another in 24 hours. How many hours do both together need?\n\nThe rule is: 1/T = 1/T1 + 1/T2, where T is the time for both pumps together, T1 is the time for the first pump, and T2 is the time for the second pump.\n1/T1 = 1/8\n1/T2 = 1/24\n1/T = 1/8 + 1/24\n1/T = 3/24 + 1/24\n1/T = 4/24\n1/T = 1/6\nT = 6\n\nAnswer: 6",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "worktogether",
+"q": "Tim rakes up the leaves in 45 minutes, Eva in 36. As a team, how many minutes do they need?",
+"answer": "In short: One pump fills a pool in 45 hours, another in 36 hours. How many hours do both together need?\n\nThe rule is: 1/T = 1/T1 + 1/T2, where T is the time for both pumps together, T1 is the time for the first pump, and T2 is the time for the second pump.\n1/T1 = 1/45\n1/T2 = 1/36\n1/T = 1/45 + 1/36\n1/T = (4/180) + (5/180)\n1/T = 9/180\n1/T = 1/20\nT = 20\n\nAnswer: 20",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "worktogether",
+"q": "One baker decorates the cake in 14 minutes, another one in 35. How many minutes does it take the two of them?",
+"answer": "In short: One pump fills a pool in 14 hours, another in 35 hours. How many hours do both together need?\n\nThe rule is: 1/T = 1/T1 + 1/T2, where T is the time for both pumps together, T1 is the time for the first pump, and T2 is the time for the second pump.\n1/T1 = 1/14\n1/T2 = 1/35\n1/T = 1/14 + 1/35\n1/T = (5/70) + (2/70)\n1/T = 7/70\nT = 70/7\nT = 10\n\nAnswer: 10",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "worktogether",
+"q": "Two lorries carry away the sand. Alone, the first needs 10 days, the second 15. How many days with both?",
+"answer": "In short: One pump fills a pool in 10 hours, another in 15 hours. How many hours do both together need?\n\nThe rule is: 1/T = 1/T1 + 1/T2, where T is the time for both pumps together, T1 is the time for the first pump, and T2 is the time for the second pump.\n1/T1 = 1/10\n1/T2 = 1/15\n1/T = 1/10 + 1/15\n1/T = (3+2)/30\n1/T = 5/30\n1/T = 1/6\nT = 6\n\nAnswer: 6",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "worktogether",
+"q": "Ben sorts the post in 21 minutes and Ida in 28. Now both sort. After how many minutes is everything sorted?",
+"answer": "In short: One pump fills a pool in 21 hours, another in 28 hours. How many hours do both together need?\n\nThe rule is: 1/T = 1/T1 + 1/T2, where T is the time for both pumps together, T1 is the time for the first pump, and T2 is the time for the second pump.\n1/T1 = 1/21\n1/T2 = 1/28\n1/T = 1/21 + 1/28\n1/T = (4/84) + (3/84)\n1/T = 7/84\nT = 84/7\n\nAnswer: 84/7",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "worktogether",
+"q": "Grandpa peels the potatoes in 12 minutes and I need 24. We start at the same moment. How many minutes until we are finished?",
+"answer": "In short: One pump fills a pool in 12 hours, another in 24 hours. How many hours do both together need?\n\nThe rule is: 1/T = 1/T1 + 1/T2, where T is the time for both pumps together, T1 is the time for the first pump, and T2 is the time for the second pump.\n1/T1 = 1/12\n1/T2 = 1/24\n1/T = 1/12 + 1/24\n1/T = 2/24 + 1/24\n1/T = 3/24\n1/T = 1/8\nT = 8\n\nAnswer: 8",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "worktogether",
+"q": "With engine A the ship is dry after 7 hours, with engine B after 42 hours. How many hours with both engines on?",
+"answer": "In short: One pump fills a pool in 7 hours, another in 42 hours. How many hours do both together need?\n\nThe rule is: 1/T = 1/T1 + 1/T2, where T is the time for both pumps together, T1 is the time for the first pump, and T2 is the time for the second pump.\n1/T1 = 1/7\n1/T2 = 1/42\n1/T = 1/7 + 1/42\n1/T = (6/42) + (1/42)\n1/T = 7/42\n1/T = 1/6\nT = 6\n\nAnswer: 6",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "worktogether",
+"q": "Painter one does the house in 5 days, painter two in 20. How many days does the house take if both are there?",
+"answer": "In short: One pump fills a pool in 5 hours, another in 20 hours. How many hours do both together need?\n\nThe rule is: 1/T = 1/T1 + 1/T2, where T is the time for both pumps together, T1 is the time for the first pump, and T2 is the time for the second pump.\n1/T1 = 1/5\n1/T2 = 1/20\n1/T = 1/5 + 1/20\n1/T = 4/20 + 1/20\n1/T = 5/20\n1/T = 1/4\nT = 4\n\nAnswer: 4",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "series",
+"q": "I put 10 coins in a jar today, 15 tomorrow, 20 the day after and so on. On the last day I put in 100. How many coins are in the jar then?",
+"answer": "In short: Add up 10 + 15 + 20 + ... + 100.\n\nThe formula for the sum of an arithmetic series is: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nFirst term a1 = 10.\nLast term an = 100.\nCommon difference d = 5.\nNumber of terms n = (an - a1)/d + 1 = (100 - 10)/5 + 1 = 19.\n\nS = 19/2 * (10 + 100) = 1045.\n\nAnswer: 1045",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "series",
+"q": "What do you get when you sum up 3, 7, 11, 15, all the way to 83?",
+"answer": "In short: Add up 3 + 7 + 11 + ... + 83.\n\nThe formula for the sum of an arithmetic series is: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nFirst term a1 = 3.\nLast term an = 83.\nCommon difference d = 4.\nNumber of terms n = (an - a1)/d + 1 = (83 - 3)/4 + 1 = 21.\n\nS = 21/2 * (3 + 83) = 903.\n\nAnswer: 903",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "series",
+"q": "What is the sum of all even numbers from 12 to 60?",
+"answer": "In short: Add up 12 + 14 + 16 + ... + 60.\n\nThe formula for the sum of an arithmetic series is: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nFirst term a1 = 12.\nLast term an = 60.\nCommon difference d = 2.\nNumber of terms n = (an - a1)/d + 1 = (60 - 12)/2 + 1 = 25.\n\nS = 25/2 * (12 + 60) = 900.\n\nAnswer: 900",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "series",
+"q": "A staircase is built from blocks: 4 blocks in the first step, 8 in the second, 12 in the third, and 60 in the last one. How many blocks is that?",
+"answer": "In short: Add up 4 + 8 + 12 + ... + 60.\n\nThe formula for the sum of an arithmetic series is: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nFirst term a1 = 4.\nLast term an = 60.\nCommon difference d = 4.\nNumber of terms n = (an - a1)/d + 1 = (60 - 4)/4 + 1 = 15.\n\nS = 15/2 * (4 + 60) = 480.\n\nAnswer: 480",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "series",
+"q": "Rows of chairs: 9 in front, then 11, then 13, and 45 at the very back. What is the total number of chairs?",
+"answer": "In short: Add up 9 + 11 + 13 + ... + 45.\n\nThe formula for the sum of an arithmetic series is: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nFirst term a1 = 9.\nLast term an = 45.\nCommon difference d = 2.\nNumber of terms n = (an - a1)/d + 1 = (45 - 9)/2 + 1 = 19.\n\nS = 19/2 * (9 + 45) = 513.\n\nAnswer: 513",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "series",
+"q": "Please calculate 50 + 47 + 44 and so on down to 5.",
+"answer": "In short: Add up 50 + 47 + 44 + ... + 5.\n\nThe formula for the sum of an arithmetic series is: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nFirst term a1 = 50.\nLast term an = 5.\nCommon difference d = 3.\nNumber of terms n = (an - a1)/d + 1 = (5 - 50)/3 + 1 =-14.\n\nS = -14/2 * (50 + 5) =-3855.\n\nAnswer: -3855",
+"right": false
+},
+{
+"set": "everyday",
+"kind": "series",
+"q": "Add every multiple of 6 from 6 up to 120.",
+"answer": "In short: Add up 6 + 12 + 18 + ... + 120.\n\nThe formula for the sum of an arithmetic series is: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nFirst term a1 = 6.\nLast term an = 120.\nCommon difference d = 6.\nNumber of terms n = (an - a1)/d + 1 = (120 - 6)/6 + 1 = 20.\n\nS = 20/2 * (6 + 120) = 1260.\n\nAnswer: 1260",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "series",
+"q": "My plant grows 2 cm in week one, 5 cm in week two, 8 cm in week three and so on, until it grows 32 cm in the last week. How many cm did it grow altogether?",
+"answer": "In short: Add up 2 + 5 + 8 + ... + 32.\n\nThe formula for the sum of an arithmetic series is: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nFirst term a1 = 2.\nLast term an = 32.\nCommon difference d = 3.\nNumber of terms n = (an - a1)/d + 1 = (32 - 2)/3 + 1 = 11.\n\nS = 11/2 * (2 + 32) = 187.\n\nAnswer: 187",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "series",
+"q": "A clock strikes once at one o'clock, twice at two o'clock and so on until twelve times at twelve. How many strokes is that?",
+"answer": "In short: Add up 1 + 2 + 3 + ... + 12.\n\nThe formula for the sum of an arithmetic series is: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nFirst term a1 = 1.\nLast term an = 12.\nCommon difference d = 1.\nNumber of terms n = an - a1 + 1 = 2.\n\nS = 2/2 * (1 + 12) = 13.\n\nAnswer: 13",
+"right": false
+},
+{
+"set": "everyday",
+"kind": "series",
+"q": "How much is 100 + 110 + 120 and so on, ending with 250?",
+"answer": "In short: Add up 100 + 110 + 120 + ... + 250.\n\nThe formula for the sum of an arithmetic series is: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nFirst term a1 = 100.\nLast term an = 250.\nCommon difference d = 10.\nNumber of terms n = (an - a1)/d + 1 = (250 - 100)/10 + 1 = 16.\n\nS = 16/2 * (100 + 250) = 2800.\n\nAnswer: 2800",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "clockangle",
+"q": "It's three o'clock exactly. What angle do the hands make?",
+"answer": "In short: What is the smaller angle between the hands of a clock at 3:00?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 3:00 is 90 degrees.\nMinute hand position is 0 degrees.\nDifference between the two hands is 90 degrees.\n\nAnswer: 90",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "clockangle",
+"q": "Which angle do you see between the hands at twenty to eleven?",
+"answer": "In short: What is the smaller angle between the hands of a clock at 10:40?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 10:00 is 10*30 = 300 degrees.\nHour hand moves 40*0.5 = 20 degrees in 40 minutes.\nHour hand total position is 300 + 20 = 320 degrees.\nMinute hand position is 40*6 = 240 degrees.\nDifference between the hands is 320 - 240 = 80 degrees.\n\nAnswer: 80",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "clockangle",
+"q": "Hands of a clock at 5:10, angle in degrees please.",
+"answer": "In short: What is the smaller angle between the hands of a clock at 5:10?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 5:00 is 5*30 = 150 degrees.\nHour hand moves 10*0.5 = 5 degrees in 10 minutes.\nHour hand total position is 150 + 5 = 155 degrees.\nMinute hand position is 10*6 = 60 degrees.\nDifference between the hands is 155 - 60 = 95 degrees.\n\nAnswer: 95",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "clockangle",
+"q": "The station clock says 11:50. How far apart are the two hands, in degrees?",
+"answer": "In short: What is the smaller angle between the hands of a clock at 11:50?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 11:00 is 11*30 = 330 degrees.\nHour hand moves 50*0.5 = 25 degrees in 50 minutes.\nHour hand total position is 330 + 25 = 355 degrees.\nMinute hand position is 50*6 = 300 degrees.\nDifference between the hands is 355 - 300 = 55 degrees.\n\nAnswer: 55",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "clockangle",
+"q": "What is the angle between the hour hand and the minute hand at half past six?",
+"answer": "In short: What is the smaller angle between the hands of a clock at 6:30?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 6:00 is 180 degrees.\nHour hand moves 30 * 0.5 = 15 degrees in 30 minutes.\nHour hand total position is 180 + 15 = 195 degrees.\nMinute hand position is 30 * 6 = 180 degrees.\nDifference between the hands is 195 - 180 = 15 degrees.\n\nAnswer: 15",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "clockangle",
+"q": "At quarter past four the hands of my clock are close together. What angle is between them?",
+"answer": "In short: What is the smaller angle between the hands of a clock at 4:15?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 4:00 is 4*30 = 120 degrees.\nHour hand moves 15*0.5 = 7.5 degrees in 15 minutes.\nHour hand total position is 120 + 7.5 = 127.5 degrees.\nMinute hand position is 15*6 = 90 degrees.\nDifference between the hands is 127.5 - 90 = 37.5 degrees.\n\nAnswer: 37.5",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "clockangle",
+"q": "Tea time is 4:00. Which angle do the clock hands form then?",
+"answer": "In short: What is the smaller angle between the hands of a clock at 4:00?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 4:00 is 4 * 30 = 120 degrees.\nMinute hand position is 0 degrees.\nDifference between the two hands is 120 - 0 = 120 degrees.\n\nAnswer: 120",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "clockangle",
+"q": "A clock stopped at 8:50. How many degrees are between its hands, measured the short way?",
+"answer": "In short: What is the smaller angle between the hands of a clock at 8:50?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 8:00 is 8*30 = 240 degrees.\nHour hand moves 50*0.5 = 25 degrees in 50 minutes.\nHour hand total position is 240 + 25 = 265 degrees.\nMinute hand position is 50*6 = 300 degrees.\nDifference between hands is 300 - 265 = 35 degrees.\n\nAnswer: 35",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "clockangle",
+"q": "What's the angle of the clock hands at ten to two?",
+"answer": "In short: What is the smaller angle between the hands of a clock at 1:40?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 1:00 is 1*30 = 30 degrees.\nHour hand moves 40*0.5 = 20 degrees in 40 minutes.\nHour hand total position is 30 + 20 = 50 degrees.\nMinute hand position is 40*6 = 240 degrees.\nDifference between the hands is 240 - 50 = 190 degrees.\nSmaller angle is 190 - 360 =-170 degrees, which is 170 degrees.\n\nAnswer: 170",
+"right": false
+},
+{
+"set": "everyday",
+"kind": "clockangle",
+"q": "When my alarm rings at 6:20, what angle do the hands show?",
+"answer": "In short: What is the smaller angle between the hands of a clock at 6:20?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 6:00 is 180 degrees.\nHour hand moves 20 * 0.5 = 10 degrees in 20 minutes.\nHour hand total position is 180 + 10 = 190 degrees.\nMinute hand position is 20 * 6 = 120 degrees.\nDifference between the hands is 190 - 120 = 70 degrees.\n\nAnswer: 70",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "sql",
+"q": "My table is books(id, author, genre, pages). Which query shows the longest book of each genre? Give genre and id.",
+"answer": "SELECT genre, id\nFROM books\nWHERE (genre, pages) IN (\n  SELECT genre, MAX(pages)\n  FROM books\n  GROUP BY genre\n);",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "sql",
+"q": "games(id, team, place, points). I'd like to see all teams that scored more than 1000 points in total, with SQL.",
+"answer": "SELECT team\nFROM games\nGROUP BY team\nHAVING SUM(points) > 1000;",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "sql",
+"q": "At how many different places did each team play? The SQL table is games(id, team, place, points).",
+"answer": "SELECT team, COUNT(DISTINCT place) AS num_places\nFROM games\nGROUP BY team;",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "sql",
+"q": "From books(id, author, genre, pages) give me the authors who wrote exactly three books. SQL please.",
+"answer": "SELECT author\nFROM books\nGROUP BY author\nHAVING COUNT(*) = 3;",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "sql",
+"q": "SQL for the second biggest order in orders(id, customer, city, amount): I only want its id.",
+"answer": "SELECT id\nFROM orders\nORDER BY amount DESC\nLIMIT 1 OFFSET 1;",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "sql",
+"q": "Which cities have no order above 250? Write the SQL for the table orders(id, customer, city, amount).",
+"answer": "SELECT city\nFROM orders\nGROUP BY city\nHAVING MAX(amount) <= 250;",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "sql",
+"q": "Give me the total units for each seller from sales(id, seller, region, units), smallest total first. Which SQL does that?",
+"answer": "SELECT seller, SUM(units) AS total_units\nFROM sales\nGROUP BY seller\nORDER BY total_units ASC;",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "sql",
+"q": "I need the share of every region in all units sold, as a number from 0 to 1. The SQL table is sales(id, seller, region, units).",
+"answer": "SELECT region, SUM(units) * 1.0 / (SELECT SUM(units) FROM sales) AS share\nFROM sales\nGROUP BY region;",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "sql",
+"q": "Show the trips that are longer than the average trip. SQL, table trips(id, driver, town, distance).",
+"answer": "SELECT id, driver, town, distance\nFROM trips\nWHERE distance > (SELECT AVG(distance) FROM trips);",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "sql",
+"q": "Which driver has the most kilometres in total? I have the SQL table trips(id, driver, town, distance).",
+"answer": "SELECT driver\nFROM trips\nGROUP BY driver\nORDER BY SUM(distance) DESC;",
+"right": false
+},
+{
+"set": "everyday",
+"kind": "regex",
+"q": "A postcode here is a capital letter followed by four digits, like K2041. Which regex checks that?",
+"answer": "r\"^[A-Z]\\d{4}$\"",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "regex",
+"q": "I want to find out if a string is a time like 09:45, so two digits, a colon, two digits. Which regex?",
+"answer": "r\"^\\d{2}:\\d{2}$\"",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "regex",
+"q": "Python regex for file names that consist of small letters only and end in .txt?",
+"answer": "r\"^[a-z]+\\.txt$\"",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "regex",
+"q": "Regular expression for a colour like #a3f0c9: a hash sign and six characters from 0-9 or a-f.",
+"answer": "r\"^\\#([0-9a-f]{6})$\"",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "regex",
+"q": "The user name must have 3 to 8 small letters and nothing else. What regex do I use?",
+"answer": "r\"^[a-z]{3,8}$\"",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "regex",
+"q": "Match a number with exactly two decimals, such as 12.50 or 3.99, with a regex.",
+"answer": "r\"^\\d+\\.\\d{2}$\"",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "regex",
+"q": "Which regex fits 'yes' or 'no', followed by an exclamation mark that may be missing?",
+"answer": "r\"^(yes|no)!\\?$\"",
+"right": false
+},
+{
+"set": "everyday",
+"kind": "regex",
+"q": "Car plates look like this: two or three capital letters, a space, then one to four digits. Regex please.",
+"answer": "r\"^[A-Z]{2,3} [0-9]{1,4}$\"",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "regex",
+"q": "Regex for words that begin with a capital letter and go on with small letters only, at least one of them.",
+"answer": "r\"^[A-Z][a-z]+$\"",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "regex",
+"q": "I need a regex check for order numbers: the letters ORD, a hyphen, then at least five digits.",
+"answer": "r\"^(ORD)-\\d{5,}$\"",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "cron",
+"q": "Every hour at quarter past, please, as a cron line.",
+"answer": "15 * * * *",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "cron",
+"q": "What is the crontab entry for midnight on Sundays?",
+"answer": "0 0 * * 0",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "cron",
+"q": "The newsletter goes out on the 15th of each month at 9 in the morning. Cron expression?",
+"answer": "15 9 * * *",
+"right": false
+},
+{
+"set": "everyday",
+"kind": "cron",
+"q": "Make a cron schedule for every two hours on the hour.",
+"answer": "*/2 * * * *",
+"right": false
+},
+{
+"set": "everyday",
+"kind": "cron",
+"q": "Water the garden at 6:30 on Monday, Wednesday and Friday. How do I write this in cron?",
+"answer": "30 6 * * 1,3,5",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "cron",
+"q": "What cron line runs my job every quarter of an hour?",
+"answer": "*/15 * * * *",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "cron",
+"q": "Close the shop system at 20:45 from Monday to Saturday. Which crontab fields are that?",
+"answer": "45 20 * * 1-6",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "cron",
+"q": "Run something once a year, on 24 December at 18:00. What is the cron expression?",
+"answer": "0 18 24 12 *",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "cron",
+"q": "Between 9 and 17 o'clock, every half hour, on working days: how does cron want it?",
+"answer": "*/30 9-17 * * 1-5",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "cron",
+"q": "At five to midnight every day, what do I write in the crontab?",
+"answer": "55 23 * * *",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "strftime",
+"q": "I want '05. January' from a datetime in Python. Which format string?",
+"answer": "d.strftime(\"%B %Y\")",
+"right": false
+},
+{
+"set": "everyday",
+"kind": "strftime",
+"q": "Log lines should start with [2026-01-05 14:05:00]. Which strftime format, brackets included?",
+"answer": "d.strftime(\"[%Y-%m-%d %H:%M:%S]\")",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "strftime",
+"q": "Only hour and minute on a 12-hour clock with AM or PM, like 02:05 PM: what goes into strftime?",
+"answer": "d.strftime(\"%I:%M %p\")",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "strftime",
+"q": "How can I print a date as 05-Jan-26 in Python with strftime?",
+"answer": "d.strftime(\"%d-%b-%y\")",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "strftime",
+"q": "My invoices carry a code of year and month like 202601. Which strftime format is that?",
+"answer": "d.strftime(\"%Y%m\")",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "strftime",
+"q": "I want to write 'Mon, 14h05' with strftime. How?",
+"answer": "d.strftime(\"%a, %Hh%M\")",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "strftime",
+"q": "American date 01/05/2026 for the fifth of January: which strftime format string?",
+"answer": "d.strftime(\"%m/%d/%Y\")",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "strftime",
+"q": "Give me the strftime pattern for 'Monday the 05'.",
+"answer": "d.strftime(\"%A the %m\")",
+"right": false
+},
+{
+"set": "everyday",
+"kind": "strftime",
+"q": "Which strftime format gives the time with seconds and nothing more, such as 14:05:00?",
+"answer": "d.strftime(\"%H:%M:%S\")",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "strftime",
+"q": "One folder per day, 2026/01/05. What do I hand to strftime?",
+"answer": "d.strftime(\"%Y/%m/%d\")",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "expression",
+"q": "words is a list of strings. How many of them have more than five letters? One Python expression, please.",
+"answer": "len([word for word in words if len(word) > 5])",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "expression",
+"q": "nums is a list of whole numbers. Give one Python expression for the sorted list without duplicates.",
+"answer": "sorted(set(nums))",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "expression",
+"q": "Python one-liner: every word of the list words written backwards, as a list.",
+"answer": "[word[::-1] for word in words]",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "expression",
+"q": "d maps names to points. In one Python expression, who has less than 5 points? I want a list of names.",
+"answer": "[name for name, points in d.items() if points < 5]",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "expression",
+"q": "How do I add up the values of the dictionary d in one Python expression?",
+"answer": "sum(d.values())",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "expression",
+"q": "Is there any number above 15 in the list nums? One Python expression that gives True or False.",
+"answer": "any(num > 15 for num in nums)",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "expression",
+"q": "Turn the dictionary d around in one Python expression, so that values become keys.",
+"answer": "{v: k for k, v in d.items()}",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "expression",
+"q": "Join all words of the list words with a hyphen, in one Python expression.",
+"answer": "'-'.join(words)",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "expression",
+"q": "What single Python expression gives me the three biggest numbers of nums, biggest first?",
+"answer": "sorted(nums, reverse=True)[:3]",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "expression",
+"q": "One Python expression that counts how often the number 7 is in the list nums.",
+"answer": "nums.count(7)",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "pandas",
+"q": "df has team and points. Which pandas expression gives the total points per team?",
+"answer": "df.groupby('team')['points'].sum()",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "pandas",
+"q": "I only want the rows of df where the price is over 50. How, in pandas?",
+"answer": "df[df['price'] > 50]",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "pandas",
+"q": "How many rows does each city have in df? One pandas expression.",
+"answer": "df['city'].value_counts()",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "pandas",
+"q": "What is the average age per department in df (pandas, columns department and age)?",
+"answer": "df.groupby('department')['age'].mean()",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "pandas",
+"q": "Give me the name of the product with the highest total revenue in pandas. df has product and revenue.",
+"answer": "df.groupby('product')['revenue'].sum().idxmax()",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "pandas",
+"q": "From df, please the row with the smallest weight for every farmer (pandas, columns farmer and weight).",
+"answer": "df.loc[df.groupby('farmer')['weight'].idxmin()]",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "pandas",
+"q": "Which share of all sales comes from each shop? df has shop and sales; in pandas, the shares should add up to 1.",
+"answer": "df.groupby('shop')['sales'].sum() / df['sales'].sum()",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "pandas",
+"q": "pandas: I need the three cheapest rows of df, judged by price.",
+"answer": "df.nsmallest(3, 'price')",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "pandas",
+"q": "How do I keep only the customers with at least 5 rows in df, with pandas?",
+"answer": "df[df['customer_id'].map(df['customer_id'].value_counts()) >= 5]",
+"right": false
+},
+{
+"set": "everyday",
+"kind": "pandas",
+"q": "For each school the gap between the best and the worst score in df (pandas, columns school and score).",
+"answer": "df.groupby('school')['score'].max() - df.groupby('school')['score'].min()",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "lastletters",
+"q": "Say the last letter of each of these words one after another: piano, chair, window, milk.",
+"answer": "In short: Take the last letter of each word in 'piano chair window milk' and join them.\n\npiano: p, i, a, n, o -> o\nchair: c, h, a, i, r -> r\nwindow: w, i, n, d, o, w -> w\nmilk: m, i, l, k -> k\nTogether: o-r-w-k\n\nAnswer: orwk",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "lastletters",
+"q": "I hide a code in the endings of 'blue cat piano frog'. Last letters only, what is it?",
+"answer": "In short: Take the last letter of each word in 'blue cat piano frog' and join them.\n\nblue: b, l, u, e -> e\ncat: c, a, t -> t\npiano: p, i, a, n, o -> o\nfrog: f, r, o, g -> g\nTogether: e-t-o-g\n\nAnswer: etog",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "lastletters",
+"q": "Take 'rain forest animal world', keep only the final letter of every word and write them together.",
+"answer": "In short: Take 'rain forest animal world' and join the last letter of each word in 'rain forest animal world' in short: rain: r, a, i, n -> n, forest: f, o, r, e, s, t -> t, animal: a, n, i, m, a, l -> l, world: w, o, r, l, d -> d. Together: n-t-l-d.\n\nAnswer: ntlld",
+"right": false
+},
+{
+"set": "everyday",
+"kind": "lastletters",
+"q": "What do you read if you look only at the last letters of Anna, Peter, Paul, Maria and Robert?",
+"answer": "In short: Take the last letter of each word in 'Anna Peter Paul Maria Robert' and join them.\n\nAnna: A, n, n, a -> a\nPeter: P, e, t, e, r -> r\nPaul: P, a, u, l -> l\nMaria: M, a, r, i, a -> a\nRobert: R, o, b, e, r -> r\nTogether: a-r-l-a-r\n\nAnswer: arlar",
+"right": false
+},
+{
+"set": "everyday",
+"kind": "lastletters",
+"q": "A game: for 'soft warm bread' you would write 'tmd'. What do you write for 'cold fresh orange juice'?",
+"answer": "In short: Take the first letter of each word in 'cold fresh orange juice' and join them.\n\ncold: c, o, l, d -> d\nfresh: f, r, e, s, h -> h\norange: o, r, a, n, g, e -> e\njuice: j, u, i, c, e -> c\nTogether: d-h-e-c\n\nAnswer: dhec",
+"right": false
+},
+{
+"set": "everyday",
+"kind": "lastletters",
+"q": "Put the closing letters of lamp, table, door and mirror into one word.",
+"answer": "In short: Take the last letter of each word in 'lamp table door mirror' and join them.\n\nlamp: l, a, m, p -> p\ntable: t, a, b, l, e -> e\ndoor: d, o, o, r -> r\nmirror: m, i, r, r, o, r -> r\nTogether: p-e-r-r\n\nAnswer: perr",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "lastletters",
+"q": "Every word gives its last letter: 'never eat yellow snow'. What is the result?",
+"answer": "In short: Take the last letter of each word in 'never eat yellow snow' and join them.\n\nnever: n, e, v, e, r -> r\neat: e, a, t -> t\nyellow: y, e, l, l, o, w -> w\nsnow: s, n, o, w -> w\nTogether: r-t-w-w\n\nAnswer: rtww",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "lastletters",
+"q": "Build a short code from the last letters of the words in 'big brown dogs jump high'.",
+"answer": "In short: Take the last letter of each word in 'big brown dogs jump high' and join them.\n\nbig: b, i, g -> g\nbrown: b, r, o, w, n -> n\ndogs: d, o, g, s -> s\njump: j, u, m, p -> p\nhigh: h, i, g, h -> h\nTogether: g-n-s-p-h\n\nAnswer: gnsph",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "lastletters",
+"q": "The last letter of each word, joined: 'open the small green gate'.",
+"answer": "In short: Take the last letter of each word in 'open the small green gate' and join them.\n\nopen: o, p, e, n -> n\nthe: t, h, e -> e\nsmall: s, m, a, l -> l\ngreen: g, r, e, e, n -> n\ngate: g, a, t, e -> e\nTogether: n-e-l-n-e-e\n\nAnswer: nelnee",
+"right": false
+},
+{
+"set": "everyday",
+"kind": "lastletters",
+"q": "From the words kitchen, garden, roof, cellar and attic I take the last letters. What comes out?",
+"answer": "In short: Take the last letter of each word in 'kitchen garden roof cellar attic' and join them.\n\nkitchen: k, i, t, c, h, e, n -> n\ngarden: g, a, r, d, e, n -> n\nroof: r, o, o, f -> f\ncellar: c, e, l, l, a, r -> r\nattic: a, t, t, i, c -> c\nTogether: n-n-f-r-c\n\nAnswer: nnfrc",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "countletter",
+"q": "How many a's does 'abracadabra' have?",
+"answer": "In short: How many times does the letter 'a' occur in 'abracadabra'?\n\nLetter by letter: a (1), b, r, a (2), c, a (3), d, a (4), b, r, a (5).\n\nAnswer: 5",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "countletter",
+"q": "Count the o in 'chocolate'.",
+"answer": "In short: How many times does the letter 'o' occur in 'chocolate'?\n\nLetter by letter: c, h, o (1), c, o (2), l, a, t, e.\n\nAnswer: 2",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "countletter",
+"q": "In 'tennessee', how often does an e come?",
+"answer": "In short: How many times does the letter 'e' occur in 'tennessee'?\n\nLetter by letter: t, e (1), n, n, e (2), s, s, e (3), e (4).\n\nAnswer: 4",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "countletter",
+"q": "The word 'bookkeeper': how many e are in it?",
+"answer": "In short: How many times does the letter 'e' occur in 'bookkeeper'?\n\nLetter by letter: b, o, o, k, k, e (1), e (2), p, e (3), e (4), r.\n\nAnswer: 3",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "countletter",
+"q": "How many times do I write an i when I write 'invisibility'?",
+"answer": "In short: How many times does the letter 'i' occur in 'invisibility'?\n\nLetter by letter: i (1), n, v, i (2), s, i (3), b, i (4), l, i (5), i (6), t, y.\n\nAnswer: 5",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "countletter",
+"q": "Tell me the number of t's in 'attentive'.",
+"answer": "In short: How many times does the letter 't' occur in 'attentive'?\n\nLetter by letter: a, t (1), t (2), e, n, t (3), i, v, e.\n\nAnswer: 3",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "countletter",
+"q": "'committee' has how many m's?",
+"answer": "In short: How many times does the letter 'm' occur in 'committee'?\n\nLetter by letter: c, o, m (1), m (2), i, t, t, e, e.\n\nAnswer: 2",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "countletter",
+"q": "How often do you see an n in 'international'?",
+"answer": "In short: How many times does the letter 'n' occur in 'international'?\n\nLetter by letter: i, n (1), t, e, r, n (2), a, t, i, o, n (3).\n\nAnswer: 3",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "countletter",
+"q": "What is the number of s's in 'possession'?",
+"answer": "In short: How many times does the letter 's' occur in 'possession'?\n\nLetter by letter: p, o, s (1), s (2), e, s (3), s (4), i, o, n.\n\nAnswer: 3",
+"right": false
+},
+{
+"set": "everyday",
+"kind": "countletter",
+"q": "My son writes the word 'lollipop'. How many l's does it need?",
+"answer": "In short: How many times does the letter 'l' occur in 'lollipop'?\n\nLetter by letter: l (1), o, p, p, l (2), i, c, k.\n\nAnswer: 2",
+"right": false
+},
+{
+"set": "everyday",
+"kind": "swaps",
+"q": "Kai wears the hat, Mona the scarf and Ravi the gloves. Kai and Ravi swap, then Mona and Kai swap. Who wears the gloves now?",
+"answer": "The rule is to track the swaps of items between people.\n\nKai has the hat, Mona has the scarf, Ravi has the gloves.\nKai and Ravi swap: Kai has the gloves, Mona has the scarf, Ravi has the hat.\nMona and Kai swap: Kai has the scarf, Mona has the gloves, Ravi has the hat.\n\nAnswer: Mona",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "swaps",
+"q": "Seat change: Ada sits by the door, Ben by the window, Cem by the stove. Ben and Cem change seats, then Ada and Ben. Where does Ben sit now: door, window or stove?",
+"answer": "The rule is to track the swaps of seats between people.\n\nAda has the door, Ben has the window, Cem has the stove.\nBen and Cem swap: Ada has the door, Ben has the stove, Cem has the window.\nAda and Ben swap: Ada has the stove, Ben has the door, Cem has the window.\n\nAnswer: door",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "swaps",
+"q": "Lena has an apple, Milo a pear, Nora a plum. First Lena and Milo swap, after that Lena and Nora. What does Lena have?",
+"answer": "The rule is to track the swaps of items between people.\n\nLena has an apple, Milo has a pear, Nora has a plum.\nLena and Milo swap: Lena has a pear, Milo has an apple, Nora has a plum.\nLena and Nora swap: Lena has a plum, Milo has an apple, Nora has a pear.\n\nAnswer: plum",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "swaps",
+"q": "Dad drives the van, mum the bus and Tina the tractor. Mum and Tina swap, then dad and mum swap. What does dad drive in the end?",
+"answer": "The rule is to track the swaps of items between people.\n\nDad has the van, Mum has the bus, Tina has the tractor.\nMum and Tina swap: Dad has the van, Mum has the tractor, Tina has the bus.\nDad and Mum swap: Dad has the tractor, Mum has the van, Tina has the bus.\n\nAnswer: tractor",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "swaps",
+"q": "Ole holds the drum, Pam the flute and Quin the horn. Pam trades with Quin, and then Ole trades with Pam. Who holds the drum at the end?",
+"answer": "The rule is to track the swaps of items between people.\n\nOle has the drum, Pam has the flute, Quin has the horn.\nPam and Quin swap: Ole has the drum, Pam has the horn, Quin has the flute.\nOle and Pam swap: Ole has the horn, Pam has the drum, Quin has the flute.\n\nAnswer: Ole",
+"right": false
+},
+{
+"set": "everyday",
+"kind": "swaps",
+"q": "Uma gets red, Vic gets green, Will gets yellow. Uma and Vic swap colours, then Vic and Will swap. Which colour does Will have now?",
+"answer": "The rule is to track the swaps of colors between people.\n\nUma has red, Vic has green, Will has yellow.\nUma and Vic swap: Uma has green, Vic has red, Will has yellow.\nVic and Will swap: Uma has green, Vic has yellow, Will has red.\n\nAnswer: red",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "swaps",
+"q": "Sara has the tent, Theo the rope and Uli the lamp. Sara and Uli swap, then Theo and Uli swap. Who carries the tent now?",
+"answer": "The rule is to track the swaps of items between people.\n\nSara has the tent, Theo has the rope, Uli has the lamp.\nSara and Uli swap: Sara has the lamp, Theo has the rope, Uli has the tent.\nTheo and Uli swap: Sara has the lamp, Theo has the tent, Uli has the rope.\n\nAnswer: Theo",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "swaps",
+"q": "Three dogs: Rex has the bone, Fido the stick, Bella the ball. Rex and Bella swap, then Fido and Rex swap. What does Fido have?",
+"answer": "The rule is to track the swaps of items between dogs.\n\nRex has the bone, Fido has the stick, Bella has the ball.\nRex and Bella swap: Rex has the ball, Fido has the stick, Bella has the bone.\nFido and Rex swap: Rex has the stick, Fido has the ball, Bella has the bone.\n\nAnswer: ball",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "swaps",
+"q": "Jim reads the map, Kate the letter and Leo the comic. Jim and Kate swap, then Kate and Leo swap. What does Kate read now?",
+"answer": "The rule is to track the swaps of items between people.\n\nJim has the map, Kate has the letter, Leo has the comic.\nJim and Kate swap: Jim has the letter, Kate has the map, Leo has the comic.\nKate and Leo swap: Jim has the letter, Kate has the comic, Leo has the map.\n\nAnswer: comic",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "swaps",
+"q": "Gina has tea, Hugo has juice, Ivy has milk. Hugo and Ivy switch, then Gina and Hugo switch. What does Gina drink?",
+"answer": "The rule is to track the swaps of items between people.\n\nGina has tea, Hugo has juice, Ivy has milk.\nHugo and Ivy swap: Gina has tea, Hugo has milk, Ivy has juice.\nGina and Hugo swap: Gina has milk, Hugo has tea, Ivy has juice.\n\nAnswer: milk",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "roman",
+"q": "The film is from 1994. Write the year the way the Romans did.",
+"answer": "In short: What is 1994 in Roman numerals?\n\nThe answer is: MCMXCIV",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "roman",
+"q": "King Louis number 14: which Roman number stands behind his name?",
+"answer": "In short: What is 14 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n14 = 10 + 4.\n10 = X.\n4 = IV.\nTogether: X-IV\n\nAnswer: XIV",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "roman",
+"q": "Event number 59, in Roman style?",
+"answer": "In short: What is 59 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n59 = 50 + 9.\n50 = L.\n9 = IX.\nTogether: L-IX\n\nAnswer: LIX",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "roman",
+"q": "The clock maker needs 12 in Roman letters.",
+"answer": "In short: What is 12 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n12 = 10 + 2.\n10 = X.\n2 = II.\nTogether: X-II\n\nAnswer: XII",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "roman",
+"q": "Turn 2548 into a Roman number.",
+"answer": "In short: What is 2548 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n2548 = 2000 + 500 + 40 + 8.\n2000 = MM.\n500 = D.\n40 = XL.\n8 = VIII.\nTogether: MM-D-XL-VIII\n\nAnswer: MMDXLVIII",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "roman",
+"q": "How did the Romans write 666?",
+"answer": "In short: What is 666 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n666 = 600 + 60 + 6.\n600 = DC.\n60 = LX.\n6 = VI.\nTogether: DC-LX-VI\n\nAnswer: DCLXVI",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "roman",
+"q": "On the old gate I want to carve 1810 in Roman style. What do I carve?",
+"answer": "In short: What is 1810 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n1810 = 1000 + 800 + 10.\n1000 = M.\n800 = DCC.\n10 = X.\nTogether: M-DCC-X\n\nAnswer: MDCCX",
+"right": false
+},
+{
+"set": "everyday",
+"kind": "roman",
+"q": "999 as the Romans wrote it?",
+"answer": "In short: What is 999 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n999 = 900 + 90 + 9.\n900 = CM.\n90 = XC.\n9 = IX.\nTogether: CM-XC-IX\n\nAnswer: CMXCIX",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "roman",
+"q": "Page 47 of the foreword has a Roman page number. Which one?",
+"answer": "In short: What is 47 in Roman numerals?\n\nAnswer: XLVII",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "roman",
+"q": "Please give the Roman form of 3401.",
+"answer": "In short: What is 3401 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n3401 = 3000 + 400 + 1.\n3000 = MMM.\n400 = CD.\n1 = I.\nTogether: MMM-CD-I\n\nAnswer: MMMCDI",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "shift",
+"q": "Each letter of 'tree' goes two letters further in the alphabet. What is the new word?",
+"answer": "In short: Move every letter of 'tree' forward by 2 places in the alphabet (z is followed by a).\n\nt: u 1, v 2 -> v\nr: s 1, t 2 -> t\ne: f 1, g 2 -> g\ne: f 1, g 2 -> g\nTogether: v-t-g-g\n\nAnswer: vtgg",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "shift",
+"q": "Make a secret out of 'milk': a turns into b, b into c and so on.",
+"answer": "In short: Move every letter of 'milk' forward by 1 places in the alphabet (z is followed by a).\n\nm: n 1 -> n\ni: j 1 -> j\nl: m 1 -> m\nk: l 1 -> l\nTogether: n-j-m-l\n\nAnswer: njml",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "shift",
+"q": "Caesar code with step 4 for the word 'gold'?",
+"answer": "In short: Move every letter of 'gold' forward by 4 places in the alphabet (z is followed by a).\n\ng: h 1, i 2, j 3, k 4 -> k\no: p 1, q 2, r 3, s 4 -> s\nl: m 1, n 2, o 3, p 4 -> p\nd: e 1, f 2, g 3, h 4 -> h\nTogether: k-s-p-h\n\nAnswer: ksph",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "shift",
+"q": "Replace every letter in 'zebra' by the one after it; after z comes a again.",
+"answer": "In short: Move every letter of 'zebra' forward by 1 places in the alphabet (z is followed by a).\n\nz: a 1 -> a\ne: f 1 -> f\nb: c 1 -> c\nr: s 1 -> s\na: b 1 -> b\nTogether: a-f-c-s-b\n\nAnswer: afcsb",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "shift",
+"q": "If I push all letters of 'night' three places forward in the alphabet, what do I read?",
+"answer": "In short: Move every letter of 'night' forward by 3 places in the alphabet (z is followed by a).\n\nn: o 1, p 2, q 3 -> q\ni: j 1, k 2, l 3 -> l\ng: h 1, i 2, j 3 -> j\nh: i 1, j 2, k 3 -> k\nt: u 1, v 2, w 3 -> w\nTogether: q-l-j-k-w\n\nAnswer: qljkw",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "shift",
+"q": "Encrypt 'table' so that a becomes f, b becomes g and so on.",
+"answer": "In short: Move every letter of 'table' forward by 5 places in the alphabet (z is followed by a).\n\nt: u 1, v 2, w 3, x 4, y 5 -> y\na: b 1, c 2, d 3, e 4, f 5 -> f\nb: c 1, d 2, e 3, f 4, g 5 -> g\nl: m 1, n 2, o 3, p 4, q 5 -> q\ne: f 1, g 2, h 3, i 4, j 5 -> j\nTogether: y-f-g-q-j\n\nAnswer: yfgqj",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "shift",
+"q": "In my secret language a is written as d, b as e and so on. How do I write 'bird'?",
+"answer": "In short: Move every letter of 'bird' forward by 3 places in the alphabet (z is followed by a).\n\nb: c 1, d 2, e 3 -> e\ni: j 1, k 2, l 3 -> l\nr: s 1, t 2, u 3 -> u\nd: e 1, f 2, g 3 -> g\nTogether: e-l-l-g\n\nAnswer: ellg",
+"right": false
+},
+{
+"set": "everyday",
+"kind": "shift",
+"q": "Shift the letters of 'water' by two.",
+"answer": "In short: Move every letter of 'water' forward by 2 places in the alphabet (z is followed by a).\n\nw: x 1, y 2 -> y\na: b 1, c 2 -> c\nt: u 1, v 2 -> v\ne: f 1, g 2 -> g\nr: s 1, t 2 -> t\nTogether: y-c-v-g-t\n\nAnswer: ycvgt",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "shift",
+"q": "What is 'code' when each letter moves four steps on in the alphabet?",
+"answer": "In short: Move every letter of 'code' forward by 4 places in the alphabet (z is followed by a).\n\nc: d 1, e 2, f 3, g 4 -> g\no: p 1, q 2, r 3, s 4 -> s\nd: e 1, f 2, g 3, h 4 -> h\ne: f 1, g 2, h 3, i 4 -> i\nTogether: g-s-h-i\n\nAnswer: gshi",
+"right": true
+},
+{
+"set": "everyday",
+"kind": "shift",
+"q": "Write 'apple' with every letter replaced by its right-hand neighbour in the alphabet.",
+"answer": "In short: Move every letter of 'apple' forward by 1 places in the alphabet (z is followed by a).\n\na: b 1 -> b\np: q 1 -> q\np: q 1 -> q\nl: m 1 -> m\ne: f 1 -> f\nTogether: b-q-q-m-f\n\nAnswer: bqqmf",
+"right": true
+},
+{
+"set": "free",
+"kind": "remainder",
+"q": "If 9178 apples are packed into boxes of 23, how many apples are left over?",
+"answer": "In short: What is the remainder when 9178 is divided by 23?\n\nThe rule is to perform division and find the remainder.\n\n9178 ÷ 23 = 399.\n399 * 23 = 9177.\n9178 - 9177 = 1.\n\nAnswer: 1",
+"right": true
+},
+{
+"set": "free",
+"kind": "remainder",
+"q": "I have 1537 photos and every album page holds 12. How many photos end up on the last page that is not full?",
+"answer": "In short: What is the remainder when 1537 is divided by 12?\n\nThe rule is to perform division and find the remainder.\n\n1537 ÷ 12 = 128.\n128 * 12 = 1536.\n1537 - 1536 = 1.\n\nAnswer: 1",
+"right": true
+},
+{
+"set": "free",
+"kind": "remainder",
+"q": "What do you get for 4021 modulo 17?",
+"answer": "In short: What is the remainder when 4021 is divided by 17?\n\nThe rule is to perform division and find the remainder.\n\n4021 ÷ 17 = 236.\n236 * 17 = 4012.\n4021 - 4012 = 9.\n\nAnswer: 9",
+"right": true
+},
+{
+"set": "free",
+"kind": "worktogether",
+"q": "Two pipes fill a tank in 12 and 20 minutes. How many minutes do they need together?",
+"answer": "In short: One pump fills a pool in 12 hours, another in 20 hours. How many hours do both together need?\n\nThe rule is: 1/T = 1/T1 + 1/T2, where T is the time for both pumps together, T1 is the time for the first pump, and T2 is the time for the second pump.\n1/T1 = 1/12\n1/T2 = 1/20\n1/T = 1/12 + 1/20\n1/T = (5+3)/60\n1/T = 8/60\n1/T = 2/15\nT = 15/2\n\nAnswer: 15/2",
+"right": true
+},
+{
+"set": "free",
+"kind": "worktogether",
+"q": "My brother mows the lawn in 3 hours, I need 5. How long does it take if we both mow at the same time?",
+"answer": "In short: One pump fills a pool in 3 hours, another in 5 hours. How many hours do both together need?\n\nThe rule is: 1/T = 1/T1 + 1/T2, where T is the time for both pumps together, T1 is the time for the first pump, and T2 is the time for the second pump.\n1/T1 = 1/3\n1/T2 = 1/5\n1/T = 1/3 + 1/5\n1/T = (5+3)/15\n1/T = 8/15\nT = 15/8\n\nAnswer: 15/8",
+"right": true
+},
+{
+"set": "free",
+"kind": "worktogether",
+"q": "A copier prints the job in 40 minutes, the newer one in 24. Both start together. When is the job done?",
+"answer": "In short: One pump fills a pool in 40 hours, another in 24 hours. How many hours do both together need?\n\nThe rule is: 1/T = 1/T1 + 1/T2, where T is the time for both pumps together, T1 is the time for the first pump, and T2 is the time for the second pump.\n1/T1 = 1/40\n1/T2 = 1/24\n1/T = 1/40 + 1/24\n1/T = (3+5)/120\n1/T = 8/120\n1/T = 1/15\nT = 15\n\nAnswer: 15",
+"right": true
+},
+{
+"set": "free",
+"kind": "series",
+"q": "Someone saves 5 euros in the first week, 8 in the second, 11 in the third and so on, up to 92 euros. How much is saved in total?",
+"answer": "In short: Add up 5 + 8 + 11 + ... + 92.\n\nThe formula for the sum of an arithmetic series is: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nFirst term a1 = 5.\nLast term an = 92.\nCommon difference d = 3.\nNumber of terms n = (an - a1)/d + 1 = (92 - 5)/3 + 1 = 30.\n\nS = 30/2 * (5 + 92) = 1455.\n\nAnswer: 1455",
+"right": true
+},
+{
+"set": "free",
+"kind": "series",
+"q": "Please add all numbers in the row 7, 13, 19 and so on until 151.",
+"answer": "In short: Add up 7 + 13 + 19 + ... + 151.\n\nThe formula for the sum of an arithmetic series is: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nFirst term a1 = 7.\nLast term an = 151.\nCommon difference d = 6.\nNumber of terms n = (an - a1)/d + 1 = (151 - 7)/6 + 1 = 25.\n\nS = 25/2 * (7 + 151) = 1975.\n\nAnswer: 1975",
+"right": true
+},
+{
+"set": "free",
+"kind": "series",
+"q": "A theatre has 20 seats in the first row, 24 in the second, 28 in the third, and the last row has 96. How many seats are there altogether?",
+"answer": "In short: Add up 20 + 24 + 28 + ... + 96.\n\nThe formula for the sum of an arithmetic series is: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nFirst term a1 = 20.\nLast term an = 96.\nCommon difference d = 4.\nNumber of terms n = (an - a1)/d + 1 = (96 - 20)/4 + 1 = 20.\n\nS = 20/2 * (20 + 96) = 1160.\n\nAnswer: 1160",
+"right": true
+},
+{
+"set": "free",
+"kind": "clockangle",
+"q": "My watch shows 4:40. What is the angle between its two hands?",
+"answer": "In short: What is the smaller angle between the hands of a clock at 4:40?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 4:00 is 4*30 = 120 degrees.\nHour hand moves 40*0.5 = 20 degrees in 40 minutes.\nHour hand total position is 120 + 20 = 140 degrees.\nMinute hand position is 40*6 = 240 degrees.\nDifference between the hands is 240 - 140 = 100 degrees.\n\nAnswer: 100",
+"right": true
+},
+{
+"set": "free",
+"kind": "clockangle",
+"q": "How big is the angle between the big and the small hand when it is twenty past eight?",
+"answer": "In short: What is the smaller angle between the hands of a clock at 8:20?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 8:00 is 8*30 = 240 degrees.\nHour hand moves 20*0.5 = 10 degrees in 20 minutes.\nHour hand total position is 240 + 10 = 250 degrees.\nMinute hand position is 20*6 = 120 degrees.\nDifference between the hands is 250 - 120 = 130 degrees.\n\nAnswer: 130",
+"right": true
+},
+{
+"set": "free",
+"kind": "clockangle",
+"q": "Work out the degrees between the hands of a clock at half past two.",
+"answer": "In short: What is the smaller angle between the hands of a clock at 2:30?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 2:00 is 2*30 = 60 degrees.\nHour hand moves 30*0.5 = 15 degrees in 30 minutes.\nHour hand total position is 60 + 15 = 75 degrees.\nMinute hand position is 30*6 = 180 degrees.\nDifference between the hands is 180 - 75 = 105 degrees.\n\nAnswer: 105",
+"right": true
+},
+{
+"set": "free",
+"kind": "sql",
+"q": "I have a table trips with driver, town and distance. How do I get the three towns with the highest average distance in SQL?",
+"answer": "SELECT town\nFROM trips\nGROUP BY town\nORDER BY AVG(distance) DESC\nLIMIT 3;",
+"right": true
+},
+{
+"set": "free",
+"kind": "sql",
+"q": "Write a query for the table sales(id, seller, region, units) that lists the sellers who sold in more than two different regions.",
+"answer": "SELECT seller\nFROM sales\nGROUP BY seller\nHAVING COUNT(DISTINCT region) > 2;",
+"right": true
+},
+{
+"set": "free",
+"kind": "sql",
+"q": "In SQL, show for every customer the order with the biggest amount from the table orders(id, customer, amount).",
+"answer": "SELECT customer, MAX(amount) AS max_amount\nFROM orders\nGROUP BY customer;",
+"right": true
+},
+{
+"set": "free",
+"kind": "regex",
+"q": "I need a regex that only accepts two capital letters, then a dash, then four digits.",
+"answer": "r\"^[A-Z]{2}-\\d{4}$\"",
+"right": true
+},
+{
+"set": "free",
+"kind": "regex",
+"q": "How do I match strings like ab12# with a regular expression: small letters, two digits and a hash sign at the end?",
+"answer": "r\"^[a-z]{2}\\d+#$\"",
+"right": false
+},
+{
+"set": "free",
+"kind": "regex",
+"q": "Which pattern for Python's re module fits a text made of a dot, three digits and one capital letter?",
+"answer": "r\"^\\.[0-9]{3}[A-Z]$\"",
+"right": true
+},
+{
+"set": "free",
+"kind": "cron",
+"q": "My backup script should run every night at ten past three. What do I put into the crontab?",
+"answer": "15 3 * * *",
+"right": false
+},
+{
+"set": "free",
+"kind": "cron",
+"q": "How do I tell cron to start something every 20 minutes between 8 and 18 o'clock from Monday to Friday?",
+"answer": "*/20 8-18 * * 1-5",
+"right": true
+},
+{
+"set": "free",
+"kind": "cron",
+"q": "Crontab entry for 7:45 in the morning on Tuesdays and Fridays, please.",
+"answer": "45 7 * * 2,4",
+"right": false
+},
+{
+"set": "free",
+"kind": "strftime",
+"q": "In Python I want to print a date like 'Mon 05 Jan 2026'. Which format do I give to strftime?",
+"answer": "d.strftime(\"%a %d %b %Y\")",
+"right": true
+},
+{
+"set": "free",
+"kind": "strftime",
+"q": "How can I format a datetime in Python so that it looks like 14:05 on 03/12/25?",
+"answer": "d.strftime(\"%H:%M on %m/%d/%y\")",
+"right": true
+},
+{
+"set": "free",
+"kind": "strftime",
+"q": "What strftime pattern turns a date into 2025_07_31?",
+"answer": "d.strftime(\"%Y_%m_%d\")",
+"right": true
+},
+{
+"set": "free",
+"kind": "expression",
+"q": "Python one-liner: from the list words, give me all words that start with a vowel, in capital letters.",
+"answer": "[word for word in words if word[0].lower() in 'aeiou']",
+"right": false
+},
+{
+"set": "free",
+"kind": "expression",
+"q": "I have a dictionary d with numbers as values. How do I get the key with the largest value in one line of Python?",
+"answer": "max(d, key=d.get)",
+"right": true
+},
+{
+"set": "free",
+"kind": "expression",
+"q": "Give one Python expression that adds up all odd numbers in the list nums.",
+"answer": "sum(num for num in nums if num % 2 != 0)",
+"right": true
+},
+{
+"set": "free",
+"kind": "pandas",
+"q": "With pandas, how do I get the mean score for each school from df?",
+"answer": "df.groupby('school')['score'].mean()",
+"right": true
+},
+{
+"set": "free",
+"kind": "pandas",
+"q": "df has the columns driver, town and fuel. What is the shortest way to find the driver who used the most fuel in total?",
+"answer": "df.groupby('driver')['fuel'].sum().idxmax()",
+"right": true
+},
+{
+"set": "free",
+"kind": "pandas",
+"q": "In pandas I want only the rows of df whose price is above the average price of their city.",
+"answer": "df[df['price'] > df.groupby('city')['price'].transform('mean')]",
+"right": true
+},
+{
+"set": "free",
+"kind": "lastletters",
+"q": "Take these words: tiger, lemon, pocket, radio. Which letters do they end with? Write them as one word.",
+"answer": "In short: Take the last letter of each word in 'tiger lemon pocket radio' and join them.\n\ntiger: t, i, g, e, r -> r\nlemon: l, e, m, o, n -> n\npocket: p, o, c, k, e, t -> t\nradio: r, a, d, i, o -> o\nTogether: r-n-t-o\n\nAnswer: rnto",
+"right": true
+},
+{
+"set": "free",
+"kind": "lastletters",
+"q": "If you string together the closing letters of 'silver moon garden cup', what comes out?",
+"answer": "In short: Take the last letter of each word in 'silver moon garden cup' and join them.\n\nsilver: s, i, l, v, e, r -> r\nmoon: m, o, o, n -> n\ngarden: g, a, r, d, e, n -> n\ncup: c, u, p -> p\nTogether: r-n-n-p\n\nAnswer: rnnp",
+"right": true
+},
+{
+"set": "free",
+"kind": "lastletters",
+"q": "Look at the words winter, apple, desk and train and put their final letters in a row.",
+"answer": "In short: Take the last letter of each word in 'winter apple desk train' and join them.\n\nwinter: w, i, n, t, e, r -> r\napple: a, p, p, l, e -> e\ndesk: d, e, s, k -> k\ntrain: t, r, a, i, n -> n\nTogether: r-e-k-n\n\nAnswer: rekn",
+"right": true
+},
+{
+"set": "free",
+"kind": "countletter",
+"q": "How often is the letter s in the word 'mississippi'?",
+"answer": "In short: How many times does the letter 's' occur in 'mississippi'?\n\nLetter by letter: m, i, s (1), s (2), i, s (3), s (4), i.\n\nAnswer: 4",
+"right": true
+},
+{
+"set": "free",
+"kind": "countletter",
+"q": "How many r's are in strawberry?",
+"answer": "In short: How many times does the letter 'r' occur in 'strawberry'?\n\nLetter by letter: s, t, r (1), a, w, b, e, r (2), r (3), y.\n\nAnswer: 3",
+"right": true
+},
+{
+"set": "free",
+"kind": "countletter",
+"q": "Count how many times e shows up in 'refrigerator'.",
+"answer": "In short: How many times does the letter 'e' occur in 'refrigerator'?\n\nLetter by letter: r, e (1), f, r, i, g, e (2), r, a, t, o, r.\n\nAnswer: 2",
+"right": true
+},
+{
+"set": "free",
+"kind": "swaps",
+"q": "Tom has a ball, Lea has a book and Max has a pen. Tom and Max trade, then Lea and Tom trade. Who has the book now?",
+"answer": "The rule is to track the swaps of items between people.\n\nTom has a ball, Lea has a book, Max has a pen.\nTom and Max swap: Tom has a pen, Lea has a book, Max has a ball.\nLea and Tom swap: Tom has a book, Lea has a pen, Max has a ball.\n\nAnswer: Lea",
+"right": false
+},
+{
+"set": "free",
+"kind": "swaps",
+"q": "At the start Ann holds the key, Bob the map and Cid the lamp. Ann and Bob change things, then Bob and Cid do. What is in Cid's hands at the end?",
+"answer": "The rule is to track the swaps of items between people.\n\nAnn has the key, Bob has the map, Cid has the lamp.\nAnn and Bob swap: Ann has the map, Bob has the key, Cid has the lamp.\nBob and Cid swap: Ann has the map, Bob has the lamp, Cid has the key.\n\nAnswer: key",
+"right": true
+},
+{
+"set": "free",
+"kind": "swaps",
+"q": "Three friends swap gifts: Ina has the cup, Jan the hat, Kim the scarf. First Ina and Jan swap, then Jan and Kim. What does Kim have?",
+"answer": "The rule is to track the swaps of items between people.\n\nIna has the cup, Jan has the hat, Kim has the scarf.\nIna and Jan swap: Ina has the hat, Jan has the cup, Kim has the scarf.\nJan and Kim swap: Ina has the hat, Jan has the scarf, Kim has the cup.\n\nAnswer: cup",
+"right": true
+},
+{
+"set": "free",
+"kind": "roman",
+"q": "How do you write 2027 with Roman numerals?",
+"answer": "In short: What is 2027 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n2027 = 2000 + 20 + 7.\n2000 = MM.\n20 = XX.\n7 = VII.\nTogether: MM-XX-VII\n\nAnswer: MMXXVII",
+"right": true
+},
+{
+"set": "free",
+"kind": "roman",
+"q": "My grandfather's clock needs the year 1948 in Roman letters. What is it?",
+"answer": "In short: What is 1948 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n1948 = 1000 + 900 + 40 + 8.\n1000 = M.\n900 = CM.\n40 = XL.\n8 = VIII.\nTogether: M-CM-XL-VIII\n\nAnswer: MCMXLVIII",
+"right": true
+},
+{
+"set": "free",
+"kind": "roman",
+"q": "Which Roman number stands for 794?",
+"answer": "In short: What is 794 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n794 = 700 + 90 + 4.\n700 = DCC.\n90 = XC.\n4 = IV.\nTogether: DCC-XC-IV\n\nAnswer: DCCXCIV",
+"right": true
+},
+{
+"set": "free",
+"kind": "shift",
+"q": "Write 'hello' so that every letter is moved three places on in the alphabet.",
+"answer": "In short: Move every letter of 'hello' forward by 3 places in the alphabet (z is followed by a).\n\nh: i 1, j 2, k 3 -> k\ne: f 1, g 2, h 3 -> h\nl: m 1, n 2, o 3 -> o\nl: m 1, n 2, o 3 -> o\no: p 1, q 2, r 3 -> r\nTogether: k-h-o-o-r\n\nAnswer: khoor",
+"right": true
+},
+{
+"set": "free",
+"kind": "shift",
+"q": "Please encrypt the word 'pencil' with a Caesar cipher, shift 2.",
+"answer": "In short: Move every letter of 'pencil' forward by 2 places in the alphabet (z is followed by a).\n\np: q 1, r 2 -> r\ne: f 1, g 2 -> g\nn: o 1, p 2 -> p\nc: d 1, e 2 -> e\ni: j 1, k 2 -> k\nl: m 1, n 2 -> n\nTogether: r-g-p-e-k-n\n\nAnswer: rgpekn",
+"right": true
+},
+{
+"set": "free",
+"kind": "shift",
+"q": "Secret writing: replace each letter of 'house' by the next one in the alphabet.",
+"answer": "In short: Move every letter of 'house' forward by 1 places in the alphabet (z is followed by a).\n\nh: i 1 -> i\no: p 1 -> p\nu: v 1 -> v\ns: t 1 -> t\ne: f 1 -> f\nTogether: i-p-v-t-f\n\nAnswer: ipvtf",
+"right": true
+},
+{
+"set": "free2",
+"kind": "remainder",
+"q": "We are 250 people and every bus takes 48. How many people sit in the last bus?",
+"answer": "In short: What is the remainder when 250 is divided by 48?\n\nThe rule is to perform division and find the remainder.\n\n250 ÷ 48 = 5.\n5 * 48 = 240.\n250 - 240 = 10.\n\nAnswer: 10",
+"right": true
+},
+{
+"set": "free2",
+"kind": "remainder",
+"q": "Divide 7777 by 19 and tell me only what remains.",
+"answer": "In short: What is the remainder when 7777 is divided by 19?\n\nThe rule is to perform division and find the remainder.\n\n7777 ÷ 19 = 409.\n409 * 19 = 7771.\n7777 - 7771 = 6.\n\nAnswer: 6",
+"right": true
+},
+{
+"set": "free2",
+"kind": "remainder",
+"q": "A roll has 1000 cm of ribbon. I cut pieces of 35 cm. How many cm stay on the roll?",
+"answer": "In short: What is the remainder when 1000 is divided by 35?\n\nThe rule is to perform division and find the remainder.\n\n1000 ÷ 35 = 28.\n28 * 35 = 980.\n1000 - 980 = 20.\n\nAnswer: 20",
+"right": true
+},
+{
+"set": "free2",
+"kind": "worktogether",
+"q": "Mum cooks the jam in 6 hours, grandma in 4. They work side by side this time. How many hours until it is ready?",
+"answer": "In short: One pump fills a pool in 6 hours, another in 4 hours. How many hours do both together need?\n\nThe rule is: 1/T = 1/T1 + 1/T2, where T is the time for both pumps together, T1 is the time for the first pump, and T2 is the time for the second pump.\n1/T1 = 1/6\n1/T2 = 1/4\n1/T = 1/6 + 1/4\n1/T = (2+3)/12\n1/T = 5/12\nT = 12/5\n\nAnswer: 12/5",
+"right": true
+},
+{
+"set": "free2",
+"kind": "worktogether",
+"q": "One tap needs 15 minutes for the bath, the other one 10. I open both. After how many minutes is it full?",
+"answer": "In short: One pump fills a pool in 15 hours, another in 10 hours. How many hours do both together need?\n\nThe rule is: 1/T = 1/T1 + 1/T2, where T is the time for both pumps together, T1 is the time for the first pump, and T2 is the time for the second pump.\n1/T1 = 1/15\n1/T2 = 1/10\n1/T = 1/15 + 1/10\n1/T = (2/30) + (3/30)\n1/T = 5/30\n1/T = 1/6\nT = 6\n\nAnswer: 6",
+"right": true
+},
+{
+"set": "free2",
+"kind": "worktogether",
+"q": "Robot A paints a wall in 9 hours, robot B in 18 hours. How long do they take as a team?",
+"answer": "In short: One pump fills a pool in 9 hours, another in 18 hours. How many hours do both together need?\n\nThe rule is: 1/T = 1/T1 + 1/T2, where T is the time for both pumps together, T1 is the time for the first pump, and T2 is the time for the second pump.\n1/T1 = 1/9\n1/T2 = 1/18\n1/T = 1/9 + 1/18\n1/T = (2/18) + (1/18)\n1/T = 3/18\n1/T = 1/6\nT = 6\n\nAnswer: 6",
+"right": true
+},
+{
+"set": "free2",
+"kind": "series",
+"q": "A runner does 3 km on day one and 2 km more every day, until the last day with 25 km. How many km is that in total?",
+"answer": "In short: Add up 3 + 5 + 7 + ... + 25.\n\nThe formula for the sum of an arithmetic series is: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nFirst term a1 = 3.\nLast term an = 25.\nCommon difference d = 2.\nNumber of terms n = (an - a1)/d + 1 = (25 - 3)/2 + 1 = 12.\n\nS = 12/2 * (3 + 25) = 168.\n\nAnswer: 168",
+"right": true
+},
+{
+"set": "free2",
+"kind": "series",
+"q": "What is 10 + 14 + 18 and so on up to 90?",
+"answer": "In short: Add up 10 + 14 + 18 + ... + 90.\n\nThe formula for the sum of an arithmetic series is: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nFirst term a1 = 10.\nLast term an = 90.\nCommon difference d = 4.\nNumber of terms n = (an - a1)/d + 1 = (90 - 10)/4 + 1 = 21.\n\nS = 21/2 * (10 + 90) = 1050.\n\nAnswer: 1050",
+"right": true
+},
+{
+"set": "free2",
+"kind": "series",
+"q": "Cans are stacked: 1 in the top row, 3 in the next, 5 in the next, and 27 in the bottom row. How many cans are there?",
+"answer": "In short: Add up 1 + 3 + 5 + ... + 27.\n\nThe formula for the sum of an arithmetic series is: S = n/2 * (a1 + an), where S is the sum, n is the number of terms, a1 is the first term, and an is the last term.\n\nFirst term a1 = 1.\nLast term an = 27.\nCommon difference d = 2.\nNumber of terms n = (an - a1)/d + 1 = (27 - 1)/2 + 1 = 14.\n\nS = 14/2 * (1 + 27) = 196.\n\nAnswer: 196",
+"right": true
+},
+{
+"set": "free2",
+"kind": "clockangle",
+"q": "It is ten past nine. How many degrees lie between hour hand and minute hand, on the smaller side?",
+"answer": "In short: What is the smaller angle between the hands of a clock at 8:50?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 8:00 is 8*30 = 240 degrees.\nHour hand moves 50*0.5 = 25 degrees in 50 minutes.\nHour hand total position is 240 + 25 = 265 degrees.\nMinute hand position is 50*6 = 300 degrees.\nDifference between the hands is 300 - 265 = 35 degrees.\n\nAnswer: 35",
+"right": false
+},
+{
+"set": "free2",
+"kind": "clockangle",
+"q": "The kitchen clock shows 1:30. Tell me the angle of its hands.",
+"answer": "In short: What is the smaller angle between the hands of a clock at 1:30?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 1:00 is 1*30 = 30 degrees.\nHour hand moves 30*0.5 = 15 degrees in 30 minutes.\nHour hand total position is 30 + 15 = 45 degrees.\nMinute hand position is 30*6 = 180 degrees.\nDifference between the hands is 180 - 45 = 135 degrees.\n\nAnswer: 135",
+"right": true
+},
+{
+"set": "free2",
+"kind": "clockangle",
+"q": "At 7:20, what angle do the two hands of a clock make?",
+"answer": "In short: What is the smaller angle between the hands of a clock at 7:20?\n\nThe rule is: calculate the position of each hand in degrees from the 12 o'clock position, with the hour hand moving 0.5 degrees per minute and the minute hand moving 6 degrees per minute.\n\nHour hand position at 7:00 is 7*30 = 210 degrees.\nHour hand moves 20*0.5 = 10 degrees in 20 minutes.\nHour hand total position is 210 + 10 = 220 degrees.\nMinute hand position is 20*6 = 120 degrees.\nDifference between the hands is 220 - 120 = 100 degrees.\n\nAnswer: 100",
+"right": true
+},
+{
+"set": "free2",
+"kind": "roman",
+"q": "The stone says it was built in 1672. How would that be carved in Roman numerals?",
+"answer": "In short: What is 1672 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n1672 = 1000 + 600 + 70 + 2.\n1000 = M.\n600 = DC.\n70 = LXX.\n2 = II.\nTogether: M-DC-LXX-II\n\nAnswer: MDCLXXII",
+"right": true
+},
+{
+"set": "free2",
+"kind": "roman",
+"q": "Roman numeral for 449, please.",
+"answer": "In short: What is 449 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n449 = 400 + 40 + 9.\n400 = CD.\n40 = XL.\n9 = IX.\nTogether: CD-XL-IX\n\nAnswer: CDXLIX",
+"right": true
+},
+{
+"set": "free2",
+"kind": "roman",
+"q": "Chapter 88 needs a Roman number. Which one?",
+"answer": "In short: What is 88 in Roman numerals?\n\nThe rule is to convert integers to Roman numerals by breaking down the number into place values and using corresponding Roman numerals.\n\n88 = 80 + 8.\n80 = LXXX.\n8 = VIII.\nTogether: LXXX-VIII\n\nAnswer: LXXXVIII",
+"right": true
+},
+{
+"set": "free2",
+"kind": "countletter",
+"q": "Look at the word 'banana'. How many times do you see an a?",
+"answer": "In short: How many times does the letter 'a' occur in 'banana'?\n\nLetter by letter: b, a (1), n, a (2), n, a (3),.\n\nAnswer: 3",
+"right": true
+},
+{
+"set": "free2",
+"kind": "countletter",
+"q": "Is the letter e in 'cheesecake' there often? Give me the number.",
+"answer": "In short: How many times does the letter 'e' occur in 'cheesecake'?\n\nLetter by letter: c, h, e (1), e (2), e (3), s, c, a, k, e (4).\n\nAnswer: 4",
+"right": true
+},
+{
+"set": "free2",
+"kind": "countletter",
+"q": "In 'parallelogram', count the l.",
+"answer": "In short: How many times does the letter 'l' occur in 'parallelogram'?\n\nLetter by letter: p, a, r, a, l, l (1), e, l (2), e, g, r, a, m.\n\nAnswer: 2",
+"right": false
+},
+{
+"set": "free2",
+"kind": "lastletters",
+"q": "Write one word made of the last letters of: cat, sugar, menu, hotel.",
+"answer": "In short: Take the last letter of each word in 'cat sugar menu hotel' and join them.\n\ncat: c, a, t -> t\nsugar: s, u, g, a, r -> r\nmenu: m, e, n, u -> u\nhotel: h, o, t, e, l -> l\nTogether: t-r-u-l\n\nAnswer: trul",
+"right": true
+},
+{
+"set": "free2",
+"kind": "lastletters",
+"q": "My secret code is the final letter of each word in 'green apple salad box'. What is the code?",
+"answer": "In short: Take the last letter of each word in 'green apple salad box' and join them.\n\ngreen: g, r, e, e, n -> n\napple: a, p, p, l, e -> e\nsalad: s, a, l, a, d -> d\nbox: b, o, x -> x\nTogether: n-e-d-x\n\nAnswer: nedx",
+"right": true
+},
+{
+"set": "free2",
+"kind": "lastletters",
+"q": "What do the end letters of 'moon river sky band' spell?",
+"answer": "In short: Take the last letter of each word in 'moon river sky band' and join them.\n\nmoon: m, o, o, n -> n\nriver: r, i, v, e, r -> r\nsky: s, k, y -> y\nband: b, a, n, d -> d\nTogether: n-r-y-d\n\nAnswer: nryd",
+"right": true
+},
+{
+"set": "free2",
+"kind": "swaps",
+"q": "Mia has the red pen, Leo the blue one and Zoe the green one. Mia and Zoe swap. After that Leo and Mia swap. Which pen does Leo have now?",
+"answer": "The rule is to track the swaps of the pens between people.\n\nMia has red, Leo has blue, Zoe has green.\nMia and Zoe swap: Mia has green, Leo has blue, Zoe has red.\nLeo and Mia swap: Mia has blue, Leo has green, Zoe has red.\n\nAnswer: green",
+"right": true
+},
+{
+"set": "free2",
+"kind": "swaps",
+"q": "Three cups stand on a table: Al drinks tea, Bo coffee and Cy milk. Al and Bo switch cups, then Al and Cy switch cups. What is Cy drinking at the end?",
+"answer": "The rule is to track the swaps of cups between people.\n\nAl has tea, Bo has coffee, Cy has milk.\nAl and Bo swap: Al has coffee, Bo has tea, Cy has milk.\nAl and Cy swap: Al has milk, Bo has tea, Cy has coffee.\n\nAnswer: coffee",
+"right": true
+},
+{
+"set": "free2",
+"kind": "swaps",
+"q": "Before the game Nia holds the star, Omar the moon and Pia the sun. First Omar and Pia trade cards, then Nia and Omar. Who holds the sun now?",
+"answer": "The rule is to track the swaps of items between people.\n\nNia has the star, Omar has the moon, Pia has the sun.\nOmar and Pia swap: Nia has the star, Omar has the sun, Pia has the moon.\nNia and Omar swap: Nia has the sun, Omar has the star, Pia has the moon.\n\nAnswer: Nia",
+"right": true
+},
+{
+"set": "free2",
+"kind": "shift",
+"q": "Move each letter of 'cat' one step forward in the alphabet. What do you get?",
+"answer": "In short: Move every letter of 'cat' forward by 1 places in the alphabet (z is followed by a).\n\nc: d 1 -> d\na: b 1 -> b\nt: u 1 -> u\nTogether: d-b-u\n\nAnswer: dbu",
+"right": true
+},
+{
+"set": "free2",
+"kind": "shift",
+"q": "Hide the word 'moon' with a shift of 2 letters.",
+"answer": "In short: Move every letter of 'moon' forward by 2 places in the alphabet (z is followed by a).\n\nm: n 1, o 2 -> o\no: p 1, q 2 -> q\no: p 1, q 2 -> q\nn: o 1, p 2 -> p\nTogether: o-q-q-p\n\nAnswer: oqqp",
+"right": true
+},
+{
+"set": "free2",
+"kind": "shift",
+"q": "If a becomes c and b becomes d, what does 'dog' become?",
+"answer": "In short: Move every letter of 'dog' forward by 2 places in the alphabet (z is followed by a).\n\nd: e 1, f 2 -> f\no: p 1, q 2 -> q\ng: h 1, i 2 -> i\nTogether: f-q-i\n\nAnswer: fqi",
+"right": true
+},
+{
+"set": "free2",
+"kind": "sql",
+"q": "Table trips(id, driver, town, distance). Which SQL gives me, for each driver, how many trips he made?",
+"answer": "SELECT driver, COUNT(*) AS num_trips\nFROM trips\nGROUP BY driver;",
+"right": true
+},
+{
+"set": "free2",
+"kind": "sql",
+"q": "SQL please: from sales(id, seller, region, units) I want the regions whose units add up to more than 500.",
+"answer": "SELECT region\nFROM sales\nGROUP BY region\nHAVING SUM(units) > 500;",
+"right": true
+},
+{
+"set": "free2",
+"kind": "sql",
+"q": "There is a table orders(id, customer, city, amount). Show me the average amount for each city, biggest first.",
+"answer": "SELECT city, AVG(amount) AS avg_amount\nFROM orders\nGROUP BY city\nORDER BY avg_amount DESC;",
+"right": true
+},
+{
+"set": "free2",
+"kind": "regex",
+"q": "Regex for a text that is exactly five digits and nothing else?",
+"answer": "r\"^\\d{5}$\"",
+"right": true
+},
+{
+"set": "free2",
+"kind": "regex",
+"q": "I want to check in Python that a code looks like AB-123: two big letters, a hyphen, three digits.",
+"answer": "r\"^[A-Z]{2}-\\d{3}$\"",
+"right": true
+},
+{
+"set": "free2",
+"kind": "regex",
+"q": "Which regex matches one or more small letters followed by one vowel and a dot at the end?",
+"answer": "r\"^[a-z]+[aeiou]\\.$\"",
+"right": true
+},
+{
+"set": "free2",
+"kind": "cron",
+"q": "Start my report at half past six in the evening on every weekday. What is the cron line?",
+"answer": "30 18 * * 1-5",
+"right": true
+},
+{
+"set": "free2",
+"kind": "cron",
+"q": "Cron: every 5 minutes, all day long, please.",
+"answer": "*/5 * * * *",
+"right": true
+},
+{
+"set": "free2",
+"kind": "cron",
+"q": "The cleanup should happen at 4:15 on the first day of each month. How does that look in crontab?",
+"answer": "15 4 1 * *",
+"right": true
+},
+{
+"set": "free2",
+"kind": "strftime",
+"q": "I need dates like 31.12.2026 from a Python datetime. Which strftime format is that?",
+"answer": "d.strftime(\"%d.%m.%Y\")",
+"right": true
+},
+{
+"set": "free2",
+"kind": "strftime",
+"q": "How do I print only the weekday and the time, like 'Friday 18:30', with strftime?",
+"answer": "d.strftime(\"%A %H:%M\")",
+"right": true
+},
+{
+"set": "free2",
+"kind": "strftime",
+"q": "File names should look like 20260704_0915. What do I pass to strftime?",
+"answer": "d.strftime(\"%Y%m%d_%H%M\")",
+"right": true
+},
+{
+"set": "free2",
+"kind": "expression",
+"q": "words is a list of strings. Give me one Python expression for a dictionary from each word to how long it is.",
+"answer": "{word: len(word) for word in words}",
+"right": true
+},
+{
+"set": "free2",
+"kind": "expression",
+"q": "One line of Python: the squares of all even numbers in nums.",
+"answer": "[num ** 2 for num in nums if num % 2 == 0]",
+"right": true
+},
+{
+"set": "free2",
+"kind": "expression",
+"q": "d is a dictionary with numbers as values. One expression for the list of keys whose value is over 10?",
+"answer": "[key for key, value in d.items() if value > 10]",
+"right": true
+},
+{
+"set": "free2",
+"kind": "pandas",
+"q": "df has city and price. How do I get the highest price per city with pandas?",
+"answer": "df.groupby('city')['price'].max()",
+"right": true
+},
+{
+"set": "free2",
+"kind": "pandas",
+"q": "pandas: how many different customers are there in df for each city?",
+"answer": "df.groupby('city')['customer_id'].nunique()",
+"right": false
+},
+{
+"set": "free2",
+"kind": "pandas",
+"q": "From df I want the 5 rows with the biggest amount. What is the pandas expression?",
+"answer": "df.nlargest(5)",
+"right": false
+}
+]

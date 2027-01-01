@@ -1,0 +1,126 @@
+[
+{
+"step": 1,
+"before": 1.0265370686848958,
+"left": 0.8091355800628662,
+"keep": 0.2149613073893956,
+"tried": [
+0.899,
+0.842,
+0.815,
+0.809,
+0.84
+],
+"by": {
+"remainder": 1.101,
+"worktogether": 0.937,
+"series": 0.497,
+"clockangle": 0.823,
+"sql": 0.128,
+"regex": 0.818,
+"cron": 1.569,
+"strftime": 0.17,
+"expression": 0.262,
+"pandas": 0.925,
+"lastletters": 0.564,
+"countletter": 1.113,
+"swaps": 0.546,
+"roman": 1.609,
+"shift": 1.058
+},
+"seconds": 237.0771360397339
+},
+{
+"step": 2,
+"before": 0.8091355800628662,
+"left": 0.7717485904693604,
+"keep": 0.21396638665880477,
+"tried": [
+0.779,
+0.772,
+0.8
+],
+"by": {
+"remainder": 1.01,
+"worktogether": 0.92,
+"series": 0.484,
+"clockangle": 0.785,
+"sql": 0.12,
+"regex": 0.71,
+"cron": 1.822,
+"strftime": 0.06,
+"expression": 0.255,
+"pandas": 0.804,
+"lastletters": 0.531,
+"countletter": 1.021,
+"swaps": 0.537,
+"roman": 1.5,
+"shift": 1.015
+},
+"seconds": 220.3270661830902
+},
+{
+"step": 3,
+"before": 0.7717485904693604,
+"left": 0.5155839125315348,
+"keep": 0.21530772958483016,
+"tried": [
+0.693,
+0.635,
+0.568,
+0.525,
+0.516,
+0.569
+],
+"by": {
+"remainder": 0.465,
+"worktogether": 0.787,
+"series": 0.422,
+"clockangle": 0.55,
+"sql": 0.08,
+"regex": 0.615,
+"cron": 1.454,
+"strftime": 0.024,
+"expression": 0.155,
+"pandas": 0.394,
+"lastletters": 0.311,
+"countletter": 0.611,
+"swaps": 0.391,
+"roman": 0.789,
+"shift": 0.722
+},
+"seconds": 250.84909796714783
+},
+{
+"step": 4,
+"before": 0.5155839125315348,
+"left": 0.4570850054423014,
+"keep": 0.21496461118970597,
+"tried": [
+0.503,
+0.493,
+0.479,
+0.467,
+0.458,
+0.457
+],
+"by": {
+"remainder": 0.369,
+"worktogether": 0.754,
+"series": 0.405,
+"clockangle": 0.517,
+"sql": 0.072,
+"regex": 0.598,
+"cron": 1.18,
+"strftime": 0.023,
+"expression": 0.153,
+"pandas": 0.367,
+"lastletters": 0.244,
+"countletter": 0.526,
+"swaps": 0.374,
+"roman": 0.67,
+"shift": 0.615
+},
+"seconds": 266.31775760650635
+}
+]

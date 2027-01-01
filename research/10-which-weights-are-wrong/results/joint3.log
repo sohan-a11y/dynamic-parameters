@@ -1,0 +1,10 @@
+  prepared 162 examples, 11436 words of answers, 90s
+90 lessons of 15 skills calculate, 30 check; left to learn 1.027, general talk 0.215, 154s 10.7 GB
+  2041 words kept, they carry 93% of the pull
+  votes of every skill kept 244s
+  reading 1: 1.027 -> 0.809 | general talk 0.215 -> 0.215 | [0.899, 0.842, 0.815, 0.809, 0.84] | {'remainder': 1.101, 'worktogether': 0.937, 'series': 0.497, 'clockangle': 0.823, 'sql': 0.128, 'regex': 0.818, 'cron': 1.569, 'strftime': 0.17, 'expression': 0.262, 'pandas': 0.925, 'lastletters': 0.564, 'countletter': 1.113, 'swaps': 0.546, 'roman': 1.609, 'shift': 1.058} 237s 10.6 GB
+  reading 2: 0.809 -> 0.772 | general talk 0.215 -> 0.214 | [0.779, 0.772, 0.8] | {'remainder': 1.01, 'worktogether': 0.92, 'series': 0.484, 'clockangle': 0.785, 'sql': 0.12, 'regex': 0.71, 'cron': 1.822, 'strftime': 0.06, 'expression': 0.255, 'pandas': 0.804, 'lastletters': 0.531, 'countletter': 1.021, 'swaps': 0.537, 'roman': 1.5, 'shift': 1.015} 220s 10.6 GB
+  reading 3: 0.772 -> 0.516 | general talk 0.215 -> 0.215 | [0.693, 0.635, 0.568, 0.525, 0.516, 0.569] | {'remainder': 0.465, 'worktogether': 0.787, 'series': 0.422, 'clockangle': 0.55, 'sql': 0.08, 'regex': 0.615, 'cron': 1.454, 'strftime': 0.024, 'expression': 0.155, 'pandas': 0.394, 'lastletters': 0.311, 'countletter': 0.611, 'swaps': 0.391, 'roman': 0.789, 'shift': 0.722} 251s 10.8 GB
+  reading 4: 0.516 -> 0.457 | general talk 0.215 -> 0.215 | [0.503, 0.493, 0.479, 0.467, 0.458, 0.457] | {'remainder': 0.369, 'worktogether': 0.754, 'series': 0.405, 'clockangle': 0.517, 'sql': 0.072, 'regex': 0.598, 'cron': 1.18, 'strftime': 0.023, 'expression': 0.153, 'pandas': 0.367, 'lastletters': 0.244, 'countletter': 0.526, 'swaps': 0.374, 'roman': 0.67, 'shift': 0.615} 266s 10.9 GB
+  reading 5: nothing more to gain [0.451, 0.45, 0.452]
+DONE 1336s

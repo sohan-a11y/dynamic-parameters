@@ -1,0 +1,8 @@
+"""general talk that should stay as it is: the small model's own answers to quiz questions, word problems, requests and everyday questions (none of them is in a test)"""
+from core import *
+import pyarrow.parquet as pq
+S = Ray(); S.l0 = 8; S.slim(); rnd = R_.Random(3)
+g = [x["question"] for x in pq.read_table("data/gsm_train.parquet").to_pylist()]; c = [x["question"] for x in pq.read_table("data/sciq_train.parquet").to_pylist()]; rnd.shuffle(g); rnd.shuffle(c)
+mine = ["How can I fall asleep faster?", "Write a short thank-you note to a neighbour who watered my plants.", "What should I pack for three days in the mountains?", "Explain to a child why the sky is blue.", "Give me three ideas for a birthday party for a seven-year-old.", "What is the difference between a violin and a viola?", "How do I make a simple tomato soup?", "Why do cats purr?", "Write two sentences about the sea in autumn.", "How do I politely say no to an invitation?", "What does a project manager do all day?", "How does a fridge keep things cold?", "Tell me a short story about a lost key.", "What are good questions to ask at the end of a job interview?", "How can I learn twenty new words a week?", "What is a loop in programming?", "What is a database good for?", "Why are leaves green?", "How do I calm down before an exam?", "What is the capital of Mongolia, and what is it known for?"]
+Q = g[:45] + c[:60] + mine; O = S.gen([S.prompt(q) for q in Q], most=90, batch=64)
+json.dump([dict(q=q, words=w[:80] + ([S.enc("<|eot_id|>")[0]] if d and len(w) < 80 else []), text=S.text(w)) for q, (w, d) in zip(Q, O)], open(XO + "keep.json", "w"), ensure_ascii=False, indent=0); print(len(Q), "answers; for example:", S.text(O[50][0])[:200], "|", S.text(O[-3][0])[:200])

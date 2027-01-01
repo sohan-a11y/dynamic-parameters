@@ -1,0 +1,13 @@
+  prepared 57 examples, 2460 words of answers, 72s
+sql: left to learn 0.877, general talk 0.188, 573 words of 24 lessons, 99s 12.6 GB
+1.95 billion weights judged, 228s 13.4 GB
+  alone: right 13 of 16 327s
+  20.80 million weights
+  surest 1% rewritten                0.877 -> 0.228 | general talk 0.188 -> 0.189 | right 12 of 16 | [0.268, 0.228, 0.228] 517s
+  same changes, other places (1%)    0.877 -> 0.876 | general talk 0.188 -> 0.188 | right 13 of 16 | [0.877, 0.876, 0.878] 705s
+  2.28 million weights
+  surest 0.1% rewritten              0.877 -> 0.239 | general talk 0.188 -> 0.189 | right 12 of 16 | [0.374, 0.276, 0.239, 0.239] 914s
+  same changes, other places (0.1%)  0.877 -> 0.875 | general talk 0.188 -> 0.188 | right 13 of 16 | [0.875, 0.875] 1064s
+  0.27 million weights
+  surest 0.01% rewritten             0.877 -> 0.241 | general talk 0.188 -> 0.190 | right 11 of 16 | [0.477, 0.365, 0.278, 0.241] 1257s
+DONE 1258s

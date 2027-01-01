@@ -1,0 +1,8 @@
+  prepared 68 examples, 4427 words of answers, 42s
+prepared 96s 12.4 GB, general talk 0.214
+  countletter   r   4 pass 1: 1.529 -> 0.485 | general talk 0.214 -> 0.214 | [0.71, 0.485, 0.486] 68s 12.4 GB
+  countletter   r   4 pass 2: 0.485 -> 0.187 | general talk 0.214 -> 0.214 | [0.214, 0.187, 0.239] 95s 12.4 GB
+  countletter   r   4 pass 3: 0.187 -> 0.084 | general talk 0.214 -> 0.214 | [0.086, 0.084, 0.095] 82s 12.4 GB
+  countletter   r   4 pass 4: 0.084 -> 0.062 | general talk 0.214 -> 0.215 | [0.062, 0.066] 79s 12.1 GB
+  countletter   r   4 pass 5: 0.062 -> 0.049 | general talk 0.214 -> 0.215 | [0.049, 0.055] 94s 11.7 GB
+DONE 517s
